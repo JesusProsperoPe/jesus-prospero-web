@@ -21,7 +21,7 @@
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 {# Imagen al compartir: la foto de la noticia; en las demás páginas, la foto de Jesús #}
 {% if imagen %}
-<meta property="og:image" content="{{ site.url }}{{ imagen }}">
+<meta property="og:image" content="{% if imagen.startsWith('http') %}{{ imagen }}{% else %}{{ site.url }}{{ imagen }}{% endif %}">
 <meta name="twitter:card" content="summary_large_image">
 {% else %}
 <meta property="og:image" content="{{ site.url }}{{ autor.foto }}">
@@ -49,7 +49,7 @@
   "image": site.url + autor.foto,
   "jobTitle": "Comunicador político",
   "description": site.descripcion,
-  "sameAs": [site.instagram, site.tiktok, site.facebook]
+  "sameAs": [site.instagram, site.tiktok, site.facebook, site.youtube, site.x]
 } %}
 <script type="application/ld+json">
 {{ {
@@ -93,6 +93,7 @@
       {% set esColumna = page.url.startsWith("/columnas/") or (page.url.startsWith("/noticias/2") and tipo != "Noticia") %}
       <a href="/noticias/"{% if page.url.startsWith("/noticias/") and not esColumna %} aria-current="page"{% endif %}>Noticias</a>
       <a href="/columnas/"{% if esColumna %} aria-current="page"{% endif %}>Columnas</a>
+      <a href="/videos/"{% if page.url.startsWith("/videos/") %} aria-current="page"{% endif %}>Videos</a>
       <a href="/vinetas/"{% if page.url.startsWith("/vinetas/") %} aria-current="page"{% endif %}>Viñetas</a>
       <a href="/trolletines/"{% if page.url.startsWith("/trolletines/") %} aria-current="page"{% endif %}>Trolletín Informativo</a>
       <a href="/sobre-mi/"{% if page.url == "/sobre-mi/" %} aria-current="page"{% endif %}>Sobre mí</a>
@@ -122,6 +123,7 @@
         <li><a href="/">Inicio</a></li>
         <li><a href="/noticias/">Noticias</a></li>
         <li><a href="/columnas/">Columnas</a></li>
+        <li><a href="/videos/">Videos</a></li>
         <li><a href="/vinetas/">Viñetas</a></li>
         <li><a href="/trolletines/">Trolletín Informativo</a></li>
         <li><a href="/sobre-mi/">Sobre mí</a></li>

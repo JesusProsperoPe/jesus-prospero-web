@@ -1,0 +1,14 @@
+{# Tarjeta de video. Antes de incluirla, define `v` (un elemento de videos.json). #}
+<article class="tarjeta tarjeta-video">
+  <a class="tarjeta-enlace" href="/videos/{{ v.slug }}/">
+    <div class="video-mini video-mini-{{ v.tipo }}">
+      <img src="{{ v.miniatura }}" alt="" loading="lazy">
+      <span class="video-play" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+      {% if v.duracion %}<span class="video-duracion">{{ v.duracion | duracion }}</span>{% endif %}
+    </div>
+    <div class="tarjeta-texto">
+      <p class="meta"><time datetime="{{ v.fecha }}">{{ v.fecha | fecha }}</time></p>
+      <h3>{{ v.titulo }}</h3>
+    </div>
+  </a>
+</article>

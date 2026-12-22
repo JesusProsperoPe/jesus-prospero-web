@@ -109,6 +109,35 @@ module.exports = function (eleventyConfig) {
       .map((t) => ({ ...t, items: t.items.sort((a, b) => b.date - a.date) }))
       .sort((a, b) => b.items.length - a.items.length || a.nombre.localeCompare(b.nombre, "es"));
   });
+  // Videos (src/_data/videos.json, lo arma scripts/videos_desde_youtube.py), del más nuevo al más antiguo
+  eleventyConfig.addCollection("videosVisibles", (api) => {
+    const todo = api.getAll();
+    const lista = (todo.length && todo[0].data.videos) || [];
+    return lista.filter((v) => !v.oculto).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+  });
+  eleventyConfig.addFilter("otrosVideos", (lista, id, n) => (lista || []).filter((v) => v.id !== id).slice(0, n));
+  eleventyConfig.addFilter("duracion", (s) => {
+    s = Number(s) || 0;
+    const m = Math.floor(s / 60), r = s % 60;
+    return m >= 60 ? `${Math.floor(m / 60)}:${String(m % 60).padStart(2, "0")}:${String(r).padStart(2, "0")}` : `${m}:${String(r).padStart(2, "0")}`;
+  });
+  eleventyConfig.addFilter("duracionIso", (s) => {
+    s = Number(s) || 0;
+    return `PT${Math.floor(s / 60)}M${s % 60}S`;
+  });
+  // Descripción del video: texto seguro, enlaces clicables, párrafos y saltos de línea
+  const escapar = (t) => String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  eleventyConfig.addFilter("textoVideo", (texto) =>
+    String(texto || "").trim().split(/\n\s*\n/).map((p) =>
+      "<p>" + escapar(p).replace(/(https?:\/\/[^\s<]+)/g, '<a href="$1" target="_blank" rel="noopener nofollow">$1</a>').replace(/\n/g, "<br>") + "</p>"
+    ).join("\n")
+  );
+  // Primeras líneas de la descripción (sin hashtags), para Google y redes
+  eleventyConfig.addFilter("resumenVideo", (texto) => {
+    const t = String(texto || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim();
+    return t.length > 155 ? t.slice(0, 152).replace(/\s+\S*$/, "") + "…" : t;
+  });
+
   // Casos del contador de Keiko, del más nuevo al más antiguo
   eleventyConfig.addCollection("mentiras", (api) =>
     api.getFilteredByTag("mentira").sort((a, b) => b.date - a.date)

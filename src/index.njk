@@ -55,6 +55,20 @@ resumen: "Columnas y noticias de política peruana por Jesus Prospero: el Congre
 </section>
 {% endif %}
 
+{# Videos: los 4 más recientes #}
+{% set ultimosVideos = collections.videosVisibles | limite(4) %}
+{% if ultimosVideos.length %}
+<section class="contenedor seccion" aria-labelledby="videos-titulo">
+  <div class="seccion-cabeza">
+    <h2 class="seccion-titulo" id="videos-titulo">Últimos videos</h2>
+    <a class="enlace-flecha" href="/videos/">Ver todos</a>
+  </div>
+  <div class="rejilla rejilla-videos">
+    {% for v in ultimosVideos %}{% include "tarjeta-video.njk" %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
 {# Viñetas: las 4 más recientes, solo si ya hay alguna #}
 {% set vinetas = collections.vinetas | limite(4) %}
 {% if vinetas.length %}

@@ -1,0 +1,109 @@
+---
+layout: base.njk
+esVideo: true
+pagination:
+  data: collections.videosVisibles
+  size: 1
+  alias: v
+permalink: "/videos/{{ v.slug }}/"
+eleventyComputed:
+  title: "{{ v.titulo | safe }}"
+  titulo_seo: "{{ v.titulo | safe }} | Video de Jesus Prospero"
+  resumen: "{{ v.descripcion | resumenVideo | safe }}"
+  imagen: "{{ v.miniatura | safe }}"
+---
+<article class="nota video-nota">
+  <header class="contenedor nota-cabecera">
+    <p class="etiqueta"><a href="/videos/">Videos</a></p>
+    <h1>{{ v.titulo }}</h1>
+    <p class="meta"><time datetime="{{ v.fecha }}">{{ v.fecha | fechaHora }}</time>{% if v.duracion %} · {{ v.duracion | duracion }}{% endif %}</p>
+  </header>
+
+  <div class="contenedor">
+    <div class="video-reproductor video-reproductor-{{ v.tipo }}" id="reproductor" data-id="{{ v.id }}">
+      <button type="button" class="video-portada" aria-label="Reproducir el video: {{ v.titulo }}">
+        <img src="{{ v.miniatura }}" alt="{{ v.titulo }}">
+        <span class="video-play video-play-grande" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+      </button>
+    </div>
+
+    <div class="video-donde">
+      <span>Míralo también en</span>
+      <a href="{{ v.youtube }}" target="_blank" rel="noopener">YouTube</a>
+      {% if v.tiktok %}<a href="{{ v.tiktok }}" target="_blank" rel="noopener">TikTok</a>{% endif %}
+      {% if v.instagram %}<a href="{{ v.instagram }}" target="_blank" rel="noopener">Instagram</a>{% endif %}
+      {% if v.facebook %}<a href="{{ v.facebook }}" target="_blank" rel="noopener">Facebook</a>{% endif %}
+      {% if v.x %}<a href="{{ v.x }}" target="_blank" rel="noopener">X</a>{% endif %}
+    </div>
+
+    {% if v.descripcion %}
+    <div class="nota-cuerpo video-texto">{{ v.descripcion | textoVideo | safe }}</div>
+    {% endif %}
+
+    {% set enlace = site.url + "/videos/" + v.slug + "/" %}
+    <div class="compartir" aria-label="Compartir">
+      <span>Compartir</span>
+      <a href="https://wa.me/?text={{ (v.titulo + ' ' + enlace) | urlencode }}" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="https://www.facebook.com/sharer/sharer.php?u={{ enlace | urlencode }}" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://twitter.com/intent/tweet?url={{ enlace | urlencode }}&amp;text={{ v.titulo | urlencode }}" target="_blank" rel="noopener">X</a>
+      <button type="button" id="copiar" data-enlace="{{ enlace }}">Copiar enlace</button>
+    </div>
+  </div>
+</article>
+
+<div class="contenedor">{% include "yape.njk" %}</div>
+
+{% set otros = collections.videosVisibles | otrosVideos(v.id, 4) %}
+{% if otros.length %}
+<section class="contenedor seccion" aria-labelledby="mas-videos">
+  <div class="seccion-cabeza">
+    <h2 class="seccion-titulo" id="mas-videos">Más videos</h2>
+    <a class="enlace-flecha" href="/videos/">Ver todos</a>
+  </div>
+  <div class="rejilla rejilla-videos">
+    {% for v in otros %}{% include "tarjeta-video.njk" %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+<script type="application/ld+json">
+{{ {
+  "@context": "https://schema.org",
+  "@type": "VideoObject",
+  "name": v.titulo,
+  "description": (v.descripcion | resumenVideo) or v.titulo,
+  "thumbnailUrl": [v.miniatura, "https://i.ytimg.com/vi/" + v.id + "/hqdefault.jpg"],
+  "uploadDate": v.fecha,
+  "duration": v.duracion | duracionIso,
+  "embedUrl": "https://www.youtube.com/embed/" + v.id,
+  "url": site.url + "/videos/" + v.slug + "/",
+  "inLanguage": "es-PE",
+  "author": { "@type": "Person", "name": site.nombre, "url": site.url + "/" },
+  "publisher": { "@type": "Organization", "name": site.nombre, "logo": { "@type": "ImageObject", "url": site.url + "/img/icono-512.png" } }
+} | dump | safe }}
+</script>
+<script>
+  (function () {
+    var r = document.getElementById("reproductor");
+    r.querySelector(".video-portada").addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = "https://www.youtube-nocookie.com/embed/" + r.dataset.id + "?autoplay=1&rel=0&playsinline=1";
+      f.title = document.title;
+      f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      f.allowFullscreen = true;
+      r.innerHTML = "";
+      r.appendChild(f);
+    });
+    document.getElementById("copiar").addEventListener("click", function () {
+      var b = this;
+      navigator.clipboard.writeText(b.dataset.enlace).then(function () {
+        b.textContent = "Enlace copiado";
+        setTimeout(function () { b.textContent = "Copiar enlace"; }, 2000);
+      }).catch(function () { window.prompt("Copia este enlace:", b.dataset.enlace); });
+    });
+    var y = document.getElementById("copiar-yape");
+    if (y) y.addEventListener("click", function () {
+      navigator.clipboard.writeText(y.dataset.numero).then(function () { y.textContent = "Número copiado"; });
+    });
+  })();
+</script>

@@ -2,7 +2,9 @@
 {% set redes = [
   { nombre: "Instagram", url: site.instagram },
   { nombre: "TikTok", url: site.tiktok },
-  { nombre: "Facebook", url: site.facebook }
+  { nombre: "Facebook", url: site.facebook },
+  { nombre: "YouTube", url: site.youtube },
+  { nombre: "X", url: site.x }
 ] %}
 {% for red in redes %}{% if red.url %}
 <li><a href="{{ red.url }}" target="_blank" rel="noopener">{{ red.nombre }}</a></li>

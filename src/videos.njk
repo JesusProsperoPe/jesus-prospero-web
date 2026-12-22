@@ -1,0 +1,41 @@
+---
+layout: base.njk
+title: Videos
+titulo_seo: "Videos de política peruana · Jesus Prospero"
+resumen: "Todos los videos de Jesus Prospero sobre el Congreso, el Gobierno de Keiko Fujimori, la Fiscalía y el poder en el Perú, con sus fuentes."
+pagination:
+  data: collections.videosVisibles
+  size: 24
+  alias: lista
+  generatePageOnEmptyData: true
+permalink: "/videos/{% if pagination.pageNumber > 0 %}pagina/{{ pagination.pageNumber + 1 }}/{% endif %}"
+---
+<section class="contenedor seccion seccion-archivo">
+  <header class="pagina-cabeza">
+    <p class="etiqueta">Denuncias en video</p>
+    <h1 class="titulo-pagina">Videos</h1>
+    <p>Todos mis videos, uno por uno, con lo que dicen y sus fuentes. Míralos aquí o en tu red favorita.</p>
+    <p class="video-redes">
+      <a href="{{ site.youtube }}?sub_confirmation=1" target="_blank" rel="noopener">YouTube</a>
+      <a href="{{ site.tiktok }}" target="_blank" rel="noopener">TikTok</a>
+      <a href="{{ site.instagram }}" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://x.com/Jesusprospero_" target="_blank" rel="noopener">X</a>
+    </p>
+  </header>
+
+  {% if lista.length %}
+  <div class="rejilla rejilla-videos">
+    {% for v in lista %}{% include "tarjeta-video.njk" %}{% endfor %}
+  </div>
+  {% else %}
+  <p class="vacio">Pronto, los primeros videos.</p>
+  {% endif %}
+
+  {% if pagination.pages.length > 1 %}
+  <nav class="paginas" aria-label="Páginas">
+    {% if pagination.href.previous %}<a class="boton boton-secundario boton-chico" href="{{ pagination.href.previous }}">← Más recientes</a>{% else %}<span></span>{% endif %}
+    <span>Página {{ pagination.pageNumber + 1 }} de {{ pagination.pages.length }}</span>
+    {% if pagination.href.next %}<a class="boton boton-secundario boton-chico" href="{{ pagination.href.next }}">Más antiguos →</a>{% else %}<span></span>{% endif %}
+  </nav>
+  {% endif %}
+</section>
