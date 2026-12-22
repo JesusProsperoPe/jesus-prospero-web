@@ -11,6 +11,7 @@ eleventyComputed:
   titulo_seo: "{{ v.titulo | safe }} | Video de Jesus Prospero"
   resumen: "{{ v.descripcion | resumenVideo | safe }}"
   imagen: "{{ v.miniatura | safe }}"
+  noindex: "{% if not (v | videoConTexto) %}true{% endif %}"
 ---
 <article class="nota video-nota">
   <header class="contenedor nota-cabecera">

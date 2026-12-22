@@ -37,6 +37,8 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/ads.txt": "ads.txt" });
   eleventyConfig.addPassthroughCopy({ "src/favicon.ico": "favicon.ico" });
   eleventyConfig.addPassthroughCopy({ "src/robots.txt": "robots.txt" });
+  // Clave pública de IndexNow (avisa a Bing y otros buscadores de las páginas nuevas)
+  eleventyConfig.addPassthroughCopy({ "src/8ad4e2c78b37e4bd599b4eea43c87595.txt": "8ad4e2c78b37e4bd599b4eea43c87595.txt" });
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
 
   // Todas las noticias, de la más nueva a la más antigua
@@ -136,6 +138,17 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("resumenVideo", (texto) => {
     const t = String(texto || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim();
     return t.length > 155 ? t.slice(0, 152).replace(/\s+\S*$/, "") + "…" : t;
+  });
+  // AdSense rechaza por "contenido de bajo valor": la página de un video con menos de
+  // 600 caracteres de texto propio (sin hashtags ni enlaces) no se indexa ni va al sitemap.
+  // Sigue visible en la web y en /videos/. Cuando su texto crezca, entra sola a Google.
+  eleventyConfig.addFilter("videoConTexto", (v) =>
+    String((v && v.descripcion) || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim().length >= 600
+  );
+  // "Lo más leído": rutas de _data/masleidos.json → notas publicadas (sin la actual)
+  eleventyConfig.addFilter("masLeidas", (lista, rutas, url, n) => {
+    const porUrl = new Map((lista || []).map((x) => [x.url, x]));
+    return (rutas || []).filter((r) => r !== url).map((r) => porUrl.get(r)).filter((x) => x && !x.data.exclusivo).slice(0, n);
   });
 
   // Casos del contador de Keiko, del más nuevo al más antiguo

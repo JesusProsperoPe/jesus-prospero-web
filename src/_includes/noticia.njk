@@ -73,6 +73,17 @@ layout: base.njk
 </article>
 <script src="/js/comentarios.js" defer></script>
 
+{# Lo más leído: lleva al lector a otra nota en vez de irse (más páginas por visita) #}
+{% set leidas = collections.noticias | masLeidas(masleidos.rutas, page.url, 5) %}
+{% if leidas.length %}
+<section class="contenedor seccion mas-leido" aria-labelledby="leido-titulo">
+  <div class="seccion-cabeza"><h2 class="seccion-titulo" id="leido-titulo">Lo más leído</h2></div>
+  <ol class="mas-leido-lista">
+    {% for n in leidas %}<li><a href="{{ n.url }}">{{ n.data.title }}</a></li>{% endfor %}
+  </ol>
+</section>
+{% endif %}
+
 {% set otras = collections.noticias | otras(page.url, 3) %}
 {% if otras.length %}
 <section class="contenedor seccion" aria-labelledby="mas-titulo">

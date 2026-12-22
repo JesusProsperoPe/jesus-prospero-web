@@ -169,6 +169,14 @@ a:hover .principal-texto h1, .tarjeta-enlace:hover h3, .ultimas-lista a:hover sp
 }
 .seccion-titulo::before { content: ""; width: 10px; height: 10px; flex: none; background: var(--rojo); }
 
+/* Lo más leído (al final de cada nota) */
+.mas-leido { max-width: 760px; padding-bottom: 40px; }
+.mas-leido-lista { list-style: none; margin: 0; padding: 0; counter-reset: leido; }
+.mas-leido-lista li { counter-increment: leido; display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid #e5e5e5; }
+.mas-leido-lista li::before { content: counter(leido); font-weight: 800; font-size: 26px; line-height: 1; color: var(--rojo); min-width: 22px; }
+.mas-leido-lista a { font-weight: 700; font-size: 17px; line-height: 1.35; color: inherit; text-decoration: none; }
+.mas-leido-lista a:hover { text-decoration: underline; }
+
 /* Viñetas: la imagen siempre entera, sobre un fondo suave */
 .rejilla-vinetas { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px 28px; }
 .rejilla-vinetas { align-items: start; }
