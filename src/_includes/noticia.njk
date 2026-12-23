@@ -9,8 +9,8 @@ layout: base.njk
     <div class="firma">
       <img src="{{ autor.foto }}" alt="" width="44" height="44">
       <div>
-        <p class="firma-nombre">Por {{ site.nombre }}</p>
-        <p class="meta"><time datetime="{{ date | fechaIso }}">{{ date | fechaHora }}</time></p>
+        <p class="firma-nombre">Por <a href="/sobre-mi/" rel="author">{{ site.nombre }}</a></p>
+        <p class="meta"><time datetime="{{ date | fechaIso }}">{{ date | fechaHora }}</time>{% if actualizado %} · Actualizada el <time datetime="{{ actualizado | fechaIso }}">{{ actualizado | fecha }}</time>{% endif %}</p>
       </div>
     </div>
   </header>
