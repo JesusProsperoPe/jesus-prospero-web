@@ -4,9 +4,9 @@ titulo_seo: "Alejandro Muñante organiza en el Congreso la instalación de Capit
 temas: ["Alejandro Muñante", "Renovación Popular", "Congreso"]
 date: 2026-11-14T19:00:00-05:00
 resumen: "El primer vicepresidente del Senado organiza para el 19 de noviembre, desde el Congreso, la «Ceremonia Oficial de Instalación de Capitol Ministries en el Perú». La organización estadounidense dicta estudios bíblicos a legisladores y ministros, y en Honduras, Paraguay y Brasil ha sido señalada por buscar influencia en el poder político."
-imagen: /img/uploads/munante-capitol-trump-portada-ia.jpg
-imagen_texto: "Alejandro Muñante, el logo de Capitol Ministries y Donald Trump."
-imagen_fuente: "Fotomontaje con IA (referencial)."
+imagen: /img/uploads/munante-capitol-portada-real.jpg
+imagen_texto: "Alejandro Muñante en el hemiciclo del Congreso, el 12 de diciembre de 2022. Foto de archivo; no muestra la ceremonia de Capitol Ministries."
+imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "munante-capitol"
@@ -14,8 +14,8 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante con la foto de Muñante"
     titular: "Muñante le abre el Congreso al **grupo evangélico del gabinete de Trump**"
     texto: "Mientras el Papa visita el Perú."
-    foto: /img/uploads/munante-capitol-trump-portada-ia.jpg
-    foto_texto: "Muñante, Capitol Ministries y Trump. Fotomontaje con IA (referencial)."
+    foto: /img/uploads/munante-capitol-portada-real.jpg
+    foto_texto: "Alejandro Muñante en el Congreso, 2022. Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0. Archivo."
   - titular: "\"Ceremonia Oficial de Instalación de **Capitol Ministries** en el Perú\""
     texto: "Jueves **19 de noviembre**, en un auditorio del Congreso."
     foto: /img/uploads/capitol-ministries-invitacion-peru.jpg
@@ -132,3 +132,5 @@ Hasta el cierre de esta nota, ni el senador Alejandro Muñante ni Capitol Minist
 Lee también: [La carta en la que León XIV pidió ser peruano](/n/carta-leon-xiv).
 
 **Fuentes:** Sudaca, "¿Conquista religiosa o política?", de Cristian Rebosio (revelación de la ceremonia, carta e imágenes) · BBC · Agência Pública · Contracorriente · ABC Color · Univision · [Congreso de la República: ceremonia por el 204.° aniversario](https://comunicaciones.congreso.gob.pe/despacho-informa/mas-de-300-personas-oraron-y-bendijeron-al-poder-legislativo-por-los-204-anos-del-congreso/)
+
+**Imágenes:** portada, [Alejandro Muñante en el Congreso](https://commons.wikimedia.org/wiki/File:MINISTRO_DE_DEFENSA_SE_PRESENTA_ANTE_EL_CONGRESO_DE_LA_REP%C3%9ABLICA_-_52560491278.jpg), del Ministerio de Defensa del Perú, 12 de diciembre de 2022, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada. Las demás están acreditadas en sus pies.

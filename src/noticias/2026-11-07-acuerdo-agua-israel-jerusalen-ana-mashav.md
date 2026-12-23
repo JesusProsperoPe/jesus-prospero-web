@@ -4,9 +4,9 @@ titulo_seo: "Acuerdo del agua entre la ANA y MASHAV de Israel: el memorándum de
 temas: ["Keiko Fujimori", "Israel", "Agua"]
 date: 2026-11-07T21:45:00-05:00
 resumen: "Un memorándum de 2012 obliga a la Autoridad Nacional del Agua a entregar \"toda la información necesaria\" a expertos israelíes, impide publicar los estudios sin permiso de Israel y se renueva solo cada cinco años. El país que ofrece su \"modelo\" del agua es el mismo que la niega al pueblo palestino."
-imagen: "/img/uploads/ana-bandera-israel-ia-referencial.jpg"
-imagen_texto: "Ilustración de la sede de la Autoridad Nacional del Agua con una bandera de Israel. Es una imagen referencial: la escena no ocurrió."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial)."
+imagen: "/img/uploads/agua-israel-ana-portada-real.jpg"
+imagen_texto: "Sede de la Autoridad Nacional del Agua en Lima, el 8 de abril de 2022. Foto de archivo."
+imagen_fuente: "Foto: MariaJo Cárdenas Gómez / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "agua-israel"
@@ -100,3 +100,5 @@ El contexto político tampoco ayuda. Tras su victoria, el canciller israelí lla
 Mientras Israel sigue siendo acusado ante la Corte Internacional de Justicia por su ofensiva en Gaza, el Perú mantiene vigente un convenio firmado en una ciudad ocupada, que entrega información estratégica sobre su agua y que impide publicar los resultados sin la aprobación de Tel Aviv. El agua de los peruanos debería gestionarse con transparencia y soberanía, y no bajo cláusulas de confidencialidad con un Estado que ha hecho del control del agua un arma contra el pueblo palestino.
 
 **Fuentes:** Memorándum de Entendimiento entre la ANA y MASHAV (18 de marzo de 2012), obtenido por este medio · [Amnistía Internacional: Troubled Waters (2009)](https://www.amnesty.org/en/documents/mde15/027/2009/en/) · [Andina: el canciller de Israel felicita a Keiko Fujimori](https://andina.pe/agencia/noticia-israels-foreign-affairs-minister-congratulates-perus-presidentelect-1083682.aspx) · [JNS: la llamada de Gideon Sa'ar](https://www.jns.org/es/noticias/noticias-de-israel/el-ministro-de-asuntos-exteriores-de-israel-habla-con-la-presidenta-electa-de-peru-fujimori) · [iProfesional: los convenios de Mekorot en Argentina](https://www.iprofesional.com/actualidad/453665-soberania-hidrica-en-riesgo-firma-mekorot-hizo-acuerdos-con-12-provincias-sin-control)
+
+**Imágenes:** portada, [Autoridad Nacional del Agua](https://commons.wikimedia.org/wiki/File:Autoridad_Nacional_del_Agua.jpg), de MariaJo Cárdenas Gómez, 2022, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. Las demás están acreditadas en sus pies.

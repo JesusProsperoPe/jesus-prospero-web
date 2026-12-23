@@ -4,9 +4,9 @@ titulo_seo: "Flota china se habría llevado más de 4 mil millones de dólares e
 temas: ["Keiko Fujimori", "China", "Pesca"]
 date: 2026-11-25T08:00:00-05:00
 resumen: "Mientras el gobierno celebra una donación de 22.5 millones de dólares, cientos de barcos chinos siguen llevándose la pota en el límite de nuestras 200 millas. Un excongresista estima el perjuicio en más de 4 mil millones de dólares."
-imagen: /img/uploads/flota-china-barco-portada-4k.jpg
-imagen_texto: "Un barco pesquero con bandera china frente a una bandera peruana, con más embarcaciones al fondo."
-imagen_fuente: "Imagen elaborada con inteligencia artificial (referencial). No muestra un hecho real."
+imagen: /img/uploads/flota-china-portada-real.jpg
+imagen_texto: "Cubierta de un barco potero durante una inspección de la Guardia Costera de Estados Unidos en alta mar, en la campaña realizada frente al Perú en octubre de 2023. Foto de archivo; la fuente no indica la bandera del barco."
+imagen_fuente: "Foto: U.S. Coast Guard / DVIDS (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "flota-china-pota"
@@ -46,3 +46,5 @@ El gobierno prefirió volver con una donación y una invitación a una visita de
 Lee también: [El gobierno comunista de Xi Jinping donará 22,5 millones de dólares al gobierno de Keiko Fujimori](/n/xi-keiko).
 
 **Fuentes:** [Infobae (Vieira)](https://www.infobae.com/peru/2026/11/21/alertan-que-recursos-de-barcos-pesqueros-chinos-obtenidos-por-pesca-ilegal-superarian-los-us-4000-millones/) · [Infobae (400 barcos)](https://www.infobae.com/america/america-latina/2026/06/30/depredacion-casi-400-barcos-pesqueros-chinos-operan-frente-a-peru-y-se-preparan-para-llegar-a-ecuador/) · [Expreso (Sonapescal)](https://www.expreso.com.pe/economia/barcos-ilegales-de-china-dejan-millonarias-perdidas-por-mas-us-300-millones-segun-sociedad-nacional-de-pesca-artesana-produce-noticia/1127099/) · [Caretas](https://caretas.pe/?p=791403) · [OCDE](https://www.oecd.org/es/publications/politicas-para-el-futuro-de-la-pesca-y-la-acuicultura-en-peru_712e7084-es/full-report/the-state-of-fisheries-and-aquaculture-in-peru_539ad89e.html) · [Vistazo](https://www.vistazo.com/mundo/2026-09-13-peru-flota-pesquera-china-esta-fuera-aguas-jurisdiccionales-pacifico-MA11223690).
+
+**Imágenes:** portada, [cubierta de un barco potero](https://www.dvidshub.net/image/8074041/operation-southern-shield-2023), de la Guardia Costera de Estados Unidos, octubre de 2023, dominio público, recortada. Su publicación no implica respaldo del Departamento de Defensa de ese país. Las demás están acreditadas en sus pies.

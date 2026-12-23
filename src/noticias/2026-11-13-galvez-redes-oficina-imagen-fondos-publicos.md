@@ -4,18 +4,18 @@ titulo_seo: "Tomás Gálvez: productor pagado por la Fiscalía edita sus videos 
 temas: ["Tomás Gálvez", "Fiscalía", "Ministerio Público"]
 date: 2026-11-13T20:00:00-05:00
 resumen: "Trabajadores de la Fiscalía denuncian que Luis Gallardo, productor contratado por la institución, edita en horario laboral los videos personales del fiscal de la Nación. Este medio comprobó que también maneja las cuentas de TikTok que lo aplauden."
-imagen: /img/uploads/galvez-redes-portada-ia.jpg
-imagen_texto: "Tomás Gálvez y, a la derecha, Luis Gallardo y Javier Galindo."
-imagen_fuente: "Fotomontaje con IA (referencial)."
+imagen: /img/uploads/galvez-redes-portada-real.jpg
+imagen_texto: "Sede del Ministerio Público en el jirón Azángaro, en Lima, el 2 de agosto de 2025. Foto de archivo."
+imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "galvez-redes"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con la portada de Gálvez frente a la sede del Ministerio Público"
+  - nota: "debe causar mucho impacto: titular gigante con la foto de la sede del Ministerio Público"
     titular: "El que edita los videos de Gálvez **maneja las cuentas que lo aplauden**"
     texto: "Un productor pagado por la Fiscalía. Dos cuentas de TikTok. **Una sola persona**."
-    foto: /img/uploads/galvez-redes-portada-ia.jpg
-    foto_texto: "Tomás Gálvez, Luis Gallardo y Javier Galindo. Fotomontaje con IA (referencial)."
+    foto: /img/uploads/galvez-redes-portada-real.jpg
+    foto_texto: "Sede del Ministerio Público en Lima, 2025. AlejandroFC / Wikimedia Commons, CC BY-SA 4.0. Archivo."
   - titular: "\"Hemos visto muchas veces a Luis **editando los videos**\""
     texto: "Lo denuncian trabajadores de la Oficina de Imagen de la Fiscalía."
     foto: /img/uploads/tiktok-galvez-perfil-personal-operativo.jpg
@@ -26,8 +26,8 @@ carrusel:
     foto_texto: "Luis Ángel Gallardo Arévalo. Foto: LinkedIn."
   - titular: "El gerente que **nombró Gálvez**"
     texto: "Javier Galindo, designado por una resolución **firmada por el fiscal**."
-    foto: /img/uploads/javier-galindo-calderon-retrato.jpg
-    foto_texto: "Javier Galindo. Foto: X / @FiscaliaPeru, mejorada con IA."
+    foto: /img/uploads/resolucion-1026-2026-mp-fn-galindo-p1.jpg
+    foto_texto: "Resolución 1026-2026-MP-FN, que designa a Galindo. Documento del Ministerio Público."
   - titular: "**Noticias Perú** ahora se llama **Seguridad Peruana**"
     texto: "Misma cuenta, mismos 52 mil seguidores, mismos elogios al fiscal."
     foto: /img/uploads/tiktok-seguridad-peruana-perfil.jpg
@@ -70,11 +70,6 @@ Javier Miguel Galindo Calderón llegó al Ministerio Público en abril. La **Res
 <img src="/img/uploads/resolucion-1026-2026-mp-fn-galindo-p2.jpg" alt="Resolución 1026-2026-MP-FN, página 2" style="flex:1 1 260px;max-width:100%;height:auto;border:1px solid #ddd">
 </div>
 <figcaption>Resolución 1026-2026-MP-FN, firmada por Gálvez, que designa a Galindo. Documento del MP.</figcaption>
-</figure>
-
-<figure style="margin:1.5em auto;max-width:520px">
-<img src="/img/uploads/javier-galindo-calderon-retrato.jpg" alt="Javier Miguel Galindo Calderón" style="width:100%;height:auto">
-<figcaption>Javier Galindo Calderón. Foto: X / @FiscaliaPeru, mejorada con IA.</figcaption>
 </figure>
 
 ## Videos editados en la oficina
@@ -202,3 +197,5 @@ Territorio Tomado solicitó entrevistas a los tres mencionados. **Tomás Gálvez
 Lee también: [Fiscalía pide archivar caso contra César Hinostroza en el que también aparecía el actual fiscal de la Nación](/n/hinostroza-archivo).
 
 **Fuentes:** Investigación de Territorio Tomado · Testimonios recogidos por este medio · Resolución de la Fiscalía de la Nación N.° 1026-2026-MP-FN · Buscador de Proveedores del Estado · [Nota anterior: Gálvez y el terreno de Gold Fields en Hualgayoc](/n/galvez-gold-fields)
+
+**Imágenes:** portada, [sede del Ministerio Público](https://commons.wikimedia.org/wiki/File:Sede_del_Ministerio_P%C3%BAblico_en_la_calle_Beytia_01.jpg), de AlejandroFC, 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. Las demás son documentos oficiales y capturas acreditadas en sus pies.

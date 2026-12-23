@@ -4,9 +4,9 @@ titulo_seo: "Presupuesto 2027 suspende la Ley de Idoneidad 31419: gobierno de Ke
 temas: ["Congreso", "Presupuesto 2027", "Keiko Fujimori", "Fuerza Popular"]
 date: 2026-11-21T12:30:00-05:00
 resumen: "Una disposición incluida en el texto final suspende durante todo 2027 la exigencia de experiencia laboral específica que impone la Ley de Idoneidad a los cargos de confianza del Ejecutivo. Fuerza Popular votó en bloque a favor, y parte de la oposición le allanó el camino."
-imagen: /img/uploads/idoneidad-keiko-dyer-portada-4k.jpg
-imagen_texto: "Keiko Fujimori y Allan Dyer Quiñonez, con el Congreso y Palacio de Gobierno de fondo."
-imagen_fuente: "Fotomontaje elaborado con inteligencia artificial (referencial). No muestra un hecho real."
+imagen: /img/uploads/idoneidad-portada-real.jpg
+imagen_texto: "Keiko Fujimori en Tokio, el 20 de noviembre de 2026. La foto no muestra la votación en el Congreso."
+imagen_fuente: "Foto: Oficina del primer ministro de Japón / Wikimedia Commons (CC BY 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "ley-idoneidad"
@@ -72,3 +72,5 @@ La Ley de Presupuesto debe ser promulgada por el Ejecutivo antes de fin de año.
 Lee también: [El hijo de 22 años del ministro Dyer se presenta en ministerios como enviado del Despacho Presidencial](/n/hijo-dyer).
 
 **Fuentes:** [La República (Ley de Idoneidad)](https://larepublica.pe/politica/2026/11/21/gobierno-de-keiko-fujimori-podra-nombrar-funcionarios-sin-acreditar-experiencia-laboral-especifica-hnews-1795752) · [La República (votación)](https://larepublica.pe/politica/2026/11/21/congreso-aprueba-presupuesto-2027-de-s-266-506-millones-con-107-votos-a-favor-46-en-contra-y-15-abstenciones-hnews-822192) · [La República (oposición)](https://larepublica.pe/politica/2026/11/21/oposicion-rechaza-presupuesto-2027-por-flexibilizar-requisitos-para-funcionarios-de-confianza-y-postergar-demandas-sociales-hnews-1238076) · Texto aprobado de la Ley de Presupuesto 2027 · Ley 31419 (El Peruano) · Tablero de votación de Congreso TV.
+
+**Imágenes:** portada, [Keiko Fujimori en Tokio](https://commons.wikimedia.org/wiki/File:20261120peru01.jpg), de la Oficina del primer ministro de Japón (首相官邸), 20 de noviembre de 2026, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), recortada. Las demás se describen en sus pies.
