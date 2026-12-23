@@ -93,7 +93,7 @@ La norma también deroga las disposiciones que eximían de responsabilidad penal
 
 ## Qué decidió el Tribunal Constitucional sobre el Reinfo
 
-El 22 de diciembre, el Tribunal Constitucional (TC) difundió la [sentencia del expediente 00009-2026-PI/TC](https://www.tc.gob.pe/jurisprudencia/2026/00009-2026-AI.pdf), fechada el 15 de diciembre. Declaró fundada la demanda del Colegio de Abogados de Loreto y anuló dos cosas:
+El 22 de diciembre, el Tribunal Constitucional (TC) difundió la [sentencia del expediente 00009-2026-PI/TC](https://www.tc.gob.pe/jurisprudencia/2026/00009-2026-AI.pdf), fechada el 15 de diciembre. Declaró fundada la demanda del Colegio de Abogados de Loreto y anuló, junto con otras disposiciones vinculadas:
 
 - **La última prórroga del Reinfo:** el artículo único de la Ley 32537, que había extendido el proceso de formalización hasta el 31 de diciembre de 2026.
 - **La exención penal:** las frases de los artículos 307-A y 307-F del Código Penal que dejaban fuera de los delitos de minería ilegal y tráfico de minerales a quienes estaban en ese proceso.
