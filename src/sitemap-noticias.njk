@@ -2,8 +2,8 @@
 permalink: /sitemap-noticias.xml
 eleventyExcludeFromCollections: true
 ---
-{# Mapa para Google Noticias: solo lo publicado en las últimas 48 horas (se regenera en cada publicación) #}
 <?xml version="1.0" encoding="utf-8"?>
+{# Mapa para Google Noticias: solo lo publicado en las últimas 48 horas (se regenera en cada publicación) #}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   {%- for n in collections.recientes %}{% if not n.data.noindex %}
   <url>
@@ -14,5 +14,8 @@ eleventyExcludeFromCollections: true
       <news:title>{{ (n.data.titulo_seo or n.data.title) | escape }}</news:title>
     </news:news>
   </url>
-  {%- endif %}{% endfor %}
+  {%- endif %}{% else %}
+  {# Sin notas en 48 horas el mapa quedaba vacío y Search Console marcaba "Falta la etiqueta XML" #}
+  <url><loc>{{ site.url }}/noticias/</loc></url>
+  {%- endfor %}
 </urlset>

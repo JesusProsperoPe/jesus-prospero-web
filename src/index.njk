@@ -16,7 +16,7 @@ resumen: "Columnas y noticias de política peruana por Jesus Prospero: el Congre
     <a class="principal-enlace" href="{{ p.url }}">
       {% if p.data.imagen %}
       <div class="foto-marco principal-foto">
-        <img src="{{ p.data.imagen | img(1600) }}" alt="{{ p.data.imagen_texto or '' }}">
+        <img src="{{ p.data.imagen | img(1600) }}" srcset="{{ p.data.imagen | srcset(480, 900, 1600) }}" sizes="(max-width: 900px) 100vw, 760px" fetchpriority="high" alt="{{ p.data.imagen_texto or '' }}">
       </div>
       {% endif %}
       <div class="principal-texto">

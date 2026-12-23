@@ -41,6 +41,14 @@ eleventyComputed:
     <div class="nota-cuerpo video-texto">{{ v.descripcion | textoVideo | safe }}</div>
     {% endif %}
 
+    {% set suyas = collections.noticias | notasDelVideo(relacionados, v.slug) %}
+    {% if suyas.length %}
+    <nav class="cruce" aria-labelledby="cruce-titulo">
+      <p class="etiqueta" id="cruce-titulo">Lee {% if suyas.length > 1 %}las notas{% else %}la nota{% endif %} del caso</p>
+      <ul>{% for n in suyas %}<li><a href="{{ n.url }}">{{ n.data.title }}</a></li>{% endfor %}</ul>
+    </nav>
+    {% endif %}
+
     {% set enlace = site.url + "/videos/" + v.slug + "/" %}
     <div class="compartir" aria-label="Compartir">
       <span>Compartir</span>

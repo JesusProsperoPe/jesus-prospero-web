@@ -170,6 +170,14 @@ a:hover .principal-texto h1, .tarjeta-enlace:hover h3, .ultimas-lista a:hover sp
 .seccion-titulo::before { content: ""; width: 10px; height: 10px; flex: none; background: var(--rojo); }
 
 /* Lo más leído (al final de cada nota) */
+/* Enlace entre la nota y el video del mismo caso */
+.cruce { max-width: 720px; margin: 28px auto; padding: 16px 18px; border-left: 4px solid var(--rojo); background: var(--linea-suave); }
+.cruce .etiqueta { margin: 0 0 6px; }
+.cruce ul { list-style: none; margin: 0; padding: 0; }
+.cruce li { padding: 6px 0; }
+.cruce a { font-weight: 700; font-size: 17px; line-height: 1.35; color: inherit; }
+.nota-cuerpo table { width: 100%; border-collapse: collapse; margin-block: 1.4em; font-family: var(--f-texto); font-size: 16px; line-height: 1.45; }
+.nota-cuerpo th, .nota-cuerpo td { padding: 10px 12px 10px 0; border-bottom: 1px solid #ddd; text-align: left; vertical-align: top; }
 .mas-leido { max-width: 760px; padding-bottom: 40px; }
 .mas-leido-lista { list-style: none; margin: 0; padding: 0; counter-reset: leido; }
 .mas-leido-lista li { counter-increment: leido; display: flex; gap: 14px; align-items: baseline; padding: 12px 0; border-bottom: 1px solid #e5e5e5; }

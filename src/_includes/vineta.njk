@@ -9,7 +9,7 @@ layout: base.njk
   </header>
 
   <figure class="contenedor vineta-foto">
-    <img src="{{ imagen | img(1600) }}" alt="{{ imagen_texto or title }}">
+    <img src="{{ imagen | img(1600) }}" srcset="{{ imagen | srcset(480, 900, 1600) }}" sizes="(max-width: 1128px) 100vw, 1080px" fetchpriority="high" alt="{{ imagen_texto or title }}">
     {% if imagen_fuente %}<figcaption><span class="credito">{{ imagen_fuente }}</span></figcaption>{% endif %}
     {# Se descarga con la marca de agua del sitio (la pone js/descargar-vineta.js) #}
     <a class="boton vineta-descargar" id="descargar-vineta" href="{{ imagen }}" download="jesusprospero-{{ page.fileSlug }}.jpg"

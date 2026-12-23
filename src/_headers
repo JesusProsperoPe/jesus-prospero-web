@@ -6,3 +6,6 @@
 /carrusel/*
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: noindex
+# Copias ligeras de las fotos: el navegador las guarda una semana.
+/img/r/*
+  Cache-Control: public, max-age=604800

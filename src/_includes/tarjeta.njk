@@ -2,7 +2,7 @@
 <article class="tarjeta{% if variante %} tarjeta-{{ variante }}{% endif %}{% if not n.data.imagen %} tarjeta-sinfoto{% endif %}">
   <a class="tarjeta-enlace" href="{{ n.url }}">
     {% if n.data.imagen %}
-    <div class="foto-marco tarjeta-foto"><img src="{{ n.data.imagen | img(900) }}" alt="" loading="lazy"></div>
+    <div class="foto-marco tarjeta-foto"><img src="{{ n.data.imagen | img(900) }}" srcset="{{ n.data.imagen | srcset(480, 900) }}" sizes="(max-width: 700px) 100vw, 400px" alt="" loading="lazy"></div>
     {% endif %}
     <div class="tarjeta-texto">
       <p class="meta">{% if n.data.tipo %}<span class="tipo-nota">{{ n.data.tipo }}</span>{% endif %}{% if n.data.exclusivo %}<span class="sello-exclusivo">Suscriptores</span>{% endif %}<time datetime="{{ n.date | fechaIso }}">{{ n.date | fechaHora }}</time></p>

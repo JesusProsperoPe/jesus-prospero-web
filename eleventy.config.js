@@ -1,4 +1,5 @@
 const markdownIt = require("markdown-it");
+const imagenes = require("./imagenes.js");
 const md = markdownIt({ html: false, linkify: true, typographer: false });
 
 module.exports = function (eleventyConfig) {
@@ -25,6 +26,23 @@ module.exports = function (eleventyConfig) {
         hijos.push(pie);
         t[i].tag = t[i + 2].tag = "figure";
         t[i].attrSet("class", "nota-figura");
+      }
+    });
+  });
+
+  // Fotos dentro del texto: copia ligera, tamaño según la pantalla y carga diferida
+  eleventyConfig.amendLibrary("md", (lib) => {
+    lib.core.ruler.push("fotos_ligeras", (state) => {
+      for (const t of state.tokens) for (const h of t.children || []) {
+        if (h.type !== "image") continue;
+        const src = h.attrGet("src");
+        const juego = imagenes.srcset(src, [480, 1200]);
+        if (juego) {
+          h.attrSet("src", imagenes.copia(src, 1200));
+          h.attrSet("srcset", juego);
+          h.attrSet("sizes", "(max-width: 820px) 100vw, 780px");
+        }
+        h.attrSet("loading", "lazy");
       }
     });
   });
@@ -151,6 +169,16 @@ module.exports = function (eleventyConfig) {
     return (rutas || []).filter((r) => r !== url).map((r) => porUrl.get(r)).filter((x) => x && !x.data.exclusivo).slice(0, n);
   });
 
+  // Video ↔ nota del mismo caso (_data/relacionados.json, elegidos a mano)
+  eleventyConfig.addFilter("notasDelVideo", (notas, relacion, slug) => {
+    const porUrl = new Map((notas || []).map((x) => [x.url, x]));
+    return ((relacion && relacion.videos[slug]) || []).map((n) => porUrl.get(`/noticias/${n}/`)).filter(Boolean);
+  });
+  eleventyConfig.addFilter("videosDeLaNota", (videos, relacion, url) => {
+    const nota = String(url).replace(/^\/noticias\/|\/$/g, "");
+    return (videos || []).filter((v) => ((relacion && relacion.videos[v.slug]) || []).includes(nota)).slice(0, 2);
+  });
+
   // Casos del contador de Keiko, del más nuevo al más antiguo
   eleventyConfig.addCollection("mentiras", (api) =>
     api.getFilteredByTag("mentira").sort((a, b) => b.date - a.date)
@@ -208,9 +236,11 @@ module.exports = function (eleventyConfig) {
     return "S/" + (Number.isInteger(n) ? n : n.toFixed(2));
   });
 
-  // Las fotos ya llegan comprimidas desde el panel (ver src/admin/config.yml).
-  // Este filtro queda como punto único por si luego se usa un servicio de imágenes.
-  eleventyConfig.addFilter("img", (url) => url);
+  // Copias ligeras de las fotos (ver imagenes.js); se crean al terminar de compilar
+  eleventyConfig.addFilter("img", (url, ancho) => imagenes.copia(url, ancho || 1600));
+  eleventyConfig.addFilter("imgRedes", (url) => imagenes.copia(url, 1200, "jpg"));
+  eleventyConfig.addFilter("srcset", (url, ...anchos) => imagenes.srcset(url, anchos));
+  eleventyConfig.on("eleventy.after", ({ dir }) => imagenes.crear(dir.output));
 
   eleventyConfig.addShortcode("anio", () => String(new Date().getFullYear()));
 
