@@ -1,9 +1,9 @@
 ---
 title: "Ley MAPE cierra el Reinfo al 31 de diciembre y fija un año de adecuación"
 titulo_seo: "Ley 32757 (Ley MAPE): qué pasa con el Reinfo desde el 1 de enero de 2027"
-temas: ["Ley MAPE", "Reinfo", "Minería artesanal", "Ministerio de Energía y Minas"]
+temas: ["Ley MAPE", "Reinfo", "Minería artesanal", "Ministerio de Energía y Minas", "Tribunal Constitucional"]
 date: 2026-12-19T12:32:00-05:00
-actualizado: 2026-12-23T12:00:00-05:00
+actualizado: 2026-12-23T15:30:00-05:00
 resumen: "La norma reserva la adecuación de 2027 a quienes mantengan inscripción vigente al cierre de 2026. La habilitación temporal queda sujeta a validación y fiscalización."
 imagen: /img/uploads/mape-19dic-portada-real.jpg
 imagen_texto: "Draga de extracción de oro en el río Madre de Dios, el 26 de octubre de 2012. Foto de archivo; no muestra la aplicación de la nueva ley."
@@ -91,6 +91,19 @@ El artículo 22 permite multas de **1 a 200 UIT**, suspensión de hasta 180 día
 
 La norma también deroga las disposiciones que eximían de responsabilidad penal a los inscritos en el proceso de formalización: la del Decreto Legislativo 1351 y el artículo 4 de la Ley 31007. Estar en la adecuación no impide que actúen la Fiscalía, la Policía o el Poder Judicial. El delito de minería ilegal queda con una pena de **cinco a ocho años** de cárcel, y el tráfico de mineral ilegal, de **seis a nueve años**.
 
+## Qué decidió el Tribunal Constitucional sobre el Reinfo
+
+El 22 de diciembre, el Tribunal Constitucional (TC) difundió la [sentencia del expediente 00009-2026-PI/TC](https://www.tc.gob.pe/jurisprudencia/2026/00009-2026-AI.pdf), fechada el 15 de diciembre. Declaró fundada la demanda del Colegio de Abogados de Loreto y anuló dos cosas:
+
+- **La última prórroga del Reinfo:** el artículo único de la Ley 32537, que había extendido el proceso de formalización hasta el 31 de diciembre de 2026.
+- **La exención penal:** las frases de los artículos 307-A y 307-F del Código Penal que dejaban fuera de los delitos de minería ilegal y tráfico de minerales a quienes estaban en ese proceso.
+
+La parte resolutiva **no se pronuncia sobre la Ley 32757**, que es la que cierra el Reinfo y crea la adecuación de 2027. Las fechas y condiciones de esa ley que explica esta nota siguen siendo las que publicó El Peruano. La sentencia tampoco detalla qué ocurre, para el ingreso a la adecuación, con las inscripciones que estaban vigentes gracias a la prórroga anulada.
+
+Sobre los plazos, el TC recuerda que una norma inconstitucional queda sin efecto al día siguiente de la publicación de la sentencia y que el fallo no es retroactivo. En los procesos penales, los jueces deberán prescindir de las frases anuladas. Además, el Congreso y el Ejecutivo no podrán volver a aprobar el mismo contenido.
+
+El Tribunal hizo dos precisiones más, según su [nota de prensa](https://www.tc.gob.pe/institucional/notas-de-prensa/declaran-inconstitucional-prorroga-del-reinfo/): estar en el Reinfo no convierte a nadie en minero formal, y la sola falta de autorización tampoco basta para probar el delito. La Fiscalía debe acreditar que la actividad podía afectar el ambiente. También citó un dato del Ministerio de Energía y Minas: entre 2024 y el 16 de setiembre de 2026 solo se formalizaron **266 mineros**.
+
 ## Las fechas que vienen
 
 | Fecha | Qué ocurre |
@@ -103,8 +116,8 @@ La norma también deroga las disposiciones que eximían de responsabilidad penal
 
 Dentro de los primeros 30 días hábiles de la adecuación, el Ministerio de Energía y Minas debe revisar de oficio los expedientes paralizados y comunicar a cada titular qué requisitos le faltan. Además, cada seis meses tendrá que publicar cuántos avanzaron y cuántos fueron excluidos. Ese informe permitirá comprobar si el cierre del Reinfo se cumple o se queda en el papel.
 
-*Nota actualizada el 23 de diciembre de 2026 con el detalle del texto de la ley.*
+*Nota actualizada el 23 de diciembre de 2026 con el detalle del texto de la ley y la sentencia del Tribunal Constitucional sobre la prórroga del Reinfo.*
 
-**Fuentes:** [Ley 32757, El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2585383-1/pdf) · [RPP, declaraciones del ministro](https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482).
+**Fuentes:** [Sentencia 00009-2026-PI/TC, Tribunal Constitucional](https://www.tc.gob.pe/jurisprudencia/2026/00009-2026-AI.pdf) · [Ley 32757, El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2585383-1/pdf) · [RPP, declaraciones del ministro](https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482).
 
 **Imágenes:** portada, [draga en el río Madre de Dios](https://commons.wikimedia.org/wiki/File:Gold_Suction_Dredge_-_Madre_de_Dios_River_%288183089237%29.jpg), de Forest Service Alaska Region, USDA, 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada. [Campamento de Santa Bárbara](https://commons.wikimedia.org/wiki/File:Campamento_de_procesamiento_de_minerales,_mina_de_Santa_Barbara,_Huancavelica,_Per%C3%BA.jpg), de Aimarcito, 2024, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), redimensionada. Son fotos de archivo y no establecen la situación legal de las operaciones retratadas.
