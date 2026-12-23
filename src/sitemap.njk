@@ -15,7 +15,7 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/politica-editorial/</loc></url>
   <url><loc>{{ site.url }}/terminos/</loc></url>
   {%- for n in collections.noticias %}{% if not n.data.noindex %}
-  <url><loc>{{ site.url }}{{ n.url }}</loc><lastmod>{{ n.date | fechaIso }}</lastmod></url>
+  <url><loc>{{ site.url }}{{ n.url }}</loc><lastmod>{{ (n.data.actualizado or n.date) | fechaIso }}</lastmod></url>
   {%- endif %}{% endfor %}
   {%- if collections.videosVisibles.length %}
   <url><loc>{{ site.url }}/videos/</loc></url>

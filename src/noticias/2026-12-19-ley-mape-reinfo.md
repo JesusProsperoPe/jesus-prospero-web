@@ -1,8 +1,9 @@
 ---
 title: "Ley MAPE cierra el Reinfo al 31 de diciembre y fija un año de adecuación"
-titulo_seo: "Ley 32757 de pequeña minería cierra el Reinfo en 2026 y fija adecuación durante 2027"
+titulo_seo: "Ley 32757 (Ley MAPE): qué pasa con el Reinfo desde el 1 de enero de 2027"
 temas: ["Ley MAPE", "Reinfo", "Minería artesanal", "Ministerio de Energía y Minas"]
 date: 2026-12-19T12:32:00-05:00
+actualizado: 2026-12-23T12:00:00-05:00
 resumen: "La norma reserva la adecuación de 2027 a quienes mantengan inscripción vigente al cierre de 2026. La habilitación temporal queda sujeta a validación y fiscalización."
 imagen: /img/uploads/mape-19dic-portada-4k.jpg
 imagen_texto: "Vista referencial de extracción de oro en el río Madre de Dios en 2012. La imagen no muestra la aplicación de la nueva ley."
@@ -63,6 +64,48 @@ La ley dispone que los trámites pendientes continúen según las reglas transit
 ![Campamento de procesamiento de minerales de Santa Bárbara, Huancavelica](/img/uploads/mape-19dic-santa-barbara.jpg "Aimarcito / Wikimedia Commons, CC BY-SA 4.0, redimensionada.")
 
 El ministro Guillermo Shinno anunció que el Gobierno prepararía los reglamentos en un plazo de 30 a 45 días, según [RPP](https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482). El anuncio se produce mientras el sector deberá definir cómo aplicar los procedimientos de autorización, supervisión y trazabilidad previstos en la norma.
+
+## Quiénes pueden seguir operando en 2027
+
+El plazo de adecuación es «temporal, excepcional, improrrogable y de acceso cerrado», según el artículo 5. Eso deja tres situaciones:
+
+- **Con inscripción vigente en el Reinfo al 31 de diciembre de 2026:** pasan a la adecuación y tienen hasta el 31 de diciembre de 2027 para completar los requisitos pendientes.
+- **Excluidos del Reinfo:** no pueden reincorporarse, salvo que una resolución administrativa o judicial firme lo ordene.
+- **Con autorización vigente de inicio o reinicio de operaciones:** ya son formales y continúan sin volver a tramitar su ingreso al nuevo régimen.
+
+## Por qué motivos se puede perder la inscripción
+
+La quinta disposición transitoria enumera siete causales de exclusión durante la adecuación:
+
+1. No sincerar la ubicación real de la actividad minera.
+2. Operar en zonas prohibidas o fuera de las áreas declaradas y validadas.
+3. Presentar información o documentos falsos o adulterados.
+4. Usar la inscripción para amparar a terceros no autorizados o justificar mineral de otras operaciones.
+5. Incumplir sin justificación las obligaciones de información, trazabilidad y avance del trámite.
+6. Estar inactivo más de 12 meses consecutivos sin causa justificada.
+7. Tener, comprar, transportar o usar explosivos o insumos fiscalizados sin autorización.
+
+Si una inscripción es suspendida, el titular tiene **90 días calendario** para subsanar; si no lo hace, queda excluido. Los retrasos que sean culpa exclusiva de las entidades públicas no cuentan como causal.
+
+## Multas y responsabilidad penal
+
+El artículo 22 permite multas de **1 a 200 UIT**, suspensión de hasta 180 días, cierre definitivo y comiso de mineral y maquinaria. La escala exacta la fijará un decreto supremo.
+
+La norma también deroga las disposiciones que eximían de responsabilidad penal a los inscritos en el proceso de formalización: la del Decreto Legislativo 1351 y el artículo 4 de la Ley 31007. Estar en la adecuación no impide que actúen la Fiscalía, la Policía o el Poder Judicial. El delito de minería ilegal queda con una pena de **cinco a ocho años** de cárcel, y el tráfico de mineral ilegal, de **seis a nueve años**.
+
+## Las fechas que vienen
+
+| Fecha | Qué ocurre |
+|---|---|
+| 31 de diciembre de 2026 | Termina el proceso de formalización ligado al Reinfo |
+| 1 de enero de 2027 | Empieza la adecuación |
+| Mediados de febrero de 2027 | Vencen los 60 días calendario que la ley da al Ejecutivo para aprobar el reglamento |
+| 31 de diciembre de 2027 | Termina la adecuación, sin prórroga prevista |
+| 1 de enero de 2031 | Queda prohibido el mercurio en la pequeña minería y la minería artesanal |
+
+Dentro de los primeros 30 días hábiles de la adecuación, el Ministerio de Energía y Minas debe revisar de oficio los expedientes paralizados y comunicar a cada titular qué requisitos le faltan. Además, cada seis meses tendrá que publicar cuántos avanzaron y cuántos fueron excluidos. Ese informe permitirá comprobar si el cierre del Reinfo se cumple o se queda en el papel.
+
+*Nota actualizada el 23 de diciembre de 2026 con el detalle del texto de la ley.*
 
 **Fuentes:** [Ley 32757, El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2585383-1/pdf) · [RPP, declaraciones del ministro](https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482).
 

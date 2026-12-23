@@ -6,7 +6,7 @@
   "headline": (titulo_seo or title) | truncate(110, true, "…"),
   "description": resumen or imagen_texto or site.descripcion,
   "datePublished": date | fechaIso,
-  "dateModified": date | fechaIso,
+  "dateModified": (actualizado or date) | fechaIso,
   "mainEntityOfPage": site.url + page.url,
   "image": [site.url + imagen] if imagen else [site.url + autor.foto],
   "inLanguage": "es-PE",

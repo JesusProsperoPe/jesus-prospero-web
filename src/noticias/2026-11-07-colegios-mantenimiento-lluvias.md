@@ -1,6 +1,6 @@
 ---
 title: "Pronied aprueba la lista de colegios que recibirán mantenimiento ante El Niño con un programa de S/460 millones"
-titulo_seo: "Pronied aprueba listado de colegios para mantenimiento ante El Niño 2026-2027"
+titulo_seo: "Mantenimiento de colegios 2026-2027: listado de Pronied y monto por aula"
 temas: ["Educación", "Fenómeno El Niño", "Presupuesto público"]
 date: "2026-11-07T19:10:00-05:00"
 resumen: "La resolución publicada este sábado aprueba los locales beneficiarios. El programa contempla subvenciones directas y comprende ocho ámbitos territoriales, entre ellos Tumbes, Piura y Lima Metropolitana."
