@@ -5,9 +5,9 @@ temas: ["Ley MAPE", "Reinfo", "Minería artesanal", "Ministerio de Energía y Mi
 date: 2026-12-19T12:32:00-05:00
 actualizado: 2026-12-23T12:00:00-05:00
 resumen: "La norma reserva la adecuación de 2027 a quienes mantengan inscripción vigente al cierre de 2026. La habilitación temporal queda sujeta a validación y fiscalización."
-imagen: /img/uploads/mape-19dic-portada-4k.jpg
-imagen_texto: "Vista referencial de extracción de oro en el río Madre de Dios en 2012. La imagen no muestra la aplicación de la nueva ley."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial), basada en fotografía de Forest Service Alaska Region, USDA / Wikimedia Commons, CC BY 2.0."
+imagen: /img/uploads/mape-19dic-portada-real.jpg
+imagen_texto: "Draga de extracción de oro en el río Madre de Dios, el 26 de octubre de 2012. Foto de archivo; no muestra la aplicación de la nueva ley."
+imagen_fuente: "Foto: Forest Service Alaska Region, USDA / Wikimedia Commons (CC BY 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "ley-mape-reinfo-2027"
@@ -54,8 +54,6 @@ carrusel:
 La [Ley 32757](https://busquedas.elperuano.pe/dispositivo/EX/2585383-1/pdf), publicada el 18 de diciembre, establece un nuevo marco para la pequeña minería y la minería artesanal. El Proceso de Formalización Minera Integral, vinculado al Registro Integral de Formalización Minera (Reinfo), concluirá el **31 de diciembre de 2026**.
 
 La norma fija un periodo de adecuación del **1 de enero al 31 de diciembre de 2027**. Solo podrán incorporarse las personas naturales o jurídicas que mantengan inscripción vigente en el Reinfo al cierre de 2026. Quienes hayan sido excluidos no podrán ingresar, salvo lo que determinen resoluciones firmes en los términos previstos por la ley.
-
-![Extracción de oro en el río Madre de Dios](/img/uploads/mape-19dic-dredge.jpg "Archivo de 2012. Forest Service Alaska Region, USDA / Wikimedia Commons, CC BY 2.0.")
 
 Durante la adecuación, los incorporados tendrán una habilitación temporal para operar en las coordenadas declaradas, sujeta a la validación del Ministerio de Energía y Minas y a las condiciones de permanencia. La incorporación no convalida incumplimientos previos ni impide procedimientos de fiscalización y sanción.
 
@@ -109,4 +107,4 @@ Dentro de los primeros 30 días hábiles de la adecuación, el Ministerio de Ene
 
 **Fuentes:** [Ley 32757, El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2585383-1/pdf) · [RPP, declaraciones del ministro](https://rpp.pe/economia/economia/guillermo-shinno-tras-promulgar-ley-mape-toda-la-mineria-ilegal-que-sea-detectada-va-a-ser-castigada-y-perseguida-desde-el-1-de-enero-noticia-1723482).
 
-**Imágenes:** portada generada con inteligencia artificial (referencial), basada en [fotografía de Forest Service Alaska Region, USDA](https://commons.wikimedia.org/wiki/File:Gold_Suction_Dredge_-_Madre_de_Dios_River_(8183089237).jpg), CC BY 2.0, 3456 × 2304. La salida generada se amplió a 3840 × 2160 sin recuperar detalle documental. [Campamento de Santa Bárbara](https://commons.wikimedia.org/wiki/File:Campamento_de_procesamiento_de_minerales,_mina_de_Santa_Barbara,_Huancavelica,_Per%C3%BA.jpg), Aimarcito, 2024, 4272 × 2848, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), redimensionada bajo la misma licencia. Las fotografías son de archivo y no documentan la promulgación ni establecen la situación legal de las operaciones retratadas.
+**Imágenes:** portada, [draga en el río Madre de Dios](https://commons.wikimedia.org/wiki/File:Gold_Suction_Dredge_-_Madre_de_Dios_River_%288183089237%29.jpg), de Forest Service Alaska Region, USDA, 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada. [Campamento de Santa Bárbara](https://commons.wikimedia.org/wiki/File:Campamento_de_procesamiento_de_minerales,_mina_de_Santa_Barbara,_Huancavelica,_Per%C3%BA.jpg), de Aimarcito, 2024, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), redimensionada. Son fotos de archivo y no establecen la situación legal de las operaciones retratadas.

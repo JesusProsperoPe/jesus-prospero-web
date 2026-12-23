@@ -4,9 +4,9 @@ titulo_seo: "Susana Villarán: PGE cambia procuraduría en procesos y designa a 
 temas: ["Susana Villarán", "Procuraduría General del Estado", "Municipalidad de Lima", "Lava Jato"]
 date: 2026-12-10T09:46:00-05:00
 resumen: "La resolución publicada el 8 de diciembre encarga tres expedientes a Omar Kadafi Jesús Rojas Silva. Ordena transferir los documentos en diez días hábiles y mantener la defensa del Estado hasta concluir el traslado."
-imagen: /img/uploads/pge-10dic-portada-4k.jpg
-imagen_texto: "Composición referencial de Susana Villarán, a partir de un retrato de julio de 2010, y el Palacio Municipal de Lima, fotografiado en septiembre de 2023. No registra una visita ni una actuación judicial actual."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Juan Manuel, CC BY 2.0; Ovruni, CC BY-SA 4.0 / Wikimedia Commons."
+imagen: /img/uploads/pge-10dic-portada-real.jpg
+imagen_texto: "Palacio Municipal de Lima, el 22 de septiembre de 2023. Foto de archivo."
+imagen_fuente: "Foto: Ovruni / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "villaran-pge-procurador-ad-hoc"
@@ -22,19 +22,19 @@ carrusel:
   - titular: "El encargo recae en **Omar Rojas Silva**"
     texto: "Es abogado coordinador constitucional de la Procuraduría Pública de Lima, según la resolución."
     foto: /img/uploads/pge-10dic-resolucion.jpg
-    foto_texto: "Artículos 2 y 3 de la resolución PGE, El Peruano, 8 de diciembre de 2026. Documento oficial sin IA."
+    foto_texto: "Artículos 2 y 3 de la resolución PGE, El Peruano, 8 de diciembre de 2026. Documento oficial."
   - titular: "La resolución comprende **tres expedientes**"
     texto: "La identificación de cada carpeta y expediente judicial figura en los artículos 1 y 2."
     foto: /img/uploads/pge-10dic-resolucion.jpg
-    foto_texto: "Resolución PGE, extracto del artículo 2. Texto oficial del 8 de diciembre de 2026, sin IA."
+    foto_texto: "Resolución PGE, extracto del artículo 2. Texto oficial del 8 de diciembre de 2026."
   - titular: "El traslado documental tiene **diez días hábiles**"
     texto: "El plazo máximo se cuenta desde la publicación de la resolución."
     foto: /img/uploads/pge-10dic-resolucion.jpg
-    foto_texto: "Artículo 3 de la resolución PGE, publicado el 8 de diciembre de 2026. Documento oficial sin IA."
+    foto_texto: "Artículo 3 de la resolución PGE, publicado el 8 de diciembre de 2026. Documento oficial."
   - titular: "Se exige **continuidad de la defensa**"
     texto: "El procurador ad hoc adjunto saliente debe garantizarla hasta culminar la transferencia."
     foto: /img/uploads/pge-10dic-resolucion.jpg
-    foto_texto: "Resolución PGE, artículo 3 sobre transferencia y continuidad. Documento oficial sin IA."
+    foto_texto: "Resolución PGE, artículo 3 sobre transferencia y continuidad. Documento oficial."
   - titular: "Lima debe proporcionar **recursos operativos**"
     texto: "La municipalidad asumirá los recursos logísticos necesarios con su presupuesto institucional."
     foto: /img/uploads/pge-10dic-susana.jpg
@@ -68,8 +68,8 @@ Los considerandos citan informes de las áreas técnicas y jurídicas de la enti
 
 El cambio de representante estatal **no es una sentencia, una absolución ni un archivo**. La resolución regula quién ejerce la defensa del Estado y cómo deben entregarse los documentos; no decide las imputaciones del proceso penal. La continuidad efectiva de esa defensa durante el traslado es una obligación expresa de la propia norma.
 
-![Artículos 2 y 3 de la resolución sobre designación del procurador y transferencia de expedientes.](/img/uploads/pge-10dic-resolucion.jpg "Resolución D000783-2026-JUS/PGE-PG, artículos 2 y 3. El Peruano, edición extraordinaria del 8 de diciembre de 2026, página 7. Texto oficial reproducido sin IA.")
+![Artículos 2 y 3 de la resolución sobre designación del procurador y transferencia de expedientes.](/img/uploads/pge-10dic-resolucion.jpg "Resolución D000783-2026-JUS/PGE-PG, artículos 2 y 3. El Peruano, edición extraordinaria del 8 de diciembre de 2026, página 7. Texto oficial reproducido.")
 
 **Fuentes:** [Resolución PGE, texto oficial íntegro](https://busquedas.elperuano.pe/dispositivo/EX/2582393-1) · [El Comercio: cambio de procuraduría durante el juicio](https://elcomercio.pe/politica/susana-villaran-pge-retira-al-procurador-ad-hoc-en-pleno-juicio-oral-contra-exalcaldesa-noticia/).
 
-**Imágenes y edición:** [Susana Villarán, Juan Manuel](https://commons.wikimedia.org/wiki/File:Susana_Villar%C3%A1n-_Alcaldesa_de_Lima.jpg), original de 798 × 1242 píxeles, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); [Palacio Municipal de Lima, Perú 05, Ovruni](https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_Lima,_Per%C3%BA_05.jpg), original de 4032 × 3024 píxeles, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada es un «Fotomontaje editorial con IA, basado en fotografías reales (referencial)». Conserva la edad y expresión del retrato de 2010; no representa una visita, reunión o actuación judicial. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K, sin recuperar detalle fotográfico documental. La composición se distribuye bajo CC BY-SA 4.0. El retrato interior conserva su contenido original; el otro interior reproduce un extracto de la resolución oficial enlazada, sin reconstrucción generativa.
+**Imágenes:** portada, [Palacio Municipal de Lima](https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_Lima,_Per%C3%BA_05.jpg), de Ovruni, 2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. [Susana Villarán](https://commons.wikimedia.org/wiki/File:Susana_Villar%C3%A1n-_Alcaldesa_de_Lima.jpg), de Juan Manuel, 2010, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). La otra imagen reproduce un extracto de la resolución oficial enlazada.

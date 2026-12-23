@@ -4,9 +4,9 @@ titulo_seo: "JNJ investiga preliminarmente a Janet Tello y Tomás Gálvez por pr
 temas: ["Junta Nacional de Justicia", "Janet Tello", "Tomás Gálvez", "Poder Judicial", "Ministerio Público"]
 date: 2026-12-05T22:46:00-05:00
 resumen: "La JNJ informó dos indagaciones por hechos distintos: una resolución sobre la Corte Superior Nacional y el presunto uso particular de recursos de Imagen Institucional de la Fiscalía. La apertura no constituye una sanción."
-imagen: /img/uploads/jnj-5dic-portada-4k.jpg
-imagen_texto: "Palacio de Justicia de Lima, basado en una fotografía de octubre de 2021. Archivo institucional referencial; no registra una diligencia de la JNJ."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Gatodemichi / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/jnj-5dic-portada-real.jpg
+imagen_texto: "Palacio de Justicia de Lima, el 28 de octubre de 2021. Foto de archivo; no muestra una diligencia de la JNJ."
+imagen_fuente: "Foto: Gatodemichi / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "jnj-tello-galvez-investigacion"
@@ -63,8 +63,6 @@ De acuerdo con la [JNJ](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-
 
 [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx) confirma ese objeto de la indagación. La referencia corresponde a la presidencia de esa corte superior, no a la elección de la presidencia de la Corte Suprema.
 
-![Palacio de Justicia de Lima en una fotografía de archivo.](/img/uploads/jnj-5dic-palacio.jpg "Archivo del 28 de octubre de 2021. Foto: Gatodemichi / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa; no corresponde a una actuación de la JNJ.")
-
 ## El caso de Tomás Gálvez
 
 En el caso del titular del Ministerio Público, la Junta informó que investigará el **presunto uso irregular de recursos de la Oficina de Imagen Institucional para fines particulares**.
@@ -81,4 +79,4 @@ La evaluación de cada caso deberá contrastar los hechos y las pruebas, con res
 
 **Fuentes:** [JNJ: comunicado oficial](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-aprobo-abrir-investigacion-preliminar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion) · [RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257) · [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx).
 
-**Referencias visuales:** [Palacio de Justicia 21 2.jpg](https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_21_2.jpg), Gatodemichi, 28 de octubre de 2021, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); original de 4032 × 3024 píxeles. Portada editada con IA, referencial, generada a 1672 × 941 y exportada a 3840 × 2160. La ampliación no recupera detalle documental ni equivale a fotografía nativa 4K. [Ministerio Público, DD 100](https://commons.wikimedia.org/wiki/File:Ministerio_P%C3%BAblico-Fiscal%C3%ADa_de_la_Naci%C3%B3n,_Lima,_Per%C3%BA,_2015-07-28,_DD_100.JPG), Diego Delso, 28 de julio de 2015, CC BY-SA 4.0; original de 3049 × 5371. Las dos imágenes interiores conservan el contenido de sus originales, sin edición generativa.
+**Imágenes:** portada, [Palacio de Justicia](https://commons.wikimedia.org/wiki/File:Palacio_de_Justicia_21_2.jpg), de Gatodemichi, 2021, recortada. [Ministerio Público](https://commons.wikimedia.org/wiki/File:Ministerio_P%C3%BAblico-Fiscal%C3%ADa_de_la_Naci%C3%B3n,_Lima,_Per%C3%BA,_2015-07-28,_DD_100.JPG), de Diego Delso, 2015. Ambas con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -4,9 +4,9 @@ titulo_seo: "Minsa en Acción: qué servicios reunirá el nuevo programa naciona
 temas: ["Minsa", "Salud pública", "Atención médica", "Presupuesto público"]
 date: 2026-12-19T19:00:00-05:00
 resumen: "El Decreto Supremo 024-2026-SA reúne ocho servicios complementarios bajo un programa nacional. El ministerio tendrá hasta 90 días para transferir recursos y aprobar su manual."
-imagen: /img/uploads/minsa-19dic-portada-4k.jpg
-imagen_texto: "Imagen generada con inteligencia artificial (referencial), basada en una fotografía del Hospital Arzobispo Loayza. No registra una actividad del programa."
-imagen_fuente: "El Surquillano / Wikimedia Commons, CC0. Edición generativa referencial."
+imagen: /img/uploads/minsa-19dic-portada-real.jpg
+imagen_texto: "Hospital Nacional Arzobispo Loayza, en Lima, el 8 de octubre de 2026. Foto de archivo; no muestra actividades del programa."
+imagen_fuente: "Foto: El Surquillano / Wikimedia Commons (CC0)."
 tipo: Noticia
 exclusivo: false
 corto: minsa-en-accion
@@ -49,4 +49,4 @@ El financiamiento saldrá del presupuesto institucional del Minsa, sin recursos 
 
 **Fuentes:** [Decreto Supremo 024-2026-SA, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2585391-4) · [Agencia Andina](https://andina.pe/agencia/noticia-minsa-crea-programa-para-acercar-servicios-medicos-a-poblacion-mas-vulnerable-1104363.aspx).
 
-**Imágenes:** portada generada con inteligencia artificial (referencial), basada en la [fotografía del Hospital Arzobispo Loayza de El Surquillano](https://commons.wikimedia.org/wiki/File:Hospital_Nacional_Arzobispo_Loayza_-_20261008_164921.jpg), CC0, original 4080 × 3056, referencia 1280 × 959. Salida generada 1672 × 941, ampliada a 3840 × 2160 sin recuperar detalle documental. Las fotografías interiores son de archivo y no muestran actividades del nuevo programa. [Cayetano Heredia, Marcelo De la torre Sobrino](https://commons.wikimedia.org/wiki/File:Hospital_Cayetano_Heredia_Entrada_principal_de_d%C3%ADa.jpg) y [Daniel Alcides Carrión, Camila Urquiso](https://commons.wikimedia.org/wiki/File:Hospital_Nacional_Daniel_Alcides_Carri%C3%B3n.jpg), ambas [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), redimensionadas bajo la misma licencia.
+**Imágenes:** portada, [Hospital Arzobispo Loayza](https://commons.wikimedia.org/wiki/File:Hospital_Nacional_Arzobispo_Loayza_-_20261008_164921.jpg), de El Surquillano, CC0, recortada. Interiores: [Cayetano Heredia](https://commons.wikimedia.org/wiki/File:Hospital_Cayetano_Heredia_Entrada_principal_de_d%C3%ADa.jpg), de Marcelo De la torre Sobrino, y [Daniel Alcides Carrión](https://commons.wikimedia.org/wiki/File:Hospital_Nacional_Daniel_Alcides_Carri%C3%B3n.jpg), de Camila Urquiso, ambas [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Son fotos de archivo y no muestran el nuevo programa.

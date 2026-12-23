@@ -1,12 +1,13 @@
 ---
-title: "Deslizamiento en Ascensión deja 21 fallecidos y Gobierno declara emergencia por 60 días"
-titulo_seo: "Huancavelica: reportan 21 fallecidos por deslizamiento en Ascensión y declaran emergencia por 60 días"
+title: "Tragedia en Ascensión: 25 fallecidos y un informe del Ingemmet que advertía el peligro desde 2018"
+titulo_seo: "Huancavelica: 25 fallecidos en Ascensión y qué advirtió el Ingemmet en 2018 sobre el cerro Aparinacu"
 temas: ["Huancavelica", "Ascensión", "Indeci", "Estado de emergencia", "Deslizamientos"]
 date: 2026-12-19T06:05:38-05:00
-resumen: "El COER reportó además 13 desaparecidos, según RPP. El decreto dispone acciones de respuesta y rehabilitación en el distrito."
-imagen: /img/uploads/ascension-19dic-portada-4k.jpg
-imagen_texto: "Vista de archivo de Huancavelica, basada en una fotografía de 2008. No muestra el deslizamiento."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial), basada en foto de David Alexis / Wikimedia Commons, CC BY-SA 2.0."
+actualizado: 2026-12-23T15:00:00-05:00
+resumen: "La búsqueda terminó el 21 de diciembre. Un estudio de 2018 ya había calificado la Quinta Boliviana como zona crítica y recomendaba drenaje y monitoreo."
+imagen: /img/uploads/ascension-19dic-portada-real.jpg
+imagen_texto: "Vista de Huancavelica en agosto de 2008. Foto de archivo; no muestra el deslizamiento."
+imagen_fuente: "Foto: David Alexis / Wikimedia Commons (CC BY-SA 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "ascension-huancavelica-emergencia"
@@ -50,20 +51,55 @@ carrusel:
     foto_texto: "Vista de Huancavelica, archivo de 2008. David Alexis / Wikimedia Commons, CC BY-SA 2.0."
 ---
 
-El deslizamiento del miércoles 16 de diciembre en el sector Quinta Boliviana, distrito de Ascensión, dejó **21 fallecidos y 13 desaparecidos**, según el balance del Centro de Operaciones de Emergencia Regional (COER) de Huancavelica difundido por [RPP el viernes 18](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381). Las cifras son preliminares y las labores de búsqueda continuaban al momento de ese reporte.
+El deslizamiento del miércoles 16 de diciembre en el sector Quinta Boliviana, distrito de Ascensión, dejó **25 fallecidos**, según la Dirección Regional de Salud (Diresa) de Huancavelica, citada por [Correo el 21 de diciembre](https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-aumenta-cifra-de-fallecidos-a-25-noticia/). Diez de las víctimas eran menores de edad. Con el hallazgo de la última persona desaparecida, las autoridades cerraron ese día la búsqueda.
 
-El mismo balance registra 190 personas damnificadas y 132 afectadas. Sobre las viviendas, el COER reportó 40 destruidas, 40 inhabitables y otras 30 con diversos daños, de acuerdo con la misma fuente.
+Ocho años antes, el instituto geológico del Estado había estudiado ese mismo cerro y había calificado el barrio como zona crítica.
 
-![Vista de archivo de Huancavelica](/img/uploads/ascension-19dic-vista.jpg "Huancavelica en 2008. Foto de David Alexis / Wikimedia Commons, CC BY-SA 2.0. No muestra el deslizamiento.")
+## Qué advertía el informe de 2018
 
-El Ejecutivo declaró el **estado de emergencia por 60 días** en Ascensión mediante el [Decreto Supremo 160-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2585001-1). La norma encarga las acciones de respuesta y rehabilitación al gobierno regional y los gobiernos locales, con coordinación técnica y seguimiento del Indeci y participación de los sectores involucrados.
+La Municipalidad de Ascensión pidió la evaluación después de una caída de rocas ocurrida en marzo de 2018, según [El Búho](https://elbuho.pe/2026/12/informe-tecnico-del-ingemment-del-2018-advertia-del-peligro-en-huancavelica-donde-ya-hay-23-muertos-por-huaico/). El resultado es el [Informe Técnico A6854 del Ingemmet](https://sigrid.cenepred.gob.pe/sigridv3/documento/6095/descargar), «Caída de rocas del cerro Aparinacu, sector La Quinta Boliviana». Sus conclusiones más relevantes son estas:
 
-El decreto señala que la capacidad de respuesta regional fue superada. Las intervenciones deberán guardar relación directa con el desastre y ajustarse a las condiciones de seguridad sustentadas en estudios técnicos. Su financiamiento saldrá de los presupuestos institucionales de las entidades involucradas, sin recursos adicionales del Tesoro Público.
+- Las laderas del cerro tienen una susceptibilidad «de alta a muy alta» a los movimientos en masa.
+- El suelo se satura más en la época de lluvias, entre diciembre y marzo.
+- Con lluvias intensas, el drenaje del cerro transporta aguas y sedimentos hacia las viviendas.
+- El área se encuentra en «Peligro Inminente» ante lluvias intensas o excepcionales y ante sismos.
+
+![Conclusión 11 del informe del Ingemmet sobre la Quinta Boliviana](/img/uploads/ascension-23dic-ingemmet-2018.jpg "Conclusión 11 del Informe Técnico A6854. Fuente: Ingemmet, 2018.")
+
+El documento se centró en la caída de rocas, pero también registró deslizamientos y flujos antiguos en la ladera. En las fuentes consultadas para esta nota no hay todavía un informe técnico que determine la causa de lo ocurrido el 16 de diciembre.
+
+## Las seis recomendaciones
+
+1. Reforestar toda la ladera y prohibir su deforestación.
+2. Instalar un sistema de monitoreo de la zona.
+3. Restringir el acceso a los sectores con bloques colgados o caída de rocas.
+4. Retirar de forma progresiva los bloques suspendidos.
+5. Retirar las rocas sueltas o colocar mallas.
+6. Implementar un sistema de drenaje para el agua acumulada y la escorrentía.
+
+Las autoridades deben explicar ahora cuáles de esas medidas se ejecutaron, con qué presupuesto y quién debía vigilarlas. Esta nota no encontró un balance oficial de su cumplimiento.
+
+## Cómo cambió la cifra de víctimas
+
+| Fecha del reporte | Fallecidos | Fuente |
+|---|---|---|
+| 17 de diciembre | 13 | [Indeci, citado por Canal N](https://canaln.pe/actualidad/huancavelica-deslizamiento-deja-13-fallecidos-12-heridos-y-4-desaparecidos-segun-indeci-n496922) |
+| 18 de diciembre | 21 | [COER, citado por RPP](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381) |
+| 21 de diciembre, 1:53 p. m. | 24 | [COER, citado por Andina](https://andina.pe/agencia/noticia-huancavelica-aumenta-a-24-cifra-fallecidos-deslizamiento-y-hay-un-desaparecido-1104559.aspx) |
+| 21 de diciembre, 6:19 p. m. | 25 | [Diresa, citada por Correo](https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-aumenta-cifra-de-fallecidos-a-25-noticia/) |
+
+El 21 de diciembre, 257 personas permanecían en el albergue instalado en el colegio La Victoria de Ayacucho, entre ellas 100 menores de edad, según el Centro de Operaciones de Emergencia Regional (COER). En el balance del viernes 18, esa oficina había contado 40 viviendas destruidas, 40 inhabitables y 30 con otros daños.
 
 ![Plaza de Huancavelica en una fotografía de archivo](/img/uploads/ascension-19dic-plaza.jpg "Plaza de Huancavelica en 2022. Foto de Manuel Canales Quiñonez / Wikimedia Commons, CC BY-SA 4.0. No muestra la emergencia.")
 
-La municipalidad distrital avanza con el empadronamiento de las familias para el registro en el Sistema de Información Nacional para la Respuesta y Rehabilitación, informó [RPP](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381). La búsqueda cuenta con equipos especializados, entre ellos el grupo USAR de la Marina, cuya movilización fue informada por [El Peruano](https://elperuano.pe/noticia/311319-huancavelica-jefe-del-indeci-junto-a-equipo-usar-atienden-emergencia-por-el-deslizamiento-en-ascension).
+## Qué dispone la emergencia
 
-**Fuentes:** [Decreto Supremo 160-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2585001-1) · [RPP](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381) · [El Peruano](https://www.elperuano.pe/noticia/311375-huancavelica-gobierno-declara-estado-de-emergencia-por-60-dias-en-el-distrito-de-ascension-tras-deslizamiento).
+El Ejecutivo declaró el **estado de emergencia por 60 días** en Ascensión mediante el [Decreto Supremo 160-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2585001-1). La norma reconoce que la capacidad de respuesta regional fue superada y encarga las acciones al gobierno regional y a los gobiernos locales, con seguimiento del Indeci.
 
-**Imágenes:** portada generada con inteligencia artificial (referencial), basada en [Panorámica de Huancavelica](https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Huancavelica.jpg), David Alexis, 2008, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). La salida generada se amplió a 3840 × 2160 sin recuperar detalle documental y se comparte bajo la misma licencia. Las fotografías interiores de archivo están acreditadas en sus pies. La [plaza](https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_la_ciudad_de_Huancavelica_por_la_independencia.jpg) es de Manuel Canales Quiñonez, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+El dinero saldrá de los presupuestos que esas entidades ya tienen, sin recursos adicionales del Tesoro Público. El decreto permite intervenir, pero no añade fondos nuevos para las familias que perdieron su casa.
+
+*Nota actualizada el 23 de diciembre de 2026 con la cifra reportada al cierre de la búsqueda y el contenido del informe del Ingemmet.*
+
+**Fuentes:** [Informe Técnico A6854, Ingemmet](https://sigrid.cenepred.gob.pe/sigridv3/documento/6095/descargar) · [Decreto Supremo 160-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2585001-1) · [Correo](https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-aumenta-cifra-de-fallecidos-a-25-noticia/) · [Andina](https://andina.pe/agencia/noticia-huancavelica-aumenta-a-24-cifra-fallecidos-deslizamiento-y-hay-un-desaparecido-1104559.aspx) · [RPP](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381) · [El Búho](https://elbuho.pe/2026/12/informe-tecnico-del-ingemment-del-2018-advertia-del-peligro-en-huancavelica-donde-ya-hay-23-muertos-por-huaico/).
+
+**Imágenes:** portada, [Panorámica de Huancavelica](https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Huancavelica.jpg), de David Alexis, 2008, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), recortada. [Plaza de Huancavelica](https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_la_ciudad_de_Huancavelica_por_la_independencia.jpg), de Manuel Canales Quiñonez, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Son fotos de archivo y no muestran la emergencia. El fragmento del informe es del Ingemmet.

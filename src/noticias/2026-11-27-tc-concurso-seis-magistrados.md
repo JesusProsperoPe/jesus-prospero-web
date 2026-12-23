@@ -4,9 +4,9 @@ titulo_seo: "Elección del TC: Senado aprueba convocatoria para seis magistrados
 temas: ["Tribunal Constitucional", "Senado", "Hugo Ccahuana", "Elección de magistrados"]
 date: 2026-11-27T09:10:00.000-05:00
 resumen: "La comisión aprobó por unanimidad el calendario: postulaciones del 1 al 25 de diciembre y tachas del 15 al 28 de enero. El listado final se prevé para el 4 de mayo de 2027; esa fecha no equivale a la elección de los magistrados."
-imagen: /img/uploads/tc-27nov-portada-4k.jpg
-imagen_texto: "Casa de Pilatos, sede del Tribunal Constitucional en Lima, a partir de una fotografía nocturna de abril de 2022. Imagen referencial de archivo; no corresponde a la sesión del Senado ni acredita el estado actual del edificio."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Milagros Delgadillo / Wikimedia Commons, dominio público."
+imagen: /img/uploads/tc-27nov-portada-real.jpg
+imagen_texto: "Sede del Tribunal Constitucional en Lima, la noche del 10 de abril de 2022. Foto de archivo; no corresponde a la sesión del Senado."
+imagen_fuente: "Foto: Milagros Delgadillo / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "tc-concurso-seis-magistrados"
@@ -71,8 +71,6 @@ El calendario difundido por el Congreso y [contrastado con El Comercio](https://
 
 La convocatoria se publicará en el portal institucional del Senado, en un diario de circulación nacional y en El Peruano. **El periodo de inscripción aún no ha comenzado** al momento de esta publicación.
 
-![Fachada nocturna de la Casa de Pilatos, sede del Tribunal Constitucional en Lima](/img/uploads/tc-27nov-archivo.jpg "Tribunal Constitucional, Lima, 10 de abril de 2022. Foto: Milagros Delgadillo / Wikimedia Commons, liberada al dominio público por su autora. Original de 4000 × 1800 píxeles, reducido para web sin edición generativa. Archivo de contexto institucional.")
-
 ## Qué se evaluará
 
 Las postulaciones podrán ser individuales o presentadas por colegios profesionales nacionales y facultades de Derecho de universidades licenciadas por la Sunedu, con acuerdo institucional y aceptación del candidato, como informa [Andina](https://andina.pe/agencia/noticia-comision-del-senado-aprueba-convocatoria-y-cronograma-para-elegir-a-6-magistrados-del-tc-1101621.aspx).
@@ -93,7 +91,7 @@ La publicidad de los expedientes, la resolución de las tachas y la justificaci�
 
 **Fuentes:** [Congreso: convocatoria y cronograma](https://comunicaciones.congreso.gob.pe/noticias/comision-de-procedimientos-especiales-aprueba-convocatoria-y-cronograma-para-seleccion-de-6-magistrados-del-tc/) · [El Comercio: calendario y evaluación](https://elcomercio.pe/politica/congreso/senado-comision-de-procedimientos-especiales-aprueba-cronograma-para-seleccion-de-6-magistrados-del-tribunal-constitucional-ultimas-noticia/) · [Andina: modalidades de postulación](https://andina.pe/agencia/noticia-comision-del-senado-aprueba-convocatoria-y-cronograma-para-elegir-a-6-magistrados-del-tc-1101621.aspx) · [Reglamento oficial](https://busquedas.elperuano.pe/dispositivo/NL/2571029-1) · [PDF del reglamento](https://busquedas.elperuano.pe/api/archivo/file/979fh49D4ofBK0Fu_ccqLh/*/2571029-1.PDF).
 
-**Referencia visual:** [Tribunal Constitucional Perú, Milagros Delgadillo](https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional_Per%C3%BA.jpg), 10 de abril de 2022, original de 4000 × 1800 píxeles, [dominio público](https://creativecommons.org/publicdomain/mark/1.0/) según la declaración de su titular registrada en Commons. La portada es una edición referencial con IA de esa fotografía de archivo. La imagen interior conserva el contenido del original y el fragmento del reglamento reproduce un texto oficial público con su atribución.
+**Imágenes:** portada, [Tribunal Constitucional](https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional_Per%C3%BA.jpg), de Milagros Delgadillo, 2022, dominio público, recortada. El fragmento del reglamento reproduce el texto oficial publicado en El Peruano.
 
 
 **Exportación de portada:** La edición generada tiene 1672 × 941 píxeles y fue ampliada y exportada a 3840 × 2160. La ampliación no recupera detalle fotográfico documental ni equivale a captura nativa de 4K.
