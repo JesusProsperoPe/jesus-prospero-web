@@ -2,7 +2,7 @@
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
     "sigue-viva-la-ley-que-perdona-a-asesinos": ["2026-12-23-tc-ley-amnistia-jueces"],
-    "salvaron-la-ley-soto-y-voto-la-ministra-de-keiko": ["2026-12-12-permanente-facultades"],
+    "salvaron-la-ley-soto-y-voto-la-ministra-de-keiko": ["2026-12-24-ley-soto-votacion-permanente", "2026-12-12-permanente-facultades"],
     "galarreta-lo-boto-y-no-dice-por-que-que-oculta": ["2026-12-10-inei-moran-homicidios"],
     "volaba-con-keiko-sin-contrato-y-galarreta-lo-delato": ["2026-12-14-hector-flores-palacio"],
     "hay-prioridades-huancavelica-puede-esperar-backus-no": ["2026-12-19-ascension-emergencia"],
