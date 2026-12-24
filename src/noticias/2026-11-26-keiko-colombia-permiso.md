@@ -4,9 +4,9 @@ titulo_seo: "Viaje de Keiko Fujimori a Colombia: Senado debatirá el 27 de novie
 temas: ["Keiko Fujimori", "Senado", "Colombia", "Política exterior", "Putumayo"]
 date: 2026-11-26T08:20:00.000-05:00
 resumen: "La sesión está convocada para mañana a las 10 a. m. El Ejecutivo plantea un encuentro presidencial y un gabinete binacional con compromisos para 2027; el pedido todavía no equivale a una autorización ni a resultados para las comunidades fronterizas."
-imagen: /img/uploads/colombia-26nov-portada-4k.jpg
-imagen_texto: "Keiko Fujimori, a partir de una fotografía de junio de 2026, ante la puerta del Palacio Legislativo en un montaje referencial. No documenta una visita al Congreso ni la aprobación del viaje."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Keiko: Dikilucario, CC BY-SA 4.0; Palacio Legislativo: AgainErick, CC BY-SA 3.0 / Wikimedia Commons."
+imagen: /img/uploads/colombia-26nov-portada-real.jpg
+imagen_texto: "Keiko Fujimori, en junio de 2026. Foto de archivo."
+imagen_fuente: "Foto: Dikilucario / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "keiko-colombia-permiso"
@@ -26,7 +26,7 @@ carrusel:
   - titular: "**Todavía no es permiso**"
     texto: "Incluir el proyecto en agenda no equivale a aprobarlo."
     foto: /img/uploads/colombia-26nov-oficio-p1.jpg
-    foto_texto: "Oficio del Poder Ejecutivo. Texto público reproducido sin edición generativa."
+    foto_texto: "Oficio del Poder Ejecutivo. Texto público."
   - titular: "El argumento: **seguridad y frontera**"
     texto: "El pedido menciona delincuencia transnacional, minería ilegal y desarrollo fronterizo."
     foto: /img/uploads/colombia-26nov-oficio-p3.jpg
@@ -54,7 +54,7 @@ El asunto figura como **Proyecto de Resolución Legislativa 31-2026-2031-S** en 
 
 La comunicación institucional precisa que habrá **30 minutos de debate**, repartidos proporcionalmente entre las bancadas. [La República](https://larepublica.pe/politica/2026/11/25/pleno-del-senado-evaluara-este-viernes-el-pedido-de-keiko-fujimori-para-viajar-a-colombia-hnews-1817475) y [América Noticias](https://www.americatv.com.pe/noticias/actualidad/senado-debate-viaje-keiko-fujimori-colombia-este-viernes-n524784) también informaron sobre la programación de la sesión.
 
-![Primera página del oficio que solicita autorización de viaje a Colombia](/img/uploads/colombia-26nov-oficio-p1.jpg "Oficio 333-2026-PR, fechado el 23 de noviembre de 2026, página 1. Fuente: Presidencia de la República / expediente oficial del Congreso. Es una solicitud, no una resolución que aprueba el viaje. Reproducción sin edición generativa.")
+![Primera página del oficio que solicita autorización de viaje a Colombia](/img/uploads/colombia-26nov-oficio-p1.jpg "Oficio 333-2026-PR, fechado el 23 de noviembre de 2026, página 1. Fuente: Presidencia de la República / expediente oficial del Congreso. Es una solicitud, no una resolución que aprueba el viaje. Reproducción.")
 
 ## Qué ofrece el Ejecutivo
 
@@ -64,7 +64,7 @@ Como justificación, el Ejecutivo propone reforzar la cooperación contra la del
 
 El [reporte de RPP sobre la solicitud](https://rpp.pe/politica/gobierno/keiko-fujimori-pide-permiso-al-senado-para-viajar-a-colombia-el-3-de-diciembre-noticia-1719530) también recoge la reunión privada prevista entre los presidentes y los temas de comercio, minería, turismo, inversiones y desarrollo fronterizo.
 
-![Página del oficio que desarrolla las prioridades y el plan de acción propuesto](/img/uploads/colombia-26nov-oficio-p3.jpg "Oficio 333-2026-PR, página 3. Incluye los objetivos sobre Putumayo, salud y seguimiento de compromisos para 2027. Fuente: Presidencia de la República / Congreso. Documento original, sin reconstrucción ni edición generativa.")
+![Página del oficio que desarrolla las prioridades y el plan de acción propuesto](/img/uploads/colombia-26nov-oficio-p3.jpg "Oficio 333-2026-PR, página 3. Incluye los objetivos sobre Putumayo, salud y seguimiento de compromisos para 2027. Fuente: Presidencia de la República / Congreso. Documento original.")
 
 ## Frontera y rendición de cuentas
 
@@ -76,4 +76,4 @@ La decisión inmediata del Senado será sobre la autorización de salida del pa�
 
 **Fuentes:** [Congreso: convocatoria y tiempo de debate](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-viernes-27-solicitud-de-viaje-presidencial-a-barranquilla-colombia/) · [Agenda del Senado, página 3](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16004-Fw5Ke2Le1Nr3Tp8.pdf) · [Oficio 333-2026-PR](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE2NzAy/pdf) · [RPP: solicitud y actividades previstas](https://rpp.pe/politica/gobierno/keiko-fujimori-pide-permiso-al-senado-para-viajar-a-colombia-el-3-de-diciembre-noticia-1719530) · [La República](https://larepublica.pe/politica/2026/11/25/pleno-del-senado-evaluara-este-viernes-el-pedido-de-keiko-fujimori-para-viajar-a-colombia-hnews-1817475) · [América Noticias](https://www.americatv.com.pe/noticias/actualidad/senado-debate-viaje-keiko-fujimori-colombia-este-viernes-n524784).
 
-**Referencias visuales:** retrato de [Keiko Fujimori por Dikilucario, 8 de junio de 2026](https://commons.wikimedia.org/wiki/File:KeikoFujimori-Declaraciones.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), original de 3072 × 2048 píxeles, con autorización VRT registrada en Commons; puerta del Congreso por [AgainErick, 20 de mayo de 2008](https://commons.wikimedia.org/wiki/File:Peru_Lima_Congreso_Entrance.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), original de 1944 × 2592. El montaje generado tiene 1672 × 941 píxeles y se amplió y exportó a 3840 × 2160. Se comparte bajo CC BY-SA 4.0 y no documenta una visita ni la autorización del viaje. La ampliación no recupera información fotográfica documental. Las imágenes interiores son páginas de un texto oficial público, conservadas sin alterar su contenido y con atribución al Ejecutivo y al Congreso.
+**Imágenes:** portada, [KeikoFujimori-Declaraciones](https://commons.wikimedia.org/wiki/File:KeikoFujimori-Declaraciones.jpg), Dikilucario / Wikimedia Commons (CC BY-SA 4.0), recortada.

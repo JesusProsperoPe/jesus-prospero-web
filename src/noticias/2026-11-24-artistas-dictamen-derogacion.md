@@ -4,9 +4,9 @@ titulo_seo: "Senado: comisión aprueba dictamen para derogar la Ley 32645 del Co
 temas: ["Senado", "Artistas", "Cultura", "Derechos laborales"]
 date: 2026-11-24T08:56:14.000-05:00
 resumen: "El dictamen fue aprobado por unanimidad el 23 de noviembre. Sus promotores cuestionan barreras para artistas autodidactas y populares; la votación en comisión no equivale a una derogación vigente."
-imagen: /img/uploads/artistas-24nov-portada-4k.jpg
-imagen_texto: "Teatro Municipal de Lima, fotografía de archivo usada como contexto cultural. No corresponde a la sesión del Senado ni representa una posición de esta institución."
-imagen_fuente: "Gatodemichi / Wikimedia Commons (CC BY-SA 4.0). Fotografía de archivo editada con IA (referencial)."
+imagen: /img/uploads/artistas-24nov-portada-real.jpg
+imagen_texto: "Fachada del Teatro Municipal de Lima. Foto de archivo de 2018."
+imagen_fuente: "Foto: Gatodemichi / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "artistas-dictamen-derogacion"
@@ -30,7 +30,7 @@ carrusel:
   - titular: "La ley exige **título**"
     texto: "Para incorporarse al colegio, la Ley 32645 pide título profesional o licenciatura en arte o educación artística."
     foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
-    foto_texto: "Teatro Municipal de Lima. Imagen de contexto, sin edición generativa."
+    foto_texto: "Teatro Municipal de Lima. Imagen de contexto."
   - titular: "La colegiación es **voluntaria**"
     texto: "La crítica de Matute apunta al riesgo de que se convierta en preferencia para contrataciones."
     foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
@@ -58,8 +58,6 @@ Según la [comunicación oficial del Senado](https://comunicaciones.congreso.gob
 
 Matute reconoció que la colegiación es voluntaria, pero alertó que podría convertirse en una preferencia para contratar. El reporte también recoge el respaldo a la derogación del senador **Segundo Tapia, de Fuerza Popular**, en defensa de la libertad de creación.
 
-![Fachada del Teatro Municipal de Lima en una fotografía de archivo](/img/uploads/artistas-24nov-teatro-archivo.jpg "Teatro Municipal de Lima, 17 de septiembre de 2018. Foto: Gatodemichi / Wikimedia Commons, CC BY-SA 4.0. Contexto cultural; no representa una sesión ni un pronunciamiento del teatro. Sin edición generativa.")
-
 ## Qué establece la ley cuestionada
 
 La [Ley 32645, publicada el 13 de junio de 2026](https://busquedas.elperuano.pe/dispositivo/NL/2525534-1/), creó una entidad gremial autónoma de derecho público interno, sin fines de lucro y con alcance nacional. Su artículo 1 incluye a profesionales egresados de escuelas superiores de formación artística, institutos y universidades en disciplinas como música, danza, artes visuales y escénicas.
@@ -72,12 +70,10 @@ El [acta oficial de la Cámara de Diputados del 22 de octubre](https://diputados
 
 Ese texto planteaba eliminar la Ley 32645 y dejar sin efecto la conformación y acciones de la comisión organizadora encargada del estatuto y de las primeras elecciones del colegio, además de los actos administrativos ejecutados bajo esa norma. Es el antecedente aprobado por Diputados; debe distinguirse del nuevo acuerdo de comisión en el Senado.
 
-![Página64 del acta de Diputados con la votación y el texto de derogación propuesto](/img/uploads/artistas-24nov-acta.jpg "Acta oficial del Pleno de Diputados del 22 de octubre de 2026, página 64. Reproducción documental de dominio público, sin edición generativa. El texto corresponde a una propuesta aprobada en esa cámara, no a una ley de derogación publicada.")
+![Página64 del acta de Diputados con la votación y el texto de derogación propuesto](/img/uploads/artistas-24nov-acta.jpg "Acta oficial del Pleno de Diputados del 22 de octubre de 2026, página 64. Reproducción documental de dominio público. El texto corresponde a una propuesta aprobada en esa cámara, no a una ley de derogación publicada.")
 
 La discusión afecta al reconocimiento de trayectorias artísticas que se desarrollan dentro y fuera de las instituciones educativas. El seguimiento debe diferenciar **la protección de derechos y la libertad de organización** de los requisitos de acceso a un colegio profesional.
 
 **Fuentes:** [Congreso, acuerdo del 23 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-propone-derogar-la-ley-del-colegio-profesional-del-artista-del-peru/) · [Ley 32645](https://busquedas.elperuano.pe/dispositivo/NL/2525534-1/) · [Acta oficial de Diputados, página 64](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/09-0622.oct_.2026-CD.pdf) · [El Peruano, explicación de la ley](https://elperuano.pe/noticia/297879-eres-artista-profesional-conoce-la-nueva-ley-que-crea-tu-colegio-profesional).
 
-**Referencia visual:** [fotografía original del Teatro Municipal de Lima, Gatodemichi](https://commons.wikimedia.org/wiki/File:Teatro_municipal_Lima.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Portada editada con IA, referencial, bajo la misma licencia; no documenta el debate parlamentario. El original tiene 3264 × 2448 píxeles; el tamaño de la edición y exportación se registra a continuación.
-
-**Exportación de portada:** edición generada de 1672 × 941, ampliada a 3840 × 2160. La ampliación no recupera información documental ni detalle fotográfico nativo.
+**Imágenes:** portada, [Teatro municipal Lima](https://commons.wikimedia.org/wiki/File:Teatro_municipal_Lima.jpg), Gatodemichi / Wikimedia Commons (CC BY-SA 4.0), recortada.

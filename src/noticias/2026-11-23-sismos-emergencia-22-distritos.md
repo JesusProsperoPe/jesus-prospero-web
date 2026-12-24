@@ -4,9 +4,9 @@ titulo_seo: "Estado de emergencia por sismos: lista de 22 distritos de Huánuco,
 temas: ["Sismos", "Junín", "Huánuco", "Pasco", "Gestión del riesgo"]
 date: 2026-11-23T12:34:03.000-05:00
 resumen: "El anexo del decreto enumera 22 jurisdicciones para acciones de respuesta y rehabilitación durante 60 días. Incluye a San Francisco de Asís de Yarusyacán, omitido en algunas coberturas."
-imagen: /img/uploads/sismo-emergencia-23nov-portada-4k.jpg
-imagen_texto: "Lago Chinchaycocha o Junín. Imagen de archivo del ámbito regional; no documenta daños ni las condiciones actuales tras los sismos."
-imagen_fuente: "Max Beraun / Wikimedia Commons (CC BY-SA 4.0). Fotografía de archivo editada con IA (referencial). Original 1688 × 1109; edición 1672 × 941 ampliada a 3840 × 2160, sin recuperar detalle fotográfico nativo."
+imagen: /img/uploads/sismo-emergencia-23nov-portada-real.jpg
+imagen_texto: "Lago Chinchaycocha, o Junín. Foto de archivo de la zona; no muestra daños por los sismos."
+imagen_fuente: "Foto: Max Beraun / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "sismos-emergencia-22-distritos"
@@ -63,7 +63,7 @@ La relación oficial comprende **cinco distritos de Huánuco, cuatro de Junín y
 | Junín | Carhuamayo, Ulcumayo, Palca y San Pedro de Cajas |
 | Pasco | Paucar, Chontabamba, Pozuzo, Chaupimarca, Huachón, Huariaca, Pallanchacra, Paucartambo, Simón Bolívar, Ticlacayán, Tinyahuarco, Yanacancha y San Francisco de Asís de Yarusyacán |
 
-![Anexo oficial con los 22 distritos considerados para la emergencia](/img/uploads/sismo-emergencia-23nov-anexo.jpg "Anexo del DS 155-2026-PCM. El Peruano, edición extraordinaria del 22 de noviembre de 2026, página 3. La última fila corresponde a San Francisco de Asís de Yarusyacán. Reproducción de texto legal de dominio público; sin edición generativa.")
+![Anexo oficial con los 22 distritos considerados para la emergencia](/img/uploads/sismo-emergencia-23nov-anexo.jpg "Anexo del DS 155-2026-PCM. El Peruano, edición extraordinaria del 22 de noviembre de 2026, página 3. La última fila corresponde a San Francisco de Asís de Yarusyacán. Reproducción de texto legal de dominio público.")
 
 La [cobertura de RPP](https://rpp.pe/politica/gobierno/ejecutivo-declara-el-estado-de-emergencia-por-60-dias-en-21-distritos-de-huanuco-junin-y-pasco-tras-sismos-noticia-1719238) coincide en el plazo y los departamentos, pero presenta una relación de 21 jurisdicciones. Para precisar quiénes están comprendidos, esta nota toma como referencia el **PDF oficial**, cuya tabla está numerada del 1 al 22.
 
@@ -87,4 +87,4 @@ Para las familias afectadas, el seguimiento debe centrarse en qué acciones se e
 
 **Fuentes:** [DS 155-2026-PCM, El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2577230-1) · [PDF oficial con anexo de 22 distritos](https://busquedas.elperuano.pe/api/archivo/file/7pJJ57RRKA388x8_og1Gj6/*/2577230-1.PDF) · [RPP, cobertura del 23 de noviembre](https://rpp.pe/politica/gobierno/ejecutivo-declara-el-estado-de-emergencia-por-60-dias-en-21-distritos-de-huanuco-junin-y-pasco-tras-sismos-noticia-1719238).
 
-**Portada:** [fotografía original del lago Chinchaycocha o Junín, Max Beraun](https://commons.wikimedia.org/wiki/File:Lago_Chinchaycocha_o_Jun%C3%ADn.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Edición con IA referencial bajo la misma licencia, sin representar daños, rescates o víctimas. Es una imagen de contexto regional, no evidencia del estado actual del lago.
+**Imágenes:** portada, [Lago Chinchaycocha o Junín](https://commons.wikimedia.org/wiki/File:Lago_Chinchaycocha_o_Jun%C3%ADn.jpg), Max Beraun / Wikimedia Commons (CC BY-SA 4.0), recortada.

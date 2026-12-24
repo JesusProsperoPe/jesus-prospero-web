@@ -4,9 +4,9 @@ titulo_seo: "Cálidda: Gobierno firma novena adenda, amplía concesión hasta 20
 temas: ["Cálidda", "Gas natural", "Keiko Fujimori", "Ministerio de Energía y Minas", "Cusco"]
 date: 2026-11-26T12:40:00.000-05:00
 resumen: "La resolución fija un compromiso inicial de 201.411 conexiones residenciales en hasta 114 meses. Los 300.613 consumidores potenciales no son hogares ya conectados; Mendoza cuestiona la cobertura y el Minem defiende la complementariedad con el SITGAS."
-imagen: /img/uploads/calidda-26nov-portada-4k.jpg
-imagen_texto: "Sede del Ministerio de Energía y Minas en San Borja, a partir de una fotografía de archivo de 2007. Imagen referencial: no corresponde a la firma de la adenda ni acredita el estado actual del edificio."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Roger Haro / Dodger1972, Wikimedia Commons, dominio público."
+imagen: /img/uploads/calidda-26nov-portada-real.jpg
+imagen_texto: "Sede del Ministerio de Energía y Minas, en San Borja. Foto de archivo de 2007."
+imagen_fuente: "Foto: Roger Haro / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "calidda-adenda-2043"
@@ -18,7 +18,7 @@ carrusel:
   - titular: "La extensión es de **diez años**"
     texto: "La resolución señala que el plazo pasa de 2033 a 2043."
     foto: /img/uploads/calidda-26nov-metas.jpg
-    foto_texto: "Minem / El Peruano. Documento oficial sin edición generativa."
+    foto_texto: "Minem / El Peruano. Documento oficial."
   - titular: "Meta inicial: **201.411 conexiones**"
     texto: "Es el compromiso residencial consignado en la resolución."
     foto: /img/uploads/calidda-26nov-metas.jpg
@@ -58,7 +58,7 @@ La norma incorpora **Ucayali, Junín, Huancavelica, Ayacucho, Apurímac, Cusco y
 
 El [texto oficial](https://busquedas.elperuano.pe/api/archivo/file/1jPD4dTlaS2A7fmolwT4_D/*/2577998-1.PDF) distingue dos cifras: el compromiso inicial de conectar a **201.411 consumidores residenciales** y una infraestructura prevista para atender a **300.613 consumidores potenciales**. También consigna un mínimo de 3.738,9 kilómetros de redes de distribución.
 
-![Fragmento de la resolución con regiones, conexiones, plazos y extensión de la concesión](/img/uploads/calidda-26nov-metas.jpg "RM 497-2026-MINEM/DM, fragmento de la página 34 de la edición de El Peruano del 25 de noviembre. Fuente: Ministerio de Energía y Minas / El Peruano. Reproducción documental sin edición generativa.")
+![Fragmento de la resolución con regiones, conexiones, plazos y extensión de la concesión](/img/uploads/calidda-26nov-metas.jpg "RM 497-2026-MINEM/DM, fragmento de la página 34 de la edición de El Peruano del 25 de noviembre. Fuente: Ministerio de Energía y Minas / El Peruano. Reproducción documental.")
 
 Esas categorías no son equivalentes: **los consumidores potenciales no son conexiones ya ejecutadas**, ni la firma demuestra que las familias hayan comenzado a recibir el servicio. La ampliación del contrato pasa de 2033 a 2043; el plazo de hasta 114 meses corresponde al compromiso inicial de conexiones descrito en la resolución.
 
@@ -68,7 +68,7 @@ El gerente general de Cálidda, Martín Mejía, proyectó que las primeras conex
 
 Se trata de una previsión empresarial. Para las familias de las localidades incluidas, el resultado verificable será la instalación efectiva y la disponibilidad del suministro, no solamente la incorporación de su región al contrato.
 
-![Artículos que aprueban la adenda y autorizan su suscripción](/img/uploads/calidda-26nov-articulos.jpg "Artículos 1 y 2 de la RM 497-2026-MINEM/DM y firma del ministro Guillermo Shinno, página 34 de El Peruano. Fuente: Minem / El Peruano. Fragmento del documento original, sin reconstrucción ni edición generativa.")
+![Artículos que aprueban la adenda y autorizan su suscripción](/img/uploads/calidda-26nov-articulos.jpg "Artículos 1 y 2 de la RM 497-2026-MINEM/DM y firma del ministro Guillermo Shinno, página 34 de El Peruano. Fuente: Minem / El Peruano. Fragmento del documento original.")
 
 ## Los cuestionamientos y la respuesta del Minem
 
@@ -80,4 +80,4 @@ La diferencia entre las metas y los usuarios potenciales ofrece un punto concret
 
 **Fuentes:** [Resolución Ministerial 497-2026-MINEM/DM](https://busquedas.elperuano.pe/dispositivo/NL/2577998-1) · [Documento oficial completo](https://busquedas.elperuano.pe/api/archivo/file/1jPD4dTlaS2A7fmolwT4_D/*/2577998-1.PDF) · [Gestión: firma y proyección de primeras conexiones](https://gestion.pe/economia/proyecto-de-gas-natural-7-regiones-gobierno-de-keiko-fujimori-firma-adenda-con-calidda-noticia/) · [La República: cuestionamientos y respuesta ministerial](https://larepublica.pe/economia/2026/11/26/gobierno-firma-adenda-con-calidda-para-llevar-gas-natural-a-siete-regiones-pese-a-cuestionamientoshnews-2338388).
 
-**Referencia visual:** fotografía de la [sede del Minem por Roger Haro / Dodger1972](https://commons.wikimedia.org/wiki/File:Ministry_of_Energy_and_Mines_building,_San_Borja_District.jpg), archivo de 2007, liberada al dominio público por su autor. Original de 1280 × 960 píxeles. La versión editada con IA tiene 1672 × 941 píxeles y fue ampliada y exportada a 3840 × 2160 para la portada. Es referencial, no documenta la ceremonia de hoy ni el estado actual de la sede; la ampliación no recupera detalle fotográfico documental. Las dos imágenes interiores son fragmentos de un texto oficial público, con su contenido y atribución conservados.
+**Imágenes:** portada, [Ministry of Energy and Mines building, San Borja District](https://commons.wikimedia.org/wiki/File:Ministry_of_Energy_and_Mines_building,_San_Borja_District.jpg), Roger Haro / Wikimedia Commons (dominio público), recortada.

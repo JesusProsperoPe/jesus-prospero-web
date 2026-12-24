@@ -4,9 +4,9 @@ titulo_seo: "Keiko Fujimori respalda al canciller Carlos Espá ante moción de i
 temas: ["Keiko Fujimori", "Carlos Espá", "Congreso", "Cancillería", "Papa León XIV"]
 date: 2026-11-23T19:50:06.000-05:00
 resumen: "La presidenta pidió disculpas por los problemas de audio y video, pero mantuvo su apoyo al canciller. Diputados impulsan una interpelación y tienen en agenda otra moción para invitarlo al Pleno."
-imagen: /img/uploads/keiko-respaldo-23nov-portada-4k.jpg
-imagen_texto: "Keiko Fujimori y el Palacio de Torre Tagle, en una composición referencial. No registra una visita ni declaraciones en esa sede."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Ministerio de la Producción (dominio público) y Ovruni / Wikimedia Commons (CC BY-SA 4.0)."
+imagen: /img/uploads/keiko-respaldo-23nov-portada-real.jpg
+imagen_texto: "Balcones y fachada del Palacio de Torre Tagle. Foto de archivo de 2023."
+imagen_fuente: "Foto: Ovruni / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "keiko-respalda-espa"
@@ -30,7 +30,7 @@ carrusel:
   - titular: "El pliego tiene **48 preguntas**"
     texto: "Presentar la moción no equivale a que el Pleno haya aprobado la interpelación."
     foto: /img/uploads/keiko-respaldo-23nov-torre-tagle.jpg
-    foto_texto: "Torre Tagle. Fotografía de contexto institucional, sin edición generativa."
+    foto_texto: "Torre Tagle. Fotografía de contexto institucional."
   - titular: "También proponen **invitarlo**"
     texto: "La moción 1105 figura en la agenda anunciada por el Congreso para el jueves 26."
     foto: /img/uploads/keiko-respaldo-23nov-torre-tagle.jpg
@@ -54,7 +54,7 @@ En sus [declaraciones a la prensa difundidas por RPP](https://rpp.pe/politica/go
 
 “Yo quiero expresar mi respaldo al canciller y a todo el gabinete”, afirmó. La presidenta también señaló que Espá acudiría al Parlamento. [La República](https://larepublica.pe/politica/2026/11/23/keiko-fujimori-respalda-a-carlos-espa-pese-a-fallas-en-la-misa-del-papa-leon-xiv-en-las-palmas-hnews-315376) recogió la misma posición presidencial y el pedido de disculpas.
 
-![Keiko Fujimori con micrófono durante una actividad en Reque](/img/uploads/keiko-respaldo-23nov-archivo.jpg "Keiko Fujimori en la inauguración del Mercado Modelo de Reque, 28 de septiembre de 2026. Fotografía de archivo: Ministerio de la Producción / Wikimedia Commons, dominio público. No corresponde al pronunciamiento del 23 de noviembre. Sin edición generativa.")
+![Keiko Fujimori con micrófono durante una actividad en Reque](/img/uploads/keiko-respaldo-23nov-archivo.jpg "Keiko Fujimori en la inauguración del Mercado Modelo de Reque, 28 de septiembre de 2026. Fotografía de archivo: Ministerio de la Producción / Wikimedia Commons, dominio público. No corresponde al pronunciamiento del 23 de noviembre.")
 
 ## La interpelación y la invitación son trámites distintos
 
@@ -66,14 +66,10 @@ Por otra vía, el [Congreso informó el 20 de noviembre](https://comunicaciones.
 
 La comunicación oficial identifica como promotores a diputados de **Buen Gobierno, Renovación Popular, Obras, Juntos por el Perú y Ahora Nación**. Se trata de una propuesta de invitación incorporada a la agenda, no de una comparecencia ya realizada.
 
-![Balcones y fachada del Palacio de Torre Tagle](/img/uploads/keiko-respaldo-23nov-torre-tagle.jpg "Palacio de Torre Tagle, sede de Cancillería. Fotografía de archivo: Ovruni / Wikimedia Commons, CC BY-SA 4.0. Imagen de contexto institucional, sin edición generativa.")
-
 ## El respaldo político y la rendición de cuentas
 
 El apoyo presidencial expresa la decisión política de sostener al canciller. **No responde por sí mismo a las preguntas sobre la organización del evento**. La fiscalización deberá precisar qué falló y qué responsabilidades pueden acreditarse, sin convertir los cuestionamientos en conclusiones anticipadas de culpabilidad.
 
 **Fuentes:** [RPP, declaraciones presidenciales del 23 de noviembre](https://rpp.pe/politica/gobierno/keiko-fujimori-respalda-al-canciller-carlos-espa-ante-criticas-por-deficiencias-en-misa-del-papa-leon-xiv-en-las-palmas-noticia-1719263) · [La República, contraste del pronunciamiento](https://larepublica.pe/politica/2026/11/23/keiko-fujimori-respalda-a-carlos-espa-pese-a-fallas-en-la-misa-del-papa-leon-xiv-en-las-palmas-hnews-315376) · [RPP, presentación de la moción de interpelación](https://rpp.pe/politica/congreso/carlos-espa-presentan-mocion-de-interpelacion-contra-canciller-tras-las-irregularidades-en-la-misa-de-las-palmas-noticia-1718910) · [Congreso, agenda anunciada para el 26 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/definen-temas-para-ser-debatidos-en-el-pleno-de-diputados-del-jueves-26/).
 
-**Referencias visuales:** [Keiko Fujimori en Reque, Ministerio de la Producción](https://commons.wikimedia.org/wiki/File:K._Fujimori_20260928.jpg), dominio público; [Palacio de Torre Tagle, Ovruni](https://commons.wikimedia.org/wiki/File:Palacio_de_Torre_Tagle_en_Lima_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada es un fotomontaje editorial referencial con IA, distribuido bajo CC BY-SA 4.0; no documenta una visita ni un encuentro. Las fotografías interiores mantienen el contenido de sus originales.
-
-**Tamaño de portada:** referencias nativas de 1612 × 2184 (retrato) y 4032 × 3024 (Torre Tagle); composición generada de 1672 × 941, exportada a 3840 × 2160. La ampliación no recupera información documental ni detalle fotográfico nativo.
+**Imágenes:** portada, [Palacio de Torre Tagle en Lima 01](https://commons.wikimedia.org/wiki/File:Palacio_de_Torre_Tagle_en_Lima_01.jpg), Ovruni / Wikimedia Commons (CC BY-SA 4.0), recortada; interior, [K. Fujimori 20260928](https://commons.wikimedia.org/wiki/File:K._Fujimori_20260928.jpg), Ministerio de la Producción (dominio público).

@@ -4,17 +4,17 @@ titulo_seo: "Keiko Fujimori declina invitación de Donald Trump a la cena del Es
 temas: ["Keiko Fujimori", "Donald Trump", "Luis Galarreta", "Escudo de las Américas", "Fenómeno El Niño"]
 date: 2026-12-24T06:04:00-05:00
 resumen: "La presidenta informó que permanecerá en el país para dirigir la respuesta a las emergencias por lluvias. En su carta solicitó que el primer vicepresidente y premier acuda a la cita del 29 de diciembre en Florida."
-imagen: /img/uploads/keiko-cena-24dic-portada.jpg
-imagen_texto: "Composición referencial de Keiko Fujimori y la fachada del Palacio de Gobierno en Lima. No registra un acto ocurrido."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Ministerio de la Producción / Wikimedia Commons (dominio público) y Pedro Felipe / Wikimedia Commons (CC BY-SA 4.0). Ampliación desde 1672 × 941."
+imagen: /img/uploads/keiko-cena-24dic-portada-real.jpg
+imagen_texto: "Mar-a-Lago, en Palm Beach, Florida, donde está prevista la cena. Foto de archivo de 2023."
+imagen_fuente: "Foto: Jud McCranie / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "keiko-cena-trump"
 carrusel:
   - titular: "Keiko no irá a **la cena de Trump**"
     texto: "La presidenta pidió que Luis Galarreta represente al Perú el 29 de diciembre."
-    foto: /img/uploads/keiko-cena-24dic-portada.jpg
-    foto_texto: "Fotomontaje editorial con IA, basado en fotografías reales (referencial)."
+    foto: /img/uploads/keiko-cena-24dic-portada-real.jpg
+    foto_texto: "Mar-a-Lago, en Palm Beach, Florida, donde está prevista la cena. Foto de archivo de 2023. Foto: Jud McCranie / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "La razón **de su ausencia**"
     texto: "Fujimori dijo que permanecerá en el Perú para dirigir la respuesta ante El Niño."
     foto: /img/uploads/keiko-cena-24dic-keiko.jpg
@@ -45,15 +45,13 @@ carrusel:
     foto_texto: "Archivo del 7 de octubre. Ministerio de la Producción / Wikimedia Commons, dominio público."
   - titular: "El viaje **queda delegado**"
     texto: "La carta comunica el encargo. No anuncia acuerdos que vayan a firmarse en la cena."
-    foto: /img/uploads/keiko-cena-24dic-portada.jpg
-    foto_texto: "Fotomontaje editorial con IA, basado en fotografías reales (referencial)."
+    foto: /img/uploads/keiko-cena-24dic-portada-real.jpg
+    foto_texto: "Mar-a-Lago, en Palm Beach, Florida, donde está prevista la cena. Foto de archivo de 2023. Foto: Jud McCranie / Wikimedia Commons (CC BY-SA 4.0)."
 ---
 
 **La presidenta Keiko Fujimori declinó asistir a la cena de líderes convocada por Donald Trump para el 29 de diciembre en Florida.** En una carta fechada el 22 de diciembre y difundida el miércoles 23 en su cuenta de X, pidió que el primer vicepresidente y presidente del Consejo de Ministros, Luis Galarreta, la represente, según el [mensaje presidencial](https://x.com/KeikoFujimori/status/2135800738164945166) recogido por [RPP](https://rpp.pe/politica/gobierno/keiko-fujimori-declina-invitacion-de-donald-trump-por-emergencia-de-el-nino-y-delega-representacion-a-luis-galarreta-noticia-1724116).
 
 Fujimori explicó que permanecerá en el Perú para dirigir las acciones de prevención y respuesta ante los efectos de El Niño. La cita del Escudo de las Américas está prevista en Mar-a-Lago, en Palm Beach, según [Gestión](https://gestion.pe/peru/politica/keiko-fujimori-declina-invitacion-de-encuentro-convocado-por-trump-en-eeuu-noticia/).
-
-![Keiko Fujimori durante una actividad de octubre de 2026](/img/uploads/keiko-cena-24dic-keiko.jpg "Fotografía de archivo del 7 de octubre de 2026. Ministerio de la Producción / Wikimedia Commons, dominio público. Recorte y reducción.")
 
 ## La representación peruana
 
@@ -69,4 +67,4 @@ En su carta, Fujimori destacó el apoyo de las agencias estadounidenses de segur
 
 **Fuentes:** [Mensaje de la presidenta en X](https://x.com/KeikoFujimori/status/2135800738164945166) · [RPP](https://rpp.pe/politica/gobierno/keiko-fujimori-declina-invitacion-de-donald-trump-por-emergencia-de-el-nino-y-delega-representacion-a-luis-galarreta-noticia-1724116) · [Gestión](https://gestion.pe/peru/politica/keiko-fujimori-declina-invitacion-de-encuentro-convocado-por-trump-en-eeuu-noticia/) · [Congreso](https://comunicaciones.congreso.gob.pe/noticias/canciller-expuso-ante-diputados-sobre-escudo-de-las-americas-situacion-de-peruanos-en-rusia-y-visita-del-papa-al-peru/).
 
-**Imágenes:** Portada referencial creada con IA a partir de [Ministerio de la Producción](https://commons.wikimedia.org/wiki/File:K._Fujimori_20261007.jpg) (dominio público) y [Pedro Felipe](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno_del_Per%C3%BA_2017.jpg) ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)). La composición se ofrece bajo CC BY-SA 4.0. Generación de 1672 × 941 ampliada a 3840 × 2160, sin recuperar detalle fotográfico. Las dos imágenes interiores son fotografías de archivo.
+**Imágenes:** portada, [Mar-a-Lago, Palm Beach. FL, US](https://commons.wikimedia.org/wiki/File:Mar-a-Lago,_Palm_Beach._FL,_US.jpg), Jud McCranie / Wikimedia Commons (CC BY-SA 4.0), recortada; interior, [Palacio de Gobierno del Perú 2017](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno_del_Per%C3%BA_2017.jpg), Pedro Felipe (CC BY-SA 4.0).

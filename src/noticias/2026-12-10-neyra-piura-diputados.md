@@ -4,9 +4,9 @@ titulo_seo: "Luis Neyra es citado hoy al Congreso por recursos y obras de preven
 temas: ["Piura", "Luis Neyra", "Congreso", "Fenómeno El Niño"]
 date: 2026-12-10T12:43:00-05:00
 resumen: "La convocatoria obligatoria está prevista para las 5 p. m. Fue aprobada con 117 votos y exige informar sobre presupuesto, obras y dos inasistencias a una comisión."
-imagen: /img/uploads/neyra-10dic-portada-4k.jpg
-imagen_texto: "Vista referencial de la Plaza de Armas de Piura, basada en una fotografía del 11 de marzo de 2006. No muestra las lluvias ni la comparecencia de hoy."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial), basada en una fotografía de archivo de Alfredobi / Wikimedia Commons, dominio público."
+imagen: /img/uploads/neyra-10dic-portada-real.jpg
+imagen_texto: "Plaza de Armas de Piura con su monumento, árboles y catedral. Foto de archivo de 2006."
+imagen_fuente: "Foto atribuida a Alfredobi / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "neyra-piura-diputados-nino"
@@ -18,7 +18,7 @@ carrusel:
   - titular: "La cita es hoy **a las 5 p. m.**"
     texto: "La comparecencia del jueves 10 de diciembre es obligatoria y bajo responsabilidad, informó el Congreso."
     foto: /img/uploads/neyra-10dic-mocion.jpg
-    foto_texto: "Sumilla de la Moción 1337, presentada el 7 de diciembre de 2026. Documento parlamentario sin IA."
+    foto_texto: "Sumilla de la Moción 1337, presentada el 7 de diciembre de 2026. Documento parlamentario."
   - titular: "La convocatoria recibió **117 votos**"
     texto: "El Pleno la aprobó por unanimidad el miércoles 9. Antes fue admitida a debate con 109 votos."
     foto: /img/uploads/neyra-10dic-mocion.jpg
@@ -26,7 +26,7 @@ carrusel:
   - titular: "Debe explicar **dos inasistencias**"
     texto: "La comisión lo citó para el 30 de noviembre y el 7 de diciembre. Neyra no concurrió."
     foto: /img/uploads/neyra-10dic-mocion.jpg
-    foto_texto: "Moción 1337, sumilla sobre comparecencia e inasistencias. Documento oficial, sin edición generativa."
+    foto_texto: "Moción 1337, sumilla sobre comparecencia e inasistencias. Documento oficial."
   - titular: "El gobernador **presentó justificaciones**"
     texto: "Primero alegó la necesidad de permanecer en Piura; después, razones de salud y condiciones meteorológicas."
     foto: /img/uploads/neyra-10dic-piura.jpg
@@ -42,7 +42,7 @@ carrusel:
   - titular: "También se piden **medidas correctivas**"
     texto: "La citación incluye las observaciones de control y la coordinación entre los tres niveles de gobierno."
     foto: /img/uploads/neyra-10dic-mocion.jpg
-    foto_texto: "Moción 1337, documento parlamentario presentado el 7 de diciembre. Extracto sin IA."
+    foto_texto: "Moción 1337, documento parlamentario presentado el 7 de diciembre. Extracto."
   - titular: "La audiencia **seguía pendiente al mediodía**"
     texto: "La convocatoria no equivale a una sanción ni acredita por sí sola una responsabilidad penal."
     foto: /img/uploads/neyra-10dic-piura.jpg
@@ -51,8 +51,6 @@ carrusel:
 El gobernador regional de Piura, **Luis Ernesto Neyra León, deberá acudir este jueves 10 de diciembre a las 5 p. m. al Pleno de la Cámara de Diputados** para informar sobre los recursos destinados a prevenir y atender el fenómeno El Niño. La comparecencia es obligatoria y bajo responsabilidad, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/gobernador-de-piura-debera-informar-manana-ante-el-pleno-sobre-acciones-frente-al-fenomeno-el-nino/).
 
 La convocatoria fue aprobada el miércoles con **117 votos a favor, por unanimidad**, después de ser admitida a debate con 109 votos. [RPP confirmó la fecha y el carácter obligatorio de la presentación](https://rpp.pe/peru/piura/luis-neyra-camara-de-diputados-aprobo-invitar-al-gobernador-de-piura-para-que-informe-sobre-acciones-ante-lluvias-noticia-1722034). Al cierre de esta nota, al mediodía, la audiencia todavía estaba programada para la tarde.
-
-![Plaza de Armas de Piura con su monumento, árboles y catedral, en una fotografía de archivo.](/img/uploads/neyra-10dic-piura.jpg "Plaza de Armas de Piura, 11 de marzo de 2006. Foto atribuida a Alfredobi / Wikimedia Commons, dominio público. Original de archivo, sin edición generativa; no muestra la emergencia actual.")
 
 ## Recursos, obras y respuestas pendientes
 
@@ -66,8 +64,8 @@ La citación también busca esclarecer sus ausencias ante la Comisión de Modern
 
 La convocatoria abre un espacio de control político sobre el uso de dinero público en la emergencia. **No constituye una sanción ni determina responsabilidad penal**: las explicaciones del gobernador y los documentos que las respalden forman parte de lo pendiente de examinar.
 
-![Sumilla de la moción que solicita la comparecencia obligatoria del gobernador de Piura.](/img/uploads/neyra-10dic-mocion.jpg "Moción 01337-2026-2031-CD, sumilla de la página 1 y sello de recepción del 7 de diciembre de 2026. Documento parlamentario reproducido sin IA. No es una transcripción de la audiencia.")
+![Sumilla de la moción que solicita la comparecencia obligatoria del gobernador de Piura.](/img/uploads/neyra-10dic-mocion.jpg "Moción 01337-2026-2031-CD, sumilla de la página 1 y sello de recepción del 7 de diciembre de 2026. Documento parlamentario. No es una transcripción de la audiencia.")
 
 **Fuentes:** [Congreso: convocatoria y votación](https://comunicaciones.congreso.gob.pe/noticias/gobernador-de-piura-debera-informar-manana-ante-el-pleno-sobre-acciones-frente-al-fenomeno-el-nino/) · [Moción íntegra, PDF](https://www.openperu.org.pe/motions/01337-2026-2031-CD/document/42418/37467) · [RPP: presentación por emergencia de lluvias](https://rpp.pe/peru/piura/luis-neyra-camara-de-diputados-aprobo-invitar-al-gobernador-de-piura-para-que-informe-sobre-acciones-ante-lluvias-noticia-1722034).
 
-**Imágenes y edición:** [Plaza de Armas de Piura, Alfredobi](https://commons.wikimedia.org/wiki/File:Piura_Plaza_de_Armas.jpg), fotografía del 11 de marzo de 2006, original de 2032 × 1354 píxeles, liberada al dominio público por su autor según Wikimedia Commons. La portada es una «Imagen generada con inteligencia artificial (referencial)» basada en esa fotografía: no documenta inundaciones ni una actividad actual y sus detalles no tienen valor probatorio. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K; la ampliación no recupera información documental. El interior conserva la fotografía original. El segundo interior reproduce la sumilla de la moción oficial enlazada, sin reconstrucción generativa.
+**Imágenes:** portada, [Piura Plaza de Armas](https://commons.wikimedia.org/wiki/File:Piura_Plaza_de_Armas.jpg), atribuida a Alfredobi / Wikimedia Commons (dominio público), recortada.

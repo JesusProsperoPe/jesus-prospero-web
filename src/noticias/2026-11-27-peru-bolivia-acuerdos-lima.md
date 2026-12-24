@@ -79,6 +79,3 @@ El seguimiento deberá distinguir la firma, la programación y la ejecución: qu
 **Fuentes:** [Bolivia TV / Unidad de Comunicación Estratégica: acuerdos y prioridades](https://www.boliviatv.bo/principal/nota.php?noticia=37621d956cc8092e8b8d75250536c001) · [EFE: cierre del Gabinete Binacional y anuncios de infraestructura](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-acceso-puertos/) · [Erbol: instrumentos suscritos](https://erbol.com.bo/nacional/bolivia-y-per%C3%BA-suscriben-acuerdos-de-desarrollo-y-proyectan-integraci%C3%B3n-bioce%C3%A1nica).
 
 **Imágenes:** portada, [malecón de Ilo](https://commons.wikimedia.org/wiki/File:Malecon_del_Puerto_de_Ilo_en_el_Per%C3%BA.jpg), de Ciudades, 2021, recortada. [Rodrigo Paz](https://commons.wikimedia.org/wiki/File:Rodrigo_Paz_enero_2026.jpg), de Ricardo Stuckert / PR, Lula Oficial, enero de 2026. Ambas con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Son fotos de archivo y no muestran la firma de los acuerdos.
-
-
-**Exportación de portada:** La composición generada tiene 1672 × 941 píxeles y fue ampliada y exportada a 3840 × 2160. Esta ampliación no recupera información documental ni equivale a detalle fotográfico nativo de una captura de 4K.

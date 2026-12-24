@@ -4,9 +4,9 @@ titulo_seo: "Perú presidirá la Alianza del Pacífico en 2027: agenda para mipy
 temas: ["Alianza del Pacífico", "Carlos Espá", "Mincetur", "Relaciones exteriores"]
 date: 2026-12-06T12:33:00-05:00
 resumen: "México entregó la conducción del bloque al Perú. La agenda anunciada incluye la internacionalización de las mipymes y una cumbre presidencial en diciembre de 2027."
-imagen: /img/uploads/alianza-6dic-portada-4k.jpg
-imagen_texto: "Carlos Espá y la fachada de Torre Tagle, a partir de fotografías de septiembre de 2026 y octubre de 2019. No registra la ceremonia en México."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Freddie Everett / Departamento de Estado de EE. UU., dominio público; Gatodemichi / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/alianza-6dic-portada-real.jpg
+imagen_texto: "Carlos Espá, a la izquierda, junto a Keiko Fujimori, Marco Rubio y Bernie Navarro en una reunión en Lima, el 10 de septiembre de 2026. Foto de archivo."
+imagen_fuente: "Foto: Freddie Everett / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "peru-alianza-pacifico-2027"
@@ -52,8 +52,6 @@ carrusel:
 
 El relevo cerró una ronda de reuniones desarrollada del 1 al 4 de diciembre. La Alianza está integrada por **Chile, Colombia, México y Perú**. La recepción de la conducción peruana también fue [difundida por RPP el 5 de diciembre](https://rpp.pe/politica/gobierno/peru-asumio-la-presidencia-pro-tempore-de-la-alianza-del-pacifico-en-ceremonia-realizada-en-mexico-noticia-1721467).
 
-![Carlos Espá, a la izquierda, junto a Keiko Fujimori, Marco Rubio y Bernie Navarro en una reunión de archivo en Lima.](/img/uploads/alianza-6dic-espa.jpg "Archivo del 10 de septiembre de 2026, Lima. Esta reunión no corresponde al traspaso de la Alianza del Pacífico. Foto: Freddie Everett / Departamento de Estado de EE. UU., dominio público.")
-
 ## Qué propone la presidencia peruana
 
 El Mincetur anunció una agenda que comprende la **internacionalización de las micro, pequeñas y medianas empresas**, la facilitación del comercio, las inversiones, el turismo y el mercado digital regional. También planteó fortalecer la articulación con el Consejo Empresarial de la Alianza del Pacífico.
@@ -68,4 +66,4 @@ Son líneas de trabajo y compromisos anunciados. Su ejecución y sus efectos par
 
 **Fuentes:** [Mincetur, comunicado del 4 de diciembre](https://www.gob.pe/es/n/1484988) · [RPP, 5 de diciembre](https://rpp.pe/politica/gobierno/peru-asumio-la-presidencia-pro-tempore-de-la-alianza-del-pacifico-en-ceremonia-realizada-en-mexico-noticia-1721467) · [Andina, 5 de diciembre](https://andina.pe/agencia/noticia-peru-asume-presidencia-pro-tempore-de-alianza-del-pacifico-para-2027-1102737.aspx).
 
-**Imágenes y edición:** [Reunión en Lima, Freddie Everett / Departamento de Estado](https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Peruvian_President_(55520639143).jpg), dominio público, original de 2048 × 1402 píxeles; [Torre Tagle, Gatodemichi](https://commons.wikimedia.org/wiki/File:Ucayali_Cdra_3.jpg), original de 3264 × 2448, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada combina el recorte de Espá y el edificio en un fotomontaje editorial con IA referencial; no documenta una reunión ni la ceremonia en México. La generación nativa fue de 1672 × 941 píxeles y se amplió a 3840 × 2160 para la exportación 4K. La ampliación no recupera detalle documental. Se conservan originales, referencias y prompt. Las fotografías interiores conservan su contenido documental.
+**Imágenes:** portada, [Secretary Rubio Meets with Peruvian President (55520639143)](https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Meets_with_Peruvian_President_%2855520639143%29.jpg), Freddie Everett / Wikimedia Commons (dominio público), recortada; interior, [Ucayali Cdra 3](https://commons.wikimedia.org/wiki/File:Ucayali_Cdra_3.jpg), Gatodemichi (CC BY-SA 4.0).

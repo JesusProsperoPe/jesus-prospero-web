@@ -4,9 +4,9 @@ titulo_seo: "Rafael Rey es nombrado embajador del Perú en España tras dejar el
 temas: ["Rafael Rey", "Keiko Fujimori", "Cancillería", "España", "Madeleine Osterling"]
 date: 2026-11-29T10:00:00-05:00
 resumen: "El exministro, que explicó su renuncia por la exigencia física del cargo, recibió un nuevo nombramiento del Ejecutivo. La resolución no fija cuándo asumirá funciones. Madeleine Osterling fue nombrada para el Reino Unido."
-imagen: /img/uploads/rey-29nov-portada-4k.jpg
-imagen_texto: "Composición referencial de Rafael Rey en una fotografía de 2010 y la embajada del Perú en Madrid en 2021. No documenta una visita, entrega de credenciales ni el inicio de funciones."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Departamento de Defensa de EE. UU., dominio público; Zarateman / Wikimedia Commons, CC0."
+imagen: /img/uploads/rey-29nov-portada-real.jpg
+imagen_texto: "Rafael Rey. Foto de archivo de 2010."
+imagen_fuente: "Foto: Departamento de Defensa de Estados Unidos / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "rey-embajador-espana"
@@ -22,7 +22,7 @@ carrusel:
   - titular: "La fecha de inicio **se fijará en otra resolución**"
     texto: "El artículo tercero no señala un día de incorporación."
     foto: /img/uploads/rey-29nov-resolucion.jpg
-    foto_texto: "Resolución oficial reproducida sin edición generativa."
+    foto_texto: "Resolución oficial."
   - titular: "Rey dejó el MTC por **la exigencia física del puesto**"
     texto: "Así explicó su renuncia en una entrevista difundida en septiembre."
     foto: /img/uploads/rey-29nov-archivo.jpg
@@ -58,8 +58,6 @@ El artículo tercero establece que **la fecha en que Rey deberá asumir funcione
 
 La resolución dispone extenderle las cartas credenciales y los plenos poderes correspondientes. También señala que los gastos se atenderán con las partidas del Ministerio de Relaciones Exteriores, sin consignar una cifra.
 
-![Rafael Rey en una fotografía histórica de 2010](/img/uploads/rey-29nov-archivo.jpg "Rafael Rey en una fotografía de archivo de 2010. Fuente: Departamento de Defensa de Estados Unidos / Wikimedia Commons, dominio público. Original de 1645 × 1971 píxeles, optimizado para web sin edición generativa. No corresponde al nombramiento ni a una actividad diplomática de 2026.")
-
 ## La explicación que dio al salir del MTC
 
 La nueva designación llega después de su breve paso por Transportes. En una entrevista con Punto Final, recogida por [Perú21 el 20 de septiembre](https://m.peru21.pe/politica/rafael-rey-explica-por-que-renuncio-al-mtc-me-voy-para-evitar-estar-mal/), Rey explicó que había advertido a Fujimori y al premier Luis Galarreta que el esfuerzo físico requerido por el ministerio le estaba haciendo daño.
@@ -72,7 +70,7 @@ La relación de Rey con Fujimori precede a su paso por el gabinete. Fue candidat
 
 Ese antecedente permite situar el nuevo nombramiento dentro de una trayectoria política compartida. La resolución de designación, sin embargo, se limita al sustento legal y a las disposiciones administrativas: no desarrolla los objetivos concretos de su futura gestión en España.
 
-![Página de El Peruano con las resoluciones de nombramiento de Madeleine Osterling, Pedro Bravo y Rafael Rey](/img/uploads/rey-29nov-resolucion.jpg "Normas Legales de El Peruano, 28 de noviembre de 2026, página 46. La Resolución 198-2026-RE, relativa a Rafael Rey, está en la columna derecha; las resoluciones 196 y 197 figuran a la izquierda. Documento oficial público, conservado sin reconstrucción ni edición generativa.")
+![Página de El Peruano con las resoluciones de nombramiento de Madeleine Osterling, Pedro Bravo y Rafael Rey](/img/uploads/rey-29nov-resolucion.jpg "Normas Legales de El Peruano, 28 de noviembre de 2026, página 46. La Resolución 198-2026-RE, relativa a Rafael Rey, está en la columna derecha; las resoluciones 196 y 197 figuran a la izquierda. Documento oficial público.")
 
 ## Osterling también recibe un nombramiento
 
@@ -82,6 +80,4 @@ En ambos casos conviene distinguir la decisión política de nombrar representan
 
 **Fuentes:** [RS 198-2026-RE: nombramiento de Rey](https://busquedas.elperuano.pe/dispositivo/NL/2579446-5/) · [RS 196-2026-RE: nombramiento de Osterling](https://busquedas.elperuano.pe/dispositivo/NL/2579446-3) · [El Peruano: ambos nombramientos](https://elperuano.pe/noticia/309890-rafael-rey-y-madeleine-osterling-son-los-nuevos-embajadores-en-espana-y-reino-unido-respectivamente) · [Perú21: designación](https://peru21.pe/politica/rafael-rey-es-nombrado-embajador-del-peru-en-espana-por-el-gobierno-de-keiko-fujimori/) · [Perú21: explicación de la renuncia en septiembre](https://m.peru21.pe/politica/rafael-rey-explica-por-que-renuncio-al-mtc-me-voy-para-evitar-estar-mal/) · [RPP: antecedente de la fórmula electoral de 2011](https://rpp.pe/politica/actualidad/rey-y-yoshiyama-integran-plancha-presidencial-de-keiko-fujimori-noticia-316934).
 
-**Referencias visuales:** [Rafael Rey, archivo de 2010](https://commons.wikimedia.org/wiki/File:Rafael_Rey.jpg), Departamento de Defensa de Estados Unidos, dominio público, original de 1645 × 1971 píxeles; y [Embajada del Perú en Madrid, Zarateman](https://commons.wikimedia.org/wiki/File:Madrid_-_Embajada_de_Per%C3%BA_1.jpg), 22 de julio de 2021, [CC0](https://creativecommons.org/publicdomain/zero/1.0/), original de 1920 × 2560. La portada conserva el aspecto histórico del retrato y no documenta una visita, reunión ni entrega de credenciales. El documento interior conserva el contenido de la publicación oficial y su crédito.
-
-**Exportación de portada:** edición generada de 1672 × 941 píxeles, ampliada mediante remuestreo; exportación optimizada para web de 3840 × 2160 píxeles. La ampliación no recupera información documental ni equivale a una fotografía nativa de 4K.
+**Imágenes:** portada, [Rafael Rey](https://commons.wikimedia.org/wiki/File:Rafael_Rey.jpg), Departamento de Defensa de Estados Unidos / Wikimedia Commons (dominio público), recortada.

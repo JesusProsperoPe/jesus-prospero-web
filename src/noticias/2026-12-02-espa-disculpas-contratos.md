@@ -4,9 +4,9 @@ titulo_seo: "Carlos Espá: disculpas por misa del papa León XIV y resolución d
 temas: ["Carlos Espá", "Papa León XIV", "Cancillería", "Congreso", "Fuerza Popular", "Renovación Popular"]
 date: 2026-12-02T06:05:00-05:00
 resumen: "El canciller afirmó ante Diputados que no se pagó a los proveedores. La oposición reclamó responsabilidades; dentro de Renovación Popular hubo posiciones distintas sobre el control político."
-imagen: /img/uploads/espa-2dic-portada-4k.jpg
-imagen_texto: "Palacio de Torre Tagle, sede de la Cancillería. Fotografía de septiembre de 2023; no registra la sesión parlamentaria ni la misa."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Hmaquin / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/espa-2dic-portada-real.jpg
+imagen_texto: "Palacio de Torre Tagle, sede de la Cancillería peruana. Foto de archivo de 2023."
+imagen_fuente: "Foto: Hmaquin / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "espa-disculpas-contratos"
@@ -61,8 +61,6 @@ Espá afirmó que no se dio conformidad a los servicios y que las empresas fuero
 
 **Se trata de medidas anunciadas por el ministro.** Las fuentes enlazadas no sustituyen las cartas notariales, los expedientes de contratación ni las conclusiones de la investigación: no permiten dar por acreditadas sanciones firmes o responsabilidades individuales.
 
-![Palacio de Torre Tagle, sede de la Cancillería peruana.](/img/uploads/espa-2dic-archivo.jpg "Archivo del 22 de septiembre de 2023. Foto: Hmaquin / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa.")
-
 ## El debate sobre la fiscalización
 
 La [crónica parlamentaria del debate](https://comunicaciones.congreso.gob.pe/noticias/diputados-de-diversas-bancadas-expusieron-posturas-sobre-politica-exterior-y-organizacion-de-visita-del-papa-leon-xiv/) registra que Indira Huilca, de Ahora Nación, exigió una evaluación rigurosa de los recursos públicos. Edwin Espinoza, del Partido del Buen Gobierno, rechazó que la ausencia de pagos sirviera para minimizar las deficiencias.
@@ -75,4 +73,4 @@ La [agenda oficial, página 5](https://comunicaciones.congreso.gob.pe/wpuploads/
 
 **Fuentes:** [Congreso: presentación del ministro](https://comunicaciones.congreso.gob.pe/noticias/canciller-informa-sobre-el-escudo-de-las-americas-y-las-contrataciones-para-la-visita-del-papa-leon-xiv/) · [Congreso: intervenciones de las bancadas](https://comunicaciones.congreso.gob.pe/noticias/diputados-de-diversas-bancadas-expusieron-posturas-sobre-politica-exterior-y-organizacion-de-visita-del-papa-leon-xiv/) · [El Comercio](https://elcomercio.pe/politica/canciller-pide-disculpas-por-fallas-en-misa-del-papa-leon-xiv-en-las-palmas-y-resuelve-contratos-todo-lo-que-dijo-noticia/) · [Caretas](https://caretas.pe/politica/les-pido-mis-sinceras-disculpas-carlos-espa-reconoce-fallas-tecnicas-en-la-misa-del-papa-leon-xiv-y-anuncia-resolucion-de-contratos/) · [Agenda oficial](https://comunicaciones.congreso.gob.pe/wpuploads/2026/11/AGENDA-PLENO-DIPUTADOS-1-12-2026-1.pdf#page=5).
 
-**Referencia visual:** [El Palacio de Torre Tagle.jpg](https://commons.wikimedia.org/wiki/File:El_Palacio_de_Torre_Tagle.jpg), Hmaquin, 22 de septiembre de 2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Original de 2560 × 1440 píxeles. Portada editada con IA a 1672 × 941 píxeles, de carácter referencial; exportación ampliada a 3840 × 2160. La ampliación no recupera detalle documental ni equivale a fotografía nativa 4K. La fotografía interior conserva su contenido documental y la agenda se reproduce sin edición generativa.
+**Imágenes:** portada, [El Palacio de Torre Tagle](https://commons.wikimedia.org/wiki/File:El_Palacio_de_Torre_Tagle.jpg), Hmaquin / Wikimedia Commons (CC BY-SA 4.0), recortada.

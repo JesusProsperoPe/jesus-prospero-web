@@ -6,7 +6,7 @@ date: "2026-11-10T10:25:00-05:00"
 resumen: "El decreto exige una motivación judicial cualificada para descartar esa presunción. El archivo fiscal depende de que concurran los requisitos de la legítima defensa; no basta invocarla."
 imagen: "/img/uploads/legitima-defensa-justicia-4k.jpg"
 imagen_texto: "Palacio de Justicia de Lima en una fotografía de archivo del 30 de septiembre de 2018. La imagen identifica la institución judicial; no representa un caso de legítima defensa."
-imagen_fuente: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+imagen_fuente: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: "Noticia"
 exclusivo: false
 corto: "legitima-defensa"
@@ -14,7 +14,7 @@ carrusel:
   - titular: "Legítima defensa: **cambia la presunción**"
     texto: "El Gobierno modificó el Código Penal mediante el Decreto Legislativo 1743."
     foto: "/img/uploads/legitima-defensa-justicia-4k.jpg"
-    foto_texto: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+    foto_texto: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "Fiscalía debe demostrar lo contrario"
     texto: "La norma presume racional el medio empleado por quien ejerce la legítima defensa."
     foto: "/img/uploads/dl1743-presuncion.png"
@@ -42,11 +42,11 @@ carrusel:
   - titular: "Una advertencia sobre sus efectos"
     texto: "El penalista Vladimir Padilla considera que el efecto práctico podría ser limitado: la valoración seguirá en manos fiscales."
     foto: "/img/uploads/legitima-defensa-justicia-4k.jpg"
-    foto_texto: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+    foto_texto: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "Publicar una norma no prueba resultados"
     texto: "Su aplicación y sus efectos deberán comprobarse. El decreto se publicó el 8 de noviembre."
     foto: "/img/uploads/legitima-defensa-justicia-4k.jpg"
-    foto_texto: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+    foto_texto: "Foto: Dana Terrazas / Wikimedia Commons (CC BY-SA 4.0)."
 ---
 El gobierno de **Keiko Fujimori** modificó las reglas de la legítima defensa para establecer una **presunción de racionalidad a favor de quien se defiende**, que la Fiscalía deberá desvirtuar. El cambio figura en el Decreto Legislativo 1743, publicado el domingo 8 de noviembre en una edición extraordinaria de El Peruano. [Texto oficial](https://busquedas.elperuano.pe/dispositivo/EX/2572858-1).
 

@@ -4,9 +4,9 @@ titulo_seo: "Reinfo: Diputados aprueba cierre en diciembre de 2026 y seis meses 
 temas: ["Reinfo", "Minería artesanal", "Congreso", "Senado", "Formalización minera"]
 date: 2026-12-04T19:10:00-05:00
 resumen: "El texto obtuvo 77 votos a favor y descarta la prórroga hasta 2027. Contempla seis meses de adecuación solo para inscritos vigentes y elimina la protección penal vinculada al registro. Aún debe continuar el trámite legislativo."
-imagen: /img/uploads/reinfo-pleno-4dic-portada-4k.jpg
-imagen_texto: "Palacio del Congreso del Perú y monumento a Simón Bolívar, a partir de una fotografía de septiembre de 2018. Archivo referencial; no registra la votación actual."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/reinfo-pleno-4dic-portada-real.jpg
+imagen_texto: "Palacio del Congreso del Perú y monumento a Simón Bolívar. Foto de archivo de 2018."
+imagen_fuente: "Foto: Jonathan M. Corredor O. / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "reinfo-cierre-diputados"
@@ -61,8 +61,6 @@ El [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-ley-de-la
 
 [Andina](https://andina.pe/agencia/noticia-pleno-diputados-aprueba-dictamen-minoria-propone-poner-fin-al-reinfo-1102616.aspx) confirma que ese plazo es improrrogable. No equivale a mantener abierta la incorporación de nuevos operadores.
 
-![Palacio del Congreso del Perú y monumento a Simón Bolívar en una fotografía de archivo.](/img/uploads/reinfo-pleno-4dic-congreso.jpg "Archivo del 24 de septiembre de 2018. Foto: Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa; no corresponde a la sesión del 4 de diciembre.")
-
 ## La protección penal y el debate sobre la formalización
 
 Según [RPP](https://rpp.pe/economia/economia/reves-en-el-congreso-pleno-aprueba-dictamen-en-minoria-de-ley-mapea-que-cierra-el-reinfo-el-31-de-diciembre-de-2026-noticia-1721312), el dictamen impulsado por Fuerza Popular, Renovación Popular y el Buen Gobierno elimina la protección frente a la persecución penal vinculada al proceso de formalización. La permanencia en el periodo excepcional no impediría que Fiscalía, Policía y Poder Judicial ejerzan sus competencias.
@@ -79,4 +77,4 @@ El siguiente examen legislativo deberá abordar cómo se concretará la formaliz
 
 **Fuentes:** [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-ley-de-la-pequena-mineria-y-mineria-artesanal-y-establecen-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-2026/) · [RPP](https://rpp.pe/economia/economia/reves-en-el-congreso-pleno-aprueba-dictamen-en-minoria-de-ley-mapea-que-cierra-el-reinfo-el-31-de-diciembre-de-2026-noticia-1721312) · [Andina](https://andina.pe/agencia/noticia-pleno-diputados-aprueba-dictamen-minoria-propone-poner-fin-al-reinfo-1102616.aspx).
 
-**Referencias visuales:** [Palacio del congreso.jpg](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso.jpg), Jonathan M. Corredor O., 24 de septiembre de 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); original de 2030 × 2568 píxeles. Portada editada con IA, referencial, generada a 1672 × 941 y exportada a 3840 × 2160. La ampliación no recupera detalle documental ni equivale a una fotografía nativa 4K. [Mina Río Huaypetue 01.jpg](https://commons.wikimedia.org/wiki/File:Mina_R%C3%ADo_Huaypetue_01.jpg), Puno - Madre de Dios, 29 de noviembre de 2009, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); original de 1024 × 680. Ambas imágenes interiores conservan su contenido documental, sin IA.
+**Imágenes:** portada, [Palacio del congreso](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso.jpg), Jonathan M. Corredor O. / Wikimedia Commons (CC BY-SA 4.0), recortada; interior, [Mina Río Huaypetue 01](https://commons.wikimedia.org/wiki/File:Mina_R%C3%ADo_Huaypetue_01.jpg), Puno - Madre de Dios. (CC BY 2.0).

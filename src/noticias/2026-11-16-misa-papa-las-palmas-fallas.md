@@ -4,9 +4,9 @@ titulo_seo: "Misa del papa León XIV en Las Palmas: fallas en pantallas y sonido
 temas: ["León XIV", "Lima"]
 date: 2026-11-16T15:00:00-05:00
 resumen: "La misa de cierre de León XIV en el Perú dejó a miles de asistentes de los bloques más alejados sin imagen y por momentos sin sonido. La comisión organizadora de la Arquidiócesis de Lima reconoció fallas técnicas, pero hasta ahora nadie ha explicado qué pasó ni quién responde."
-imagen: /img/uploads/misa-las-palmas-portada-ia.jpg
-imagen_texto: "León XIV y fieles en la Base Aérea Las Palmas."
-imagen_fuente: "Fotomontaje con IA (referencial)."
+imagen: /img/uploads/misa-las-palmas-portada-real.jpg
+imagen_texto: "Vigilia con León XIV en el Estadio Nacional, el 12 de noviembre de 2026."
+imagen_fuente: "Foto: Aldair / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "misa-las-palmas"
@@ -15,8 +15,8 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante sobre la portada con el Papa en círculo y la multitud"
     titular: "**Sin pantallas y sin audio:** así despidieron al Papa en Las Palmas"
     texto: "Miles de fieles de los bloques del fondo **no pudieron ver ni escuchar** la misa."
-    foto: /img/uploads/misa-las-palmas-portada-ia.jpg
-    foto_texto: "León XIV y fieles en Las Palmas. Fotomontaje con IA (referencial)."
+    foto: /img/uploads/misa-las-palmas-portada-real.jpg
+    foto_texto: "Vigilia con León XIV en el Estadio Nacional, el 12 de noviembre de 2026. Foto: Aldair / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "**1,5 millones** de fieles"
     texto: "Es la cifra que dio el Vaticano para la última misa de León XIV en el Perú."
     foto: /img/uploads/misa-papa-multitud-pantallas.jpg
@@ -70,8 +70,6 @@ La homilía llegó con imagen y sonido, pero el momento central de la misa volvi
 Un video grabado por una asistente desde los bloques alejados, al que tuvo acceso este medio, registra el malestar en tiempo real. "En la base aérea de Las Palmas, la misa no la pusieron con altavoz", dice la mujer que graba. "La gente tuvo que amotinarse, se desarmó todo. **No hubo ni audio, ni video, ni nada**".
 
 En la grabación, de 44 segundos, la asistente apunta contra los responsables del recinto. "El público está totalmente indignado y molesto, que una institución tan grande como es las Fuerzas Armadas, la Fuerza Aérea, haya hecho este **maltrato a todo el público peruano**", afirma. Y añade que entre los presentes se hablaba de "un sabotaje". Esa versión no ha sido confirmada por ninguna autoridad ni hay pruebas que la sostengan.
-
-![Fieles y pantallas gigantes durante la vigilia con León XIV en el Estadio Nacional](/img/uploads/misa-papa-multitud-pantallas.jpg "Así debían verse las pantallas: vigilia en el Estadio Nacional, 12 de noviembre. Foto: Aldair / Wikimedia Commons (CC BY-SA 4.0).")
 
 ## La organización admitió las fallas
 

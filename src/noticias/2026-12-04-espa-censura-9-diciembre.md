@@ -4,9 +4,9 @@ titulo_seo: "Censura a Carlos Espá: Cámara de Diputados debatirá la moción e
 temas: ["Carlos Espá", "Congreso", "Cancillería", "Control político", "Escudo de las Américas"]
 date: 2026-12-04T12:35:00-05:00
 resumen: "La Junta de Portavoces fijó una hora de debate para la moción 1259, promovida por cuatro bancadas. Cuestiona las fallas en la misa del papa y el Escudo de las Américas; aún no hay una censura aprobada."
-imagen: /img/uploads/espa-censura-4dic-portada-4k.jpg
-imagen_texto: "Composición referencial de Carlos Espá y la fachada de Torre Tagle, basada en fotografías de septiembre de 2026 y octubre de 2020. No registra una visita ni la sesión parlamentaria."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Freddie Everett / Departamento de Estado de EE. UU., dominio público; Herwarth Morales / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/espa-censura-4dic-portada-real.jpg
+imagen_texto: "Carlos Espá, a la derecha, entrega a Marco Rubio la condecoración del Sol del Perú, en Lima, el 10 de septiembre de 2026. Foto de archivo."
+imagen_fuente: "Foto: Freddie Everett / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "espa-censura-9-diciembre"
@@ -61,8 +61,6 @@ La misma fuente recuerda que el artículo 157 del Reglamento exige **más de la 
 
 Según [RPP](https://rpp.pe/politica/gobierno/censura-contra-carlos-espa-camara-de-diputados-debatira-mocion-contra-canciller-el-miercoles-9-de-diciembre-noticia-1721094), los promotores atribuyen responsabilidad política al ministro por las fallas de audio y video en la misa de despedida del papa León XIV, celebrada en Las Palmas el 16 de noviembre, y cuestionan la justificación de la adhesión peruana al Escudo de las Américas. Son los fundamentos de la oposición, no conclusiones de una votación ya realizada.
 
-![Carlos Espá y Marco Rubio durante una ceremonia de condecoración en septiembre de 2026.](/img/uploads/espa-censura-4dic-archivo.jpg "Archivo del 10 de septiembre de 2026: Carlos Espá, a la derecha, entrega la condecoración del Sol del Perú a Marco Rubio en Lima. No corresponde a la presentación ni al debate de la moción. Foto: Freddie Everett / Departamento de Estado de EE. UU., dominio público; sin edición generativa.")
-
 ## Qué respondió Espá
 
 En su presentación del 1 de diciembre, Espá pidió disculpas por las deficiencias en la misa y afirmó que se habían resuelto los contratos, sin conformidad ni pagos por los servicios cuestionados. También anunció una investigación interna, de acuerdo con la [crónica oficial de su intervención](https://comunicaciones.congreso.gob.pe/noticias/canciller-informa-sobre-el-escudo-de-las-americas-y-las-contrataciones-para-la-visita-del-papa-leon-xiv/).
@@ -75,10 +73,10 @@ Las explicaciones no cerraron las discrepancias. En el [debate del 1 de diciembr
 
 Cecilia Chacón, de Fuerza Popular, atribuyó la citación a razones ideológicas. En Renovación Popular hubo diferencias: Javier Cipriani planteó cerrar el asunto tras las aclaraciones, mientras Frank Krklec defendió la legitimidad de la fiscalización y calificó las fallas de graves. **Esas intervenciones previas no acreditan cómo votará cada bancada el 9 de diciembre**.
 
-![Fachada y balcones del Palacio de Torre Tagle, sede de la Cancillería.](/img/uploads/espa-censura-4dic-torretagle.jpg "Archivo del 14 de octubre de 2020. Foto: Herwarth Morales / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa; no corresponde a un acto actual.")
+![Fachada y balcones del Palacio de Torre Tagle, sede de la Cancillería.](/img/uploads/espa-censura-4dic-torretagle.jpg "Archivo del 14 de octubre de 2020. Foto: Herwarth Morales / Wikimedia Commons, CC BY-SA 4.0. No corresponde a un acto actual.")
 
 La responsabilidad política que examinarán los diputados debe distinguirse de las responsabilidades individuales que pueda establecer una investigación. El desenlace sigue pendiente de la decisión del Pleno.
 
 **Fuentes:** [Congreso: acuerdo para el 9 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/debate-de-mocion-de-censura-contra-canciller-espa-sera-el-miercoles-9/) · [RPP](https://rpp.pe/politica/gobierno/censura-contra-carlos-espa-camara-de-diputados-debatira-mocion-contra-canciller-el-miercoles-9-de-diciembre-noticia-1721094) · [Congreso: explicación del canciller](https://comunicaciones.congreso.gob.pe/noticias/canciller-informa-sobre-el-escudo-de-las-americas-y-las-contrataciones-para-la-visita-del-papa-leon-xiv/) · [Congreso: posiciones de las bancadas](https://comunicaciones.congreso.gob.pe/noticias/diputados-de-diversas-bancadas-expusieron-posturas-sobre-politica-exterior-y-organizacion-de-visita-del-papa-leon-xiv/).
 
-**Referencias visuales:** [Carlos Espá y Marco Rubio, 10 de septiembre de 2026](https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Receives_Sun_of_Peru_Award_(55520639153).jpg), Freddie Everett / Departamento de Estado de EE. UU., dominio público; original de 1916 × 2048 píxeles. [Torre Tagle, 14 de octubre de 2020](https://commons.wikimedia.org/wiki/File:Palacio_de_Torre_Tagle_Lima.jpg), Herwarth Morales, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); original de 1920 × 1920. Portada: fotomontaje editorial referencial con IA, bajo CC BY-SA 4.0, generado a 1672 × 941 y exportado a 3840 × 2160. La ampliación no recupera detalle documental ni constituye fotografía nativa 4K. Las imágenes interiores conservan el contenido de sus originales, sin IA.
+**Imágenes:** portada, [Secretary Rubio Receives Sun of Peru Award (55520639153)](https://commons.wikimedia.org/wiki/File:Secretary_Rubio_Receives_Sun_of_Peru_Award_%2855520639153%29.jpg), Freddie Everett / Wikimedia Commons (dominio público), recortada; interior, [Palacio de Torre Tagle Lima](https://commons.wikimedia.org/wiki/File:Palacio_de_Torre_Tagle_Lima.jpg), Herwarth Morales (CC BY-SA 4.0).

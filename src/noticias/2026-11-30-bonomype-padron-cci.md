@@ -4,9 +4,9 @@ titulo_seo: "BonoMYPE 2026: consulta el padrón, registra tu CCI hasta el 4 de d
 temas: ["BonoMYPE", "Microempresas", "Empleo formal", "Ministerio de Trabajo", "Sunat"]
 date: 2026-11-30T11:05:00-05:00
 resumen: "El MTPE habilitó la consulta con RUC. El subsidio se entrega a las empresas, no directamente a sus trabajadores, y el pago está previsto desde el 23 de diciembre."
-imagen: /img/uploads/bonomype-30nov-portada-4k.jpg
-imagen_texto: "Edificio de la Sunat en Lima, a partir de una fotografía de diciembre de 2018. Archivo referencial; no documenta una jornada actual de atención."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: F Delventhal / Wikimedia Commons, CC BY 2.0."
+imagen: /img/uploads/bonomype-30nov-portada-real.jpg
+imagen_texto: "Edificio de la Sunat en Lima. Foto de archivo de 2018."
+imagen_fuente: "Foto: F Delventhal / Wikimedia Commons (CC BY 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "bonomype-padron-cci"
@@ -56,7 +56,7 @@ La aprobación del listado figura en la [Resolución Ministerial 000381-2026-TR]
 
 [Andina](https://andina.pe/agencia/noticia-el-nino-gobierno-publica-lista-mas-94-mil-microempresas-beneficiarias-del-bonomype-1101941.aspx) y [Gestión](https://gestion.pe/peru/bonomype-gobierno-publica-lista-de-mas-de-94-mil-microempresas-beneficiarias-para-proteger-el-empleo-formal-ante-el-nino-noticia/) reportan que el padrón comprende a más de 94.000 microempresas. La consulta individual y el monto aprobado deben verificarse en la plataforma del ministerio.
 
-![Artículos de aprobación y publicación del padrón del BonoMYPE.](/img/uploads/bonomype-30nov-resolucion.jpg "Página 4 de El Peruano, edición extraordinaria del 29 de noviembre de 2026. RM 000381-2026-TR. Documento oficial, sin reconstrucción ni edición generativa.")
+![Artículos de aprobación y publicación del padrón del BonoMYPE.](/img/uploads/bonomype-30nov-resolucion.jpg "Página 4 de El Peruano, edición extraordinaria del 29 de noviembre de 2026. RM 000381-2026-TR. Documento oficial.")
 
 ## El subsidio se paga a la empresa
 
@@ -72,8 +72,6 @@ El [MTPE indica](https://web.trabajo.gob.pe/bonomype/) que el trámite se realiz
 
 La cuenta debe estar en soles, a nombre exclusivo de la microempresa, mantenerse activa y admitir transferencias interbancarias. No sirven las cuentas de CTS ni las de detracciones. Quien ya tenga un CCI registrado debe comprobar que cumple esas condiciones.
 
-![Fachada de un edificio de la Sunat en Lima.](/img/uploads/bonomype-30nov-archivo.jpg "Fotografía de archivo del 24 de diciembre de 2018; no muestra una atención actual del BonoMYPE. Foto: F Delventhal / Wikimedia Commons, CC BY 2.0. Sin edición generativa.")
-
 Si la empresa no consigue informar un CCI dentro del plazo o este es rechazado, el portal señala que el ministerio gestionará la apertura de una cuenta en el Banco de la Nación. **No registrar un CCI válido no implica, según esa información oficial, perder automáticamente el subsidio aprobado.**
 
 ## El pago todavía no ha empezado
@@ -86,5 +84,5 @@ La consulta y el registro son gratuitos. El MTPE recomienda no entregar la Clave
 
 **Fuentes:** [RM 000381-2026-TR, El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2579474-1) · [Portal oficial del BonoMYPE](https://web.trabajo.gob.pe/bonomype/) · [Andina, 30 de noviembre](https://andina.pe/agencia/noticia-el-nino-gobierno-publica-lista-mas-94-mil-microempresas-beneficiarias-del-bonomype-1101941.aspx) · [Gestión](https://gestion.pe/peru/bonomype-gobierno-publica-lista-de-mas-de-94-mil-microempresas-beneficiarias-para-proteger-el-empleo-formal-ante-el-nino-noticia/).
 
-**Referencia visual:** [SUNAT building, F Delventhal](https://commons.wikimedia.org/wiki/File:SUNAT_building.jpg), fotografía del 24 de diciembre de 2018, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), original de 2425 × 3905 píxeles. La portada es una edición referencial con IA; generada a 1672 × 941 píxeles y exportada a 3840 × 2160. La ampliación a 3840 × 2160 no recupera información documental ni equivale a una fotografía nativa en 4K. La imagen interior conserva el original, reducido para web. El documento interior reproduce la página 4 del [PDF oficial](https://busquedas.elperuano.pe/api/archivo/file/7gKonNJCqZcB1Sy_b1iR08/*/2579474-1.PDF).
+**Imágenes:** portada, [SUNAT building](https://commons.wikimedia.org/wiki/File:SUNAT_building.jpg), F Delventhal / Wikimedia Commons (CC BY 2.0), recortada. Otras referencias: [PDF oficial](https://busquedas.elperuano.pe/api/archivo/file/7gKonNJCqZcB1Sy_b1iR08/*/2579474-1.PDF).
 

@@ -4,9 +4,9 @@ titulo_seo: "Presupuesto 2027: dictamen incorpora financiamiento de gratificacio
 temas: ["Congreso", "Presupuesto público", "Trabajadores CAS"]
 date: 2026-11-07T14:10:00-05:00
 resumen: "El dictamen suma S/266.506 millones y contempla modificaciones presupuestarias hasta el 31 de marzo para obligaciones laborales. La propuesta debe continuar su trámite en el Pleno."
-imagen: /img/uploads/presupuesto-2027-congreso-4k.jpg
-imagen_texto: "Palacio Legislativo en una versión editorial referencial basada en una fotografía de archivo."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial), basada en fotografía de Herwarth Morales / Wikimedia Commons (CC BY-SA 4.0). Adaptación CC BY-SA 4.0."
+imagen: /img/uploads/presupuesto-2027-portada-real.jpg
+imagen_texto: "Lo que el dictamen incluye para el personal CAS: gratificaciones, CTS y aportes a EsSalud."
+imagen_fuente: "Elaboración propia con datos de Andina, La República y el Congreso."
 tipo: Noticia
 exclusivo: false
 corto: "presupuesto-cas"
@@ -52,8 +52,6 @@ La Comisión Bicameral de Presupuesto aprobó el 5 de noviembre el dictamen del 
 
 La propuesta autoriza modificaciones presupuestarias hasta el **31 de marzo de 2027** para financiar gratificaciones por Fiestas Patrias y Navidad, CTS y aportes a EsSalud. Según lo informado durante la sesión y recogido por Andina, la medida alcanzaría a 226.401 trabajadores.
 
-![Disposición presupuestaria propuesta para el personal CAS](/img/uploads/presupuesto-cas-beneficios.png "Elaboración propia con información de Andina y La República sobre el dictamen aprobado en comisión.")
-
 ## El trámite pendiente
 
 La aprobación en comisión permite continuar el debate legislativo. El contenido deberá contrastarse con la versión que finalmente apruebe el Congreso y con las medidas de financiamiento que adopten las entidades.
@@ -78,4 +76,4 @@ En la práctica, el régimen CAS sigue con beneficios recortados frente a otros 
 
 **Fuentes:** [Andina](https://andina.pe/agencia/noticia-comision-bicameral-aprueba-dictamen-presupuesto-2027-mas-s266500-millones-1098746.aspx) · [La República (CTS)](https://larepublica.pe/economia/2026/11/22/congreso-aprueba-presupuesto-2027-sin-cts-completa-para-cas-ni-pase-a-regimen-728-1864346) · [ATV](https://www.atv.pe/noticia/presupuesto-2027-deja-fuera-100-cts-trabajadores-cas-frena-pase-regimen/) · [La República](https://larepublica.pe/amp/economia/2026/11/05/presupuesto-publico-2027-congreso-aprueba-dictamen-por-mas-de-s266500-millones-hnews-371465) · [Congreso](https://comunicaciones.congreso.gob.pe/noticias/comision-bicameral-de-presupuesto-aprueba-dictamenes-de-endeudamiento-y-equilibrio-financiero-para-el-2027/).
 
-**Portada:** adaptación editorial con IA de una [foto del Palacio Legislativo de Herwarth Morales](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso_de_la_Rep%C3%BAblica_del_Per%C3%BA.jpg), bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+**Imágenes:** cuadros de elaboración propia.

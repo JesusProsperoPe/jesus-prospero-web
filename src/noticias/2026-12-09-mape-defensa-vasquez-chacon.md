@@ -4,9 +4,9 @@ titulo_seo: "Ley MAPE en el Senado: Mirtha Vásquez cuestiona derivación a Defe
 temas: ["Ley MAPE", "Reinfo", "Senado", "Mirtha Vásquez", "Nilza Chacón"]
 date: 2026-12-09T09:50:00-05:00
 resumen: "La senadora reclama que intervenga la comisión especializada en minería. La segunda vicepresidenta del Senado sostiene que el contenido penal de la propuesta justifica enviarla a Defensa y Orden Interno."
-imagen: /img/uploads/mape-9dic-portada-4k.jpg
-imagen_texto: "Composición referencial de Mirtha Vásquez, a partir de una imagen de octubre de 2021, y el monumento a Bolívar frente al Congreso, fotografiado en enero de 2007. No documenta una visita ni una sesión actual."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Presidencia del Perú, CC BY 3.0; Jorge Manriquez P., CC BY-SA 3.0 / Wikimedia Commons."
+imagen: /img/uploads/mape-9dic-portada-real.jpg
+imagen_texto: "Mirtha Vásquez jura como jefa del Gabinete ante Pedro Castillo, en octubre de 2021. Foto de archivo."
+imagen_fuente: "Foto: Presidencia de la República del Perú / Wikimedia Commons (CC BY 3.0)."
 tipo: Noticia
 exclusivo: false
 corto: "mape-defensa-vasquez-chacon"
@@ -52,8 +52,6 @@ La derivación de la propuesta de **Ley de la Pequeña Minería y Minería Artes
 
 Vásquez sostuvo que la Mesa Directiva debe explicar el envío exclusivo a Defensa. Anunció que pedirá remitir el expediente a la comisión presidida por Daniel Barragán y advirtió que una corrección podría consumir, en el mejor escenario, al menos un par de días. Es una estimación de la legisladora, no un plazo oficial del trámite.
 
-![Mirtha Vásquez presta juramento ante Pedro Castillo en una ceremonia de 2021.](/img/uploads/mape-9dic-mirtha.jpg "Juramentación de Mirtha Vásquez, 6 de octubre de 2021. Archivo histórico; no representa una sesión del Senado ni los hechos de diciembre de 2026. Presidencia de la República del Perú / Wikimedia Commons, CC BY 3.0. Sin edición generativa.")
-
 ## La respuesta de la Mesa Directiva
 
 Chacón respondió por escrito a RPP que la derivación es reglamentariamente válida. Su argumento es que el núcleo del texto tiene naturaleza penal: retirar la protección asociada al Reinfo permitiría restablecer la persecución de actividades ilícitas. Por ello, sostuvo que corresponde tratarlo como un asunto de seguridad y orden interno.
@@ -66,8 +64,8 @@ El [directorio oficial del Senado](https://senado.congreso.gob.pe/mesas-directiv
 
 [El Comercio corroboró esta mañana](https://elcomercio.pe/politica/la-ley-mape-pasa-a-manos-de-comision-del-senado-controlada-por-renovacion-popular-los-entretelones-de-esta-decision-noticia/) que la fórmula remitida desde Diputados fue enviada a Defensa y que, al cierre de su cobertura, no figuraba en la comisión de Barragán. El texto propone cerrar el Reinfo; su derivación es una etapa de evaluación parlamentaria y **no equivale a una ley aprobada por el Senado o promulgada**.
 
-![Monumento a Simón Bolívar y plaza frente al Palacio Legislativo en una fotografía de archivo.](/img/uploads/mape-9dic-plaza.jpg "Monumento frente al Palacio del Congreso, Lima, 25 de enero de 2007. Foto: Jorge Manriquez P. / Wikimedia Commons, CC BY-SA 3.0. Archivo del lugar, ajeno a la controversia actual. Sin edición generativa.")
+![Monumento a Simón Bolívar y plaza frente al Palacio Legislativo en una fotografía de archivo.](/img/uploads/mape-9dic-plaza.jpg "Monumento frente al Palacio del Congreso, Lima, 25 de enero de 2007. Foto: Jorge Manriquez P. / Wikimedia Commons, CC BY-SA 3.0. Archivo del lugar, ajeno a la controversia actual.")
 
 **Fuentes:** [RPP: declaraciones de Mirtha Vásquez y respuesta de Nilza Chacón](https://rpp.pe/politica/congreso/mirtha-vasquez-cuestiona-envio-de-ley-mape-a-comision-de-defensa-del-senado-noticia-1721915) · [Senado: directorio de comisiones](https://senado.congreso.gob.pe/mesas-directivas-y-horarios-de-sesiones-de-las-comisiones-parlamentarias/) · [El Comercio: derivación del expediente, 9 de diciembre](https://elcomercio.pe/politica/la-ley-mape-pasa-a-manos-de-comision-del-senado-controlada-por-renovacion-popular-los-entretelones-de-esta-decision-noticia/).
 
-**Imágenes y edición:** [Juramentación de Mirtha Vásquez, Presidencia del Perú](https://commons.wikimedia.org/wiki/File:Juramentaci%C3%B3n_de_nuevo_Gabinete_Ministerial_0-11_screenshot_-_Mirtha_Vasquez.png), original de 1920 × 1080 píxeles, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); [monumento frente al Congreso, Jorge Manriquez P.](https://commons.wikimedia.org/wiki/File:Monumento_frente_al_Palacio_del_Congreso,_Lima_-_panoramio.jpg), original de 2048 × 1536 píxeles, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). La portada es un «Fotomontaje editorial con IA, basado en fotografías reales (referencial)»; no registra una visita ni una reunión. Generada a 1672 × 941 y ampliada a 3840 × 2160 para exportación 4K, sin recuperar detalle fotográfico documental. Las dos fotografías interiores conservan el contenido documental de sus originales. La composición se distribuye bajo CC BY-SA 3.0.
+**Imágenes:** portada, [Juramentación de nuevo Gabinete Ministerial 0-11 screenshot - Mirtha Vasquez](https://commons.wikimedia.org/wiki/File:Juramentaci%C3%B3n_de_nuevo_Gabinete_Ministerial_0-11_screenshot_-_Mirtha_Vasquez.png), Presidencia de la República del Perú / Wikimedia Commons (CC BY 3.0), recortada; interior, [Monumento frente al Palacio del Congreso, Lima - panoramio](https://commons.wikimedia.org/wiki/File:Monumento_frente_al_Palacio_del_Congreso,_Lima_-_panoramio.jpg), Jorge Manriquez P. (CC BY-SA 3.0).

@@ -4,9 +4,9 @@ titulo_seo: "Resultados ONPE de la segunda vuelta regional 2026: consulta oficia
 temas: ["ONPE", "Elecciones regionales 2026", "JNE", "Resultados electorales"]
 date: 2026-12-06T19:10:00-05:00
 resumen: "La ONPE difundió la consulta oficial tras la votación en 15 regiones. El cómputo de actas y la proclamación de autoridades son etapas distintas del proceso."
-imagen: /img/uploads/resultados-6dic-portada-4k.jpg
-imagen_texto: "Edificio del JNE en Lima, a partir de una fotografía de marzo de 2024. Archivo institucional; no registra el cómputo ni una proclamación de esta noche."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Omar Vega Ramos / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/resultados-6dic-portada-real.jpg
+imagen_texto: "Sede del Jurado Nacional de Elecciones, en Lima. Foto de archivo de 2024."
+imagen_fuente: "Foto: Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "resultados-onpe-regionales-2026"
@@ -68,4 +68,4 @@ Esta nota informa el anuncio del portal y el inicio del procesamiento. **No atri
 
 **Fuentes:** [Andina: anuncio de la ONPE, 6 de diciembre](https://andina.pe/agencia/noticia-segunda-vuelta-regional-sistema-computo-onpe-queda-listo-para-procesar-42-929-actas-1102836.aspx) · [ONPE: consulta oficial](https://resultadoelectoral.onpe.gob.pe/) · [La República: seguimiento del cómputo](https://larepublica.pe/politica/2026/12/06/en-vivo-resultados-onpe-de-la-segunda-vuelta-sigue-el-conteo-de-votos-de-las-15-las-regiones-del-peru-hnews-300894) · [JNE: acuerdo del Pleno, páginas 3 y 4](https://portal.jne.gob.pe/portal_documentos/files/16ea50c8-e4b9-4a5d-97ff-0dd56209687e.pdf).
 
-**Imágenes y edición:** [Edificio del JNE en Lima 04, Omar Vega Ramos](https://commons.wikimedia.org/wiki/File:Edificio_del_Jurado_Nacional_de_Elecciones_en_Lima_04.jpg), original de 4032 × 3024 píxeles, del 5 de marzo de 2024, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada es una edición con IA referencial de la fotografía de archivo; no documenta actuaciones actuales. Se generó a 1672 × 941 y se amplió a 3840 × 2160 píxeles para la exportación 4K, sin recuperar detalle documental. El interior conserva la fotografía original reducida para web. El extracto del acuerdo reproduce un texto oficial público del JNE, sin reconstrucción con IA, y conserva el enlace al documento completo.
+**Imágenes:** portada, [Edificio del JNE en Lima 02](https://commons.wikimedia.org/wiki/File:Edificio_del_Jurado_Nacional_de_Elecciones_en_Lima_02.jpg), recortada; interior, [Edificio del JNE en Lima 04](https://commons.wikimedia.org/wiki/File:Edificio_del_Jurado_Nacional_de_Elecciones_en_Lima_04.jpg), ambas de Omar Vega Ramos ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).

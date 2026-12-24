@@ -4,9 +4,9 @@ titulo_seo: "Reinfo 2027: Comisión de Energía y Minas aprueba dictamen MAPEA p
 temas: ["Reinfo", "Ley MAPE", "Congreso", "Formalización minera", "Yenifer Paredes", "Renovación Popular"]
 date: 2026-12-03T12:35:00-05:00
 resumen: "El texto aprobado en Energía y Minas plantea extender el registro hasta el 31 de diciembre de 2027 y una transición durante 2028. Debe continuar su trámite legislativo; el acuerdo no cambia por sí solo el plazo vigente."
-imagen: /img/uploads/mapea-3dic-portada-4k.jpg
-imagen_texto: "Reconstrucción referencial de una zona minera en Perú, basada en el archivo satelital de Planet Labs del 20 de enero de 2017. Referencial; no identifica inscritos en Reinfo ni muestra la situación actual."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial): reconstrucción editorial basada en una imagen satelital de archivo. Original: Planet Labs, Inc. / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/mapea-3dic-portada-real.jpg
+imagen_texto: "Imagen satelital de una zona de minería ilegal en el Perú, en enero de 2017. Imagen de archivo."
+imagen_fuente: "Foto: Planet Labs, Inc. / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "reinfo-dictamen-2027"
@@ -61,8 +61,6 @@ El texto sustitutorio corresponde a la Ley de la Pequeña Minería, Minería Art
 
 La diferencia importa: **una prórroga del Reinfo hasta 2027 y un proceso posterior durante 2028 no son el mismo plazo**. La versión anterior contemplaba extender el registro hasta diciembre de 2028; el texto aprobado redujo ese horizonte, según [RPP](https://rpp.pe/politica/congreso/reinfo-comision-de-energia-y-minas-aprueba-ampliar-el-registro-hasta-el-2027-noticia-1721001).
 
-![Imagen satelital de archivo de una zona minera en Perú, enero de 2017.](/img/uploads/mapea-3dic-2017.jpg "Planet Labs, Inc., 20 de enero de 2017 / Wikimedia Commons, CC BY-SA 4.0. Archivo sin edición generativa. No acredita actividad actual ni la condición legal de personas inscritas en Reinfo.")
-
 ## Una votación ajustada
 
 [RPP](https://rpp.pe/politica/congreso/reinfo-comision-de-energia-y-minas-aprueba-ampliar-el-registro-hasta-el-2027-noticia-1721001) reporta que Marco Antonio Flores, de Juntos por el Perú, cambió su abstención por un voto favorable y deshizo el empate inicial. El respaldo provino de integrantes de Juntos por el Perú, Obras y Ahora Nación; votaron en contra representantes de Fuerza Popular, Renovación Popular y Buen Gobierno.
@@ -75,8 +73,8 @@ La iniciativa presenta la transición como un mecanismo para distinguir a los pe
 
 El [análisis de El Comercio](https://elcomercio.pe/politica/comision-de-diputados-aprueba-prorroga-del-reinfo-hasta-2027-y-suma-nuevos-contrabandos-los-entretelones-de-la-sesion-de-la-comision-de-energia-y-minas-noticia/?outputType=amp) advierte, entre otros puntos, sobre la opinión técnica vinculante que el nuevo organismo exigiría antes de acciones penales contra productores en formalización. El alcance de esos filtros y la protección ambiental forman parte del debate pendiente.
 
-![Imagen satelital de archivo captada en enero de 2016.](/img/uploads/mapea-3dic-2016.jpg "Planet Labs, Inc., 29 de enero de 2016 / Wikimedia Commons, CC BY-SA 4.0. Archivo sin edición generativa. Se incluye como contexto visual histórico, no como medición actual del impacto del Reinfo.")
+![Imagen satelital de archivo captada en enero de 2016.](/img/uploads/mapea-3dic-2016.jpg "Planet Labs, Inc., 29 de enero de 2016 / Wikimedia Commons, CC BY-SA 4.0. Archivo. Se incluye como contexto visual histórico, no como medición actual del impacto del Reinfo.")
 
 **Fuentes:** [Congreso: dictamen aprobado](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-sobre-ley-de-la-pequena-mineria-mineria-artesanal-y-mineria-ancestral/) · [El Peruano: cronograma](https://elperuano.pe/noticia/310209-diputados-comision-de-energia-y-minas-aprueba-ampliar-el-reinfo-hasta-el-31-de-diciembre-del-2027) · [RPP: votación y posiciones](https://rpp.pe/politica/congreso/reinfo-comision-de-energia-y-minas-aprueba-ampliar-el-registro-hasta-el-2027-noticia-1721001) · [América Noticias: trámite pendiente](https://www.americatv.com.pe/noticias/actualidad/comision-energia-y-minas-aprueba-dictamen-ley-mape-n525023) · [El Comercio: análisis del texto](https://elcomercio.pe/politica/comision-de-diputados-aprueba-prorroga-del-reinfo-hasta-2027-y-suma-nuevos-contrabandos-los-entretelones-de-la-sesion-de-la-comision-de-energia-y-minas-noticia/?outputType=amp).
 
-**Referencias visuales:** Planet Labs, Inc., [imagen del 20 de enero de 2017](https://commons.wikimedia.org/wiki/File:Illegal_Mining,_Peru,_2017-01-20_by_Planet_Labs.jpg) y [del 29 de enero de 2016](https://commons.wikimedia.org/wiki/File:Illegal_Mining,_Peru,_2016-01-29_by_Planet_Labs.jpg), ambas de 2300 × 1725 píxeles y con licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Portada reconstruida con IA a 1672 × 941 píxeles a partir del archivo de 2017 y ampliada a 3840 × 2160. La ampliación no recupera información documental ni equivale a resolución satelital nativa 4K. Los interiores conservan las imágenes sin edición generativa.
+**Imágenes:** portada, [Illegal Mining, Peru, 2017-01-20 by Planet Labs](https://commons.wikimedia.org/wiki/File:Illegal_Mining,_Peru,_2017-01-20_by_Planet_Labs.jpg), Planet Labs, Inc. / Wikimedia Commons (CC BY-SA 4.0), recortada; interior, [Illegal Mining, Peru, 2016-01-29 by Planet Labs](https://commons.wikimedia.org/wiki/File:Illegal_Mining,_Peru,_2016-01-29_by_Planet_Labs.jpg), Planet Labs, Inc. (CC BY-SA 4.0).

@@ -4,9 +4,9 @@ titulo_seo: "Despacho presidencial remoto: Constitución aprueba dictamen para e
 temas: ["Congreso", "Poder Ejecutivo", "Tribunal Constitucional", "Despacho presidencial remoto"]
 date: 2026-12-08T12:37:00-05:00
 resumen: "El dictamen obtuvo 12 votos a favor y 6 en contra, estos últimos de Fuerza Popular. Propone retirar dos numerales de la Ley Orgánica del Poder Ejecutivo; todavía debe pasar por el debate parlamentario."
-imagen: /img/uploads/remoto-8dic-portada-4k.jpg
-imagen_texto: "Palacio de Gobierno, a partir de una fotografía de agosto de 2021. Imagen de archivo de la institución; no documenta una actividad actual."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Marco Cordori / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/remoto-8dic-portada-real.jpg
+imagen_texto: "Palacio de Gobierno visto desde la Plaza de Armas, con palmeras y la calzada en primer plano. Foto de archivo de 2021."
+imagen_fuente: "Foto: Marco Cordori / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "despacho-remoto-dictamen"
@@ -52,8 +52,6 @@ La **Comisión de Constitución de la Cámara de Diputados aprobó un dictamen p
 
 El acuerdo corresponde a la proposición legislativa **00474-2026-2031-CD**. Mediante un texto sustitutorio, plantea derogar los numerales **8-A.3 y 8-A.4 del artículo 8-A de la Ley 29158**, Ley Orgánica del Poder Ejecutivo. La votación en comisión no modifica por sí misma la legislación: el dictamen aún requiere continuar su trámite parlamentario.
 
-![Palacio de Gobierno visto desde la Plaza de Armas, con palmeras y la calzada en primer plano.](/img/uploads/remoto-8dic-palacio.jpg "Palacio de Gobierno, 3 de agosto de 2021. Fotografía de archivo de la institución, sin edición generativa. Marco Cordori / Wikimedia Commons, CC BY-SA 4.0.")
-
 ## El desacuerdo sobre la vía constitucional
 
 La presidenta de la comisión, **Giannina Avendaño, de Juntos por el Perú**, sostuvo que regular la ausencia de ambos vicepresidentes requiere una reforma constitucional y no una modificación mediante ley orgánica. El Congreso explica que la iniciativa busca conservar el esquema de encargatura al primer o segundo vicepresidente, previsto en los numerales 8-A.1 y 8-A.2.
@@ -66,10 +64,10 @@ Ese antecedente consta en la **sentencia 139/2024, del 16 de abril de 2024**. El
 
 En su [comunicado del 3 de mayo de 2024](https://www.tc.gob.pe/institucional/notas-de-prensa/tc-declaro-constitucional-la-ley-que-permite-a-presidenta-de-la-republica-despachar-virtualmente-desde-el-exterior/), el tribunal explicó que la disposición permite excepcionalmente mantener la gestión del despacho desde el exterior cuando no existen vicepresidentes y el viaje fue autorizado por el Congreso. También consideró constitucional exigir que el Ejecutivo justifique la urgencia, la necesidad y la seguridad informática de esa gestión.
 
-![Parte resolutiva de la sentencia que rechazó la demanda contra los incisos sobre despacho remoto.](/img/uploads/remoto-8dic-fallo.jpg "Tribunal Constitucional, sentencia 139/2024, expediente 00011-2023-PI/TC, página 23. Extracto del fallo del 16 de abril de 2024. Documento oficial, reproducido sin IA.")
+![Parte resolutiva de la sentencia que rechazó la demanda contra los incisos sobre despacho remoto.](/img/uploads/remoto-8dic-fallo.jpg "Tribunal Constitucional, sentencia 139/2024, expediente 00011-2023-PI/TC, página 23. Extracto del fallo del 16 de abril de 2024. Documento oficial.")
 
 El debate actual enfrenta, por tanto, una propuesta de derogación con una modalidad que superó ese control constitucional. Según [Gestión](https://gestion.pe/peru/politica/comision-de-constitucion-aprueba-eliminar-el-despacho-presidencial-remoto-si-no-hay-vicepresidentes-noticia/), el siguiente paso es el debate y la votación en el Pleno de Diputados. **El acuerdo de la comisión todavía no es una ley promulgada.**
 
 **Fuentes:** [Congreso, dictamen del 7 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-deroga-la-modalidad-del-despacho-presidencial-remoto/) · [El Comercio, votación y posiciones](https://elcomercio.pe/politica/congreso/diputados-comision-de-constitucion-aprueba-dictamen-que-deroga-la-modalidad-del-despacho-presidencial-remoto-ultimas-noticia/) · [Gestión, trámite pendiente](https://gestion.pe/peru/politica/comision-de-constitucion-aprueba-eliminar-el-despacho-presidencial-remoto-si-no-hay-vicepresidentes-noticia/) · [TC, comunicado de 2024](https://www.tc.gob.pe/institucional/notas-de-prensa/tc-declaro-constitucional-la-ley-que-permite-a-presidenta-de-la-republica-despachar-virtualmente-desde-el-exterior/) · [Sentencia completa, página 23](https://tc.gob.pe/jurisprudencia/2024/00011-2023-AI.pdf).
 
-**Imágenes y edición:** [Palacio de Gobierno, Marco Cordori](https://commons.wikimedia.org/wiki/File:Palacio_Gobierno_Per%C3%BA_2021.08.03.jpg), original de 4032 × 3024 píxeles, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada adapta la fotografía de archivo mediante IA y se identifica como referencial. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K, sin recuperar detalle fotográfico documental. La fotografía interior conserva el contenido del original. La portada se distribuye bajo CC BY-SA 4.0. El segundo interior reproduce un extracto del fallo oficial del TC, con enlace al documento íntegro; no es una reconstrucción generativa.
+**Imágenes:** portada, [Palacio Gobierno Perú 2021.08.03](https://commons.wikimedia.org/wiki/File:Palacio_Gobierno_Per%C3%BA_2021.08.03.jpg), Marco Cordori / Wikimedia Commons (CC BY-SA 4.0), recortada.

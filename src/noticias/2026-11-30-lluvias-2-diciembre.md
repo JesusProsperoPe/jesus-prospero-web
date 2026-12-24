@@ -4,9 +4,9 @@ titulo_seo: "Lluvias en Tumbes, Piura y la sierra: aviso del Senamhi hasta el 2 
 temas: ["Lluvias", "Senamhi", "Indeci", "Tumbes", "Piura", "Áncash"]
 date: 2026-11-30T12:35:00-05:00
 resumen: "El boletín prevé hasta 100 mm diarios en la costa norte y ráfagas cercanas a 45 km/h. Indeci pide difundir la alerta y evitar cruzar ríos o zonas inundadas."
-imagen: /img/uploads/lluvias-30nov-portada-4k.jpg
-imagen_texto: "Anfiteatro de la Plaza de Armas de Tumbes, a partir de una fotografía de octubre de 2014. Referencia geográfica; no muestra las lluvias ni el estado actual de la ciudad."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Juan A. Morales C. / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/lluvias-30nov-portada-real.jpg
+imagen_texto: "Anfiteatro de la Plaza de Armas de Tumbes. Foto de archivo de 2014."
+imagen_fuente: "Foto: Juan A. Morales C. / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "lluvias-2-diciembre"
@@ -54,7 +54,7 @@ El aviso por **lluvias de moderada a extrema intensidad en la costa norte y la s
 
 El documento fue emitido el 28 de noviembre. [Andina confirmó esta mañana la vigencia del pronóstico](https://andina.pe/agencia/noticia-cuidado-lluvias-moderadas-a-extremas-persistiran-la-sierra-y-costa-norte-1101939.aspx). Es una previsión meteorológica: los acumulados anunciados no son mediciones de lluvia ya registrada ni un balance de daños.
 
-![Boletín oficial con el pronóstico y mapas diarios de peligro.](/img/uploads/lluvias-30nov-boletin.jpg "Boletín 490-2026-INDECI/COEN, emitido el 28 de noviembre, vigente del 30 de noviembre al 2 de diciembre. Fuente meteorológica: Senamhi. Documento original, sin edición generativa.")
+![Boletín oficial con el pronóstico y mapas diarios de peligro.](/img/uploads/lluvias-30nov-boletin.jpg "Boletín 490-2026-INDECI/COEN, emitido el 28 de noviembre, vigente del 30 de noviembre al 2 de diciembre. Fuente meteorológica: Senamhi. Documento original.")
 
 ## Qué se espera
 
@@ -69,8 +69,6 @@ El boletín también contempla **descargas eléctricas y ráfagas cercanas a 45 
 
 Los mapas distinguen niveles de peligro según el lugar y el día. **El máximo de 100 mm no es una cantidad uniforme para toda la costa norte**, ni significa que todas las localidades sufrirán una inundación.
 
-![Anfiteatro de la Plaza de Armas de Tumbes en una fotografía histórica.](/img/uploads/lluvias-30nov-archivo.jpg "Tumbes, 29 de octubre de 2014. Archivo sin edición generativa; no acredita condiciones meteorológicas actuales. Foto: Juan A. Morales C. / Wikimedia Commons, CC BY-SA 4.0.")
-
 ## Prevención y difusión
 
 [Indeci](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-METEOROL%C3%93GICO-N%C2%B0490-2026-DEL-28-11-2026.pdf) recomienda **no cruzar ríos ni zonas inundadas** y advierte que las lluvias intensas o continuas pueden acelerar deslizamientos y flujos de lodo. Ante tormentas eléctricas, pide buscar refugio cerrado y alejarse de árboles y estructuras metálicas.
@@ -79,4 +77,4 @@ El boletín incluye a Áncash entre los departamentos expuestos y encarga a las 
 
 **Fuentes:** [Indeci/COEN: boletín 490-2026, PDF original](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-METEOROL%C3%93GICO-N%C2%B0490-2026-DEL-28-11-2026.pdf) · [Andina, 30 de noviembre](https://andina.pe/agencia/noticia-cuidado-lluvias-moderadas-a-extremas-persistiran-la-sierra-y-costa-norte-1101939.aspx).
 
-**Referencia visual:** [Colorido Anfiteatro de la Plaza de Armas de Tumbes](https://commons.wikimedia.org/wiki/File:Colorido_Anfiteatro_de_la_Plaza_de_Armas_de_Tumbes.jpg), Juan A. Morales C., 29 de octubre de 2014, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Original de 4597 × 3379 píxeles. Portada editada con IA y exportada a 3840 × 2160; generada a 1672 × 941 píxeles. La ampliación no recupera información documental ni acredita detalle fotográfico nativo en 4K. El interior conserva la fotografía sin edición generativa. El boletín es una reproducción documental con su original enlazado.
+**Imágenes:** portada, [Colorido Anfiteatro de la Plaza de Armas de Tumbes](https://commons.wikimedia.org/wiki/File:Colorido_Anfiteatro_de_la_Plaza_de_Armas_de_Tumbes.jpg), Juan A. Morales C. / Wikimedia Commons (CC BY-SA 4.0), recortada.

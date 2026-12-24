@@ -4,9 +4,9 @@ titulo_seo: "SARE en Piura: Vinelli reconoce insuficiencia y anuncia decreto par
 temas: ["Piura", "El Niño", "Marco Vinelli", "SARE", "Ministerio de Vivienda"]
 date: 2026-12-07T19:00:00-05:00
 resumen: "El ministro dijo que los sistemas fueron diseñados para precipitaciones promedio. Al declarar esta mañana, señaló que seguía en revisión el decreto para centralizar su operación en Vivienda."
-imagen: /img/uploads/sare-7dic-portada-4k.jpg
-imagen_texto: "Catedral de Piura, a partir de una fotografía de febrero de 2019. Archivo del lugar; no muestra los SARE ni inundaciones actuales."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Edward Josué Quevedo Macalupú / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/sare-7dic-portada-real.jpg
+imagen_texto: "Catedral de Piura. Foto de archivo de 2019."
+imagen_fuente: "Foto: Edward Josué Quevedo Macalupú / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "piura-sare-vinelli"
@@ -54,8 +54,6 @@ Esa es la explicación del ministro sobre el desempeño de la infraestructura. N
 
 Vinelli informó que el Ejecutivo reforzó la evacuación del agua con maquinaria y motobombas móviles. La intervención responde, según sostuvo en RPP, al límite operativo de los sistemas durante las lluvias.
 
-![Catedral de Piura en una fotografía de archivo, con la calle y peatones en primer plano.](/img/uploads/sare-7dic-catedral.jpg "Catedral de Piura, 4 de febrero de 2019. Archivo del lugar: no muestra los SARE ni prueba las condiciones de diciembre de 2026. Foto: Edward Josué Quevedo Macalupú / Wikimedia Commons, CC BY-SA 4.0.")
-
 ## El cambio de gestión anunciado
 
 El titular del Midagri indicó que se prepara un decreto de urgencia para que los SARE pasen a la conducción del **Ministerio de Vivienda, Construcción y Saneamiento**, con apoyo de las Fuerzas Armadas. Según [Andina, que recogió la misma entrevista](https://andina.pe/agencia/noticia-ministro-vinelli-gobierno-asumiria-gestion-sare-decreto-urgencia-esta-semana-1102863.aspx), la finalidad es asegurar equipos, combustible, personal especializado y atención permanente.
@@ -68,8 +66,8 @@ La [Ley 32750 de Presupuesto para 2027, publicada el 2 de diciembre](https://api
 
 Ese marco presupuestario para el próximo año no debe confundirse con el decreto anunciado por Vinelli para la gestión inmediata de los sistemas. La publicación de una autorización y el funcionamiento del drenaje son hechos diferentes, cuyo cumplimiento requiere seguimiento.
 
-![Extracto de la disposición presupuestaria sobre los SARE para 2027.](/img/uploads/sare-7dic-norma.jpg "Ley 32750, sexagésima tercera disposición, numeral 1. Extracto de la página 54 de Normas Legales de El Peruano, 2 de diciembre de 2026. Texto oficial; reproducción sin IA.")
+![Extracto de la disposición presupuestaria sobre los SARE para 2027.](/img/uploads/sare-7dic-norma.jpg "Ley 32750, sexagésima tercera disposición, numeral 1. Extracto de la página 54 de Normas Legales de El Peruano, 2 de diciembre de 2026. Texto oficial; reproducción.")
 
 **Fuentes:** [RPP: entrevista a Marco Vinelli, 7 de diciembre](https://rpp.pe/politica/actualidad/vinelli-dice-que-los-sare-en-piura-fueron-disenados-para-lluvias-promedio-y-resultaron-insuficientes-noticia-1721655) · [Andina: decreto anunciado, 7 de diciembre](https://andina.pe/agencia/noticia-ministro-vinelli-gobierno-asumiria-gestion-sare-decreto-urgencia-esta-semana-1102863.aspx) · [Ley 32750, texto oficial, página 54](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MDQw/pdf).
 
-**Imágenes y edición:** [Catedral de Piura, Edward Josué Quevedo Macalupú](https://commons.wikimedia.org/wiki/File:CATEDRAL_DE_PIURA_-_PIURA.jpg), original de 2950 × 3933 píxeles, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada adapta con IA un detalle arquitectónico del archivo y se identifica como referencial. Se generó a 1672 × 941 y se amplió a 3840 × 2160 píxeles para la exportación 4K, sin recuperar detalle fotográfico documental. La fotografía interior conserva su contenido documental; ninguna imagen muestra una inundación actual. El extracto reproduce un texto oficial público de la ley presupuestaria, con enlace al documento íntegro.
+**Imágenes:** portada, [CATEDRAL DE PIURA - PIURA](https://commons.wikimedia.org/wiki/File:CATEDRAL_DE_PIURA_-_PIURA.jpg), Edward Josué Quevedo Macalupú / Wikimedia Commons (CC BY-SA 4.0), recortada.

@@ -6,7 +6,7 @@ temas: ["Congreso","Callao","Corea del Sur"]
 resumen: "El permiso obtuvo 39 votos a favor y 11 en contra. La escala del ROKS Hansando está prevista del 24 al 27 de noviembre."
 imagen: "/img/uploads/hansando-callao-4k.jpg"
 imagen_texto: "El ROKS Hansando navega en el Pacífico en septiembre de 2023. Foto de archivo."
-imagen_fuente: "Chris Williamson / Marina de Estados Unidos, dominio público. Recorte y ampliación convencional de 3600 × 2255 a una portada de 3840 × 2160."
+imagen_fuente: "Chris Williamson / Marina de Estados Unidos, dominio público."
 tipo: "Noticia"
 exclusivo: false
 corto: "hansando-callao"

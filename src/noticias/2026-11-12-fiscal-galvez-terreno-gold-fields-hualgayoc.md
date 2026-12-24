@@ -4,9 +4,9 @@ titulo_seo: "Tomás Gálvez, copropietario del terreno donde Gold Fields explora
 temas: ["Tomás Gálvez", "Ministerio Público", "Minería"]
 date: 2026-11-12T20:30:00-05:00
 resumen: "La partida registral muestra que Tomás Gálvez figura como dueño del predio desde 2024, aunque ante el Senado dijo que solo era heredero. La minera reconoce en su ficha ambiental que busca acuerdos con los propietarios. Los comuneros de Tumbacucho llevan meses rechazando el proyecto."
-imagen: /img/uploads/galvez-gold-fields-portada-ia.jpg
-imagen_texto: "Representación del fiscal de la Nación, Tomás Gálvez, con el nombre de la minera Gold Fields de fondo."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial). No muestra un hecho real."
+imagen: /img/uploads/galvez-gold-fields-portada-real.jpg
+imagen_texto: "Instalaciones de la mina Cerro Corona, de Gold Fields, en Hualgayoc (Cajamarca), en 2019."
+imagen_fuente: "Foto: Thayne Tuason / Wikimedia Commons (CC BY 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "galvez-gold-fields"
@@ -91,8 +91,6 @@ Semanas después marcharon con un mensaje claro: "¡No más minería!". Acusaron
 ## Una empresa con antecedentes
 
 Gold Fields no es nueva en Hualgayoc. Opera desde hace años la mina Cerro Corona, cuyo tajo llega hasta las puertas de la ciudad. En 2018, una descarga de agua con residuos sólidos de esa operación llegó a la quebrada La Hierba y afectó más de un kilómetro de la cuenca del río Tingo-Maygasbamba. Los pobladores denunciaron la muerte de miles de truchas. En 2021, el OEFA declaró la responsabilidad de la empresa y le impuso una multa que, según Convoca, fue de **apenas unos 276 soles**.
-
-![Mina Cerro Corona, de Gold Fields, en Hualgayoc](/img/uploads/mina-cerro-corona-hualgayoc.jpg "Instalaciones de la mina Cerro Corona, de Gold Fields, en Hualgayoc (Cajamarca), en 2019. Foto: Thayne Tuason / Wikimedia Commons (CC BY 4.0).")
 
 En 2020, comuneros de Pilancones denunciaron que agentes de Gold Fields y la Policía ingresaron a sus tierras sin orden de desalojo.
 

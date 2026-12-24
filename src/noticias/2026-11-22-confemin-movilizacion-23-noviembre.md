@@ -4,17 +4,17 @@ titulo_seo: "Mineros artesanales anuncian movilización el 23 de noviembre por a
 temas: ["Reinfo", "Minería artesanal", "Protesta social", "Ley MAPE"]
 date: 2026-11-22T19:05:40.000-05:00
 resumen: "El gremio confirmó la convocatoria ante el vencimiento del proceso de formalización. El Ejecutivo rechaza otra prórroga y respalda una nueva Ley MAPE."
-imagen: /img/uploads/confemin-22nov-portada-4k.jpg
-imagen_texto: "Minería artesanal en la ribera del río Marañón, Condorcanqui, Amazonas. Archivo de septiembre de 2007; no corresponde a la movilización convocada."
-imagen_fuente: "Foto: JYB Devot / Wikimedia Commons (CC BY-SA 4.0). Fotografía de archivo editada con IA (referencial). Original 2077 × 1189; edición 1672 × 941 ampliada a 3840 × 2160, sin recuperación de detalle documental nativo."
+imagen: /img/uploads/confemin-22nov-portada-real.jpg
+imagen_texto: "Extracción artesanal de oro en la orilla del río Marañón, en Condorcanqui, Amazonas. Foto de archivo de 2007; no muestra a los convocantes."
+imagen_fuente: "Foto: JYB Devot / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "confemin-movilizacion-23-noviembre"
 carrusel:
   - titular: "Mineros anuncian **movilización**"
     texto: "Confemin confirmó una convocatoria nacional para este lunes 23 de noviembre."
-    foto: /img/uploads/confemin-22nov-portada-4k.jpg
-    foto_texto: "Archivo Marañón 2007. JYB Devot, CC BY-SA 4.0. Edición IA referencial; no es la protesta."
+    foto: /img/uploads/confemin-22nov-portada-real.jpg
+    foto_texto: "Extracción artesanal de oro en la orilla del río Marañón, en Condorcanqui, Amazonas. Foto de archivo de 2007; no muestra a los convocantes. Foto: JYB Devot / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "El pedido es ampliar el **Reinfo**"
     texto: "El gremio exige una salida para continuar el proceso de formalización minera."
     foto: /img/uploads/confemin-22nov-plazo.jpg
@@ -25,16 +25,16 @@ carrusel:
     foto_texto: "Artículo 6 del DL 1293, modificado por Ley 32537."
   - titular: "El anuncio fue confirmado en **RPP**"
     texto: "Máximo Franco Béquer, presidente de Confemin, explicó este domingo las demandas del gremio."
-    foto: /img/uploads/confemin-22nov-portada-4k.jpg
-    foto_texto: "Imagen de archivo, sin relación personal con el dirigente. JYB Devot, CC BY-SA 4.0; edición IA."
+    foto: /img/uploads/confemin-22nov-portada-real.jpg
+    foto_texto: "Extracción artesanal de oro en la orilla del río Marañón, en Condorcanqui, Amazonas. Foto de archivo de 2007; no muestra a los convocantes. Foto: JYB Devot / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "También cuestionan la **Ley MAPE**"
     texto: "Franco rechaza aspectos de la alternativa planteada y pide cambios para acceder a áreas de trabajo."
     foto: /img/uploads/confemin-22nov-plazo.jpg
     foto_texto: "Documento sobre el proceso vigente; no es el proyecto cuestionado."
   - titular: "El Ejecutivo rechaza otra **prórroga**"
     texto: "El ministro Vladimiro Huaroc ratificó el 18 de noviembre su oposición a extender el Reinfo."
-    foto: /img/uploads/confemin-22nov-portada-4k.jpg
-    foto_texto: "Archivo 2007 del Marañón. JYB Devot, CC BY-SA 4.0; edición IA referencial."
+    foto: /img/uploads/confemin-22nov-portada-real.jpg
+    foto_texto: "Extracción artesanal de oro en la orilla del río Marañón, en Condorcanqui, Amazonas. Foto de archivo de 2007; no muestra a los convocantes. Foto: JYB Devot / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "La formalización incluye **derechos laborales**"
     texto: "La Ley 32537 contempla verificar la incorporación de trabajadores en planilla."
     foto: /img/uploads/confemin-22nov-laboral.jpg
@@ -78,4 +78,4 @@ Para trabajadores y comunidades, evaluar cualquier salida exige revisar tanto la
 
 **Fuentes:** [RPP: entrevista a Confemin del 22 de noviembre](https://rpp.pe/peru/actualidad/mineros-artesanales-anuncian-movilizacion-nacional-este-23-de-noviembre-para-exigir-ampliacion-del-reinfo-noticia-1719142) · [Ley 32537, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2471915-1) · [RPP: posición de Huaroc del 18 de noviembre](https://rpp.pe/politica/gobierno/ministro-del-ambiente-senala-que-el-reinfo-ha-fracasado-y-ratifica-que-no-ira-mas-alla-del-31-de-diciembre-noticia-1718358).
 
-**Imagen de portada:** [fotografía original de JYB Devot](https://commons.wikimedia.org/wiki/File:Rio_Maranon_P1010249mod.jpg), 5 de septiembre de 2007, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Versión editada con IA y ampliada para web bajo la misma licencia. Es contexto de archivo, no muestra a los convocantes ni la protesta anunciada.
+**Imágenes:** portada, [Rio Maranon P1010249mod](https://commons.wikimedia.org/wiki/File:Rio_Maranon_P1010249mod.jpg), JYB Devot / Wikimedia Commons (CC BY-SA 4.0), recortada.

@@ -92,6 +92,3 @@ La publicidad de los expedientes, la resolución de las tachas y la justificaci�
 **Fuentes:** [Congreso: convocatoria y cronograma](https://comunicaciones.congreso.gob.pe/noticias/comision-de-procedimientos-especiales-aprueba-convocatoria-y-cronograma-para-seleccion-de-6-magistrados-del-tc/) · [El Comercio: calendario y evaluación](https://elcomercio.pe/politica/congreso/senado-comision-de-procedimientos-especiales-aprueba-cronograma-para-seleccion-de-6-magistrados-del-tribunal-constitucional-ultimas-noticia/) · [Andina: modalidades de postulación](https://andina.pe/agencia/noticia-comision-del-senado-aprueba-convocatoria-y-cronograma-para-elegir-a-6-magistrados-del-tc-1101621.aspx) · [Reglamento oficial](https://busquedas.elperuano.pe/dispositivo/NL/2571029-1) · [PDF del reglamento](https://busquedas.elperuano.pe/api/archivo/file/979fh49D4ofBK0Fu_ccqLh/*/2571029-1.PDF).
 
 **Imágenes:** portada, [Tribunal Constitucional](https://commons.wikimedia.org/wiki/File:Tribunal_Constitucional_Per%C3%BA.jpg), de Milagros Delgadillo, 2022, dominio público, recortada. El fragmento del reglamento reproduce el texto oficial publicado en El Peruano.
-
-
-**Exportación de portada:** La edición generada tiene 1672 × 941 píxeles y fue ampliada y exportada a 3840 × 2160. La ampliación no recupera detalle fotográfico documental ni equivale a captura nativa de 4K.

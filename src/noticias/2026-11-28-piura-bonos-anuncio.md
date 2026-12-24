@@ -4,9 +4,9 @@ titulo_seo: "Keiko Fujimori anuncia adelanto de bonos en Piura sin monto ni fech
 temas: ["Keiko Fujimori", "Piura", "El Niño", "Lluvias", "Bonos", "MEF"]
 date: 2026-11-28T19:05:00-05:00
 resumen: "La presidenta dijo que coordina con Elmer Cuba y dejó los detalles para los próximos días. También anunció un decreto para centralizar el manejo del drenaje. Sigue vigente un aviso de lluvias intensas."
-imagen: /img/uploads/piura-28nov-portada-4k.jpg
-imagen_texto: "Composición referencial de Keiko Fujimori en julio de 2026 y una vista histórica del río Piura. No muestra su recorrido por zonas inundadas ni el estado actual del río."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Presidencia del Ecuador y Alfredobi / Wikimedia Commons, dominio público."
+imagen: /img/uploads/piura-28nov-portada-real.jpg
+imagen_texto: "Río Piura a su paso por la ciudad de Piura. Foto de archivo de 2006."
+imagen_fuente: "Foto atribuida a Alfredobi / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "piura-bonos-anuncio"
@@ -26,7 +26,7 @@ carrusel:
   - titular: "También anuncia **centralizar el drenaje**"
     texto: "Dijo que el Ejecutivo emitirá un decreto de urgencia para manejar los equipos."
     foto: /img/uploads/piura-28nov-keiko.jpg
-    foto_texto: "Presidencia del Ecuador / Wikimedia Commons. Imagen histórica sin edición generativa."
+    foto_texto: "Presidencia del Ecuador / Wikimedia Commons. Imagen histórica."
   - titular: "Un anuncio **no acredita que el decreto esté vigente**"
     texto: "La información revisada describe una medida por emitir, no una norma publicada."
     foto: /img/uploads/piura-28nov-aviso.jpg
@@ -58,7 +58,7 @@ La emergencia plantea dos asuntos que deben distinguirse: la atención inmediata
 
 La [crónica de Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) mantiene el anuncio en términos de una coordinación cuyo detalle será comunicado después. El Comercio recoge que la explicación conjunta con el ministro se daría al día siguiente o al subsiguiente. **Ese plazo se refiere al anuncio de los detalles, no a una fecha confirmada de depósito.**
 
-![Keiko Fujimori en su investidura presidencial, en una fotografía de archivo de julio de 2026](/img/uploads/piura-28nov-keiko.jpg "Keiko Fujimori, 28 de julio de 2026. Foto: Presidencia de la República del Ecuador / Wikimedia Commons, dominio público. Original de 1190 × 1587 píxeles, conservado sin edición generativa. No corresponde a la visita a Piura ni al anuncio de bonos.")
+![Keiko Fujimori en su investidura presidencial, en una fotografía de archivo de julio de 2026](/img/uploads/piura-28nov-keiko.jpg "Keiko Fujimori, 28 de julio de 2026. Foto: Presidencia de la República del Ecuador / Wikimedia Commons, dominio público. Original de 1190 × 1587 píxeles. No corresponde a la visita a Piura ni al anuncio de bonos.")
 
 ## Un decreto de drenaje todavía anunciado
 
@@ -74,12 +74,10 @@ El [Boletín 331-2026-INDECI/COEN](https://portal.indeci.gob.pe/wp-content/uploa
 
 Su vigencia va desde las **13:00 del sábado 28 hasta las 13:00 del domingo 29 de noviembre**. Es un pronóstico para sectores expuestos, no una afirmación de que todas las localidades registrarán la misma intensidad ni un balance de daños ya ocurridos.
 
-![Boletín de COEN-Indeci con el pronóstico de lluvias intensas y su periodo de vigencia](/img/uploads/piura-28nov-aviso.jpg "Boletín informativo 331-2026-INDECI/COEN, emitido el 28 de noviembre de 2026, fuente Senamhi. Vigencia: 28 de noviembre, 13:00, a 29 de noviembre, 13:00. Reproducción de documento oficial público sin reconstrucción ni edición generativa.")
+![Boletín de COEN-Indeci con el pronóstico de lluvias intensas y su periodo de vigencia](/img/uploads/piura-28nov-aviso.jpg "Boletín informativo 331-2026-INDECI/COEN, emitido el 28 de noviembre de 2026, fuente Senamhi. Vigencia: 28 de noviembre, 13:00, a 29 de noviembre, 13:00. Reproducción de documento oficial público.")
 
 El aviso confirma que la respuesta a los aniegos se desarrolla mientras persiste el riesgo de nuevas precipitaciones. La promesa económica, por su parte, necesitará traducirse en reglas, beneficiarios, montos y plazos verificables. **Anunciar el adelanto y acreditar que la ayuda llegó a las familias son etapas distintas.**
 
 **Fuentes:** [Andina: declaraciones del sábado](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) · [El Comercio: bonos, drenaje y llamado a la unidad](https://elcomercio.pe/peru/piura/keiko-fujimori-llama-a-la-unidad-en-piura-no-es-momento-de-senalar-a-los-responsables-ultimas-noticia/?outputType=amp) · [Gestión: anuncio tras la llegada a Piura](https://gestion.pe/peru/politica/keiko-fujimori-anuncia-bono-para-damnificados-por-lluvias-en-piura-noticia/) · [COEN-Indeci: Boletín 331 y periodo de vigencia](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-DE-CORTO-PLAZO-ANTE-LLUVIAS-INTENSAS-N%C2%B0331-2026-DEL-28-11-2026.pdf).
 
-**Referencias visuales:** [Keiko Fujimori en julio de 2026](https://commons.wikimedia.org/wiki/File:Keiko_Fujimori_in_July_2026.jpg), Presidencia de la República del Ecuador, dominio público, original de 1190 × 1587 píxeles; y [Río Piura en Piura](https://commons.wikimedia.org/wiki/File:R%C3%ADo_Piura_en_Piura.jpg), fotografía atribuida a Alfredobi en Wikimedia Commons, cedida al dominio público, original de 2032 × 1354, archivo subido el 31 de marzo de 2006. La portada combina ambas referencias con IA. No documenta un recorrido de la presidenta, inundaciones de noviembre de 2026 ni el nivel actual del río. El retrato interior conserva su contenido original; el boletín se reproduce con crédito a COEN-Indeci y Senamhi.
-
-**Exportación de portada:** edición generada de 1672 × 941 píxeles, ampliada mediante remuestreo; exportación optimizada para web de 3840 × 2160 píxeles. La ampliación no recupera información documental ni equivale a una fotografía nativa de 4K.
+**Imágenes:** portada, [Río Piura en Piura](https://commons.wikimedia.org/wiki/File:R%C3%ADo_Piura_en_Piura.jpg), atribuida a Alfredobi / Wikimedia Commons (dominio público), recortada; interior, [Keiko Fujimori in July 2026](https://commons.wikimedia.org/wiki/File:Keiko_Fujimori_in_July_2026.jpg), Presidencia de la República del Ecuador (dominio público).

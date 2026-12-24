@@ -4,9 +4,9 @@ titulo_seo: "Promuvi: Diputados aprueba que trabajadores municipales de bajos in
 temas: ["Congreso", "Trabajadores municipales", "Vivienda", "Promuvi"]
 date: 2026-12-09T12:31:00-05:00
 resumen: "La propuesta obtuvo 120 votos y pasará al Senado. Exige ingresos de hasta una remuneración mínima vital, no tener inmueble y no haber recibido subsidio estatal de vivienda; prohíbe el trato preferencial."
-imagen: /img/uploads/promuvi-9dic-portada-4k.jpg
-imagen_texto: "Palacio Municipal de Lima, a partir de una fotografía de agosto de 2021. Archivo institucional; no muestra un programa de vivienda ni beneficiarios actuales."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Marco Cordori / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/promuvi-9dic-portada-real.jpg
+imagen_texto: "Palacio Municipal de Lima y plaza, con palmeras y bancas en primer plano. Foto de archivo de 2021."
+imagen_fuente: "Foto: Marco Cordori / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "promuvi-trabajadores-municipales"
@@ -52,8 +52,6 @@ El **Pleno de la Cámara de Diputados aprobó por unanimidad, con 120 votos**, u
 
 El dictamen de la proposición legislativa **00030-2026-2031-CD** modifica la Ley Orgánica de Municipalidades para establecer una excepción a la prohibición de adquirir bienes de la propia entidad. **La aprobación de Diputados no constituye todavía una ley promulgada.**
 
-![Palacio Municipal de Lima y plaza, con palmeras y bancas en primer plano.](/img/uploads/promuvi-9dic-municipalidad.jpg "Palacio Municipal de Lima, 3 de agosto de 2021. Foto: Marco Cordori / Wikimedia Commons, CC BY-SA 4.0. Archivo institucional, sin edición generativa; no representa programas de vivienda ni beneficiarios actuales.")
-
 ## Requisitos y límites
 
 Según el reporte oficial, contrastado con [Andina](https://andina.pe/agencia/noticia-diputados-trabajadores-municipales-bajos-ingresos-postularan-a-programas-vivienda-1103150.aspx), el texto exige tres condiciones: **percibir como máximo una remuneración mínima vital, carecer de inmueble en el país y no haber recibido subsidio estatal de vivienda**.
@@ -68,8 +66,8 @@ Al sustentar el dictamen, la presidenta de la comisión, **Paola Martínez Pait�
 
 El acuerdo busca permitir la postulación de esos trabajadores bajo controles comunes. No dispone la entrega automática ni gratuita de viviendas. El [documento de agenda del Pleno, página 7](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16021-Nk0Fj5Er0Ke1Va2.pdf), identifica la iniciativa y su procedencia de la Comisión de Modernización de la Gestión del Estado. **El Senado debe continuar su evaluación legislativa.**
 
-![Extracto de la agenda del Pleno con la proposición legislativa 30 sobre programas municipales de vivienda.](/img/uploads/promuvi-9dic-agenda.jpg "Agenda del Pleno de la Cámara de Diputados para el 9, 10 y 11 de diciembre de 2026, página 7, punto 9. Documento previo al debate: acredita la inclusión del tema, no el resultado de la votación. Reproducción sin IA.")
+![Extracto de la agenda del Pleno con la proposición legislativa 30 sobre programas municipales de vivienda.](/img/uploads/promuvi-9dic-agenda.jpg "Agenda del Pleno de la Cámara de Diputados para el 9, 10 y 11 de diciembre de 2026, página 7, punto 9. Documento previo al debate: acredita la inclusión del tema, no el resultado de la votación. Reproducción.")
 
 **Fuentes:** [Congreso: aprobación y condiciones](https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/) · [Andina: cobertura de la votación](https://andina.pe/agencia/noticia-diputados-trabajadores-municipales-bajos-ingresos-postularan-a-programas-vivienda-1103150.aspx) · [Agenda oficial del Pleno, página 7](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16021-Nk0Fj5Er0Ke1Va2.pdf).
 
-**Imágenes y edición:** [Municipalidad de Lima, Marco Cordori](https://commons.wikimedia.org/wiki/File:Municipalidad_de_Lima_2021.08.03.jpg), original de 4032 × 3024 píxeles, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada adapta la fotografía de archivo con IA y se identifica como referencial; el alcance de la propuesta legislativa es municipal a nivel nacional y la imagen no prueba una adjudicación en Lima. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K, sin recuperar detalle fotográfico documental. La portada se distribuye bajo CC BY-SA 4.0. El interior conserva el contenido del original. El extracto reproduce un documento parlamentario oficial enlazado íntegramente, sin reconstrucción generativa.
+**Imágenes:** portada, [Municipalidad de Lima 2021.08.03](https://commons.wikimedia.org/wiki/File:Municipalidad_de_Lima_2021.08.03.jpg), Marco Cordori / Wikimedia Commons (CC BY-SA 4.0), recortada.

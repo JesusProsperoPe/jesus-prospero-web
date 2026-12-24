@@ -4,9 +4,9 @@ titulo_seo: "MTPE informa 24.100 colocaciones en empleo formal durante cien día
 temas: ["Trabajo", "MTPE", "Empleo formal"]
 date: 2026-11-07T13:55:00-05:00
 resumen: "El balance comprende las ferias, los encuentros con empresas y los Centros de Empleo. El ministerio también anunció un relanzamiento de CAPACÍTA-T para noviembre."
-imagen: /img/uploads/mtpe-empleo-100-dias-4k.jpg
-imagen_texto: "Sede del Ministerio de Trabajo en una versión referencial basada en una fotografía de archivo."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial), basada en una fotografía de Lenin Domínguez E / Wikimedia Commons (CC BY-SA 4.0). Adaptación CC BY-SA 4.0."
+imagen: /img/uploads/mtpe-empleo-portada-real.jpg
+imagen_texto: "El balance del Ministerio de Trabajo en cien días: 24.100 personas colocadas, 171 ferias y más de 1,25 millones de certificados."
+imagen_fuente: "Elaboración propia con cifras del MTPE, El Peruano y Andina."
 tipo: Noticia
 exclusivo: false
 corto: "mtpe-empleo"
@@ -52,8 +52,6 @@ El Ministerio de Trabajo y Promoción del Empleo informó que **24.100 personas 
 
 La cifra permite observar el alcance de esos servicios. Para evaluar sus resultados a lo largo del tiempo, también interesa conocer la duración de los contratos, los ingresos y la distribución territorial de las colocaciones.
 
-![Cifras del balance de intermediación laboral](/img/uploads/mtpe-empleo-balance.png "Elaboración propia con cifras reportadas por el MTPE y difundidas por El Peruano.")
-
 ## Ferias y documentos
 
 El sector reportó 171 ferias y encuentros empresariales. Destacó las megaferias de San Juan de Lurigancho y Chiclayo, donde se ofrecieron 8.000 y 5.000 vacantes, respectivamente. También informó la emisión gratuita de más de 1,25 millones de Certificados Únicos Laborales, que reúnen información requerida para postular a un empleo. [El Peruano](https://www.elperuano.pe/noticia/308517-derecho-al-trabajo-mas-de-24000-personas-accedieron-a-empleos-formales-con-apoyo-del-mtpe).
@@ -78,4 +76,4 @@ El seguimiento de la oferta permitirá conocer cuántas personas participan, com
 
 **Fuentes:** [El Peruano](https://www.elperuano.pe/noticia/308517-derecho-al-trabajo-mas-de-24000-personas-accedieron-a-empleos-formales-con-apoyo-del-mtpe) · [Andina vía Notiperú](https://www.notiperu.com.pe/economia/noticia-peru-mtpe-mas-24000-personas-accedieron-empleos-formales-100-dias-gobierno-20261107170122.html) · [Ceplan](https://observatorio.ceplan.gob.pe/ficha/tg18) · [Notilaboral](https://notilaboral.com/tasa-de-desempleo-en-peru-2026-segun-el-inei/) · [La República](https://larepublica.pe/economia/2026/08/21/desempleo-en-lima-cae-a-47-y-empleo-formal-en-peru-suma-251000-puestos-en-junio-hnews-1172262).
 
-**Portada:** edición referencial con IA de una [fotografía de la sede del MTPE de Lenin Domínguez E](https://commons.wikimedia.org/wiki/File:Ministerio_del_trabajo.jpg), bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+**Imágenes:** cuadros de elaboración propia.

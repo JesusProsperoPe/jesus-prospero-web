@@ -4,9 +4,9 @@ titulo_seo: "Jeanette Alonzo es proclamada alcaldesa de Lima 2027-2030: López A
 temas: ["Jeanette Alonzo", "Rafael López Aliaga", "Renovación Popular", "Municipalidad de Lima", "JNE"]
 date: 2026-11-25T20:00:00.000-05:00
 resumen: "El JEE Lima Centro proclamó a la segunda regidora de la lista ganadora para el periodo 2027-2030. La condición de regidor de López Aliaga no lo habilita para volver a la alcaldía por sucesión."
-imagen: /img/uploads/alonzo-25nov-portada-4k.jpg
-imagen_texto: "Palacio Municipal de Lima en una fotografía nocturna de archivo editada con IA. Es una imagen referencial de la institución, no un registro de la proclamación ni de una visita de las autoridades electas."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Foto base: Miguel Francisco Rueda Ñañez / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/alonzo-25nov-portada-real.jpg
+imagen_texto: "Fachada nocturna del Palacio Municipal de Lima. Foto de archivo de 2015."
+imagen_fuente: "Foto: Miguel Francisco Rueda Ñañez / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "alonzo-alcaldesa-electa"
@@ -30,7 +30,7 @@ carrusel:
   - titular: "La diferencia entre **hoy y 2027**"
     texto: "La proclamación corresponde a la próxima gestión municipal; no inicia el mandato esta noche."
     foto: /img/uploads/alonzo-25nov-palacio-archivo.jpg
-    foto_texto: "Palacio Municipal, archivo de 2015 sin edición generativa."
+    foto_texto: "Palacio Municipal, archivo de 2015."
   - titular: "RP tendrá **21 regidores**"
     texto: "RPP reportó que Renovación Popular obtiene la mayor representación en el Concejo."
     foto: /img/uploads/alonzo-25nov-palacio-archivo.jpg
@@ -52,15 +52,13 @@ carrusel:
 
 La decisión concreta quién encabezará la próxima gestión de la capital: **Alonzo, que ocupaba la segunda posición en la lista de regidores de Renovación Popular**, y no el líder del partido. La proclamación corresponde al siguiente periodo municipal; no significa que el mandato comience esta noche.
 
-![Fachada nocturna del Palacio Municipal de Lima en una fotografía de archivo](/img/uploads/alonzo-25nov-palacio-archivo.jpg "Palacio Municipal de Lima, 26 de enero de 2015. Foto: Miguel Francisco Rueda Ñañez / Wikimedia Commons, CC BY-SA 4.0. Reducción para web sin edición generativa. No documenta la proclamación del JEE.")
-
 ## Primer regidor no equivale a alcalde
 
 El punto decisivo es el impedimento constitucional de reelección inmediata. La [Resolución 4557-2026-JNE](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) establece que la condición de primer regidor no habilita para acceder a la misma alcaldía a quien está comprendido en esa prohibición, tanto en la proclamación como mediante sucesión o reemplazo durante el periodo.
 
 Eso no elimina su condición de regidor. Son dos asuntos diferentes: integrar el Concejo y estar habilitado para conducir la municipalidad. El criterio obliga a seguir el orden de la lista hasta identificar a una persona sin impedimento. Según el [reporte de RPP sobre Alonzo](https://rpp.pe/politica/elecciones/quien-es-jeanette-alonzo-la-nueva-alcaldesa-de-lima-por-renovacion-popular-noticia-1719761), el JEE la identificó como la siguiente integrante hábil.
 
-![Página de la resolución del JNE que desarrolla el marco constitucional y los antecedentes de la reelección municipal](/img/uploads/alonzo-25nov-jne-fundamento.jpg "Resolución 4557-2026-JNE, página 4, copia documental publicada por LP. Expone antecedentes del criterio; no es el acta de proclamación de Lima del 25 de noviembre. Se conserva su contenido y la atribución, sin edición generativa.")
+![Página de la resolución del JNE que desarrolla el marco constitucional y los antecedentes de la reelección municipal](/img/uploads/alonzo-25nov-jne-fundamento.jpg "Resolución 4557-2026-JNE, página 4, copia documental publicada por LP. Expone antecedentes del criterio; no es el acta de proclamación de Lima del 25 de noviembre. Se conserva su contenido y la atribución.")
 
 ## La objeción del partido y la mayoría municipal
 
@@ -72,4 +70,4 @@ La proclamación permite distinguir las responsabilidades de la próxima alcalde
 
 **Fuentes:** [RPP: proclamación y composición del Concejo](https://rpp.pe/politica/elecciones/jee-proclama-a-jeanette-alonzo-como-alcaldesa-de-lima-y-a-otras-autoridades-de-la-municipalidad-noticia-1719722) · [RPP: perfil y orden de la lista](https://rpp.pe/politica/elecciones/quien-es-jeanette-alonzo-la-nueva-alcaldesa-de-lima-por-renovacion-popular-noticia-1719761) · [Andina](https://andina.pe/agencia/noticia-proclaman-a-jeanette-alonzo-alcaldesa-lima-20272030-1101376.aspx) · [El Comercio](https://elcomercio.pe/politica/perfil-quien-es-jeanette-alonzo-la-proxima-alcaldesa-de-lima-para-el-periodo-2027-2030-rafael-lopez-aliaga-renovacion-popular-apuesplan-noticia/?outputType=amp) · [Resolución 4557-2026-JNE, copia en LP](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) · [RPP: argumentos de Renovación Popular y respuesta del JNE](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613).
 
-**Referencia visual:** [Municipalidad de Lima, Peru.jpg, de Miguel Francisco Rueda Ñañez](https://commons.wikimedia.org/wiki/File:Municipalidad_de_Lima,_Peru.jpg), bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Original de 5542 × 2917 píxeles, fechado el 26 de enero de 2015. La portada se editó con IA para corregir iluminación y adaptar el encuadre; la edición generada tiene 1672 × 941 píxeles y se amplió y exportó a 3840 × 2160. La adaptación se comparte bajo la misma licencia. La ampliación no recupera detalle documental ni acredita el estado actual del lugar. El documento interior es un texto oficial de carácter público, reproducido sin alterar su contenido y con crédito al JNE y a LP, que difundió la copia.
+**Imágenes:** portada, [Municipalidad de Lima, Peru](https://commons.wikimedia.org/wiki/File:Municipalidad_de_Lima,_Peru.jpg), Miguel Francisco Rueda Ñañez / Wikimedia Commons (CC BY-SA 4.0), recortada.

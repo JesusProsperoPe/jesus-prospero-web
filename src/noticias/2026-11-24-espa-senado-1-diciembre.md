@@ -4,9 +4,9 @@ titulo_seo: "Carlos Espá: comisión del Senado lo invita el 1 de diciembre por 
 temas: ["Carlos Espá", "Senado", "Cancillería", "Papa León XIV"]
 date: 2026-11-24T19:07:17.000-05:00
 resumen: "La Comisión de Constitución, Reglamento y Relaciones Exteriores acordó pedir informes al canciller. Incluye documentos sobre el Escudo de las Américas y explicaciones sobre ascensos diplomáticos."
-imagen: /img/uploads/espa-senado-24nov-portada-4k.jpg
-imagen_texto: "Salón de Embajadores del Palacio de Torre Tagle, en una fotografía de archivo. No corresponde a una sesión del Senado ni documenta la presencia del canciller."
-imagen_fuente: "Ministerio de Relaciones Exteriores / Wikimedia Commons (CC BY-SA 2.0). Fotografía de archivo editada con IA (referencial)."
+imagen: /img/uploads/espa-senado-24nov-portada-real.jpg
+imagen_texto: "Salón de Embajadores del Palacio de Torre Tagle. Foto de archivo de 2008."
+imagen_fuente: "Foto: Ministerio de Relaciones Exteriores / Wikimedia Commons (CC BY-SA 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "espa-senado-1-diciembre"
@@ -34,7 +34,7 @@ carrusel:
   - titular: "No es una **interpelación aprobada**"
     texto: "El acuerdo comunicado es una invitación a comisión del Senado."
     foto: /img/uploads/espa-senado-24nov-salon.jpg
-    foto_texto: "Foto de archivo, sin edición generativa. Cancillería / Wikimedia Commons."
+    foto_texto: "Foto de archivo. Cancillería / Wikimedia Commons."
   - titular: "La hora **no está precisada**"
     texto: "La comunicación consultada fija fecha y asuntos, pero no indica la hora."
     foto: /img/uploads/espa-senado-24nov-patio.jpg
@@ -62,15 +62,13 @@ La comunicación oficial distingue tres asuntos:
 
 El reporte menciona otros puntos, pero no los desarrolla. Tampoco precisa una hora para la sesión. La fecha anunciada no debe completarse con horarios o compromisos de asistencia que la comunicación no acredita.
 
-![Salón de Embajadores del Palacio de Torre Tagle en una fotografía de archivo](/img/uploads/espa-senado-24nov-salon.jpg "Salón de Embajadores, Palacio de Torre Tagle, 2 de septiembre de 2008. Foto: Ministerio de Relaciones Exteriores / Wikimedia Commons, CC BY-SA 2.0. Archivo institucional, sin edición generativa; no corresponde a la convocatoria actual.")
-
 ## La convocatoria llega después del respaldo de Keiko
 
 El 23 de noviembre, [Keiko Fujimori respaldó a Espá y al gabinete](https://rpp.pe/politica/gobierno/keiko-fujimori-respalda-al-canciller-carlos-espa-ante-criticas-por-deficiencias-en-misa-del-papa-leon-xiv-en-las-palmas-noticia-1719263), aunque reconoció fallas de audio y video en la misa celebrada en Las Palmas el 16 de noviembre y pidió disculpas a los afectados. La presidenta también señaló que el canciller acudiría al Parlamento.
 
 Ese respaldo político **no sustituye los informes ni los documentos requeridos**. El nuevo acuerdo permite identificar una fecha y los asuntos que una comisión del Senado quiere examinar; no demuestra que la información ya haya sido entregada.
 
-![Patio interior de Torre Tagle en una imagen de archivo de 2004](/img/uploads/espa-senado-24nov-patio.jpg "Patio del Palacio de Torre Tagle, 22 de julio de 2004. Foto: Herwig Reidlinger / Wikimedia Commons, CC BY-SA 3.0. Original de 446 × 595 píxeles, conservado sin ampliación ni edición generativa. No corresponde a una actividad de 2026.")
+![Patio interior de Torre Tagle en una imagen de archivo de 2004](/img/uploads/espa-senado-24nov-patio.jpg "Patio del Palacio de Torre Tagle, 22 de julio de 2004. Foto: Herwig Reidlinger / Wikimedia Commons, CC BY-SA 3.0. Original de 446 × 595 píxeles, conservado sin ampliación. No corresponde a una actividad de 2026.")
 
 ## Una invitación a comisión, no una decisión de censura
 
@@ -80,6 +78,4 @@ La rendición de cuentas dependerá de qué información presente Espá y de la 
 
 **Fuentes:** [Congreso, acuerdo del 24 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/comision-de-constitucion-del-senado-cita-al-canciller-carlos-espa-para-este-1-de-diciembre/) · [Gestión, convocatoria del Senado](https://gestion.pe/peru/politica/carlos-espa-fue-citado-a-la-comision-de-constitucion-del-senado-noticia/) · [RPP, respaldo presidencial del 23 de noviembre](https://rpp.pe/politica/gobierno/keiko-fujimori-respalda-al-canciller-carlos-espa-ante-criticas-por-deficiencias-en-misa-del-papa-leon-xiv-en-las-palmas-noticia-1719263).
 
-**Referencias visuales:** [Salón de Embajadores, Ministerio de Relaciones Exteriores](https://commons.wikimedia.org/wiki/File:Sal%C3%B3n_de_Embajadores_en_el_Palacio_de_Torre_Tagle.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/); [patio de Torre Tagle, Herwig Reidlinger](https://commons.wikimedia.org/wiki/File:Torre_Tagle_Lima.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Portada editada con IA, referencial, bajo CC BY-SA 2.0. Las dos imágenes interiores conservan el contenido de sus originales.
-
-**Exportación de portada:** fuente nativa de 2896 × 1944 píxeles; edición generada de 1672 × 941, ampliada a 3840 × 2160. La ampliación no recupera información documental ni detalle fotográfico nativo.
+**Imágenes:** portada, [Salón de Embajadores en el Palacio de Torre Tagle](https://commons.wikimedia.org/wiki/File:Sal%C3%B3n_de_Embajadores_en_el_Palacio_de_Torre_Tagle.jpg), Ministerio de Relaciones Exteriores / Wikimedia Commons (CC BY-SA 2.0), recortada; interior, [Torre Tagle Lima](https://commons.wikimedia.org/wiki/File:Torre_Tagle_Lima.jpg), Herwig Reidlinger (CC BY-SA 3.0).

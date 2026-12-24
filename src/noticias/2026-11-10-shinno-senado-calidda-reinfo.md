@@ -6,7 +6,7 @@ date: "2026-11-10T12:30:00-05:00"
 resumen: "La comisión sectorial prevé recibir al ministro de Energía y Minas hoy a las 4 p. m. La agenda exige detalles sobre obligaciones, inversiones y plazos del gas, y cifras y fiscalización de los excluidos del registro minero."
 imagen: "/img/uploads/shinno-senado-gas-reinfo-4k.jpg"
 imagen_texto: "Guillermo Shinno en una fotografía de archivo publicada por Produce el 24 de septiembre de 2026. No corresponde a la sesión del Senado anunciada para hoy."
-imagen_fuente: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+imagen_fuente: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark)."
 tipo: "Noticia"
 exclusivo: false
 corto: "shinno-senado"
@@ -14,7 +14,7 @@ carrusel:
   - titular: "Shinno: **Cálidda y Reinfo ante el Senado**"
     texto: "La comisión sectorial programó su exposición para hoy, 10 de noviembre."
     foto: "/img/uploads/shinno-senado-gas-reinfo-4k.jpg"
-    foto_texto: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+    foto_texto: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark)."
   - titular: "La cita está prevista para las 4 p. m."
     texto: "La agenda indica sesión presencial en la sala José Gálvez."
     foto: "/img/uploads/shinno-senado-sesion.png"
@@ -30,7 +30,7 @@ carrusel:
   - titular: "El Gobierno prometió cerrar trámites"
     texto: "El Gobierno Regional de Huancavelica informó que Shinno planteó concluirlos a más tardar el 16 de noviembre."
     foto: "/img/uploads/shinno-senado-gas-reinfo-4k.jpg"
-    foto_texto: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+    foto_texto: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark)."
   - titular: "El Reinfo también entra a la agenda"
     texto: "Se prevé explicar el proceso de exclusión de inscritos y los criterios aplicados."
     foto: "/img/uploads/shinno-senado-temas.png"
@@ -46,7 +46,7 @@ carrusel:
   - titular: "El control debe producir respuestas"
     texto: "Condiciones, inversiones, plazos y cifras: esos son los puntos que la comisión puso por escrito."
     foto: "/img/uploads/shinno-senado-gas-reinfo-4k.jpg"
-    foto_texto: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark). Recorte a 16:9 y reducción a 3840 × 2160, sin IA."
+    foto_texto: "Foto: Ministerio de la Producción / Flickr (dominio público, Public Domain Mark)."
 ---
 El ministro de Energía y Minas del gobierno de Keiko Fujimori, **Guillermo Shinno**, tiene programada para esta tarde una exposición ante una comisión del Senado sobre dos asuntos: **las condiciones de la adenda con Cálidda para masificar el gas natural y el proceso de exclusión de inscritos del Reinfo**. La sesión está prevista para las **4 p. m. de este martes 10 de noviembre**, en modalidad presencial, en la sala José Gálvez. [Agenda oficial](https://comunicaciones.congreso.gob.pe/wpuploads/2026/11/SO-004-Agenda.pdf).
 

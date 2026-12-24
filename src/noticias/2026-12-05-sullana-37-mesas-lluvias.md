@@ -4,9 +4,9 @@ titulo_seo: "ONPE cambia 37 mesas en Sullana a la Universidad Nacional de Fronte
 temas: ["ONPE", "Elecciones regionales 2026", "Sullana", "Piura", "Lluvias"]
 date: 2026-12-05T23:00:00-05:00
 resumen: "Unos 9.000 electores asignados a la IE María Auxiliadora deberán votar en la Universidad Nacional de Frontera. La Defensoría pide asegurar los accesos y proteger las actas ante la emergencia."
-imagen: /img/uploads/sullana-5dic-portada-4k.jpg
-imagen_texto: "Calle de Sullana en una fotografía de marzo de 2012. Archivo referencial; no muestra las lluvias actuales ni el nuevo local de sufragio."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Alex Proimos / Wikimedia Commons, CC BY 2.0."
+imagen: /img/uploads/sullana-5dic-portada-real.jpg
+imagen_texto: "Calle de Sullana con mototaxis y comercios. Foto de archivo de 2012."
+imagen_fuente: "Foto: Alex Proimos / Wikimedia Commons (CC BY 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "sullana-37-mesas-lluvias"
@@ -54,8 +54,6 @@ La funcionaria señaló que el cambio fue comunicado al Jurado Electoral Especia
 
 El [portal oficial de la ONPE para la segunda elección regional](https://ser2026.onpe.gob.pe/) confirma que la jornada se realizará el **domingo 6 de diciembre, entre las 7 a. m. y las 5 p. m.** Piura integra las 15 regiones convocadas. La información del proceso puede revisarse en ese sitio institucional.
 
-![Calle de Sullana con mototaxis y comercios, en una fotografía de archivo.](/img/uploads/sullana-5dic-ciudad.jpg "Sullana en marzo de 2012. No muestra la emergencia actual ni el local reasignado. Foto: Alex Proimos / Wikimedia Commons, CC BY 2.0.")
-
 ## El acceso al voto bajo la emergencia
 
 La [Defensoría del Pueblo dirigió este sábado recomendaciones urgentes](https://www.defensoria.gob.pe/defensoria-del-pueblo-emite-recomendaciones-urgentes-a-las-odpe-de-piura-para-garantizar-la-seguridad-y-el-derecho-al-voto-ante-lluvias-intensas/) a las oficinas electorales de Piura, Castilla, Morropón, Paita y Sullana. Solicitó revisar la infraestructura y los riesgos eléctricos de los locales, y garantizar rutas seguras para personas con discapacidad, adultos mayores y gestantes.
@@ -68,4 +66,4 @@ El traslado anunciado por la ONPE y la exhortación defensorial plantean dos nec
 
 **Fuentes:** [ONPE: segunda elección regional](https://ser2026.onpe.gob.pe/) · [Declaraciones de la ONPE en RPP, 5 de diciembre](https://rpp.pe/politica/elecciones/onpe-reasigna-37-mesas-de-votacion-en-sullana-por-lluvias-intensas-es-la-provincia-de-piura-con-mayor-afectacion-noticia-1721409) · [Defensoría del Pueblo, 5 de diciembre](https://www.defensoria.gob.pe/defensoria-del-pueblo-emite-recomendaciones-urgentes-a-las-odpe-de-piura-para-garantizar-la-seguridad-y-el-derecho-al-voto-ante-lluvias-intensas/).
 
-**Imágenes y edición:** [Calle de Sullana, Alex Proimos](https://commons.wikimedia.org/wiki/File:Town_of_Sullana_(6950374375).jpg), original de 4236 × 2824 píxeles, y [Iglesia de Sullana, Liz Tasa](https://commons.wikimedia.org/wiki/File:Iglesia_de_Sullana_por_Liz_Tasa.jpg), original de 4917 × 3088 píxeles; ambas bajo [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). La portada deriva de la primera mediante edición con IA, identificada como referencial; se generó a 1672 × 941 y se amplió a 3840 × 2160 píxeles para la exportación 4K. La ampliación no recupera detalle fotográfico documental. Las fotografías interiores conservan su contenido documental y se redujeron para web. Ninguna imagen muestra el local reasignado ni prueba las condiciones de diciembre de 2026.
+**Imágenes:** portada, [Town of Sullana (6950374375)](https://commons.wikimedia.org/wiki/File:Town_of_Sullana_%286950374375%29.jpg), Alex Proimos / Wikimedia Commons (CC BY 2.0), recortada; interior, [Iglesia de Sullana por Liz Tasa](https://commons.wikimedia.org/wiki/File:Iglesia_de_Sullana_por_Liz_Tasa.jpg), Liz Tasa (CC BY 2.0).

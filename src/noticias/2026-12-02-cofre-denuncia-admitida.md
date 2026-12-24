@@ -4,9 +4,9 @@ titulo_seo: "Dina Boluarte y Juan José Santiváñez: admiten denuncia por caso 
 temas: ["Dina Boluarte", "Juan José Santiváñez", "Caso Cofre", "Congreso", "Delia Espinoza"]
 date: 2026-12-02T19:00:00-05:00
 resumen: "La Comisión de Acusaciones Constitucionales aprobó por unanimidad el informe de calificación. La decisión permite tramitar la denuncia; no establece culpabilidad ni constituye una condena."
-imagen: /img/uploads/cofre-2dic-portada-4k.jpg
-imagen_texto: "Dina Boluarte, a partir de un retrato de febrero de 2024, ante una imagen de archivo del Congreso. Composición referencial; no documenta una comparecencia."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Referencias: Ministerio de Defensa del Perú, CC BY 2.0; Jonathan M. Corredor O., CC BY-SA 4.0 / Wikimedia Commons."
+imagen: /img/uploads/cofre-2dic-portada-real.jpg
+imagen_texto: "Dina Boluarte, de blanco a la derecha, en la misa y tedeum del 28 de julio de 2024. Foto de archivo."
+imagen_fuente: "Foto: GORE Callao / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "cofre-denuncia-admitida"
@@ -61,7 +61,7 @@ La imputación contra Santiváñez es distinta: **presunta omisión de denuncia 
 
 [El Comercio](https://elcomercio.pe/politica/congreso/caso-cofre-comision-de-acusaciones-constitucionales-de-diputados-declara-procedente-denuncia-contra-dina-boluarte-y-juan-jose-santivanez-ultimas-noticia/) señala que la denuncia sitúa el supuesto uso del vehículo oficial el 24 de febrero de 2024. Esa fecha pertenece a los hechos investigados; el acuerdo parlamentario es del 2 de diciembre de 2026.
 
-![Dina Boluarte en una fotografía de febrero de 2024.](/img/uploads/cofre-2dic-boluarte.jpg "Archivo: juramentación del ministro de Defensa, 13 de febrero de 2024. Foto: Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0. Retrato sin edición generativa; no corresponde a una diligencia del caso Cofre.")
+![Dina Boluarte en una fotografía de febrero de 2024.](/img/uploads/cofre-2dic-boluarte.jpg "Archivo: juramentación del ministro de Defensa, 13 de febrero de 2024. Foto: Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0. Retrato; no corresponde a una diligencia del caso Cofre.")
 
 ## Qué decidió la comisión
 
@@ -71,9 +71,9 @@ La etapa posterior debe evaluar los hechos y los elementos de las partes. [Caret
 
 Entre quienes respaldaron el trámite figuran representantes de Juntos por el Perú, Fuerza Popular, Renovación Popular, Buen Gobierno, Obras y Ahora Nación, según la relación publicada por [El Comercio](https://elcomercio.pe/politica/congreso/caso-cofre-comision-de-acusaciones-constitucionales-de-diputados-declara-procedente-denuncia-contra-dina-boluarte-y-juan-jose-santivanez-ultimas-noticia/). La unanimidad permite iniciar el procedimiento, sin reemplazar la obligación de contrastar las imputaciones y las defensas.
 
-![Estatua de Bolívar y fachada del Palacio Legislativo.](/img/uploads/cofre-2dic-congreso.jpg "Archivo del 24 de septiembre de 2018. Foto: Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa; no registra la sesión actual.")
+![Estatua de Bolívar y fachada del Palacio Legislativo.](/img/uploads/cofre-2dic-congreso.jpg "Archivo del 24 de septiembre de 2018. Foto: Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. No registra la sesión actual.")
 
 
 **Fuentes:** [Congreso: acuerdo del 2 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/admiten-denuncia-constitucional-contra-dina-boluarte-y-juan-santivanez-por-caso-cofre/) · [El Comercio](https://elcomercio.pe/politica/congreso/caso-cofre-comision-de-acusaciones-constitucionales-de-diputados-declara-procedente-denuncia-contra-dina-boluarte-y-juan-jose-santivanez-ultimas-noticia/) · [Caretas](https://caretas.pe/politica/caso-cofre-admiten-denuncia-constitucional-contra-dina-boluarte-y-juan-jose-santivanez-por-presunto-encubrimiento-a-vladimir-cerron-congreso/).
 
-**Referencias visuales:** [Dina Boluarte 2024.jpg](https://commons.wikimedia.org/wiki/File:Dina_Boluarte_2024.jpg), Ministerio de Defensa del Perú, 13 de febrero de 2024, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), original de 681 × 864 píxeles; [Palacio del congreso-2.jpg](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso-2.jpg), Jonathan M. Corredor O., 24 de septiembre de 2018, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), original de 2848 × 4151 píxeles. Portada compuesta con IA a 1672 × 941 píxeles y exportada por ampliación a 3840 × 2160. La ampliación no recupera información documental ni convierte el retrato en fotografía nativa 4K. Los interiores conservan las fotografías sin edición generativa.
+**Imágenes:** portada, [Dina Boluarte en misa y tedeum por fiestas patrias de 2024](https://commons.wikimedia.org/wiki/File:Dina_Boluarte_en_misa_y_tedeum_por_fiestas_patrias_de_2024.jpg), GORE Callao / Wikimedia Commons (dominio público), recortada; interior, [Dina Boluarte 2024](https://commons.wikimedia.org/wiki/File:Dina_Boluarte_2024.jpg), Ministerio de Defensa del Perú (CC BY 2.0); interior, [Palacio del congreso-2](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso-2.jpg), Jonathan M. Corredor O. (CC BY-SA 4.0).

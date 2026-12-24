@@ -4,9 +4,9 @@ titulo_seo: "Ley 32130: dictamen de derogación vuelve a Justicia con 60 votos e
 temas: ["Ley 32130", "Congreso", "Ministerio Público", "Policía Nacional", "Fuerza Popular", "Renovación Popular"]
 date: 2026-12-02T12:35:00-05:00
 resumen: "La cuestión previa obtuvo 60 votos a favor, 44 en contra y una abstención. El retorno a Justicia posterga la decisión sobre la derogación; no la aprueba ni archiva la iniciativa."
-imagen: /img/uploads/ley32130-2dic-portada-4k.jpg
-imagen_texto: "Palacio Legislativo, fotografía de archivo de 2012. No registra el debate ni la votación del 1 de diciembre de 2026."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: Congreso de la República del Perú / Wikimedia Commons, CC BY 2.0."
+imagen: /img/uploads/ley32130-2dic-portada-real.jpg
+imagen_texto: "Fachada del Palacio Legislativo del Perú. Foto de archivo de 2012."
+imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0)."
 tipo: Noticia
 exclusivo: false
 corto: "ley32130-retorno-comision"
@@ -61,7 +61,7 @@ El [documento de la Proposición Legislativa 00022/2026-2031-CD](https://api.con
 
 La página 3 del dictamen reconoce que los cuestionamientos constitucionales a la ley fueron declarados infundados por el Tribunal Constitucional, bajo una interpretación conforme a la Constitución. Es parte de los antecedentes del debate legislativo, no una declaración de invalidez de la norma.
 
-![Página 3 del dictamen sobre la propuesta de derogación de la Ley 32130.](/img/uploads/ley32130-2dic-dictamen.jpg "Documento: Comisión de Justicia y Derechos Humanos / Congreso, página 3. Antecedentes del dictamen; no constituye un acta de la votación del Pleno. Reproducción sin edición generativa.")
+![Página 3 del dictamen sobre la propuesta de derogación de la Ley 32130.](/img/uploads/ley32130-2dic-dictamen.jpg "Documento: Comisión de Justicia y Derechos Humanos / Congreso, página 3. Antecedentes del dictamen; no constituye un acta de la votación del Pleno. Reproducción.")
 
 ## Las posiciones en el debate
 
@@ -71,8 +71,6 @@ Javier Castro, de Fuerza Popular, objetó derogar sin precisar los artículos cu
 
 Las objeciones al texto y la propuesta de derogación deberán continuar su trámite en Justicia. El acuerdo del martes no modifica por sí mismo las competencias de fiscales o policías.
 
-![Fachada del Palacio Legislativo del Perú.](/img/uploads/ley32130-2dic-archivo.jpg "Archivo del 19 de marzo de 2012, según la ficha de Wikimedia Commons. Foto: Congreso de la República del Perú, CC BY 2.0. Sin edición generativa.")
-
 **Fuentes:** [Congreso: resultado y debate del 1 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/pleno-debatio-dictamen-que-deroga-ley-32130-y-aprobo-su-retorno-a-comision-para-mayor-estudio/) · [El Comercio: votación y respaldo de bancadas](https://elcomercio.pe/politica/congreso/congreso-camara-de-diputados-aprueba-retornar-a-la-comision-de-justicia-dictamen-que-otorgo-a-la-policia-conduccion-de-la-investigacion-preliminar-ultimas-noticia/?outputType=amp) · [Dictamen oficial de la Proposición Legislativa 22](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NTgy/pdf).
 
-**Referencia visual:** [Palacio Legislativo of Peru.jpg](https://commons.wikimedia.org/wiki/File:Palacio_Legislativo_of_Peru.jpg), Congreso de la República del Perú, fecha de archivo 19 de marzo de 2012, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Original de 1562 × 1040 píxeles. Portada editada con IA a 1672 × 941 píxeles y ampliada para exportación a 3840 × 2160; no representa una fotografía nativa 4K ni recupera información documental. La fotografía interior y el documento mantienen su contenido sin edición generativa.
+**Imágenes:** portada, [Palacio Legislativo of Peru](https://commons.wikimedia.org/wiki/File:Palacio_Legislativo_of_Peru.jpg), Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0), recortada.

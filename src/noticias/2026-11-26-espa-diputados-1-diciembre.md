@@ -4,9 +4,9 @@ titulo_seo: "Carlos Espá irá al Pleno de Diputados el 1 de diciembre a las 3 p
 temas: ["Carlos Espá", "Cámara de Diputados", "León XIV", "Cancillería", "Escudo de las Américas"]
 date: 2026-11-26T19:00:00.000-05:00
 resumen: "La invitación fue aprobada por 70 votos contra 40. Después, el Pleno fijó fecha y hora con otra votación. El canciller deberá explicar compromisos internacionales, contrataciones y fallas técnicas de la misa papal."
-imagen: /img/uploads/espa-26nov-portada-4k.jpg
-imagen_texto: "Carlos Espá, a partir de un retrato de julio de 2026, y la fachada de Torre Tagle en una composición referencial. No documenta una visita ni su futura presentación ante Diputados."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Retrato: Presidencia del Ecuador, dominio público; Torre Tagle: Juan José Pacheco Ibarra / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/espa-26nov-portada-real.jpg
+imagen_texto: "Palacio de Torre Tagle, sede de la Cancillería, en Lima. Foto de archivo de 2015."
+imagen_fuente: "Foto: Juan José Pacheco Ibarra / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "espa-diputados-1-diciembre"
@@ -30,7 +30,7 @@ carrusel:
   - titular: "Las fallas de **Las Palmas**"
     texto: "El pedido comprende audio, video y responsabilidades funcionales."
     foto: /img/uploads/espa-26nov-mocion.jpg
-    foto_texto: "Contenido de la moción 1105. Reproducción sin edición generativa."
+    foto_texto: "Contenido de la moción 1105. Reproducción."
   - titular: "También el **Escudo de las Américas**"
     texto: "Le piden sustento jurídico, compromisos y límites de la participación peruana."
     foto: /img/uploads/espa-26nov-mocion.jpg
@@ -68,7 +68,7 @@ Según el [reporte del debate publicado por Gestión](https://gestion.pe/peru/po
 
 Desde Fuerza Popular, César Revilla defendió la iniciativa como cooperación contra el narcoterrorismo, el lavado de activos y el crimen organizado. Frank Krklec, de Renovación Popular, solicitó información sobre la experiencia de los proveedores, los pagos y las responsabilidades de los funcionarios.
 
-![Carlos Espá en un retrato de archivo de julio de 2026](/img/uploads/espa-26nov-retrato.jpg "Carlos Espá, 28 de julio de 2026. Foto: Presidencia de la República del Ecuador / Wikimedia Commons, marcada como dominio público por su titular. Archivo sin edición generativa; no corresponde a la convocatoria actual.")
+![Carlos Espá en un retrato de archivo de julio de 2026](/img/uploads/espa-26nov-retrato.jpg "Carlos Espá, 28 de julio de 2026. Foto: Presidencia de la República del Ecuador / Wikimedia Commons, marcada como dominio público por su titular. Archivo; no corresponde a la convocatoria actual.")
 
 La invitación aprobada **no equivale a una interpelación ni a una censura**. La defensa política del mecanismo tampoco reemplaza la entrega de información: el examen deberá contrastar los compromisos internacionales y las contrataciones con documentos verificables.
 
@@ -80,7 +80,4 @@ Los [primeros reportes de RPP](https://rpp.pe/politica/congreso/carlos-espa-acud
 
 **Fuentes:** [Congreso: invitación, votaciones y fecha](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-acordo-invitar-al-canciller-carlos-espa/) · [Agenda oficial, página 10](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16003-Ku8Ig0Mn7Fy9No8.pdf) · [Gestión: debate y posiciones](https://gestion.pe/peru/politica/canciller-espa-debera-explicar-adhesion-al-escudo-de-las-americas-y-gastos-por-visita-del-papa-noticia/) · [RPP: reporte inicial](https://rpp.pe/politica/congreso/carlos-espa-acudira-al-pleno-de-la-camara-de-diputados-para-responder-por-fallas-en-misa-del-papa-en-las-palmas-noticia-1720004) · [Congreso: convocatoria distinta del Senado](https://comunicaciones.congreso.gob.pe/noticias/comision-de-constitucion-del-senado-cita-al-canciller-carlos-espa-para-este-1-de-diciembre/).
 
-**Referencias visuales:** [retrato de Carlos Espá, Presidencia del Ecuador](https://commons.wikimedia.org/wiki/File:Carlos_Esp%C3%A1,_canciller_de_la_Rep%C3%BAblica_Peruana.jpg), 28 de julio de 2026, original de 1092 × 1399 píxeles, marcado por su titular como [dominio público](https://creativecommons.org/publicdomain/mark/1.0/); [Palacio de Torre Tagle, Juan José Pacheco Ibarra](https://commons.wikimedia.org/wiki/File:Palacio_de_Torre_Tagle_2.jpg), 25 de octubre de 2015, original de 6000 × 4000, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada es un fotomontaje editorial con IA, referencial, distribuido bajo CC BY-SA 4.0. No documenta una visita ni la comparecencia ante Diputados. Las imágenes interiores conservan su contenido documental.
-
-
-**Exportación de portada:** La composición generada tiene 1672 × 941 píxeles y fue ampliada y exportada a 3840 × 2160. Esta ampliación no recupera detalle fotográfico documental ni equivale a una fotografía nativa de 4K.
+**Imágenes:** portada, [Palacio de Torre Tagle 2](https://commons.wikimedia.org/wiki/File:Palacio_de_Torre_Tagle_2.jpg), Juan José Pacheco Ibarra / Wikimedia Commons (CC BY-SA 4.0), recortada; interior, [Carlos Espá, canciller de la República Peruana](https://commons.wikimedia.org/wiki/File:Carlos_Esp%C3%A1,_canciller_de_la_Rep%C3%BAblica_Peruana.jpg), Presidencia de la República del Ecuador (dominio público).

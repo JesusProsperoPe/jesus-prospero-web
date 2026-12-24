@@ -4,9 +4,9 @@ titulo_seo: "Ley MAPE y Reinfo: comisión del Senado amplía adecuación hasta 2
 temas: ["Ley MAPE", "Reinfo", "Senado", "Minería artesanal"]
 date: 2026-12-11T06:09:00-05:00
 resumen: "El dictamen mantiene el fin del proceso actual para el 31 de diciembre de 2026, pero propone doce meses de adecuación. Fue aprobado con ocho votos a favor, dos en contra y una abstención; aún debe debatirse en el Pleno."
-imagen: /img/uploads/mape-11dic-portada-4k.jpg
-imagen_texto: "Composición referencial de Francisco Calisto Giampietri con una fotografía histórica de la fachada posterior del Congreso. No registra una visita ni la sesión del 10 de diciembre."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Retrato: Ministerio de la Producción; fondo histórico: autor no identificado / Wikimedia Commons. Ambas referencias figuran en dominio público."
+imagen: /img/uploads/mape-11dic-portada-real.jpg
+imagen_texto: "La Rinconada, centro minero de Ananea, en Puno. Foto de archivo de 2011; no identifica a operadores del Reinfo."
+imagen_fuente: "Foto: Wikimedia Commons (CC0)."
 tipo: Noticia
 exclusivo: false
 corto: "mape-senado-adecuacion-2027"
@@ -22,7 +22,7 @@ carrusel:
   - titular: "Adecuación propuesta **hasta el final de 2027**"
     texto: "La primera disposición transitoria fija el inicio el 1 de enero y el cierre el 31 de diciembre de 2027."
     foto: /img/uploads/mape-11dic-dictamen.jpg
-    foto_texto: "Dictamen 04-2026-2027-CDNOI-S, página 45. Extracto del texto oficial firmado, sin IA."
+    foto_texto: "Dictamen 04-2026-2027-CDNOI-S, página 45. Extracto del texto oficial firmado."
   - titular: "El proceso actual terminaría **el 31 de diciembre de 2026**"
     texto: "El dictamen conserva esa fecha. El plazo de adecuación es un mecanismo posterior y sujeto a condiciones."
     foto: /img/uploads/mape-11dic-dictamen.jpg
@@ -46,7 +46,7 @@ carrusel:
   - titular: "La decisión del Pleno **sigue pendiente**"
     texto: "La aprobación en comisión no pone en vigencia los nuevos plazos. El texto aún puede cambiar durante el trámite."
     foto: /img/uploads/mape-11dic-dictamen.jpg
-    foto_texto: "Dictamen de comisión, no ley promulgada. Página 45, documento oficial del Senado, sin reconstrucción generativa."
+    foto_texto: "Dictamen de comisión, no ley promulgada. Página 45, documento oficial del Senado."
 ---
 La **Comisión de Defensa Nacional y Orden Interno del Senado aprobó el dictamen de la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE)**, que propone extender a todo 2027 el periodo de adecuación de operadores con inscripción vigente en el Reinfo. El texto recibió **ocho votos a favor, dos en contra y una abstención** el jueves 10 de diciembre. Su debate en el [Pleno está convocado para mañana, sábado 12, a las 10 a. m.](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-sabado-el-dictamen-que-propone-la-ley-de-la-pequena-mineria-y-mineria-artesanal/).
 
@@ -58,7 +58,7 @@ La primera disposición complementaria transitoria del [Dictamen 04-2026-2027-CD
 
 Es un cambio frente a los seis meses previstos en el texto remitido por Diputados. [El Comercio](https://elcomercio.pe/politica/la-eliminacion-del-reinfo-queda-en-manos-del-pleno-del-senado-cuales-fueron-los-cambios-al-dictamen-noticia/) y [Gestión](https://gestion.pe/economia/ley-mape-comision-del-senado-aprueba-que-periodo-de-adecuacion-de-mineros-informales-tras-cierre-del-reinfo-sea-hasta-finales-del-2027-noticia/) coinciden en que la comisión amplió ese periodo de seis a doce meses.
 
-![Primera disposición transitoria del dictamen, con la culminación del proceso actual y las fechas del plazo de adecuación.](/img/uploads/mape-11dic-dictamen.jpg "Dictamen 04-2026-2027-CDNOI-S, página 45, primera disposición complementaria transitoria. Senado, 10 de diciembre de 2026. Documento oficial reproducido sin IA; es una propuesta en trámite.")
+![Primera disposición transitoria del dictamen, con la culminación del proceso actual y las fechas del plazo de adecuación.](/img/uploads/mape-11dic-dictamen.jpg "Dictamen 04-2026-2027-CDNOI-S, página 45, primera disposición complementaria transitoria. Senado, 10 de diciembre de 2026. Documento oficial reproducido; es una propuesta en trámite.")
 
 ## A quiénes alcanzaría y qué límites conserva
 
@@ -72,8 +72,8 @@ El grupo presidido por **Francisco Calisto Giampietri, de Renovación Popular**,
 
 El texto que llegará al Pleno combina el fin propuesto del proceso actual con un año de adecuación condicionado. Su aprobación en comisión **no permite dar por aplicables esos nuevos plazos**.
 
-![Francisco Calisto Giampietri, con lentes y polo verde claro, en una fotografía de archivo.](/img/uploads/mape-11dic-calisto.jpg "Francisco Calisto Giampietri, 30 de octubre de 2026. Foto: Ministerio de la Producción / Wikimedia Commons, dominio público. Imagen de archivo sin edición generativa; no registra el debate de la Ley MAPE.")
+![Francisco Calisto Giampietri, con lentes y polo verde claro, en una fotografía de archivo.](/img/uploads/mape-11dic-calisto.jpg "Francisco Calisto Giampietri, 30 de octubre de 2026. Foto: Ministerio de la Producción / Wikimedia Commons, dominio público. Imagen de archivo; no registra el debate de la Ley MAPE.")
 
 **Fuentes:** [Dictamen oficial íntegro, páginas 44 a 46](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3NjY5/pdf) · [Congreso: convocatoria del Pleno y votación](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-sabado-el-dictamen-que-propone-la-ley-de-la-pequena-mineria-y-mineria-artesanal/) · [Congreso: debate en comisión](https://comunicaciones.congreso.gob.pe/noticias/ley-mape-avanza-en-el-senado-comision-de-defensa-aprueba-dictamen-por-mayoria/) · [El Comercio: cambios al dictamen](https://elcomercio.pe/politica/la-eliminacion-del-reinfo-queda-en-manos-del-pleno-del-senado-cuales-fueron-los-cambios-al-dictamen-noticia/) · [Gestión: ampliación de la adecuación](https://gestion.pe/economia/ley-mape-comision-del-senado-aprueba-que-periodo-de-adecuacion-de-mineros-informales-tras-cierre-del-reinfo-sea-hasta-finales-del-2027-noticia/).
 
-**Imágenes y edición:** [Retrato de Calisto Giampietri, Ministerio de la Producción](https://commons.wikimedia.org/wiki/File:Francisco_Calisto_Giampietri.jpg), 30 de octubre de 2026, original de 730 × 770 píxeles, procedente de [Flickr institucional](https://www.flickr.com/photos/ministeriodelaproduccion/55622269218/) y marcado como dominio público; [fachada posterior histórica del Congreso, autor y fecha no identificados](https://commons.wikimedia.org/wiki/File:Congreso_lima.jpg), original de 1024 × 661, catalogada en dominio público por Wikimedia Commons. La portada es un «Fotomontaje editorial con IA, basado en fotografías reales (referencial)», en blanco y negro y con fondo histórico: no presenta el estado actual del lugar ni registra una visita o reunión. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K, sin recuperar detalle documental. El retrato interior conserva su contenido original; el otro interior es un extracto del dictamen oficial, sin reconstrucción generativa.
+**Imágenes:** portada, [La Rinconada, Puno](https://commons.wikimedia.org/wiki/File:Rinconadapuno.JPG), Wikimedia Commons (CC0), recortada; interior, [Francisco Calisto Giampietri](https://commons.wikimedia.org/wiki/File:Francisco_Calisto_Giampietri.jpg), Ministerio de la Producción (dominio público).

@@ -4,9 +4,9 @@ titulo_seo: "Gaspar Morán denuncia presiones por cifras de homicidios y PCM res
 temas: ["INEI", "Gaspar Morán", "PCM", "Seguridad ciudadana"]
 date: 2026-12-10T19:04:00-05:00
 resumen: "El exjefe del INEI sostiene que la Policía buscaba reducir de 10,7 a alrededor de 7 la tasa preliminar para 2025. La PCM afirma que el relevo cumple la normativa; la resolución invoca informes de Servir."
-imagen: /img/uploads/inei-10dic-portada-4k.jpg
-imagen_texto: "Detalle referencial del Palacio de Gobierno de Lima, basado en una fotografía de enero de 2026. No muestra una reunión ni el relevo de autoridades del INEI."
-imagen_fuente: "Imagen generada con inteligencia artificial (referencial), basada en una fotografía real de Dryptoi / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/inei-10dic-portada-real.jpg
+imagen_texto: "Fachada del Palacio de Gobierno en la calle de Palacio, con transeúntes. Foto de archivo de 2026."
+imagen_fuente: "Foto: Dryptoi / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "inei-moran-homicidios-pcm"
@@ -18,11 +18,11 @@ carrusel:
   - titular: "De **10,7 a cerca de 7**, según su testimonio"
     texto: "Son homicidios por cada 100 mil habitantes para 2025. No es una cifra diaria ni una tasa definitiva verificada por esta nota."
     foto: /img/uploads/inei-10dic-palacio.jpg
-    foto_texto: "Palacio de Gobierno, 3 de enero de 2026. Dryptoi / Wikimedia Commons, CC BY-SA 4.0. Archivo, sin IA."
+    foto_texto: "Palacio de Gobierno, 3 de enero de 2026. Dryptoi / Wikimedia Commons, CC BY-SA 4.0. Archivo."
   - titular: "El cese fue publicado **el 6 de diciembre**"
     texto: "La Resolución Suprema 322-2026-PCM concluyó su designación al frente del INEI."
     foto: /img/uploads/inei-10dic-resolucion.jpg
-    foto_texto: "Artículo 1 de la Resolución Suprema 322-2026-PCM. Texto oficial, sin edición generativa."
+    foto_texto: "Artículo 1 de la Resolución Suprema 322-2026-PCM. Texto oficial."
   - titular: "Corilla asume **temporalmente**"
     texto: "Eduardo Cancio Corilla Baquerizo recibe el encargo mientras se designa al titular."
     foto: /img/uploads/inei-10dic-resolucion.jpg
@@ -46,7 +46,7 @@ carrusel:
   - titular: "Denuncia y respuesta **deben distinguirse**"
     texto: "El testimonio de Morán no prueba que se alteraran estadísticas. El fundamento administrativo del cese tampoco resuelve esa denuncia."
     foto: /img/uploads/inei-10dic-palacio.jpg
-    foto_texto: "Palacio de Gobierno, archivo de enero de 2026. Dryptoi / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa."
+    foto_texto: "Palacio de Gobierno, archivo de enero de 2026. Dryptoi / Wikimedia Commons, CC BY-SA 4.0."
 ---
 **Gaspar Morán, exjefe del Instituto Nacional de Estadística e Informática (INEI), denunció presiones de la Policía para reducir la tasa preliminar de homicidios de 2025**, tras su salida del organismo. La Presidencia del Consejo de Ministros (PCM) respondió que respeta la autonomía técnica de la entidad y que las decisiones sobre su conducción se adoptan conforme a la ley.
 
@@ -56,7 +56,7 @@ En su [entrevista en Prueba de fuego de RPP](https://rpp.pe/peru/actualidad/gasp
 
 La [Resolución Suprema 322-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2582044-2), publicada ese día, dio por concluida su designación y encargó temporalmente la jefatura a **Eduardo Cancio Corilla Baquerizo**, en adición a sus funciones y hasta que se nombre al titular. La suscriben la presidenta Keiko Fujimori y el premier Luis Galarreta.
 
-![Artículos de la resolución que concluye la designación de Gaspar Morán y encarga temporalmente la jefatura del INEI.](/img/uploads/inei-10dic-resolucion.jpg "Resolución Suprema 322-2026-PCM, artículos 1 a 3. El Peruano, edición extraordinaria del 6 de diciembre de 2026, página 3. Documento oficial, sin IA. Acredita el relevo, no las presuntas presiones.")
+![Artículos de la resolución que concluye la designación de Gaspar Morán y encarga temporalmente la jefatura del INEI.](/img/uploads/inei-10dic-resolucion.jpg "Resolución Suprema 322-2026-PCM, artículos 1 a 3. El Peruano, edición extraordinaria del 6 de diciembre de 2026, página 3. Documento oficial. Acredita el relevo, no las presuntas presiones.")
 
 El Ejecutivo invoca informes de **Servir** que clasifican el puesto como de libre designación y remoción. Entre ellos, cita el criterio de que acceder mediante concurso público no elimina la condición de confianza del cargo. Morán, por su parte, sostiene que ganó un concurso para cuatro años y anunció que judicializará su salida.
 
@@ -68,8 +68,6 @@ El INEI rechazó que su trabajo esté comprometido con otros fines y ratificó s
 
 La resolución explica el **fundamento administrativo del relevo**, pero no resuelve la denuncia sobre las cifras de homicidios. El testimonio del exfuncionario y las respuestas institucionales son versiones que deben distinguirse de una constatación de manipulación estadística.
 
-![Fachada del Palacio de Gobierno en la calle de Palacio, con transeúntes, en una fotografía de archivo.](/img/uploads/inei-10dic-palacio.jpg "Palacio de Gobierno de Lima, 3 de enero de 2026. Foto: Dryptoi / Wikimedia Commons, CC BY-SA 4.0. Archivo sin edición generativa. No es la sede del INEI ni muestra una reunión relacionada con el caso.")
-
 **Fuentes:** [RPP: entrevista con Morán](https://rpp.pe/peru/actualidad/gaspar-moran-denuncio-vulneracion-a-la-independencia-del-inei-tras-su-destitucion-noticia-1721759) · [Resolución Suprema 322-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2582044-2) · [El Peruano: respuesta de la PCM](https://elperuano.pe/noticia/310668-pcm-reafirma-respeto-a-la-autonomia-tecnica-e-independencia-del-inei) · [RPP: comunicados y controversia institucional](https://cdn.rpp.pe/politica/gobierno/remocion-en-el-inei-denuncia-de-gaspar-moran-y-respuesta-de-la-pcm-noticia-1722059).
 
-**Imágenes y edición:** [Palacio de Gobierno calle de Palacio 2026, Dryptoi](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno_calle_de_Palacio_2026.jpg), original de 3456 × 4608 píxeles, tomado el 3 de enero de 2026, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada es una «Imagen generada con inteligencia artificial (referencial)», basada en un recorte de la arquitectura real: no documenta una reunión, una decisión ni las presuntas presiones. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K, sin recuperar información documental. La versión derivada se distribuye bajo CC BY-SA 4.0. El interior fotográfico conserva el contenido original, reducido a 1500 × 2000; el documento reproduce un extracto oficial sin reconstrucción generativa.
+**Imágenes:** portada, [Palacio de Gobierno calle de Palacio 2026](https://commons.wikimedia.org/wiki/File:Palacio_de_Gobierno_calle_de_Palacio_2026.jpg), Dryptoi / Wikimedia Commons (CC BY-SA 4.0), recortada.

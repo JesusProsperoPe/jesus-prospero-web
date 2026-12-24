@@ -4,9 +4,9 @@ titulo_seo: "Renovación Popular denuncia a Roberto Burneo, presidente del JNE, 
 temas: ["Rafael López Aliaga", "JNE", "Renovación Popular"]
 date: 2026-11-17T13:00:00-05:00
 resumen: "Doce diputados de la bancada denunciaron constitucionalmente a Roberto Burneo por usurpación de funciones y abuso de autoridad. Su supuesto delito fue votar una resolución que impide a exalcaldes volver al sillón municipal como primeros regidores, el camino que eligió el líder de su partido."
-imagen: /img/uploads/denuncia-burneo-portada-ia.jpg
-imagen_texto: "Rafael López Aliaga y Roberto Burneo, presidente del JNE."
-imagen_fuente: "Fotomontaje con IA (referencial)."
+imagen: /img/uploads/denuncia-burneo-portada-real.jpg
+imagen_texto: "Rafael López Aliaga, a la derecha, recibe al presidente de Ecuador, Daniel Noboa, en julio de 2024. Foto de archivo."
+imagen_fuente: "Foto: Presidencia del Ecuador (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "denuncia-burneo"
@@ -14,8 +14,8 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante sobre López Aliaga y Burneo"
     titular: "Renovación Popular quiere **destituir al presidente del JNE**"
     texto: "Por frenar la reelección encubierta de López Aliaga."
-    foto: /img/uploads/denuncia-burneo-portada-ia.jpg
-    foto_texto: "López Aliaga y Burneo. Fotomontaje con IA (referencial)."
+    foto: /img/uploads/denuncia-burneo-portada-real.jpg
+    foto_texto: "Rafael López Aliaga, a la derecha, recibe al presidente de Ecuador, Daniel Noboa, en julio de 2024. Foto de archivo. Foto: Presidencia del Ecuador (dominio público)."
   - titular: "**10 años** de inhabilitación"
     texto: "Lo acusan de **usurpación de funciones** y **abuso de autoridad**."
     foto: /img/uploads/denuncia-burneo-petitorio.jpg
@@ -65,8 +65,6 @@ Lo que Renovación Popular presenta como una conducta criminal es, en realidad, 
 El Jurado llamó a esa maniobra por su nombre, una **reelección encubierta**. El artículo 194 de la Constitución prohíbe la reelección inmediata de alcaldes, y lo que intentaban varios exburgomaestres era volver al mismo cargo por la puerta de atrás, inscribiéndose en el segundo lugar de la lista.
 
 El caso más visible es el de Rafael López Aliaga. Dejó la Alcaldía de Lima en 2024 para postular a la presidencia y, tras perder, reapareció como primer regidor de la lista de Renovación Popular para las elecciones municipales del 4 de octubre. Con la resolución del JNE, quien asumiría la alcaldía de Lima sería la segunda regidora, **Jeanette Alonzo**.
-
-![Rafael López Aliaga estrecha la mano del presidente de Ecuador, Daniel Noboa, en la Municipalidad de Lima](/img/uploads/lopez-aliaga-alcalde-noboa-2024.jpg "López Aliaga, aún alcalde de Lima, recibe a Daniel Noboa en julio de 2024. Foto: Presidencia del Ecuador (dominio público).")
 
 La bancada sostiene que el artículo 24 de la Ley Orgánica de Municipalidades permite que el primer regidor reemplace al alcalde y que el JNE habría "legislado" al crear una restricción que la ley no contempla, según explicó su vocera, Roxana Rocha, a [Infobae](https://www.infobae.com/peru/2026/11/17/renovacion-popular-presenta-denuncia-constitucional-contra-el-jne-por-frenar-reeleccion-encubierta-de-lopez-aliaga/). Es un argumento discutible que podía debatirse por la vía jurídica, pero la bancada prefirió convertirlo en una acusación penal contra el magistrado que votó en su contra.
 

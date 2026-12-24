@@ -4,9 +4,9 @@ titulo_seo: "Camas UCI en Perú: Luis Dyer advierte capacidad al límite y anunc
 temas: ["Luis Dyer", "Minsa", "Salud", "Dengue", "Congreso"]
 date: 2026-11-25T06:05:53.000-05:00
 resumen: "El ministro dijo que trabajan en convenios ante la presión por dengue, neumonía y otras enfermedades. Desde la Comisión de Salud pidieron un reporte de camas realmente operativas en el norte."
-imagen: /img/uploads/uci-25nov-portada-4k.jpg
-imagen_texto: "Luis Dyer y la fachada del Hospital Belén de Trujillo, en una composición referencial con imágenes de archivo. No documenta una visita ni la ocupación actual del hospital."
-imagen_fuente: "Fotomontaje editorial con IA, basado en fotografías reales (referencial). Retrato: Ministerio de la Producción, dominio público; hospital: Jaar600 / Wikimedia Commons, CC BY 4.0."
+imagen: /img/uploads/uci-25nov-portada-real.jpg
+imagen_texto: "Fachada del Hospital Belén de Trujillo. Foto de archivo de 2024."
+imagen_fuente: "Foto: Jaar600 / Wikimedia Commons (CC BY 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "dyer-camas-uci-limite"
@@ -42,7 +42,7 @@ carrusel:
   - titular: "Equipos y **traslados**"
     texto: "Piden conocer el estado de ventiladores, monitores, bombas de infusión y capacidad de referencia."
     foto: /img/uploads/uci-25nov-hospital-archivo.jpg
-    foto_texto: "Fotografía de archivo, sin edición generativa. Jaar600, CC BY 4.0."
+    foto_texto: "Fotografía de archivo. Jaar600, CC BY 4.0."
   - titular: "El anuncio requiere **resultados verificables**"
     texto: "La advertencia y las gestiones no acreditan por sí solas que ya haya nueva capacidad disponible."
     foto: /img/uploads/uci-25nov-dyer-archivo.jpg
@@ -58,7 +58,7 @@ El ministro explicó que se buscan acuerdos para atender la demanda de cuidados 
 
 La diferencia importa para los pacientes: **anunciar coordinaciones no acredita que una nueva cama esté disponible para una referencia**. El seguimiento exige precisar qué establecimientos participarían y cuándo podrían recibir pacientes.
 
-![Luis Dyer en un retrato de archivo](/img/uploads/uci-25nov-dyer-archivo.jpg "Luis Dyer Fernández. Retrato de archivo: Ministerio de la Producción / Wikimedia Commons, dominio público. No corresponde a las declaraciones del 24 de noviembre. Sin edición generativa.")
+![Luis Dyer en un retrato de archivo](/img/uploads/uci-25nov-dyer-archivo.jpg "Luis Dyer Fernández. Retrato de archivo: Ministerio de la Producción / Wikimedia Commons, dominio público. No corresponde a las declaraciones del 24 de noviembre.")
 
 ## Desde el Congreso piden cifras sobre el norte
 
@@ -73,12 +73,8 @@ El pedido descrito por ese despacho comprende cuatro componentes:
 
 Esa comunicación informa una exigencia de fiscalización; **no contiene un diagnóstico consolidado que confirme la situación de cada hospital**. Tampoco demuestra que el Minsa o los gobiernos regionales ya hayan entregado el reporte solicitado.
 
-![Fachada del Hospital Belén de Trujillo en una fotografía de archivo](/img/uploads/uci-25nov-hospital-archivo.jpg "Hospital Belén de Trujillo. Foto de archivo: Jaar600 / Wikimedia Commons, CC BY 4.0, fechada el 30 de diciembre de 2024 en su ficha. Se usa como contexto hospitalario del norte; no acredita saturación, disponibilidad de UCI ni condiciones actuales de este establecimiento. Sin edición generativa.")
-
 La advertencia del ministro y el pedido parlamentario coinciden en la necesidad de conocer la capacidad efectiva de respuesta. Para evaluar las medidas del Gobierno, el dato relevante será cuánta atención adicional puede prestarse, con qué personal y desde qué fecha, además de las cifras actualizadas de ocupación.
 
 **Fuentes:** [RPP, declaraciones de Luis Dyer](https://rpp.pe/politica/gobierno/ministro-de-salud-asegura-que-camas-uci-a-nivel-nacional-estan-por-colapsar-y-anuncia-convenios-noticia-1719630) · [Congreso, pedido de información de la presidencia de la Comisión de Salud](https://comunicaciones.congreso.gob.pe/despacho-informa/alerta-por-dengue-y-el-nino-exigen-al-minsa-reporte-urgente-de-camas-uci-en-hospitales-del-norte/).
 
-**Referencias visuales:** [retrato original de Luis Dyer](https://commons.wikimedia.org/wiki/File:Luis_Dyer_Fern%C3%A1ndez.jpg), Ministerio de la Producción, dominio público; [Hospital Belén de Trujillo](https://commons.wikimedia.org/wiki/File:Hospital_Bel%C3%A9n.jpg), Jaar600, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). El fotomontaje de portada es referencial y se distribuye bajo CC BY 4.0; no representa una visita ni atención médica o saturación documentadas. Los originales interiores conservan su contenido.
-
-**Exportación de portada:** referencias nativas de 1112 × 1301 píxeles (retrato) y 1280 × 720 (hospital); composición generada de 1672 × 941, ampliada a 3840 × 2160. La ampliación no recupera información documental ni detalle fotográfico nativo.
+**Imágenes:** portada, [Hospital Belén](https://commons.wikimedia.org/wiki/File:Hospital_Bel%C3%A9n.jpg), Jaar600 / Wikimedia Commons (CC BY 4.0), recortada; interior, [Luis Dyer Fernández](https://commons.wikimedia.org/wiki/File:Luis_Dyer_Fern%C3%A1ndez.jpg), Ministerio de la Producción (dominio público).

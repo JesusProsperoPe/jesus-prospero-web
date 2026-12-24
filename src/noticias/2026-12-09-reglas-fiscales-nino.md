@@ -4,9 +4,9 @@ titulo_seo: "Reglas fiscales por El Niño: Diputados aprueba déficit de 2,4% pa
 temas: ["Congreso", "El Niño", "Déficit fiscal", "MEF", "Consejo Fiscal"]
 date: 2026-12-09T19:04:00-05:00
 resumen: "La propuesta obtuvo 86 votos a favor, 13 en contra y 19 abstenciones. Mantiene el límite de déficit de 2026 y plantea seguimiento público al gasto extraordinario; aún requiere continuar el trámite legislativo."
-imagen: /img/uploads/fiscal-9dic-portada-4k.jpg
-imagen_texto: "Edificio del Ministerio de Economía y Finanzas, a partir de una fotografía de agosto de 2025. Archivo institucional; no registra una actividad actual."
-imagen_fuente: "Fotografía de archivo editada con inteligencia artificial (referencial). Original: AlejandroFC / Wikimedia Commons, CC BY-SA 4.0."
+imagen: /img/uploads/fiscal-9dic-portada-real.jpg
+imagen_texto: "Fachada del Ministerio de Economía y Finanzas con peatones en una calle del centro de Lima. Foto de archivo de 2025."
+imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "reglas-fiscales-nino-2031"
@@ -52,8 +52,6 @@ La **Cámara de Diputados aprobó este miércoles 9 de diciembre flexibilizar la
 
 La propuesta amplía temporalmente el margen de déficit y establece un retorno gradual. **El acuerdo de Diputados no equivale todavía a una ley vigente ni a recursos ya ejecutados**: debe continuar el procedimiento legislativo.
 
-![Fachada del Ministerio de Economía y Finanzas con peatones en una calle del centro de Lima.](/img/uploads/fiscal-9dic-mef.jpg "Edificio del MEF, 2 de agosto de 2025. Foto: AlejandroFC / Wikimedia Commons, CC BY-SA 4.0. Archivo institucional sin edición generativa; no documenta el debate de diciembre de 2026.")
-
 ## Los límites de déficit propuestos
 
 El texto mantiene el tope de **1,8% del producto bruto interno (PBI) para 2026**. Para los años siguientes, la trayectoria figura en el [dictamen de la Comisión de Economía, página 12](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTI3/pdf):
@@ -68,7 +66,7 @@ El texto mantiene el tope de **1,8% del producto bruto interno (PBI) para 2026**
 
 Son límites de la propuesta, no resultados fiscales observados. El dictamen también contempla suspender excepcionalmente la regla de gasto no financiero del Gobierno General durante 2026 y 2027. Para el crecimiento real del gasto corriente, excluido mantenimiento, el reporte del Congreso precisa techos de **10,5% en 2026 y 6,0% en 2027**.
 
-![Extracto del dictamen con la trayectoria gradual de déficit fiscal.](/img/uploads/fiscal-9dic-dictamen.jpg "Comisión de Economía, dictamen sobre la proposición legislativa 791, página 12. Texto de comisión previo al debate del Pleno; el extracto muestra la senda de déficit, no el resultado de la votación. Documento oficial reproducido sin IA.")
+![Extracto del dictamen con la trayectoria gradual de déficit fiscal.](/img/uploads/fiscal-9dic-dictamen.jpg "Comisión de Economía, dictamen sobre la proposición legislativa 791, página 12. Texto de comisión previo al debate del Pleno; el extracto muestra la senda de déficit, no el resultado de la votación. Documento oficial.")
 
 ## Control y advertencias sobre el gasto
 
@@ -78,4 +76,4 @@ El [Consejo Fiscal, en su Informe 05-2026-CF sobre el proyecto original](https:/
 
 **Fuentes:** [Congreso: votación y contenido aprobado en Diputados](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-flexibiliza-reglas-fiscales-para-atender-emergencias-por-el-fenomeno-el-nino-2026-2027/) · [Gestión: avance de la propuesta fiscal](https://gestion.pe/economia/deficit-fiscal-propuesta-del-gobierno-de-keiko-fujimori-para-que-llegue-al-1-del-pbi-en-2031-avanza-en-congreso-de-peru-noticia/) · [Dictamen de comisión, páginas 12 y 13](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MTI3/pdf) · [Consejo Fiscal: opinión técnica sobre el proyecto original](https://cf.gob.pe/wp-content/uploads/2026/11/Informe-05-2026-CF_Clausuladeexcepcion.pdf).
 
-**Imágenes y edición:** [Nuevo edificio del MEF en Lima 02, AlejandroFC](https://commons.wikimedia.org/wiki/File:Nuevo_edificio_del_MEF_en_Lima_02.jpg), original de 4032 × 3024 píxeles, bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La portada adapta el archivo con IA y se identifica como referencial. Se generó a 1672 × 941 y se amplió a 3840 × 2160 para exportación 4K, sin recuperar detalle fotográfico documental; se distribuye bajo CC BY-SA 4.0. La fotografía interior conserva el contenido del original. El segundo interior reproduce un extracto del dictamen parlamentario, enlazado íntegramente, sin reconstrucción generativa.
+**Imágenes:** portada, [Nuevo edificio del MEF en Lima 02](https://commons.wikimedia.org/wiki/File:Nuevo_edificio_del_MEF_en_Lima_02.jpg), AlejandroFC / Wikimedia Commons (CC BY-SA 4.0), recortada.

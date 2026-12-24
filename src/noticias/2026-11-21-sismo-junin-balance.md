@@ -6,7 +6,7 @@ date: 2026-11-21T12:37:22.000-05:00
 resumen: "El balance oficial de las 8:20 a. m. registra la mayor parte de los daños en Junín. La evaluación continúa y las cifras no constituyen un balance definitivo."
 imagen: /img/uploads/sismo-junin-21nov-portada-4k.jpg
 imagen_texto: "Plaza Libertad de la ciudad de Junín. Fotografía de archivo; no muestra el sismo ni los daños reportados."
-imagen_fuente: "Foto: CRICOBA7 / Wikimedia Commons (CC BY 3.0). Recorte y ampliación a 3840 × 2160; la ampliación no añade información documental."
+imagen_fuente: "Foto: CRICOBA7 / Wikimedia Commons (CC BY 3.0)."
 tipo: Noticia
 exclusivo: false
 corto: "sismo-junin-balance"

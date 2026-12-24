@@ -4,9 +4,9 @@ titulo_seo: "Bono FEN de S/200: requisitos, exclusiones y condiciones de pago de
 temas: ["Bono FEN", "El Niño", "Pensión 65", "Protección social", "Piura", "Tumbes"]
 date: 2026-12-07T06:09:00-05:00
 resumen: "La norma publicada el 6 de diciembre autoriza la ayuda para adultos en pobreza de distritos priorizados. El pago depende de la aprobación del padrón; no alcanza automáticamente a toda la población en emergencia."
-imagen: /img/uploads/bonofen-7dic-portada-4k.jpg
-imagen_texto: "Río Tumbes, reconstrucción referencial de una fotografía de febrero de 2009. No muestra una inundación actual ni acredita que un lugar sea beneficiario."
-imagen_fuente: "Fotografía de archivo reconstruida con inteligencia artificial (referencial). Original: Andrés Castillo / Wikimedia Commons, CC BY 3.0."
+imagen: /img/uploads/bonofen-7dic-portada-real.jpg
+imagen_texto: "Río Tumbes y maquinaria en su orilla, en marzo de 2026. Foto de archivo."
+imagen_fuente: "Foto: Ministerio de la Producción / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "bono-fen-200-requisitos"
@@ -69,8 +69,8 @@ El OFIS debe remitir el registro de potenciales elegibles y Pensión 65 elaborar
 
 Se prevén abonos en cuenta y pagos en ventanilla, conforme a la pauta técnica. **El plazo de cobro será de 90 días calendario desde la publicación de la resolución que apruebe la planilla de pago**, no desde la publicación del decreto. La norma también ordena habilitar una consulta individual de asignación.
 
-![Artículo 3 del decreto que autoriza el Bono Extraordinario FEN.](/img/uploads/bonofen-7dic-decreto.jpg "Artículo 3 del DU 021-2026, página 13 de Normas Legales de El Peruano, 6 de diciembre de 2026. Reproducción de un texto oficial, sin edición con IA.")
+![Artículo 3 del decreto que autoriza el Bono Extraordinario FEN.](/img/uploads/bonofen-7dic-decreto.jpg "Artículo 3 del DU 021-2026, página 13 de Normas Legales de El Peruano, 6 de diciembre de 2026. Reproducción de un texto oficial.")
 
 **Fuentes:** [DU 021-2026, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2582038-4) · [PDF oficial](https://busquedas.elperuano.pe/api/archivo/file/3oOoNfdrKeK9Xrw7aC6jK7/*/2582038-4.PDF) · [Andina: requisitos y procedimiento, 6 de diciembre](https://andina.pe/agencia/noticia-bono-fen-s-200-gobierno-publica-medidas-para-entrega-de-ayuda-economica-1102780.aspx).
 
-**Imágenes y edición:** [Río Tumbes, Andrés Castillo](https://commons.wikimedia.org/wiki/File:Rio_Tumbes.jpg), archivo del 27 de febrero de 2009, original de 1600 × 1200 píxeles, bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La portada reconstruye de manera referencial la vista con IA: nivela el horizonte, ajusta exposición y elimina los elementos del puente que obstruían el primer plano. No documenta una emergencia actual. La generación fue de 1672 × 941 y se amplió a 3840 × 2160 para la exportación 4K, sin recuperar detalle documental. El interior conserva el original. El extracto reproduce el artículo 3 de un texto oficial público y mantiene enlace al PDF íntegro.
+**Imágenes:** portada, [Río Tumbes](https://commons.wikimedia.org/wiki/File:R%C3%ADo_Tumbes.jpg), Ministerio de la Producción / Wikimedia Commons (dominio público), recortada; interior, [Rio Tumbes](https://commons.wikimedia.org/wiki/File:Rio_Tumbes.jpg), Andrés Castillo (CC BY 3.0).
