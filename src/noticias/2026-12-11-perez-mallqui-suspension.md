@@ -1,13 +1,13 @@
 ---
-title: "Diputados aprueba suspender a Pérez Mallqui por 120 días; JP pide reconsiderar"
+title: "Diputados suspendió 120 días a Pérez Mallqui y rechazó reconsiderar la sanción"
 titulo_seo: "Julián Pérez Mallqui suspendido 120 días: quiénes votaron en contra y quiénes se abstuvieron"
 temas: ["Julián Pérez Mallqui", "Congreso", "Ética parlamentaria", "Violencia contra la mujer"]
 date: 2026-12-11T12:34:00-05:00
-resumen: "La sanción, con descuento de haberes, obtuvo 73 votos a favor, 29 en contra y 13 abstenciones. El legislador negó la agresión; su bancada invoca el archivo fiscal para solicitar una nueva votación."
+resumen: "La sanción obtuvo 73 votos a favor, 29 en contra y 13 abstenciones, y el Pleno rechazó revisarla al día siguiente. El diputado niega la agresión. La Fiscalía archivó el delito, pero envió el caso a un juzgado de paz como posible falta."
 imagen: /img/uploads/mallqui-11dic-portada-real.jpg
 imagen_texto: "Palacio del Congreso con la estatua de Bolívar y personas en la vía pública. Foto de archivo de 2007."
 imagen_fuente: "Foto: Rafajs77 / Wikimedia Commons (dominio público)."
-actualizado: 2026-12-25T10:40:00-05:00
+actualizado: 2026-12-25T11:52:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "perez-mallqui-suspension-120"
@@ -36,12 +36,12 @@ carrusel:
     texto: "En sus descargos dijo que fue a recoger prendas y alegó que la investigación fiscal fue archivada."
     foto: /img/uploads/mallqui-11dic-registro.jpg
     foto_texto: "Registro parlamentario, encabezado de la votación. No es un documento fiscal ni una sentencia."
-  - titular: "JP pide **reconsiderar la votación**"
-    texto: "La bancada invocó el archivo fiscal como un hecho nuevo, según el oficio reportado por Exitosa."
+  - titular: "JP pidió reconsiderar **y perdió**"
+    texto: "El Pleno rechazó el pedido el 11 de diciembre: 24 a favor, 71 en contra y dos abstenciones."
     foto: /img/uploads/mallqui-11dic-congreso.jpg
     foto_texto: "Congreso, archivo del 29 de abril de 2007. Rafajs77 / Wikimedia Commons, dominio público."
-  - titular: "Solicitar reconsideración **no equivale a revertirla**"
-    texto: "La presentación del pedido no demuestra por sí sola una nueva decisión del Pleno."
+  - titular: "La Fiscalía archivó **el delito, no la falta**"
+    texto: "Envió el caso a un juzgado de paz letrado."
     foto: /img/uploads/mallqui-11dic-registro.jpg
     foto_texto: "Encabezado del registro provisional del 10 de diciembre. No muestra una votación de reconsideración."
   - titular: "Son **120 días de legislatura**"
@@ -49,32 +49,52 @@ carrusel:
     foto: /img/uploads/mallqui-11dic-congreso.jpg
     foto_texto: "Palacio del Congreso, fotografía de archivo. Rafajs77 / Wikimedia Commons, dominio público."
 ---
-El **Pleno de la Cámara de Diputados aprobó suspender a Julián Luis Pérez Mallqui, de Juntos por el Perú, por 120 días de legislatura, con descuento de haberes**, tras respaldar el informe de Ética sobre la denuncia de violencia contra su expareja. La votación del jueves 10 de diciembre terminó con **73 votos a favor, 29 en contra y 13 abstenciones**, informó el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-suspender-por-120-dias-al-diputado-julian-perez-mallqui-por-denuncia-de-violencia/), resultado confirmado por [La República](https://larepublica.pe/politica/2026/12/10/congreso-camara-de-diputados-suspende-por-120-dias-a-julian-perez-mallqui-por-presunta-agresion-a-su-expareja-hnews-229750).
 
-La bancada de JP presentó después un pedido para **reconsiderar la votación**, invocando el archivo de la investigación fiscal como un hecho nuevo, según [Exitosa, que recoge el contenido del oficio](https://www.exitosanoticias.pe/politica/juntos-peru-solicita-reconsiderar-suspension-120-dias-impuesta-diputado-julian-perez-mallqui-n190053/amp).
+El **Pleno de la Cámara de Diputados suspendió a Julián Luis Pérez Mallqui, de Juntos por el Perú, por 120 días de legislatura, con descuento de haberes**, tras respaldar el informe de Ética sobre la denuncia de violencia contra su expareja. La votación del jueves 10 de diciembre terminó con **73 votos a favor, 29 en contra y 13 abstenciones**, informó el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-suspender-por-120-dias-al-diputado-julian-perez-mallqui-por-denuncia-de-violencia/).
 
-## Qué evaluó la Comisión de Ética
+Es la sanción máxima y fue la primera de este tipo en el Congreso bicameral, según [El Comercio](https://elcomercio.pe/politica/julian-perez-mallqui-suspendido-por-120-dias-quienes-intentaron-blindarlo-hasta-el-final-en-el-pleno-de-diputados-noticia/). Se oficializó el 15 de diciembre con la [Resolución Legislativa 002-2026-2027-CD](https://elperuano.pe/noticia/311019-diputado-julian-perez-mallqui-recibe-120-dias-de-suspension-y-descuento-de-haberes-por-decision-del-pleno).
 
-El presidente de la comisión, **Henry Albañil, del Partido Cívico Obras**, sustentó el informe del Expediente 001-2026-2027/CEP-CD.
+## Qué dio por acreditado la Comisión de Ética
 
-Según la reseña oficial, la comisión se basó en actas policiales, testimonios, certificados médico legales y actuaciones del procedimiento. Dio por acreditada una agresión física en una dependencia policial y concluyó que se vulneraron los principios de respeto, responsabilidad, integridad y justicia. Esas son las conclusiones del órgano parlamentario, no una sentencia penal.
+Los hechos son del 30 de julio, dos días después de iniciado el nuevo periodo de gobierno. El diputado fue detenido en flagrancia en la comisaría de San Miguel, en Lima.
 
-## Quiénes votaron en contra
+El presidente de la comisión, **Henry Albañil, de Obras**, sustentó el Expediente 001-2026-2027/CEP-CD con actas policiales, testimonios y certificados médico legales. Según el informe, la agresión física ocurrió **dentro de la propia dependencia policial** y la mujer presentó lesiones recientes; él no tenía las que afirmó haber sufrido. Albañil aclaró que el documento contiene una evaluación ética y no un juicio penal.
 
-De los 29 votos en contra, 28 fueron de Juntos por el Perú, su bancada, y uno de Nora Llaque, de Buen Gobierno. Entre los que se abstuvieron hubo ocho diputados de Obras, incluido Heber López, a quien la Cámara [suspendió también 120 días](/n/legislatura-21-diciembre-etica) once días después. El detalle lo publicó [El Comercio](https://elcomercio.pe/politica/julian-perez-mallqui-suspendido-por-120-dias-quienes-intentaron-blindarlo-hasta-el-final-en-el-pleno-de-diputados-noticia/).
+## Por qué la Fiscalía archivó
 
-La sanción se oficializó el 15 de diciembre, con la [Resolución Legislativa 002-2026-2027-CD](https://elperuano.pe/noticia/311019-diputado-julian-perez-mallqui-recibe-120-dias-de-suspension-y-descuento-de-haberes-por-decision-del-pleno). No encontramos que el pedido de reconsideración haya prosperado.
+Ahí está el contraste que usa su bancada. Dos días antes del Pleno, la Fiscalía Suprema de Familia resolvió no continuar la investigación por el artículo 122-B del Código Penal, que castiga las agresiones contra mujeres e integrantes del grupo familiar. También archivó las denuncias por acoso, acoso sexual y violación de domicilio.
 
-## La defensa y el pedido de su bancada
+La disposición recoge el certificado médico, con dos días de atención por seis de incapacidad, pero concluye que no había indicios de violencia de género ni una relación de poder entre ambos. Por eso **envió el caso a un juzgado de paz letrado para que lo evalúe como falta**, según el detalle publicado por [Canal N](https://canaln.pe/actualidad/diputados-pleno-suspende-120-dias-julian-perez-mallqui-n496791). El abogado de la denunciante criticó que así se «minimiza» la agresión ([Expreso](https://www.expreso.com.pe/politica/julian-perez-mallqui-pleno-de-camara-de-diputados-aprueba-suspension-de-120-dias-contra-diputado-tras-denuncia-de-agresion-noticia/1338781/)) y anunció que apelará el archivo, [según RPP](https://rpp.pe/politica/judiciales/defensa-de-expareja-de-julian-perez-advierte-que-fiscalia-minimiza-agresion-noticia-1721905). No encontramos el resultado.
 
-Pérez Mallqui **negó haber agredido a su expareja**. Dijo que acudió a la vivienda para recoger prendas y sostuvo que la Fiscalía archivó lo que se le imputaba. Su abogado cuestionó las conclusiones de Ética, según los reportes del Congreso y La República.
-
-El oficio de JP, descrito por Exitosa, invoca la Disposición 05 de la carpeta fiscal 502010104-2026-70: señala que se dispuso no formalizar ni continuar la investigación preparatoria y remitir los actuados al Juzgado de Paz Letrado para su evaluación como faltas.
-
-La medida aprobada se expresa en **días de legislatura, no días calendario**.
+El caso penal, por tanto, no terminó en condena ni tampoco en un cierre total.
 
 ![Encabezado del reporte nominal de la votación sobre la sanción al diputado Pérez Mallqui.](/img/uploads/mallqui-11dic-registro.jpg "Encabezado del registro de votación del 10 de diciembre de 2026, 4:50 p. m., página 4. Cámara de Diputados, información provisional sin votos orales. Documento. El resultado final de 73 votos procede de la reseña oficial del Congreso.")
 
-**Fuentes:** [Congreso: sanción y descargos](https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-suspender-por-120-dias-al-diputado-julian-perez-mallqui-por-denuncia-de-violencia/) · [Registro nominal provisional, PDF](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) · [La República: votación y defensa](https://larepublica.pe/politica/2026/12/10/congreso-camara-de-diputados-suspende-por-120-dias-a-julian-perez-mallqui-por-presunta-agresion-a-su-expareja-hnews-229750) · [Exitosa: pedido de reconsideración](https://www.exitosanoticias.pe/politica/juntos-peru-solicita-reconsiderar-suspension-120-dias-impuesta-diputado-julian-perez-mallqui-n190053/amp).
+## Cómo votó cada bancada
+
+| Bancada | A favor | En contra | Abstención |
+|---|---|---|---|
+| Fuerza Popular | 33 | 0 | 0 |
+| Renovación Popular | 13 | 0 | 0 |
+| Buen Gobierno | 12 | 1 | 4 |
+| Ahora Nación | 9 | 0 | 0 |
+| Obras | 6 | 0 | 8 |
+| Juntos por el Perú | 0 | 28 | 1 |
+
+Las cifras son de [Exitosa](https://www.exitosanoticias.pe/politica/juntos-peru-solicita-reconsiderar-suspension-120-dias-impuesta-diputado-julian-perez-mallqui-n190053). El voto en contra de Buen Gobierno fue de Nora Llaque. Entre los ocho de Obras que se abstuvieron estaba Heber López, a quien la Cámara [suspendió también 120 días](/n/legislatura-21-diciembre-etica) once días después.
+
+## Su defensa y el pedido de JP
+
+«Nunca la agredí», dijo Pérez Mallqui ante el Pleno. Sostuvo que fue a la vivienda a recoger su ropa y admitió que ese día llamó 51 veces a su expareja, aunque rechazó que eso fuera acoso. Acusó a la prensa de sacar los hechos de contexto.
+
+Esa misma noche, su bancada pidió **reconsiderar la votación** y presentó el archivo fiscal como un hecho nuevo, aunque ya se había mencionado en el debate.
+
+El Pleno **rechazó el pedido el viernes 11 de diciembre, con 24 votos a favor, 71 en contra y dos abstenciones**, según el [registro oficial](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf), que es provisional y no incluye votos orales. Lo apoyaron 20 diputados de Juntos por el Perú y cuatro de Obras.
+
+## Qué sigue
+
+La suspensión se cuenta en **días de legislatura, no días calendario**, y terminaría a fines de julio de 2027, [calcula El Comercio](https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/). Además, el diputado tiene otro proceso en Ética: la comisión investiga en el Expediente 005 si contrató a una persona con la que tendría una relación afectiva, según [El Peruano](https://elperuano.pe/noticia/307152-comision-de-etica-aprueba-suspender-por-120-dias-a-diputado-julian-perez-mallqui).
+
+**Fuentes:** [Congreso: sanción y descargos](https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-suspender-por-120-dias-al-diputado-julian-perez-mallqui-por-denuncia-de-violencia/) · [Registro nominal provisional, PDF](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261210-provisional.pdf) · [Registro de la reconsideración, 11 de diciembre, PDF](https://diputados.congreso.gob.pe/wp-content/uploads/2026/12/ASISTENCIA-PLENO-DIPUTADOS-20261211-provisional.pdf) · [Canal N: disposición fiscal](https://canaln.pe/actualidad/diputados-pleno-suspende-120-dias-julian-perez-mallqui-n496791) · [El Comercio: votos](https://elcomercio.pe/politica/julian-perez-mallqui-suspendido-por-120-dias-quienes-intentaron-blindarlo-hasta-el-final-en-el-pleno-de-diputados-noticia/) · [La República: votación y defensa](https://larepublica.pe/politica/2026/12/10/congreso-camara-de-diputados-suspende-por-120-dias-a-julian-perez-mallqui-por-presunta-agresion-a-su-expareja-hnews-229750) · [Exitosa: reconsideración y bancadas](https://www.exitosanoticias.pe/politica/juntos-peru-solicita-reconsiderar-suspension-120-dias-impuesta-diputado-julian-perez-mallqui-n190053) · [Expreso: abogado de la denunciante](https://www.expreso.com.pe/politica/julian-perez-mallqui-pleno-de-camara-de-diputados-aprueba-suspension-de-120-dias-contra-diputado-tras-denuncia-de-agresion-noticia/1338781/) · [RPP: apelación anunciada](https://rpp.pe/politica/judiciales/defensa-de-expareja-de-julian-perez-advierte-que-fiscalia-minimiza-agresion-noticia-1721905) · [El Comercio: cuándo termina la sanción](https://elcomercio.pe/politica/mas-de-s770-mil-en-pagos-a-trabajadores-el-costo-para-el-estado-de-los-despachos-de-dos-diputados-suspendidos-noticia/) · [El Peruano: resolución](https://elperuano.pe/noticia/311019-diputado-julian-perez-mallqui-recibe-120-dias-de-suspension-y-descuento-de-haberes-por-decision-del-pleno) · [El Peruano: segundo expediente](https://elperuano.pe/noticia/307152-comision-de-etica-aprueba-suspender-por-120-dias-a-diputado-julian-perez-mallqui).
 
 **Imágenes:** portada, [Congreso05](https://commons.wikimedia.org/wiki/File:Congreso05.JPG), Rafajs77 / Wikimedia Commons (dominio público), recortada.

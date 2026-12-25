@@ -1,12 +1,14 @@
 ---
-title: "Alonzo recibirá credencial de alcaldesa de Lima el 4 de diciembre; López Aliaga, de regidor"
-titulo_seo: "Jeanette Alonzo: JEE fija entrega de credencial de alcaldesa de Lima para el 4 de diciembre"
+title: "Alonzo no recogió su credencial de alcaldesa de Lima, pero asumirá el 1 de enero"
+titulo_seo: "Jeanette Alonzo no recogió su credencial de alcaldesa de Lima: por qué faltó y cuándo asume"
 temas: ["Jeanette Alonzo", "Rafael López Aliaga", "Renovación Popular", "JNE", "Municipalidad de Lima"]
 date: 2026-12-03T06:10:00-05:00
-resumen: "El JEE declaró firme el acta de proclamación y convocó la ceremonia para las 5 p. m. en el Colegio de Abogados de Lima. López Aliaga permanece como primer regidor para el periodo 2027-2030."
+resumen: "Renovación Popular faltó a la ceremonia del 4 de diciembre en protesta por la exclusión de López Aliaga. El JNE aclaró que el acto es protocolar y un juez rechazó la cautelar del exalcalde."
 imagen: /img/uploads/alonzo-3dic-portada-real.jpg
 imagen_texto: "Fachada del Palacio Municipal de Lima. Foto de archivo de 2023."
 imagen_fuente: "Foto: Ovruni / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T11:52:00-05:00
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 tipo: Noticia
 exclusivo: false
 corto: "alonzo-credencial-4-diciembre"
@@ -49,32 +51,36 @@ carrusel:
     foto_texto: "Palacio Municipal de Lima, archivo de septiembre de 2023. Ovruni / Wikimedia Commons, CC BY-SA 4.0."
 ---
 
-**Jeanette Alonzo recibirá su credencial como alcaldesa de Lima este viernes 4 de diciembre, mientras Rafael López Aliaga será acreditado como primer regidor.** El Jurado Electoral Especial de Lima Centro programó la ceremonia para las 5 p. m. en el Colegio de Abogados de Lima, en Miraflores, según la convocatoria recogida por [El Comercio](https://elcomercio.pe/politica/elecciones/jee-lima-centro-entregara-credenciales-a-jeanette-alonzo-como-alcaldesa-electa-y-a-rafael-lopez-aliaga-como-primer-regidor-noticia/?outputType=amp).
+**Jeanette Alonzo no fue a recoger su credencial de alcaldesa de Lima.** El Jurado Electoral Especial de Lima Centro hizo la ceremonia el viernes 4 de diciembre y ningún integrante de Renovación Popular se presentó, tampoco Rafael López Aliaga, primer regidor electo, informó [Gestión](https://gestion.pe/peru/politica/jeanette-alonzo-no-acudio-a-recibir-credencial-como-alcaldesa-de-lima-noticia/). La ausencia no cambia nada: **asumirá el 1 de enero de 2027**.
 
-El JEE declaró firme el acta de proclamación de resultados de la Municipalidad Metropolitana de Lima. La acreditación corresponde al **periodo de gobierno municipal 2027-2030**. La convocatoria no habilita a López Aliaga para asumir la alcaldía: mantiene su condición de primer regidor.
+## Por qué no fueron
 
-## Qué documento sustenta la convocatoria
+Fue una protesta. Un día antes, los regidores electos del partido anunciaron que no irían, en rechazo a la decisión del Jurado Nacional de Elecciones (JNE) que impidió proclamar alcalde a López Aliaga. En el mismo comunicado confirmaron que ejercerán el cargo desde enero, según [América Noticias](https://www.americatv.com.pe/noticias/actualidad/regidores-renovacion-popular-no-asistiran-entrega-credenciales-n525044).
 
-La [primera página de la Resolución 09467-2026-JEE-LICN/JNE, reproducida por El Comercio](https://cloudfront-us-east-1.images.arcpublishing.com/elcomercio/HOKT2HS4IVG3BN6RLUCPDYYUWI.png), está fechada el **2 de diciembre de 2026**. En sus antecedentes identifica el acta del 25 de noviembre y recuerda que Alonzo fue proclamada alcaldesa y López Aliaga primer regidor.
+El presidente del JNE, Roberto Burneo, explicó que el acto es protocolar. Las credenciales también se envían de forma virtual y las físicas pueden recogerse después, de acuerdo con [Panamericana](https://panamericana.pe/politica/478485-jne-asegura-ausencia-jeanette-alonzo-entrega-credenciales-impedira-asuma-alcaldia-lima).
 
-El facsímil también remite a la Resolución 4790-2026-JNE, que examinó actas de proclamación, incluida la de Lima. Se trata de la primera página del documento: el horario y las condiciones de la ceremonia se contrastaron con los reportes periodísticos enlazados.
+## El documento que cerró la proclamación
+
+La [Resolución 09467-2026-JEE-LICN/JNE](https://cloudfront-us-east-1.images.arcpublishing.com/elcomercio/HOKT2HS4IVG3BN6RLUCPDYYUWI.png), del 2 de diciembre, declaró firme el acta del 25 de noviembre: Alonzo, alcaldesa; López Aliaga, primer regidor, ambos para el periodo 2027-2030.
 
 ![Primera página de la Resolución 09467 del JEE de Lima Centro.](/img/uploads/alonzo-3dic-resolucion.jpg "Documento oficial del JEE de Lima Centro, 2 de diciembre de 2026, página 1. Facsímil difundido por El Comercio. Reproducción documental; no es el texto íntegro de la resolución.")
 
-## Qué cambió respecto de la apelación
+Un día antes, el JNE había rechazado la última apelación de Renovación Popular. Consideró que el acta ya había sido revisada y resolvió sin audiencia pública, por los plazos electorales. El magistrado Gunther Gonzales Barrón fue más lejos en su voto: devolverle la alcaldía a López Aliaga, dijo, equivale a una reelección «directa y expresa», que la Constitución prohíbe ([América Noticias](https://www.americatv.com.pe/noticias/actualidad/jee-lima-centro-credenciales-alcaldesa-jeanette-alonzo-n525021)).
 
-La nueva convocatoria sucede a la suspensión que acompañó el trámite del recurso de Renovación Popular. [Canal N](https://canaln.pe/actualidad/jee-lima-entregara-credenciales-alcaldesa-jeanette-alonzo-n496641) informa que el JNE mantuvo la proclamación y consideró que el acta ya había sido revisada, por lo que correspondía atenerse a lo resuelto.
+## El Poder Judicial también le dijo que no
 
-El recurso buscaba cambiar el resultado de la proclamación. La decisión electoral comunicada conserva a Alonzo como alcaldesa electa y a López Aliaga como primer regidor. **La admisión de la apelación no había significado darle la razón a Renovación Popular.**
+López Aliaga llevó la pelea a los tribunales. Pidió que se le proclamara alcalde en 48 horas mientras se resuelve su demanda de amparo contra el JNE. El 16 de diciembre, **el Noveno Juzgado Constitucional de Lima declaró improcedente la medida cautelar**.
 
-## Cómo será la entrega
+El juez Alexis Anicama sostuvo que ser elegido primer regidor no da por sí solo el derecho a asumir la alcaldía. La decisión no resuelve el fondo: la audiencia del amparo quedó para el **8 de abril de 2027**, cuando Alonzo ya llevará tres meses en el cargo, reportó [Panamericana](https://panamericana.pe/politica/478906-pj-rechaza-medida-cautelar-rafael-lopez-aliaga-asumir-alcaldia-lima).
 
-Según [Gestión](https://gestion.pe/peru/politica/jee-lima-centro-convoca-a-jeanette-alonzo-para-que-juramentar-el-4-de-diciembre-como-alcaldesa-de-lima-noticia/), la ceremonia se desarrollará en las salas Baquijano y Carrillo y Francisco García Calderón. Por aforo, el acceso estará limitado a las autoridades electas y a los personeros legales de las organizaciones políticas.
+Queda otro frente. La municipalidad que hoy dirige Renzo Reggiardo [demandó al JNE ante el Tribunal Constitucional](/n/lima-demanda-jne-tc) para anular el mismo criterio. No encontramos una decisión sobre ese pedido.
 
-El JEE dispuso además que las credenciales digitales se envíen a las casillas electrónicas. Se requirió a seis autoridades proclamadas, incluido López Aliaga, gestionar su habilitación, precisa ese medio.
+## La transferencia
 
-Al cierre de esta nota, la entrega es una actividad **programada para el viernes**. No se presenta como una ceremonia ya realizada ni como el inicio del periodo municipal.
+La transferencia de gestión ya empezó, con una comisión que instalaron Reggiardo y Alonzo. Alonzo mantiene a López Aliaga como su referente político. El 21 de diciembre, en una conferencia sobre El Niño, pidió declarar al país en catástrofe nacional de nivel 5 y se sumó «al pedido de nuestro líder Rafael López Aliaga», recogió [Correo](https://diariocorreo.pe/edicion/lima/fenomeno-el-nino-alcaldesa-electa-de-lima-exige-declarar-al-pais-en-catastrofe-nacional-noticia/). Reclamó, además, que Lima no ha recibido dinero del fondo nacional para desastres y que la maquinaria municipal no alcanza para una emergencia grande.
 
-**Fuentes:** [Resolución 09467, página 1 reproducida por El Comercio](https://cloudfront-us-east-1.images.arcpublishing.com/elcomercio/HOKT2HS4IVG3BN6RLUCPDYYUWI.png) · [El Comercio: convocatoria](https://elcomercio.pe/politica/elecciones/jee-lima-centro-entregara-credenciales-a-jeanette-alonzo-como-alcaldesa-electa-y-a-rafael-lopez-aliaga-como-primer-regidor-noticia/?outputType=amp) · [Canal N](https://canaln.pe/actualidad/jee-lima-entregara-credenciales-alcaldesa-jeanette-alonzo-n496641) · [Gestión](https://gestion.pe/peru/politica/jee-lima-centro-convoca-a-jeanette-alonzo-para-que-juramentar-el-4-de-diciembre-como-alcaldesa-de-lima-noticia/).
+Desde el concejo, López Aliaga podrá votar y fiscalizar como cualquier regidor. **Lo que no puede es sentarse en el sillón de alcalde durante ese periodo**, ni siquiera por sucesión o reemplazo: así lo fijó la [Resolución 4557-2026-JNE](/n/alonzo-alcaldesa-electa).
+
+**Fuentes:** [Gestión: la ausencia](https://gestion.pe/peru/politica/jeanette-alonzo-no-acudio-a-recibir-credencial-como-alcaldesa-de-lima-noticia/) · [América Noticias: comunicado de los regidores](https://www.americatv.com.pe/noticias/actualidad/regidores-renovacion-popular-no-asistiran-entrega-credenciales-n525044) · [Panamericana: respuesta del JNE](https://panamericana.pe/politica/478485-jne-asegura-ausencia-jeanette-alonzo-entrega-credenciales-impedira-asuma-alcaldia-lima) · [Resolución 09467, página 1 reproducida por El Comercio](https://cloudfront-us-east-1.images.arcpublishing.com/elcomercio/HOKT2HS4IVG3BN6RLUCPDYYUWI.png) · [América Noticias: fallo del JNE](https://www.americatv.com.pe/noticias/actualidad/jee-lima-centro-credenciales-alcaldesa-jeanette-alonzo-n525021) · [Panamericana: medida cautelar](https://panamericana.pe/politica/478906-pj-rechaza-medida-cautelar-rafael-lopez-aliaga-asumir-alcaldia-lima) · [Expreso: argumentos del juez](https://www.expreso.com.pe/judicial/rafael-lopez-aliaga-sufre-reves-en-pj-el-argumento-con-el-que-un-juez-freno-su-regreso-al-sillon-municipal-renovacion-popular-reeleccion-encubierta-lima-noticia/1340497/) · [Correo: conferencia del 21 de diciembre](https://diariocorreo.pe/edicion/lima/fenomeno-el-nino-alcaldesa-electa-de-lima-exige-declarar-al-pais-en-catastrofe-nacional-noticia/) · [El Comercio: convocatoria](https://elcomercio.pe/politica/elecciones/jee-lima-centro-entregara-credenciales-a-jeanette-alonzo-como-alcaldesa-electa-y-a-rafael-lopez-aliaga-como-primer-regidor-noticia/?outputType=amp).
 
 **Imágenes:** portada, [Palacio Municipal de Lima, Perú 08](https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_Lima,_Per%C3%BA_08.jpg), Ovruni / Wikimedia Commons (CC BY-SA 4.0), recortada.

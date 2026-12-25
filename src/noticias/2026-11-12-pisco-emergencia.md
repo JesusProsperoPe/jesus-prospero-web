@@ -1,12 +1,13 @@
 ---
 title: "Senado aprueba prorrogar la emergencia en Pisco y San Andrés entre pedidos de resultados al Ejecutivo"
-titulo_seo: "Estado de emergencia en Pisco y San Andrés: Senado aprueba prórroga por 60 días"
+titulo_seo: "Estado de emergencia en Pisco y San Andrés: prórroga hasta enero de 2027 y homicidios en aumento"
 date: "2026-11-12T08:43:00-05:00"
 temas: ["Senado","Ica","Seguridad ciudadana"]
-resumen: "El pleno aprobó por unanimidad extender la medida por 60 días. Durante el debate, tres senadores pidieron al Gobierno informar qué resultados han dejado los estados de emergencia."
+resumen: "El Senado extendió la medida por 60 días, hasta el 17 de enero. Desde que empezó la emergencia, los homicidios en la provincia subieron de 20 a 26 frente al mismo periodo de 2025."
 imagen: "/img/uploads/pisco-emergencia-4k.jpg"
 imagen_texto: "Plaza de Armas de Pisco, en Ica. Foto de archivo de 2016."
 imagen_fuente: "Okumura4 / Wikimedia Commons, CC BY-SA 4.0. Original de 3840 × 2160 píxeles, optimizado para web."
+actualizado: 2026-12-25T11:52:00-05:00
 tipo: "Noticia"
 exclusivo: false
 corto: "pisco-emergencia"
@@ -19,8 +20,8 @@ carrusel:
     texto: "La prórroga se solicitó para hacer frente a la criminalidad."
     foto: /img/uploads/pisco-agenda.png
     foto_texto: "Agenda del pleno del Senado, 11 de noviembre, p. 4."
-  - titular: "La fecha de vencimiento"
-    texto: "La medida vigente vence el 18 de noviembre."
+  - titular: "Rige **hasta el 17 de enero**"
+    texto: "La prórroga corre desde el 19 de noviembre."
     foto: /img/uploads/pisco-agenda.png
     foto_texto: "Agenda del pleno del Senado, 11 de noviembre, p. 4."
   - titular: "Dos distritos de Ica"
@@ -43,35 +44,55 @@ carrusel:
     texto: "Bonifaz pidió saber cuántos operativos se hicieron y qué se consiguió."
     foto: /img/uploads/pisco-emergencia-4k.jpg
     foto_texto: "Okumura4 / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "El siguiente paso"
-    texto: "La votación del Senado autorizó la prórroga solicitada por el Ejecutivo."
+  - titular: "Homicidios: **de 20 a 26**"
+    texto: "En la provincia, del 9 de enero al 10 de noviembre, frente al mismo periodo de 2025."
     foto: /img/uploads/pisco-agenda.png
     foto_texto: "Agenda del pleno del Senado, 11 de noviembre, p. 4."
 ---
-El pleno del Senado aprobó el miércoles 11 de noviembre, por unanimidad, el pedido del Ejecutivo para **prorrogar por 60 días el estado de emergencia en los distritos de Pisco y San Andrés**, en Ica. La medida vigente, dictada mediante el Decreto Supremo 132-2026-PCM, vence el **18 de noviembre**. [Comunicado del Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estado-de-emergencia-en-distritos-de-pisco-y-san-andres/) · [Cobertura de La Lupa](https://lalupa.pe/ica/senado-aprueba-por-unanimidad-prorrogar-emergencia-en-pisco-y-san-andres-125277).
+
+El pleno del Senado aprobó el miércoles 11 de noviembre, por unanimidad, el pedido del Ejecutivo para **prorrogar por 60 días el estado de emergencia en los distritos de Pisco y San Andrés**, en Ica, informó el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estado-de-emergencia-en-distritos-de-pisco-y-san-andres/). El Gobierno la oficializó tres días después con el [Decreto Supremo 151-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2574991-1). Rige desde el 19 de noviembre y se cumple el **17 de enero de 2027**.
 
 ![Fragmento de la agenda del pleno que identifica los distritos y el plazo vigente](/img/uploads/pisco-agenda.png "Agenda del pleno del Senado del 11 de noviembre de 2026, página 4.")
 
-## Quién queda a cargo del orden interno
+## Con emergencia, más homicidios
 
-Según el oficio del Ejecutivo reseñado por el Congreso, **la Policía Nacional mantiene el control del orden interno con apoyo de las Fuerzas Armadas**. La Policía determina las zonas de intervención a partir de información de inteligencia, estadísticas, indicadores y mapas del delito. El decreto vigente, publicado en septiembre, ya establecía ese reparto de funciones. [Decreto Supremo 132-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2556353-1).
+El dato más duro no está en el decreto. Entre el 9 de enero, cuando empezó el régimen de excepción, y el 10 de noviembre, el Sinadef registró **26 homicidios en la provincia de Pisco, frente a 20 en el mismo periodo de 2025**. En los dos distritos que siguen en emergencia fueron 22 contra 17. En el conjunto de la región Ica, en cambio, bajaron un poco: 76 contra 79. Las cifras las publicó [La Lupa](https://lalupa.pe/ica/senado-aprueba-por-unanimidad-prorrogar-emergencia-en-pisco-y-san-andres-125277), medio de Ica. En ese lapso hubo cortes de pocos días entre un decreto y otro.
+
+El mismo reporte recoge la versión policial: más de 55 bandas desarticuladas y cerca de 30 armas incautadas.
+
+## Senadores piden cuentas
+
+Nora Bonifaz, de Buen Gobierno; Ruth Luque, de Ahora Nación, y Hugo Ccahuana, de Juntos por el Perú, pidieron al Ejecutivo que informe qué resultados han dejado los estados de emergencia en el país. «¿Qué se logró, cuántos operativos se realizaron, cuáles son los resultados y qué indicadores se están alcanzando?», preguntó Bonifaz.
+
+Rafael Yamashiro, de Fuerza Popular, pidió apoyar la medida porque considera a Ica una zona vulnerable. Su compañera de bancada Martha Moyano, presidenta de la Comisión de Control Político, dijo que ya había trasladado el pedido de información.
 
 ![Vista de archivo de la playa de Pisco](/img/uploads/pisco-playa-archivo.jpg "Playa de Pisco en 2000. Dtarazona / Wikimedia Commons, dominio público. Recorte horizontal.")
 
-## Senadores piden cifras sobre los operativos
-
-Nora Bonifaz, Ruth Luque y Hugo Ccahuana pidieron al Ejecutivo que informe qué resultados han dejado los estados de emergencia en el país. Bonifaz preguntó cuántos operativos se realizaron, qué se consiguió y con qué indicadores se mide su efecto. Martha Moyano, presidenta de la Comisión de Control Político, dijo que había trasladado el pedido de información. El comunicado del Senado recoge esas intervenciones sin publicar cifras de operativos ni resultados para Pisco y San Andrés. [Comunicado del Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estado-de-emergencia-en-distritos-de-pisco-y-san-andres/).
-
-## La prórroga ya está vigente
-
-El Ejecutivo oficializó la extensión con el [Decreto Supremo 151-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2574991-1), publicado el 14 de noviembre. La prórroga rige por 60 días calendario **desde el 19 de noviembre**, es decir, hasta mediados de enero de 2027, y mantiene las medidas de los artículos 4, 5 y 6 del decreto anterior, según [Radio Nacional](https://www.radionacional.gob.pe/noticias/politica/pisco-gobierno-prorroga-estado-de-emergencia-por-60-dias).
-
 ## Casi un año en emergencia
 
-No es la primera extensión. Según [AP Noticias](https://www.apnoticias.pe/ica-gobierno-amplia-estado-de-emergencia-por-60-dias-en-los-distritos-de-pisco-y-san-andres-1523813), Pisco está bajo régimen de excepción desde el **9 de enero**, con renovaciones sucesivas. En julio, el Decreto Supremo 105-2026-PCM llegó a incluir cinco distritos de la provincia, entre ellos Paracas, San Clemente y Túpac Amaru Inca. Hoy la medida se concentra en Pisco y San Andrés.
+| Fecha | Norma | Alcance |
+|---|---|---|
+| 9 de enero | [DS 004-2026-PCM](https://elperuano.pe/noticia/286779-gobierno-declara-estado-de-emergencia-en-pisco-para-luchar-contra-la-delincuencia) | Toda la provincia |
+| 14 de marzo | [DS 038-2026-PCM](https://elperuano.pe/noticia/291221-gobierno-declara-estado-de-emergencia-en-pisco-para-reforzar-la-seguridad-ciudadana) (nueva declaratoria) | Toda la provincia |
+| 14 de mayo | [DS 070-2026-PCM](https://elperuano.pe/noticia/295695-prorrogan-estado-de-emergencia-en-la-provincia-iquena-de-pisco-por-60-dias-calendario) | Toda la provincia |
+| 16 de julio | [DS 105-2026-PCM](https://elperuano.pe/noticia/300406-gobierno-declara-estado-de-emergencia-en-pisco-para-fortalecer-lucha-contra-la-criminalidad) | Cinco distritos |
+| 19 de setiembre | [DS 132-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2556353-1) | Pisco y San Andrés |
+| 14 de noviembre | [DS 151-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2574991-1) | Pisco y San Andrés |
 
-Durante un estado de emergencia se restringen derechos como la libertad de reunión y la inviolabilidad del domicilio. Por eso la pregunta de los senadores es pertinente: después de casi once meses de medidas excepcionales, **el Gobierno no ha presentado públicamente cifras** que muestren cuánto bajaron las extorsiones, los robos o los homicidios en la provincia.
+La zona se fue achicando y pasaron tres gobiernos por esos decretos: los de José Jerí, José María Balcázar y Keiko Fujimori. Lo que no cambió fue la receta: la Policía controla el orden interno, las Fuerzas Armadas apoyan y los operativos se deciden con mapas del delito e información de inteligencia.
 
-**Fuentes:** [Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estado-de-emergencia-en-distritos-de-pisco-y-san-andres/) · [La Lupa](https://lalupa.pe/ica/senado-aprueba-por-unanimidad-prorrogar-emergencia-en-pisco-y-san-andres-125277) · [DS 132-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2556353-1) · [DS 151-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2574991-1) · [Radio Nacional](https://www.radionacional.gob.pe/noticias/politica/pisco-gobierno-prorroga-estado-de-emergencia-por-60-dias) · [AP Noticias](https://www.apnoticias.pe/ica-gobierno-amplia-estado-de-emergencia-por-60-dias-en-los-distritos-de-pisco-y-san-andres-1523813).
+## Qué significa para quien vive ahí
+
+Durante la emergencia pueden restringirse la inviolabilidad del domicilio, la libertad de tránsito, la de reunión y la libertad personal. Un concierto, una procesión o un campeonato masivo necesita permiso. Las reuniones pequeñas, no.
+
+## El balance que el decreto no obliga a publicar
+
+El pedido de prórroga se apoya en dos informes policiales que el propio decreto identifica como **reservados**. La norma añade que también puede declararse reservada la información sobre patrullajes y operativos. Al terminar, el comando a cargo tiene cinco días hábiles para informar los resultados al Ministerio del Interior, y ese informe sube a la Presidencia.
+
+En mayo la regla era algo más abierta: el informe final también debía ir al Congreso y al Poder Judicial, según [El Peruano](https://elperuano.pe/noticia/295695-prorrogan-estado-de-emergencia-en-la-provincia-iquena-de-pisco-por-60-dias-calendario).
+
+Si el Gobierno quiere extender la medida después del 17 de enero, tendrá que volver al Senado. Y ahí le esperará la misma pregunta: por qué, después de un año de emergencia, los homicidios aumentaron en Pisco.
+
+**Fuentes:** [Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estado-de-emergencia-en-distritos-de-pisco-y-san-andres/) · [La Lupa](https://lalupa.pe/ica/senado-aprueba-por-unanimidad-prorrogar-emergencia-en-pisco-y-san-andres-125277) · [DS 151-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2574991-1) · [DS 132-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2556353-1) · [El Peruano: enero](https://elperuano.pe/noticia/286779-gobierno-declara-estado-de-emergencia-en-pisco-para-luchar-contra-la-delincuencia) · [El Peruano: marzo](https://elperuano.pe/noticia/291221-gobierno-declara-estado-de-emergencia-en-pisco-para-reforzar-la-seguridad-ciudadana) · [El Peruano: mayo](https://elperuano.pe/noticia/295695-prorrogan-estado-de-emergencia-en-la-provincia-iquena-de-pisco-por-60-dias-calendario) · [El Peruano: julio](https://elperuano.pe/noticia/300406-gobierno-declara-estado-de-emergencia-en-pisco-para-fortalecer-lucha-contra-la-criminalidad) · [Radio Nacional](https://www.radionacional.gob.pe/noticias/politica/pisco-gobierno-prorroga-estado-de-emergencia-por-60-dias).
 
 **Créditos de las fotografías:** [Plaza de Armas de Pisco, Okumura4](https://commons.wikimedia.org/wiki/File:Plaza_moderna_de_pisco.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [Playa de Pisco, Dtarazona](https://commons.wikimedia.org/wiki/File:Pisco_playa.jpg), dominio público.
