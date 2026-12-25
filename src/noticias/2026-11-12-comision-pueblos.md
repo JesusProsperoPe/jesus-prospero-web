@@ -6,7 +6,7 @@ temas: ["Senado", "Pueblos indígenas", "Pueblo afroperuano"]
 resumen: "Se aprobó el 11 de noviembre sin votos en contra, dos semanas después de que la Junta de Portavoces archivara un primer pedido. El 18 de diciembre, la organización indígena ORPIO denunció que la comisión seguía sin empezar."
 imagen: "/img/uploads/comision-pueblos-1.jpg"
 imagen_texto: "Fachada del Palacio Legislativo, en Lima. Foto de archivo."
-imagen_fuente: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Recorte de original de 4288 × 2848 a portada 4K."
+imagen_fuente: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0, recortada."
 actualizado: 2026-12-25T11:29:00-05:00
 tipo: Noticia
 exclusivo: false
@@ -15,7 +15,7 @@ carrusel:
   - titular: "El Senado crea una comisión especial"
     texto: "El pleno aprobó la medida por unanimidad."
     foto: /img/uploads/comision-pueblos-1.jpg
-    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Recorte de original de 4288 × 2848 a portada 4K."
+    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0, recortada."
   - titular: "Quiénes están incluidos"
     texto: "Pueblos indígenas, comunidades campesinas y nativas y el pueblo afroperuano."
     foto: /img/uploads/comision-pueblos-2.jpg
@@ -23,7 +23,7 @@ carrusel:
   - titular: "Doce senadores titulares"
     texto: "La integración se regirá por criterios de pluralidad y proporcionalidad."
     foto: /img/uploads/comision-pueblos-1.jpg
-    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Recorte de original de 4288 × 2848 a portada 4K."
+    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0, recortada."
   - titular: "Qué va a fiscalizar"
     texto: "Políticas y programas públicos que afectan a estos pueblos y comunidades."
     foto: /img/uploads/comision-pueblos-2.jpg
@@ -31,11 +31,11 @@ carrusel:
   - titular: "Cuánto durará"
     texto: "Ejercerá sus funciones durante el periodo parlamentario 2026-2027."
     foto: /img/uploads/comision-pueblos-1.jpg
-    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Recorte de original de 4288 × 2848 a portada 4K."
+    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0, recortada."
   - titular: "Quién presentó la moción"
     texto: "La iniciativa fue sustentada por la senadora Mirtha Vásquez."
     foto: /img/uploads/comision-pueblos-1.jpg
-    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Recorte de original de 4288 × 2848 a portada 4K."
+    foto_texto: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0, recortada."
   - titular: "Minería ilegal y narcotráfico"
     texto: "Vásquez citó estas actividades entre las amenazas a los territorios indígenas."
     foto: /img/uploads/comision-pueblos-2.jpg
