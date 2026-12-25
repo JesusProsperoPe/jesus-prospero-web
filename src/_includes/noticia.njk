@@ -15,6 +15,19 @@ layout: base.njk
     </div>
   </header>
 
+  {# Aviso de archivo: la nota quedó superada por otra o informaba de una fecha que ya pasó #}
+  {% if nota_actual or vencida %}
+  <aside class="contenedor"><div class="cruce">
+    {% if nota_actual %}{% set actual = collections.noticias | porUrl(nota_actual) %}
+    <p class="etiqueta">El caso siguió</p>
+    <p>Esta nota es del {{ date | fecha }}. Lo último está aquí: <a href="{{ nota_actual }}">{{ actual.data.title }}</a></p>
+    {% else %}
+    <p class="etiqueta">Nota de archivo</p>
+    <p>Se publicó el {{ date | fecha }} e informa de fechas que ya pasaron. <a href="/noticias/">Ver las noticias de hoy</a></p>
+    {% endif %}
+  </div></aside>
+  {% endif %}
+
   {% if imagen %}
   <figure class="contenedor nota-foto">
     <img src="{{ imagen | img(1600) }}" srcset="{{ imagen | srcset(480, 900, 1600) }}" sizes="(max-width: 1128px) 100vw, 1080px" fetchpriority="high" alt="{{ imagen_texto or title }}">

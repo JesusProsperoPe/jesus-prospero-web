@@ -7,6 +7,7 @@ resumen: "Unos 9.000 electores asignados a la IE María Auxiliadora deberán vot
 imagen: /img/uploads/sullana-5dic-portada-real.jpg
 imagen_texto: "Calle de Sullana con mototaxis y comercios. Foto de archivo de 2012."
 imagen_fuente: "Foto: Alex Proimos / Wikimedia Commons (CC BY 2.0)."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "sullana-37-mesas-lluvias"

@@ -7,6 +7,7 @@ resumen: "El pleno aprobó el dictamen con 40 votos a favor, 13 en contra y dos 
 imagen: /img/uploads/mape-12dic-portada-real.jpg
 imagen_texto: "Bandera peruana sobre la fachada del Congreso. Foto de archivo de 2008."
 imagen_fuente: "Foto: AgainErick / Wikimedia Commons (CC BY-SA 3.0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "mape-senado-aprobacion-2027"

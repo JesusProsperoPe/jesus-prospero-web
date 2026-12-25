@@ -7,6 +7,7 @@ resumen: "El texto obtuvo 77 votos a favor y descarta la prórroga hasta 2027. C
 imagen: /img/uploads/reinfo-pleno-4dic-portada-real.jpg
 imagen_texto: "Palacio del Congreso del Perú y monumento a Simón Bolívar. Foto de archivo de 2018."
 imagen_fuente: "Foto: Jonathan M. Corredor O. / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "reinfo-cierre-diputados"

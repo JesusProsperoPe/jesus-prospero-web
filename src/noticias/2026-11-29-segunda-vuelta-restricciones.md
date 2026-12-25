@@ -7,6 +7,7 @@ resumen: "La restricción empieza a las 00:00 del 30 de noviembre donde se votar
 imagen: /img/uploads/restricciones-29nov-portada-real.jpg
 imagen_texto: "Sede del Jurado Nacional de Elecciones en Lima. Foto de archivo de 2024."
 imagen_fuente: "Foto: Omar Vega Ramos (Ovruni) / Wikimedia Commons (CC BY-SA 4.0)."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "segunda-vuelta-restricciones"

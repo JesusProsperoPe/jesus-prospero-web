@@ -7,6 +7,7 @@ resumen: "Moquegua abre las jornadas el martes 24. Áncash debatirá el lunes 30
 imagen: /img/uploads/debates-23nov-portada-real.jpg
 imagen_texto: "Plaza de Armas de Moquegua, región que abre el calendario de debates. Foto de archivo de 2008."
 imagen_fuente: "Foto: Ibrehaut / Wikimedia Commons (CC BY-SA 4.0)."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "debates-regionales-calendario"

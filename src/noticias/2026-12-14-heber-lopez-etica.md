@@ -7,6 +7,7 @@ resumen: "La comisión decidirá si corresponde una denuncia de oficio contra el
 imagen: /img/uploads/heber-14dic-portada-real.jpg
 imagen_texto: "Vista de la Bajada Armendáriz y sus edificios. Foto de archivo de 2013."
 imagen_fuente: "Foto: Juaniotolp / Wikimedia Commons (CC BY-SA 3.0)."
+nota_actual: "/noticias/2026-12-16-legislatura-etica-21-diciembre/"
 tipo: Noticia
 exclusivo: false
 corto: "heber-lopez-etica-15-diciembre"

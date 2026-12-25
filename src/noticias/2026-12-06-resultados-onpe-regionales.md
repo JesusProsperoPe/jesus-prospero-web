@@ -7,6 +7,7 @@ resumen: "La ONPE difundió la consulta oficial tras la votación en 15 regiones
 imagen: /img/uploads/resultados-6dic-portada-real.jpg
 imagen_texto: "Sede del Jurado Nacional de Elecciones, en Lima. Foto de archivo de 2024."
 imagen_fuente: "Foto: Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0)."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "resultados-onpe-regionales-2026"

@@ -1,12 +1,13 @@
 ---
 title: "Minsa crea programa para integrar campañas, cirugías y atención a domicilio"
-titulo_seo: "Minsa en Acción: qué servicios reunirá el nuevo programa nacional de salud"
+titulo_seo: "Minsa en Acción: qué es, qué servicios ofrece y qué pasa con el SAMU y la Línea 113"
 temas: ["Minsa", "Salud pública", "Atención médica", "Presupuesto público"]
 date: 2026-12-19T19:00:00-05:00
-resumen: "El Decreto Supremo 024-2026-SA reúne ocho servicios complementarios bajo un programa nacional. El ministerio tendrá hasta 90 días para transferir recursos y aprobar su manual."
+resumen: "El Decreto Supremo 024-2026-SA junta ocho servicios, entre ellos la Línea 106, InfoSalud 113 y las cirugías para pacientes en espera. No trae presupuesto nuevo y tiene 90 días para ordenarse."
 imagen: /img/uploads/minsa-19dic-portada-real.jpg
 imagen_texto: "Hospital Nacional Arzobispo Loayza, en Lima, el 8 de octubre de 2026. Foto de archivo; no muestra actividades del programa."
 imagen_fuente: "Foto: El Surquillano / Wikimedia Commons (CC0)."
+actualizado: 2026-12-25T10:10:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: minsa-en-accion
@@ -33,19 +34,44 @@ carrusel:
   - titular: "Financiamiento"
     texto: "Se utilizará el presupuesto institucional del Minsa."
 ---
-El Ministerio de Salud creó el Programa Nacional Minsa en Acción mediante el [Decreto Supremo 024-2026-SA](https://busquedas.elperuano.pe/dispositivo/NL/2585391-4), publicado el sábado 19 de diciembre. La iniciativa reunirá servicios complementarios para atender prioritariamente a poblaciones con dificultades de acceso a la salud.
+El Ministerio de Salud creó el Programa Nacional Minsa en Acción con el [Decreto Supremo 024-2026-SA](https://busquedas.elperuano.pe/dispositivo/NL/2585391-4), publicado el sábado 19 de diciembre. **Reúne ocho servicios que ya existían y que dependían de cuatro oficinas distintas**, sin planificación, presupuesto ni evaluación comunes, según reconoce el propio decreto.
 
-La norma identifica ocho servicios. Entre ellos figuran las campañas médicas y oftalmológicas, las cirugías para pacientes en lista de espera, las teleconsultas y la atención domiciliaria. También incluye la atención prehospitalaria de la Línea 106, la orientación de InfoSalud 113, el abastecimiento de las boticas FARMAMINSA y los hospitales de campaña.
+## Los ocho servicios
+
+1. **Campañas de atención especializada:** médicas, oftalmológicas y quirúrgicas, con unidades móviles.
+2. **Cirugías** para pacientes en lista de espera, junto con hospitales e institutos especializados.
+3. **Hospital digital:** consultas, orientación y monitoreo a distancia.
+4. **Atención domiciliaria:** medicina, enfermería, rehabilitación, salud mental, cuidados paliativos y atención farmacéutica.
+5. **Emergencias fuera del hospital:** la **Línea 106** y el transporte asistido por tierra y aire.
+6. **Orientación sanitaria** por **InfoSalud, Línea 113**.
+7. **Medicamentos:** abastecimiento de las boticas FARMAMINSA.
+8. **Hospitales de campaña** en emergencias, desastres y zonas excluidas o dispersas.
 
 ![Entrada principal del Hospital Cayetano Heredia](/img/uploads/minsa-19dic-cayetano.jpg "Hospital Cayetano Heredia, 2022. Marcelo De la torre Sobrino / Wikimedia Commons, CC BY-SA 4.0. Archivo redimensionado.")
 
-El programa dependerá del Despacho Viceministerial de Prestaciones y Aseguramiento en Salud. Según el decreto, su intervención regional y local se dará cuando se verifique que los gobiernos de esos niveles no cuentan con la capacidad de respuesta necesaria. La coordinación se realizará con las autoridades sanitarias regionales y las redes integradas de salud de Lima.
+## ¿Qué pasa con el SAMU?
 
-La disposición establece hasta 90 días calendario para transferir los servicios y sus recursos. En ese periodo, las prestaciones continuarán con los procedimientos y contratos vigentes. El Minsa también deberá aprobar el manual de operaciones en un plazo máximo de 90 días.
+El nuevo programa asume la conducción de la atención de urgencias del ministerio. El decreto indica que las menciones al «SAMU» en otras normas se entenderán hechas a Minsa en Acción. Los gobiernos regionales conservan sus competencias, unidades y convenios de atención móvil de urgencias.
+
+También se desactiva la Unidad Funcional de Oferta Móvil, creada en 2024, y sus funciones pasan al programa.
+
+## ¿A quién atenderá?
+
+Trabajará en todo el país, con prioridad para quienes tienen dificultades de acceso. En regiones y distritos entrará **solo cuando se verifique que el gobierno regional o local no tiene capacidad suficiente**. La coordinación será con las direcciones regionales de salud y, en Lima Metropolitana, con las DIRIS.
+
+## Los plazos
+
+- **90 días calendario** para transferir servicios, bienes, contratos y personal. Mientras tanto, todo sigue con los procedimientos y contratos actuales.
+- **90 días calendario** para aprobar el manual de operaciones, que definirá su estructura.
+- El personal transferido mantiene su plaza, régimen y beneficios, incluida la compensación por guardias.
 
 ![Hospital Nacional Daniel Alcides Carrión, Callao](/img/uploads/minsa-19dic-carrion.jpg "Hospital Daniel Alcides Carrión, 2022. Camila Urquiso / Wikimedia Commons, CC BY-SA 4.0. Archivo redimensionado.")
 
-El financiamiento saldrá del presupuesto institucional del Minsa, sin recursos adicionales del Tesoro Público, señala el artículo 11. La norma no detalla en ese artículo una asignación específica para cada servicio. [Agencia Andina](https://andina.pe/agencia/noticia-minsa-crea-programa-para-acercar-servicios-medicos-a-poblacion-mas-vulnerable-1104363.aspx) informó sobre la creación del programa y las prestaciones previstas.
+## Lo que el decreto no dice
+
+**No hay dinero nuevo.** El artículo 11 señala que se financiará con el presupuesto del Minsa, sin recursos adicionales del Tesoro Público. La norma no asigna un monto a cada servicio.
+
+Tampoco detalla metas. El artículo 9 encarga la supervisión al Despacho Viceministerial de Prestaciones y Aseguramiento en Salud, según los indicadores y metas de un «Plan Inicial de Actuación» que el decreto no adjunta. No dice cuántas cirugías en espera se harán ni cuántos pacientes se atenderán a domicilio. Lo firman Keiko Fujimori y el ministro de Salud, Luis Dyer.
 
 **Fuentes:** [Decreto Supremo 024-2026-SA, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2585391-4) · [Agencia Andina](https://andina.pe/agencia/noticia-minsa-crea-programa-para-acercar-servicios-medicos-a-poblacion-mas-vulnerable-1104363.aspx).
 

@@ -7,6 +7,7 @@ resumen: "La propuesta figura en la agenda oficial. Canal N e Infobae sitúan el
 imagen: /img/uploads/etica-1dic-portada-real.jpg
 imagen_texto: "Fachada del Palacio Legislativo y monumento a Bolívar. Foto de archivo de 2008."
 imagen_fuente: "Foto: AgainErick / Wikimedia Commons (CC BY-SA 3.0)."
+nota_actual: "/noticias/2026-12-11-perez-mallqui-suspension/"
 tipo: Noticia
 exclusivo: false
 corto: "perez-mallqui-etica"

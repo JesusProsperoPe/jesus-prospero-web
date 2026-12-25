@@ -15,6 +15,9 @@ module.exports = {
   esNoticia: true,
   tipo: "Columna",   // Columna | Análisis | Opinión | Noticia (se elige en el panel)
   eleventyComputed: {
+    // Nota superada por otra más completa del mismo caso (nota_actual) o con fecha ya pasada (vencida):
+    // se conserva en la web con un aviso, pero no va a Google ni al sitemap
+    noindex: (data) => Boolean(data.noindex || data.nota_actual || data.vencida),
     permalink: (data) => `/noticias/${path.basename(data.page.inputPath, ".md")}/`,
     // Se puede elegir uno a mano en el panel (por ejemplo "holguin"); si no, se genera solo
     enlaceCorto: (data) => {

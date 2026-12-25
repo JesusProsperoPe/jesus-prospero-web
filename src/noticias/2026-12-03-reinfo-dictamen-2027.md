@@ -7,6 +7,7 @@ resumen: "El texto aprobado en Energía y Minas plantea extender el registro has
 imagen: /img/uploads/mapea-3dic-portada-real.jpg
 imagen_texto: "Imagen satelital de una zona de minería ilegal en el Perú, en enero de 2017. Imagen de archivo."
 imagen_fuente: "Foto: Planet Labs, Inc. / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "reinfo-dictamen-2027"

@@ -7,6 +7,7 @@ resumen: "Se elegirá a gobernadores y vicegobernadores. En cada circunscripció
 imagen: "/img/uploads/segunda-vuelta-regional-4k.jpg"
 imagen_texto: "Edificio del Jurado Nacional de Elecciones en Lima."
 imagen_fuente: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0). Foto de archivo, recortada y reducida a 3840 × 2160."
+vencida: true
 tipo: "Noticia"
 exclusivo: false
 corto: "segunda-vuelta-regional"

@@ -7,6 +7,7 @@ resumen: "La invitación fue aprobada por 70 votos contra 40. Después, el Pleno
 imagen: /img/uploads/espa-26nov-portada-real.jpg
 imagen_texto: "Palacio de Torre Tagle, sede de la Cancillería, en Lima. Foto de archivo de 2015."
 imagen_fuente: "Foto: Juan José Pacheco Ibarra / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-12-11-espa-censura-rechazada/"
 tipo: Noticia
 exclusivo: false
 corto: "espa-diputados-1-diciembre"

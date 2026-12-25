@@ -7,6 +7,7 @@ resumen: "El boletín prevé hasta 100 mm diarios en la costa norte y ráfagas c
 imagen: /img/uploads/lluvias-30nov-portada-real.jpg
 imagen_texto: "Anfiteatro de la Plaza de Armas de Tumbes. Foto de archivo de 2014."
 imagen_fuente: "Foto: Juan A. Morales C. / Wikimedia Commons (CC BY-SA 4.0)."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "lluvias-2-diciembre"

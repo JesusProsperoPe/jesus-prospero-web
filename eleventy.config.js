@@ -169,6 +169,13 @@ module.exports = function (eleventyConfig) {
     return (rutas || []).filter((r) => r !== url).map((r) => porUrl.get(r)).filter((x) => x && !x.data.exclusivo).slice(0, n);
   });
 
+  // Nota con esa dirección; si no existe, la compilación falla (evita avisos con enlaces rotos)
+  eleventyConfig.addFilter("porUrl", (lista, url) => {
+    const n = (lista || []).find((x) => x.url === url);
+    if (!n && (lista || []).length) throw new Error(`nota_actual apunta a una nota que no existe: ${url}`);
+    return n;
+  });
+
   // Video ↔ nota del mismo caso (_data/relacionados.json, elegidos a mano)
   eleventyConfig.addFilter("notasDelVideo", (notas, relacion, slug) => {
     const porUrl = new Map((notas || []).map((x) => [x.url, x]));

@@ -1,26 +1,27 @@
 ---
-title: "San Gabán: alcalde reporta 61 fallecidos por huaico y continúa la búsqueda"
-titulo_seo: "Huaico en San Gabán: alcalde reporta 61 fallecidos y siguen las labores de búsqueda"
+title: "San Gabán: suben a 70 los fallecidos por el huaico y unas 50 personas siguen desaparecidas"
+titulo_seo: "Huaico en San Gabán, Puno: 70 fallecidos, desaparecidos y qué reclaman las familias"
 temas: ["San Gabán", "Puno", "Huaicos", "Carretera Interoceánica Sur", "Ministerio de Defensa"]
 date: 2026-12-24T12:30:00-05:00
-resumen: "El alcalde de San Gabán informó de 61 fallecidos. El Ministerio Público había reportado 56 la víspera. El Gobierno mantiene las operaciones de búsqueda y el traslado aéreo de heridos."
-imagen: /img/uploads/san-gaban-24dic-portada.jpg
-imagen_texto: "Imagen generada con inteligencia artificial (referencial), a partir de una foto de archivo del puente Lechemayo. No muestra el huaico ni el tramo afectado."
-imagen_fuente: "Referencia: Amazonía Puno - Madre de Dios / Wikimedia Commons (CC BY 2.0). Imagen generada con inteligencia artificial (referencial), ampliada de 1672 × 941 a 3840 × 2160."
+resumen: "El alcalde Antonio Escobar informó de 70 fallecidos y de unas 50 personas buscadas por sus familias. Faltan agua, alimentos y transporte aéreo, y, según el alcalde, las empresas de buses no entregaron la lista de pasajeros."
+imagen: /img/uploads/san-gaban-24dic-portada-real.jpg
+imagen_texto: "Puente Lechemayo, en el distrito de San Gabán, en julio de 2011. Foto de archivo; no muestra el huaico ni el tramo afectado."
+imagen_fuente: "Foto: Amazonía Puno - Madre de Dios / Wikimedia Commons (CC BY 2.0), recortada."
+actualizado: 2026-12-25T10:10:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "huaico-san-gaban"
 carrusel:
-  - titular: "San Gabán: **61 fallecidos**"
-    texto: "El alcalde informó de la cifra este jueves. Continúa la búsqueda."
-    foto: /img/uploads/san-gaban-24dic-portada.jpg
-    foto_texto: "Imagen generada con inteligencia artificial (referencial)."
+  - titular: "San Gabán: **70 fallecidos**"
+    texto: "El alcalde dio la cifra el jueves 24. Unas 50 personas siguen desaparecidas."
+    foto: /img/uploads/san-gaban-24dic-puente.jpg
+    foto_texto: "Archivo del puente Lechemayo, 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
   - titular: "El huaico **en la Interoceánica**"
     texto: "El deslizamiento ocurrió la noche del lunes 21 en Puno."
     foto: /img/uploads/san-gaban-24dic-puente.jpg
     foto_texto: "Puente Lechemayo, archivo de 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
   - titular: "La cifra de **la Fiscalía**"
-    texto: "El Ministerio Público reportó 56 fallecidos y 60 desaparecidos el miércoles."
+    texto: "La Fiscalía confirmó al menos 64 fallecidos el jueves. Entre ellos hay seis menores."
     foto: /img/uploads/san-gaban-24dic-via.jpg
     foto_texto: "Interoceánica Sur, otro tramo. OSITRAN / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "La búsqueda **continúa**"
@@ -32,7 +33,7 @@ carrusel:
     foto: /img/uploads/san-gaban-24dic-via.jpg
     foto_texto: "Interoceánica Sur, otro tramo. OSITRAN, CC BY-SA 4.0."
   - titular: "Heridos **en Cusco**"
-    texto: "Cinco pacientes fueron atendidos en el hospital Antonio Lorena, según Andina."
+    texto: "Cinco pacientes fueron atendidos en el hospital Antonio Lorena, según La República."
     foto: /img/uploads/san-gaban-24dic-puente.jpg
     foto_texto: "Archivo del puente Lechemayo. Amazonía Puno - Madre de Dios, CC BY 2.0."
   - titular: "La vía **interrumpida**"
@@ -40,33 +41,56 @@ carrusel:
     foto: /img/uploads/san-gaban-24dic-via.jpg
     foto_texto: "Interoceánica Sur, otro tramo. OSITRAN, CC BY-SA 4.0."
   - titular: "Apoyo para **familias**"
-    texto: "El gobierno regional dispuso el envío de viviendas temporales y alimentos."
+    texto: "Se dispuso el envío de viviendas temporales y alimentos."
     foto: /img/uploads/san-gaban-24dic-puente.jpg
     foto_texto: "Archivo del puente Lechemayo. Amazonía Puno - Madre de Dios, CC BY 2.0."
   - titular: "Un balance **preliminar**"
     texto: "Las cifras corresponden a reportes de distintas horas y siguen en actualización."
-    foto: /img/uploads/san-gaban-24dic-portada.jpg
-    foto_texto: "Imagen generada con inteligencia artificial (referencial), basada en una foto de archivo."
+    foto: /img/uploads/san-gaban-24dic-puente.jpg
+    foto_texto: "Archivo del puente Lechemayo, 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
 ---
 
-**El alcalde de San Gabán, Antonio Escobar Leonardo, informó este jueves 24 de diciembre que el huaico dejó 61 fallecidos.** La búsqueda continúa en el distrito de Carabaya, Puno, según las declaraciones recogidas por [Radio Yaraví](https://radioyaravi.org.pe/noticia/nacional/puno-se-eleva-a-61-la-cifra-de-fallecidos-tras-huaico-en-san-gaban/). El balance es preliminar.
+**El huaico que sepultó un tramo de la carretera Interoceánica Sur en San Gabán, Puno, dejó 70 fallecidos, informó el alcalde del distrito, Antonio Escobar Leonardo, la noche del 24 de diciembre.** Unas 50 personas siguen siendo buscadas por sus familias, dijo a [La República](https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856). El balance es preliminar.
 
-La noche del miércoles 23, el [Ministerio Público](https://www.gob.pe/institucion/mpfn/noticias/1491861-puno-huaico-en-san-gaban-deja-56-fallecidos-y-60-desaparecidos) había comunicado 56 fallecidos y 60 desaparecidos. Las cifras corresponden a momentos y fuentes distintos. El deslizamiento ocurrió la noche del lunes 21 en la carretera Interoceánica Sur, en el sector Thiuni, cerca de Chacaneque.
+De los 70 cuerpos, 51 fueron identificados y entregados a sus familiares. Otros 19 estaban en la morgue de Macusani, pendientes de identificación. La Fiscalía había confirmado antes [al menos 64 fallecidos, entre ellos seis menores de edad](https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/).
 
-![Puente Lechemayo en San Gabán, fotografía de archivo](/img/uploads/san-gaban-24dic-puente.jpg "Puente Lechemayo, San Gabán, en 2011. Amazonía Puno - Madre de Dios, Wikimedia Commons, CC BY 2.0. Imagen de contexto; no muestra el huaico.")
+## Qué pasó
 
-## Rescate y atención médica
+El deslizamiento ocurrió la noche del lunes 21 de diciembre en el sector Thiuni, cerca del centro poblado de Chacaneque, en la provincia de Carabaya. El lodo y las piedras alcanzaron a dos buses interprovinciales, combis y autos particulares. También destruyó 19 viviendas y dejó 52 damnificados, según el COER Puno, cuyo reporte recogió [Infobae](https://www.infobae.com/peru/2026/12/23/huaico-en-puno-115-rescatistas-buscan-a-60-desaparecidos-entre-el-lodo-y-los-vehiculos-sepultados-en-san-gaban/).
 
-El [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno) informó el miércoles del despliegue de tres helicópteros, un avión y alrededor de 115 militares especializados. La entidad señaló que las operaciones aéreas permitieron evacuar a más de 50 heridos. El alcalde cuestionó el apoyo aéreo recibido, según Radio Yaraví. El comunicado de Defensa no precisa la hora de llegada de cada aeronave.
+La vía quedó cortada a lo largo de unos 2,4 kilómetros, de acuerdo con la [Presidencia del Consejo de Ministros](https://elperuano.pe/noticia/311758-pcm-gobierno-intensifica-respuesta-ante-emergencia-en-san-gaban). El tránsito entre Puno y Madre de Dios por ese tramo está restringido.
 
-[Agencia Andina](https://andina.pe/agencia/noticia-cusco-cinco-heridos-huaico-puno-son-atendidos-hospital-regional-antonio-llerena-1104957.aspx) informó este jueves que cinco pacientes recibían atención especializada en el hospital Antonio Lorena, en Cusco. El gobierno regional de Puno también dispuso el envío de personal de salud, ambulancias y una clínica móvil, así como viviendas temporales y ayuda para las familias afectadas, de acuerdo con [Andina](https://andina.pe/agencia/noticia-tragedia-san-gaban-personal-y-asistencia-medica-regional-atiende-a-damnificados-1104948.aspx).
+## Cómo fue subiendo la cifra
+
+| Fecha | Fallecidos | Quién lo informó |
+|---|---|---|
+| Martes 22 | 23 | Ministro Marco Vinelli |
+| Miércoles 23, mañana | 54 | COER Puno |
+| Miércoles 23, noche | 56 | Ministerio Público |
+| Jueves 24 | 61 y luego 64 | Alcalde de San Gabán |
+| Jueves 24, noche | 70 | Alcalde de San Gabán |
+
+## Por qué no se sabe cuántos faltan
+
+No hay una lista completa de pasajeros. Las empresas de transporte no la entregaron, según el alcalde, y el número de desaparecidos sale de lo que cuentan los familiares. Varios viajaron desde otras regiones y han dicho que no se irán hasta encontrar a los suyos.
 
 ![Carretera Interoceánica Sur, tramo distinto al afectado](/img/uploads/san-gaban-24dic-via.jpg "Carretera Interoceánica Sur, tramo 2. OSITRAN / Wikimedia Commons, CC BY-SA 4.0. Fotografía de archivo de otro tramo.")
 
-## Una vía que sigue bajo evaluación
+## Lo que reclaman en la zona
 
-El reporte regional del miércoles registró cerca de dos kilómetros de carretera afectados. También consignó daños en viviendas y cortes de servicios básicos. La [Defensoría del Pueblo](https://www.defensoria.gob.pe/defensoria-del-pueblo-articula-acciones-para-atender-emergencia-por-huaico-en-san-gaban/) pidió mantener las labores de búsqueda, la atención a los afectados y la rehabilitación de la vía.
+- **Helicópteros.** El alcalde criticó que llegaran dos de los tres ofrecidos, de acuerdo con [El Búho](https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-64-y-familias-claman-por-puente-aereo-y-abastecimiento/). El [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno) había informado del despliegue de tres, un avión y unos 115 militares.
+- **Traslado de los cuerpos.** El fiscal Emil Mamani Paredes dijo que se dieron «falsas expectativas», porque los helicópteros llegaron «básicamente para traslado de heridos, no para traslado de cadáveres», recogió El Comercio.
+- **Heridos cargados a pie.** Brigadas llevaron a tres personas caminando por un tramo de la carretera, bajo la lluvia, hasta el hospital de Macusani.
+- **Agua, comida y combustible.** El regidor Mauro Sucapuca pidió abastecimiento para las ollas comunes. Los servicios de agua, luz y telefonía seguían cortados el jueves.
 
-**Fuentes:** [Ministerio Público](https://www.gob.pe/institucion/mpfn/noticias/1491861-puno-huaico-en-san-gaban-deja-56-fallecidos-y-60-desaparecidos) · [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno) · [Radio Yaraví](https://radioyaravi.org.pe/noticia/nacional/puno-se-eleva-a-61-la-cifra-de-fallecidos-tras-huaico-en-san-gaban/) · [Andina](https://andina.pe/agencia/noticia-tragedia-san-gaban-personal-y-asistencia-medica-regional-atiende-a-damnificados-1104948.aspx).
+Mineros de Ollachea se sumaron a la búsqueda y ofrecieron alimentos y agua. El alcalde advirtió que los trabajos podían suspenderse por las fiestas, por falta de condiciones.
 
-**Imágenes de archivo:** [Puente Lechemayo](https://commons.wikimedia.org/wiki/File:Puente_Lechemayo,_San_Gab%C3%A1n.jpg), Amazonía Puno - Madre de Dios, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Portada generada con IA a partir de esa referencia, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). [Carretera Interoceánica Sur](https://commons.wikimedia.org/wiki/File:IIRSA_SUR_T2.jpg), OSITRAN, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recorte y reducción.
+## Dónde están los heridos
+
+Los pacientes fueron derivados a Macusani, Mazuco, Puerto Maldonado y Cusco, porque el establecimiento de salud de San Gabán colapsó, según El Búho. Cinco de ellos, incluidas dos niñas, llegaron al hospital Antonio Lorena, en Cusco, de acuerdo con La República. El gobierno regional envió ambulancias, una clínica móvil y brigadas, [informó Andina](https://andina.pe/agencia/noticia-tragedia-san-gaban-personal-y-asistencia-medica-regional-atiende-a-damnificados-1104948.aspx).
+
+La [Defensoría del Pueblo](https://www.defensoria.gob.pe/defensoria-del-pueblo-articula-acciones-para-atender-emergencia-por-huaico-en-san-gaban/) pidió mantener la búsqueda y la atención a los afectados.
+
+**Fuentes:** [La República](https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856) · [El Comercio](https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/) · [El Búho](https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-64-y-familias-claman-por-puente-aereo-y-abastecimiento/) · [El Peruano, PCM](https://elperuano.pe/noticia/311758-pcm-gobierno-intensifica-respuesta-ante-emergencia-en-san-gaban) · [Ministerio Público](https://www.gob.pe/institucion/mpfn/noticias/1491861-puno-huaico-en-san-gaban-deja-56-fallecidos-y-60-desaparecidos) · [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno).
+
+**Imágenes de archivo:** portada, [puente Lechemayo](https://commons.wikimedia.org/wiki/File:Puente_Lechemayo,_San_Gab%C3%A1n.jpg), Amazonía Puno - Madre de Dios, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada. Interior, [carretera Interoceánica Sur](https://commons.wikimedia.org/wiki/File:IIRSA_SUR_T2.jpg), OSITRAN, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

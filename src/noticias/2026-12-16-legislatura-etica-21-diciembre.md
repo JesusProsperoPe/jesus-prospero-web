@@ -1,13 +1,13 @@
 ---
-title: "Heber López suspendido 120 días: así terminó la legislatura ampliada para casos de Ética"
-titulo_seo: "Heber López: Diputados lo suspende 120 días sin sueldo con 93 votos. Cronología del caso"
+title: "Heber López: juez rechaza el acuerdo de cinco meses de pena suspendida; Diputados ya lo suspendió 120 días"
+titulo_seo: "Heber López: juez rechaza acuerdo con la Fiscalía por conducir ebrio. Cronología del caso"
 temas: ["Congreso", "Comisión de Ética", "Heber López", "Cámara de Diputados"]
 date: 2026-12-16T08:21:00-05:00
-resumen: "El Congreso amplió la legislatura hasta el 21 de diciembre solo para informes de Ética. Ese día, el Pleno de Diputados suspendió al diputado de Obras por conducir ebrio en Miraflores: 93 votos a favor, 2 en contra y 13 abstenciones."
+resumen: "El juez supremo Juan Carlos Checkley desaprobó el acuerdo entre la Fiscalía y el diputado de Obras. El proceso penal sigue. El 21 de diciembre, el Pleno lo suspendió 120 días con 93 votos a favor."
 imagen: /img/uploads/legislatura-16dic-portada-real.jpg
 imagen_texto: "Fachada del Congreso durante la ceremonia por su 202 aniversario, el 20 de septiembre de 2024. Foto de archivo; no muestra la sesión de diciembre de 2026."
 imagen_fuente: "Foto: GORE Callao / Wikimedia Commons (dominio público)."
-actualizado: 2026-12-24T09:40:00-05:00
+actualizado: 2026-12-25T10:10:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "legislatura-21-diciembre-etica"
@@ -49,9 +49,21 @@ carrusel:
     foto: /img/uploads/legislatura-16dic-decreto-inicio.jpg
     foto_texto: "Decreto que amplió la legislatura, 15 de diciembre de 2026. Congreso / El Comercio."
 ---
-**El Pleno de la Cámara de Diputados suspendió por 120 días de legislatura a Heber López Letona**, del Partido Cívico Obras, el lunes 21 de diciembre. La resolución tuvo **93 votos a favor, 2 en contra y 13 abstenciones**, según el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/). La sanción incluye el descuento de sus haberes. RPP reportó tres abstenciones; aquí se usa la cifra oficial.
+**El juez supremo Juan Carlos Checkley rechazó el acuerdo entre la Fiscalía y el diputado Heber López Letona, del Partido Cívico Obras, para cerrar su caso penal por conducir ebrio con cinco meses de pena suspendida.** El proceso continúa, informaron [El Comercio](https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/) e [Infobae](https://www.infobae.com/peru/2026/12/25/pj-rechaza-acuerdo-entre-fiscalia-y-heber-lopez-para-condenarlo-5-meses-por-conducir-en-estado-de-ebriedad/) el 25 de diciembre.
 
-Fue el último día de una legislatura que se había alargado con ese único fin.
+## Qué decía el acuerdo y por qué no pasó
+
+López aceptaba el delito de conducción en estado de ebriedad. A cambio, recibía cinco meses de prisión suspendida, tres años sin poder conducir y una reparación civil de S/ 5.500, que ya pagó.
+
+El juez consideró que un acuerdo no lo exime de revisar si los hechos están bien calificados. Observó que la Fiscalía mencionaba la presunta fuga, la persecución y el choque con un vehículo policial, pero no los imputaba como delito. La defensa apeló y resolverá la Sala Penal Permanente de la Corte Suprema, según El Comercio.
+
+Ese diario informa, además, que sigue pendiente la imputación por **resistencia a la autoridad**, un delito con penas de cinco a ocho años de cárcel según el artículo 368 del Código Penal. López admitió que manejó ebrio, pero [niega haberse fugado](https://caretas.pe/politica/heber-lopez-admite-conduccion-ebrio-niega-fuga-accidente).
+
+## La suspensión en el Congreso
+
+El Pleno de la Cámara de Diputados lo suspendió por **120 días de legislatura** el lunes 21 de diciembre. La resolución tuvo **93 votos a favor, 2 en contra y 13 abstenciones**, según el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/). La sanción incluye el descuento de sus haberes. RPP reportó tres abstenciones; aquí se usa la cifra oficial.
+
+Fue el último día de una legislatura que se había alargado con ese único fin. La sanción quedó formalizada en la [Resolución Legislativa 003-2026-2027-CD](https://rpp.pe/politica/congreso/camara-de-diputados-oficializo-suspension-de-heber-lopez-por-120-dias-de-legislatura-noticia-1724032). Como se cuenta en días de legislatura, empezaría a correr en marzo, tras el receso, de acuerdo con fuentes del Congreso citadas por El Comercio.
 
 ## Por qué lo sancionaron
 
@@ -68,6 +80,7 @@ López es el **segundo diputado suspendido por un caso de Ética** en este perio
 - **13 de diciembre:** la Policía interviene al diputado en Miraflores.
 - **15 de diciembre:** [Ética abre un procedimiento por flagrancia](/n/heber-lopez-etica-flagrancia) y el Congreso firma el decreto que amplía la legislatura.
 - **21 de diciembre:** el Pleno aprueba la suspensión.
+- **25 de diciembre:** se conoce que el juez Checkley rechazó el acuerdo con la Fiscalía.
 
 ## La legislatura que se alargó por Ética
 
@@ -81,8 +94,8 @@ El plazo se abrió mientras avanzaba el caso López. Albañil anunció en [RPP](
 
 ![Cierre del decreto con la agenda restringida y la firma de Miguel Torres.](/img/uploads/legislatura-16dic-decreto-cierre.jpg "Artículo único, agenda fija y firma del decreto de ampliación. Fuente: Congreso de la República; reproducción documental publicada por RPP.")
 
-La ampliación dio margen para completar el trámite antes del cierre. Sin ella, la decisión habría quedado para después de la legislatura.
+La legislatura terminaba el 15 de diciembre. La ampliación permitió votar el caso el 21.
 
-**Fuentes:** [Congreso: suspensión de Heber López](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/) · [RPP: votación y defensa](https://rpp.pe/politica/congreso/heber-lopez-camara-de-diputados-aprobo-suspender-por-120-dias-por-manejar-en-estado-de-ebriedad-noticia-1723795) · [Documento del Congreso reproducido por El Comercio](https://elcomercio.pe/politica/congreso/oscar-reto-presidente-de-la-camara-de-diputados-convocara-a-un-periodo-de-sesion-extraordinario-para-evaluar-caso-de-heber-lopez-comision-de-etica-ultimas-noticia/) · [Congreso, anuncio institucional](https://x.com/congresoperu/status/2133026983734919181) · [Andina](https://andina.pe/agencia/noticia-congreso-amplia-legislatura-ordinaria-del-16-al-21-del-presente-mes-1103943.aspx) · [RPP, decreto](https://rpp.pe/politica/congreso/congreso-amplia-primera-legislatura-ordinaria-hasta-el-21-de-diciembre-noticia-1722988) · [RPP, entrevista a Henry Albañil y cronograma](https://rpp.pe/politica/congreso/comision-de-etica-acelera-sancion-contra-diputado-heber-lopez-noticia-1722982).
+**Fuentes:** [El Comercio: rechazo del acuerdo](https://elcomercio.pe/politica/heber-lopez-juez-rechaza-terminacion-anticipada-que-contemplaba-cinco-meses-de-pena-suspendida-por-conducir-ebrio-noticia/) · [Infobae: razones del juez](https://www.infobae.com/peru/2026/12/25/pj-rechaza-acuerdo-entre-fiscalia-y-heber-lopez-para-condenarlo-5-meses-por-conducir-en-estado-de-ebriedad/) · [Congreso: suspensión de Heber López](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-suspende-por-120-dias-de-legislatura-a-heber-lopez-letona/) · [RPP: votación y defensa](https://rpp.pe/politica/congreso/heber-lopez-camara-de-diputados-aprobo-suspender-por-120-dias-por-manejar-en-estado-de-ebriedad-noticia-1723795) · [Documento del Congreso reproducido por El Comercio](https://elcomercio.pe/politica/congreso/oscar-reto-presidente-de-la-camara-de-diputados-convocara-a-un-periodo-de-sesion-extraordinario-para-evaluar-caso-de-heber-lopez-comision-de-etica-ultimas-noticia/) · [Congreso, anuncio institucional](https://x.com/congresoperu/status/2133026983734919181) · [Andina](https://andina.pe/agencia/noticia-congreso-amplia-legislatura-ordinaria-del-16-al-21-del-presente-mes-1103943.aspx) · [RPP, decreto](https://rpp.pe/politica/congreso/congreso-amplia-primera-legislatura-ordinaria-hasta-el-21-de-diciembre-noticia-1722988) · [RPP, entrevista a Henry Albañil y cronograma](https://rpp.pe/politica/congreso/comision-de-etica-acelera-sancion-contra-diputado-heber-lopez-noticia-1722982).
 
 **Imágenes:** portada, [fachada del Congreso](https://commons.wikimedia.org/wiki/File:202_ANIVERSARIO_DEL_CONGRESO_DE_LA_REPUBLICA.jpg), de GORE Callao, 20 de septiembre de 2024, dominio público, recortada. Las imágenes interiores reproducen el decreto del Congreso difundido por [El Comercio](https://cloudfront-us-east-1.images.arcpublishing.com/elcomercio/OZUDEYDTQNBWDOKFOWVXK4KSJI.jpg) y [RPP](https://f.rpp-noticias.io/2026/12/15/1939917img-20261215-wa0080-20261215213746.jpg).

@@ -7,6 +7,7 @@ resumen: "La Comisión de Constitución, Reglamento y Relaciones Exteriores acor
 imagen: /img/uploads/espa-senado-24nov-portada-real.jpg
 imagen_texto: "Salón de Embajadores del Palacio de Torre Tagle. Foto de archivo de 2008."
 imagen_fuente: "Foto: Ministerio de Relaciones Exteriores / Wikimedia Commons (CC BY-SA 2.0)."
+nota_actual: "/noticias/2026-12-11-espa-censura-rechazada/"
 tipo: Noticia
 exclusivo: false
 corto: "espa-senado-1-diciembre"

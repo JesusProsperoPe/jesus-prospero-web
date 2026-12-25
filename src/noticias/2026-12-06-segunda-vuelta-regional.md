@@ -7,6 +7,7 @@ resumen: "Más de 12,4 millones de electores están convocados para definir las 
 imagen: /img/uploads/regional-6dic-portada-real.jpg
 imagen_texto: "Fachada de la Oficina Nacional de Procesos Electorales en Lima. Foto de archivo de 2014."
 imagen_fuente: "Foto: María Loaiza / Wikimedia Commons (CC BY-SA 4.0)."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "segunda-vuelta-regional-6-diciembre"

@@ -7,6 +7,7 @@ resumen: "El dictamen mantiene el fin del proceso actual para el 31 de diciembre
 imagen: /img/uploads/mape-11dic-portada-real.jpg
 imagen_texto: "La Rinconada, centro minero de Ananea, en Puno. Foto de archivo de 2011; no identifica a operadores del Reinfo."
 imagen_fuente: "Foto: Wikimedia Commons (CC0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "mape-senado-adecuacion-2027"

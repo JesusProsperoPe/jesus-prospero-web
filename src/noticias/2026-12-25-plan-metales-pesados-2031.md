@@ -1,12 +1,13 @@
 ---
-title: "Gobierno amplía hasta 2031 el plan para atender a población expuesta a metales pesados"
-titulo_seo: "Perú amplía hasta 2031 el plan por metales pesados tras ejecutar cerca del 50 % de actividades"
+title: "Metales pesados: el Gobierno alarga hasta 2031 un plan que solo cumplió la mitad, y sin más dinero"
+titulo_seo: "Plan de metales pesados hasta 2031: solo se cumplió el 50 % y no habrá más presupuesto"
 temas: ["Salud pública", "Medio ambiente", "Metales pesados", "Gobierno"]
 date: 2026-12-25T06:00:26-05:00
-resumen: "El decreto publicado el 24 de diciembre extiende el plan cinco años. El balance oficial de 2022 a 2025 registró cerca de la mitad de las actividades ejecutadas."
-imagen: /img/uploads/metales-25dic-portada.jpg
-imagen_texto: "Vista referencial del tajo de Cerro de Pasco. Imagen generada con inteligencia artificial a partir de una fotografía de archivo."
-imagen_fuente: "Referencia: HighVoltage 5576 / Wikimedia Commons, CC BY-SA 4.0. Adaptación referencial."
+resumen: "El Decreto Supremo 014-2026-MINAM extiende cinco años el plan para la población expuesta. El balance oficial reconoce que se ejecutó cerca del 50 % de las actividades. La Defensoría había pedido presupuesto suficiente."
+imagen: /img/uploads/metales-25dic-portada-real.jpg
+imagen_texto: "Tajo de Cerro de Pasco, junto a las viviendas de la ciudad, en marzo de 2022. Foto de archivo."
+imagen_fuente: "Foto: HighVoltage 5576 / Wikimedia Commons (CC BY-SA 4.0), recortada."
+actualizado: 2026-12-25T10:10:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "plan-metales-pesados-2031"
@@ -49,22 +50,47 @@ carrusel:
     foto_texto: "Cerro de Pasco, archivo de 2022. HighVoltage 5576 / Wikimedia Commons, CC BY-SA 4.0."
 ---
 
-**El Gobierno amplió por cinco años el plan multisectorial para la población expuesta a metales pesados, metaloides y otras sustancias químicas tóxicas.** El Decreto Supremo 014-2026-MINAM, [publicado el 24 de diciembre en El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2586752-1), extiende su vigencia del 25 de diciembre de 2026 al 25 de diciembre de 2031.
+**El Gobierno amplió por cinco años el plan para atender a la población expuesta a metales pesados, después de admitir que apenas se ejecutó la mitad.** El [Decreto Supremo 014-2026-MINAM](https://busquedas.elperuano.pe/dispositivo/NL/2586752-1), publicado el 24 de diciembre, lleva su vigencia hasta el 25 de diciembre de 2031. La norma precisa que la ampliación no recibirá recursos adicionales del Tesoro Público.
 
-La decisión llega después de un balance oficial de la implementación entre 2022 y 2025. Según los considerandos del decreto, se había ejecutado aproximadamente el 50 % de las actividades programadas, mientras que el 37 % estaba en proceso y el 13 % seguía pendiente. La Comisión Multisectorial aprobó ese balance en julio de 2026.
+## La mitad del plan quedó sin cumplir
 
-![Tajo de Cerro de Pasco en marzo de 2022](/img/uploads/metales-25dic-pasco.jpg "HighVoltage 5576 / Wikimedia Commons, CC BY-SA 4.0. Foto de archivo recortada.")
+El plan se aprobó en diciembre de 2021, con el Decreto Supremo 037-2021-MINAM. Tiene 81 actividades. El balance de 2022 a 2025, que figura en los considerandos del nuevo decreto, es este:
 
-## Qué cambia con la ampliación
+| Estado de las actividades | Porcentaje aproximado |
+|---|---|
+| Ejecutadas | 50 % |
+| En proceso | 37 % |
+| Pendientes | 13 % |
 
-El decreto actualiza los plazos y los instrumentos de seguimiento del plan. El documento señala que este comprende 81 actividades, organizadas en tres ejes estratégicos, seis objetivos generales y catorce específicos.
+La comisión encargada del seguimiento acordó pedir la ampliación en su sesión del 2 de julio de 2026. Preside esa comisión la Presidencia del Consejo de Ministros, y el Ministerio del Ambiente tiene la secretaría técnica.
 
-Las entidades de los tres niveles de gobierno deberán ejecutar las acciones que correspondan a sus competencias. La Presidencia del Consejo de Ministros preside la comisión de seguimiento y el Ministerio del Ambiente ejerce su secretaría técnica, a través de la Dirección General de Calidad Ambiental.
+## Lo que advirtió la Defensoría
 
-## Cómo se financiará
+El 4 de julio, dos días después de esa sesión, la [Defensoría del Pueblo](https://www.defensoria.gob.pe/wp-content/uploads/2026/07/NP-344-2026-DP.pdf) expresó su preocupación por el «limitado avance» del plan. Sostuvo que ampliarlo no debía convertirse en una postergación de las obligaciones del Estado y pidió, entre otras cosas:
 
-El artículo 3 establece que la ejecución será progresiva y se financiará con los presupuestos institucionales disponibles y fuentes cooperantes, según corresponda. La norma señala que la ampliación no demandará recursos adicionales al Tesoro Público. [Infobae también recogió el balance y el alcance de la prórroga](https://www.infobae.com/peru/2026/12/24/el-gobierno-de-peru-prorroga-otros-cinco-anos-su-plan-de-atencion-a-poblaciones-expuestas-a-metales-pesados/).
+- asignar presupuesto suficiente;
+- priorizar los territorios críticos;
+- fijar metas claras, plazos verificables y responsables definidos;
+- medir resultados concretos en la salud de las personas.
+
+La institución recordó que el daño es mayor en niños, gestantes, adultos mayores y pueblos indígenas.
 
 ![Complejo metalúrgico de La Oroya en 2008](/img/uploads/metales-25dic-oroya.jpg "Tours Centro Peru / Wikimedia Commons, CC BY 3.0. Foto de archivo.")
 
-La portada es una imagen generada con inteligencia artificial (referencial) basada en la [fotografía de HighVoltage 5576](https://commons.wikimedia.org/wiki/File:Mina_Cerro_de_Pasco1.jpg), bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La adaptación conserva esa licencia. La imagen interior del tajo procede de la misma fotografía original. La imagen de La Oroya es de [Tours Centro Peru](https://commons.wikimedia.org/wiki/File:La_Oroya,_Peru_-_panoramio_-_Tours_Centro_Peru_(4).jpg), bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recortada para web. Ambas son fotografías de archivo.
+## Qué cambia y qué no con el decreto
+
+**Cambia el calendario.** La actualización se limita a adecuar los plazos y los instrumentos de seguimiento, dice el artículo 1. También se actualizan los indicadores y sus fichas técnicas, cuyo detalle va en un anexo. El decreto no anuncia cambios en los ejes, los objetivos ni las 81 actividades.
+
+**No cambia el dinero.** El artículo 3 establece que la ejecución será progresiva, con el presupuesto que cada entidad ya tenga y con cooperación, cuando corresponda.
+
+**Quiénes deben ejecutarlo.** Las entidades del Gobierno nacional, los gobiernos regionales y las municipalidades, cada una dentro de sus competencias.
+
+## Lo que falta responder
+
+El decreto no explica en su parte principal por qué la mitad de las actividades no se terminó ni qué entidades se atrasaron. Tampoco fija una partida propia. Con el mismo esquema de financiamiento, la pregunta es qué hará que los próximos cinco años resulten distintos.
+
+El problema no es solo de Cerro de Pasco o La Oroya. En la web hemos contado otros dos casos de contaminación minera en video: [los relaves a cinco metros del río Rímac](/videos/veneno-minero-a-5-metros-del-rimac/) y [el desastre de la minera Aruntani, cuya remediación empieza a pagar el Estado](/videos/su-exempresa-contamino-y-lo-paga-el-estado/).
+
+**Fuentes:** [Decreto Supremo 014-2026-MINAM, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2586752-1) · [Defensoría del Pueblo, nota de prensa 344-2026](https://www.defensoria.gob.pe/wp-content/uploads/2026/07/NP-344-2026-DP.pdf) · [Infobae](https://www.infobae.com/peru/2026/12/24/el-gobierno-de-peru-prorroga-otros-cinco-anos-su-plan-de-atencion-a-poblaciones-expuestas-a-metales-pesados/).
+
+**Imágenes:** portada, [tajo de Cerro de Pasco](https://commons.wikimedia.org/wiki/File:Mina_Cerro_de_Pasco1.jpg), de HighVoltage 5576, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. Interior, [La Oroya](https://commons.wikimedia.org/wiki/File:La_Oroya,_Peru_-_panoramio_-_Tours_Centro_Peru_(4).jpg), de Tours Centro Peru, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recortada.

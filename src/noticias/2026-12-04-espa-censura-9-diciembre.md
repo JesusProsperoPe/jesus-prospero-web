@@ -7,6 +7,7 @@ resumen: "La Junta de Portavoces fijó una hora de debate para la moción 1259, 
 imagen: /img/uploads/espa-censura-4dic-portada-real.jpg
 imagen_texto: "Carlos Espá, a la derecha, entrega a Marco Rubio la condecoración del Sol del Perú, en Lima, el 10 de septiembre de 2026. Foto de archivo."
 imagen_fuente: "Foto: Freddie Everett / Wikimedia Commons (dominio público)."
+nota_actual: "/noticias/2026-12-11-espa-censura-rechazada/"
 tipo: Noticia
 exclusivo: false
 corto: "espa-censura-9-diciembre"

@@ -7,6 +7,7 @@ resumen: "El presidente del Senado dijo que aún esperaba el expediente de Diput
 imagen: /img/uploads/confemin-7dic-portada-real.jpg
 imagen_texto: "Hemiciclo del Congreso del Perú durante una sesión de 2018. Foto de archivo."
 imagen_fuente: "Foto: Ministerio Público / Wikimedia Commons (CC BY 2.0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "reinfo-senado-receso"

@@ -7,6 +7,7 @@ resumen: "La comisión aprobó por unanimidad iniciar el procedimiento contra el
 imagen: /img/uploads/heber-15dic-portada-real.jpg
 imagen_texto: "Fachada del Congreso del Perú vista desde la avenida Abancay. Foto de archivo de 2022."
 imagen_fuente: "Foto: Dessiré Ivonne Gabriel Tenorio / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-12-16-legislatura-etica-21-diciembre/"
 tipo: Noticia
 exclusivo: false
 corto: "heber-lopez-etica-flagrancia"
