@@ -2,6 +2,7 @@ const markdownIt = require("markdown-it");
 const imagenes = require("./imagenes.js");
 const textosVideos = require("./src/_data/textosVideos.js");
 const introTemas = require("./src/_data/introTemas.json");
+const correcciones = require("./textos-videos/correcciones.json");
 const md = markdownIt({ html: false, linkify: true, typographer: false });
 
 module.exports = function (eleventyConfig) {
@@ -156,7 +157,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("videosVisibles", (api) => {
     const todo = api.getAll();
     const lista = (todo.length && todo[0].data.videos) || [];
-    return lista.filter((v) => !v.oculto && conTexto(v)).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+    // En la web no se repite un dato que ya sabemos equivocado, aunque la descripción de YouTube aún lo tenga
+    const corregido = (v) => {
+      const c = correcciones[v.slug];
+      if (!c) return v;
+      return { ...v, descripcion: c.texto || c.cambios.reduce((t, [a, b]) => t.replace(a, b), v.descripcion) };
+    };
+    return lista.filter((v) => !v.oculto && conTexto(v)).map(corregido).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
   });
   eleventyConfig.addFilter("otrosVideos", (lista, id, n) => (lista || []).filter((v) => v.id !== id).slice(0, n));
   eleventyConfig.addFilter("duracion", (s) => {

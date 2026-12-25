@@ -1037,6 +1037,7 @@ dialog::backdrop { background: rgb(17 17 17 / .6); }
   .rejilla-videos .tarjeta { padding: 0; border-bottom: 0; }
   .rejilla-videos .tarjeta-enlace { grid-template-columns: minmax(0, 1fr) !important; gap: 10px; }
   .rejilla-videos h3 { font-size: 16px !important; }
+  .tarjeta-video:not(.tarjeta-destacada) .tarjeta-resumen { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; font-size: 14px; }
   .video-play { width: 44px; height: 44px; }
 }
 
