@@ -8,7 +8,7 @@ imagen: "/img/uploads/palacio-justicia-lima-art-dino-4k.jpg"
 imagen_texto: "El Palacio de Justicia de Lima, sede del Poder Judicial."
 imagen_fuente: "Foto: Art DiNo / Wikimedia Commons (CC BY-SA 2.0). Recorte 16:9 a 3840 × 2160."
 tipo: Columna
-exclusivo: true
+exclusivo: false
 ---
 
 Montesquieu escribió *El espíritu de las leyes* para que nadie tuviera todo el poder en la mano. Fernando Rospigliosi encontró una variante más práctica. **Escribe las leyes, y si un juez no les encuentra el espíritu, lo manda a la Junta Nacional de Justicia.**

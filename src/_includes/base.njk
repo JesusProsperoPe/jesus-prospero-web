@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if titulo_seo %}{{ titulo_seo }}{% elif title %}{{ title }} · {{ site.nombre }}{% else %}{{ site.nombre }}{% if site.lema %} · {{ site.lema }}{% endif %}{% endif %}</title>
-<meta name="description" content="{{ resumen or site.descripcion }}">
+{% set numPagina = (" · Página " + (pagination.pageNumber + 1)) if (page.url and "/pagina/" in page.url) else "" %}
+<title>{% if titulo_seo %}{{ titulo_seo }}{{ numPagina }}{% elif title %}{{ title }} · {{ site.nombre }}{% else %}{{ site.nombre }}{% if site.lema %} · {{ site.lema }}{% endif %}{% endif %}</title>
+<meta name="description" content="{{ resumen or site.descripcion }}{{ numPagina }}">
 <meta name="theme-color" content="#ffffff">
 {# Con menos de 6 viñetas, la sección no sale en el menú, la portada ni Google. Vuelve sola al llegar a 6 #}
 {% if noindex or (page.url and page.url.startsWith("/vinetas/") and collections.vinetas.length < 6) or (page.url == "/trolletines/" and not collections.trolletines.length) or (page.url == "/noticias/" and not collections.soloNoticias.length) %}<meta name="robots" content="noindex">
@@ -64,7 +65,9 @@
 {% endif %}
 <meta name="google-site-verification" content="szW6kFXdRopNDHDxwuyxHy2PH_a48lUlldJ2snFbc7E">
 <meta name="google-adsense-account" content="ca-pub-4024662288990496">
-{# Los suscriptores leen sin anuncios: la cookie la pone el servidor cuando la suscripción está activa #}
+{# Anuncios solo donde hay contenido propio: portada, notas vigentes y videos con texto. Google los prohíbe
+   en pantallas de acceso, pago, error, navegación o casi vacías. Los suscriptores leen sin anuncios. #}
+{% if page.url and not noindex and not exclusivo and (page.url == "/" or page.url.startsWith("/noticias/2") or esVideo) %}
 <script>
   if (!/(?:^|;\s*)jp_sin_anuncios=1/.test(document.cookie)) {
     var ads = document.createElement("script");
@@ -74,6 +77,7 @@
     document.head.appendChild(ads);
   }
 </script>
+{% endif %}
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>

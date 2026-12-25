@@ -9,7 +9,7 @@
 
   if (motivo === "suscribirse") {
     document.getElementById("ingreso-motivo").textContent =
-      "Para suscribirte necesitas una cuenta. Así tu suscripción queda guardada y lees las notas exclusivas desde cualquier celular o computadora.";
+      "Para suscribirte necesitas una cuenta. Así tu suscripción queda guardada y navegas sin anuncios desde cualquier celular o computadora.";
   } else if (motivo === "comentar") {
     document.getElementById("ingreso-motivo").textContent = "Para comentar en las notas necesitas una cuenta. Es gratis.";
   }

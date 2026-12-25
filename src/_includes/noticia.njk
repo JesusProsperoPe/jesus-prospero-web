@@ -52,11 +52,11 @@ layout: base.njk
       {% endif %}
     </div>
 
-    {% set suyos = collections.videosVisibles | videosDeLaNota(relacionados, page.url) %}
+    {% set suyos = videos | videosDeLaNota(relacionados, page.url) %}
     {% if suyos.length %}
     <nav class="cruce" aria-labelledby="cruce-titulo">
       <p class="etiqueta" id="cruce-titulo">Mira el video del caso</p>
-      <ul>{% for v in suyos %}<li><a href="/videos/{{ v.slug }}/">{{ v.titulo }}</a></li>{% endfor %}</ul>
+      <ul>{% for v in suyos %}<li><a href="{% if v | videoConTexto %}/videos/{{ v.slug }}/{% else %}{{ v.youtube }}{% endif %}">{{ v.titulo }}</a></li>{% endfor %}</ul>
     </nav>
     {% endif %}
 
@@ -105,7 +105,7 @@ layout: base.njk
 </section>
 {% endif %}
 
-{% set otras = collections.noticias | otras(page.url, 3) %}
+{% set otras = collections.portada | otras(page.url, 3) %}
 {% if otras.length %}
 <section class="contenedor seccion" aria-labelledby="mas-titulo">
   <div class="seccion-cabeza">

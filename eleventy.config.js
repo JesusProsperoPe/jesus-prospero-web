@@ -59,6 +59,13 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy({ "src/8ad4e2c78b37e4bd599b4eea43c87595.txt": "8ad4e2c78b37e4bd599b4eea43c87595.txt" });
   eleventyConfig.addPassthroughCopy({ "src/_headers": "_headers" });
 
+  // Nota vigente: ni superada por otra (nota_actual) ni de una fecha ya pasada (vencida).
+  // Las de archivo conservan su página y sus enlaces, pero no salen en listados, temas ni portada.
+  const vigente = (n) => !(n.data.nota_actual || n.data.vencida || n.data.noindex === true);
+  // Texto propio de un video: su descripción sin hashtags ni enlaces
+  const conTexto = (v) =>
+    String((v && v.descripcion) || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim().length >= 600;
+
   // Todas las noticias, de la más nueva a la más antigua
   eleventyConfig.addCollection("noticias", (api) =>
     api.getFilteredByTag("noticia").sort((a, b) => b.date - a.date)
@@ -66,10 +73,10 @@ module.exports = function (eleventyConfig) {
   // Secciones del menú: "Noticias" solo lleva las de tipo Noticia; "Columnas", todo lo de opinión
   // (Columna, Análisis, Opinión). Las direcciones siguen siendo /noticias/… para no romper enlaces.
   eleventyConfig.addCollection("soloNoticias", (api) =>
-    api.getFilteredByTag("noticia").filter((n) => n.data.tipo === "Noticia").sort((a, b) => b.date - a.date)
+    api.getFilteredByTag("noticia").filter((n) => n.data.tipo === "Noticia" && vigente(n)).sort((a, b) => b.date - a.date)
   );
   eleventyConfig.addCollection("columnas", (api) =>
-    api.getFilteredByTag("noticia").filter((n) => n.data.tipo !== "Noticia").sort((a, b) => b.date - a.date)
+    api.getFilteredByTag("noticia").filter((n) => n.data.tipo !== "Noticia" && vigente(n)).sort((a, b) => b.date - a.date)
   );
   // Notas con guion de carrusel para Instagram (campo "carrusel"), la más nueva primero
   eleventyConfig.addCollection("carruseles", (api) =>
@@ -98,9 +105,9 @@ module.exports = function (eleventyConfig) {
   );
   // Contador de mentiras retirado de la web el 05-11-2026 por pedido de Jesus (los casos siguen en src/mentiras)
   eleventyConfig.ignores.add("src/contador-keiko.njk");
-  // Portada: columnas, noticias y trolletines juntos, del más nuevo al más antiguo
+  // Portada: columnas y noticias vigentes, de la más nueva a la más antigua (la sátira va solo en su sección)
   eleventyConfig.addCollection("portada", (api) =>
-    [...api.getFilteredByTag("noticia"), ...api.getFilteredByTag("trolletin")].sort((a, b) => b.date - a.date)
+    api.getFilteredByTag("noticia").filter(vigente).sort((a, b) => b.date - a.date)
   );
   // Enlaces cortos jesusprospero.pe/n/<código>: dos notas, viñetas o trolletines no pueden compartir código
   eleventyConfig.addCollection("cortos", (api) => {
@@ -112,28 +119,41 @@ module.exports = function (eleventyConfig) {
     }
     return [...vistos].map(([codigo, url]) => ({ codigo, url }));
   });
-  // Páginas por tema (/temas/<tema>/): solo los temas con 2 o más publicaciones,
-  // para no crear páginas casi vacías
+  // Páginas por tema (/temas/<tema>/): solo los temas con 5 o más publicaciones vigentes,
+  // para no crear páginas casi vacías. Los nombres repetidos de un mismo tema se juntan aquí.
+  const ALIAS_TEMAS = {
+    "fenomeno-el-nino": "El Niño", "nino-costero": "El Niño",
+    "fiscalia": "Ministerio Público", "fiscalia-de-la-nacion": "Ministerio Público",
+    "policia-nacional-del-peru": "Policía Nacional", "pnp": "Policía Nacional",
+    "ley-de-amnistia": "Amnistía", "papa-leon-xiv": "León XIV",
+    "mtpe": "Trabajo", "ministerio-de-trabajo": "Trabajo", "empleo-formal": "Trabajo", "derechos-laborales": "Trabajo",
+    "salud": "Salud pública", "minsa": "Salud pública", "ministerio-de-salud": "Salud pública",
+    "presupuesto-2027": "Presupuesto público", "inseguridad": "Seguridad ciudadana",
+  };
+  const temaDe = (nombre) => ALIAS_TEMAS[eleventyConfig.getFilter("slugify")(nombre)] || nombre;
   eleventyConfig.addCollection("temas", (api) => {
     const slugify = eleventyConfig.getFilter("slugify");
     const temas = new Map();
-    for (const item of [...api.getFilteredByTag("noticia"), ...api.getFilteredByTag("vineta")]) {
-      for (const nombre of item.data.temas || []) {
+    for (const item of api.getFilteredByTag("noticia").filter(vigente)) {
+      for (const nombre of new Set((item.data.temas || []).map(temaDe))) {
         const slug = slugify(nombre);
         if (!temas.has(slug)) temas.set(slug, { nombre, slug, items: [] });
         temas.get(slug).items.push(item);
       }
     }
     return [...temas.values()]
-      .filter((t) => t.items.length >= 2)
+      .filter((t) => t.items.length >= 5)
       .map((t) => ({ ...t, items: t.items.sort((a, b) => b.date - a.date) }))
       .sort((a, b) => b.items.length - a.items.length || a.nombre.localeCompare(b.nombre, "es"));
   });
-  // Videos (src/_data/videos.json, lo arma scripts/videos_desde_youtube.py), del más nuevo al más antiguo
+  // Videos (src/_data/videos.json, lo arma scripts/videos_desde_youtube.py), del más nuevo al más antiguo.
+  // Solo tienen página los que llevan texto propio (600 caracteres o más): una página con el reproductor
+  // y dos líneas es "contenido de bajo valor" para AdSense. Los demás redirigen a YouTube (src/redirects.njk)
+  // y su página vuelve sola cuando se amplía su descripción.
   eleventyConfig.addCollection("videosVisibles", (api) => {
     const todo = api.getAll();
     const lista = (todo.length && todo[0].data.videos) || [];
-    return lista.filter((v) => !v.oculto).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
+    return lista.filter((v) => !v.oculto && conTexto(v)).sort((a, b) => (a.fecha < b.fecha ? 1 : -1));
   });
   eleventyConfig.addFilter("otrosVideos", (lista, id, n) => (lista || []).filter((v) => v.id !== id).slice(0, n));
   eleventyConfig.addFilter("duracion", (s) => {
@@ -157,16 +177,11 @@ module.exports = function (eleventyConfig) {
     const t = String(texto || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim();
     return t.length > 155 ? t.slice(0, 152).replace(/\s+\S*$/, "") + "…" : t;
   });
-  // AdSense rechaza por "contenido de bajo valor": la página de un video con menos de
-  // 600 caracteres de texto propio (sin hashtags ni enlaces) no se indexa ni va al sitemap.
-  // Sigue visible en la web y en /videos/. Cuando su texto crezca, entra sola a Google.
-  eleventyConfig.addFilter("videoConTexto", (v) =>
-    String((v && v.descripcion) || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim().length >= 600
-  );
+  eleventyConfig.addFilter("videoConTexto", conTexto);
   // "Lo más leído": rutas de _data/masleidos.json → notas publicadas (sin la actual)
   eleventyConfig.addFilter("masLeidas", (lista, rutas, url, n) => {
     const porUrl = new Map((lista || []).map((x) => [x.url, x]));
-    return (rutas || []).filter((r) => r !== url).map((r) => porUrl.get(r)).filter((x) => x && !x.data.exclusivo).slice(0, n);
+    return (rutas || []).filter((r) => r !== url).map((r) => porUrl.get(r)).filter((x) => x && !x.data.exclusivo && vigente(x)).slice(0, n);
   });
 
   // Nota con esa dirección; si no existe, la compilación falla (evita avisos con enlaces rotos)
@@ -183,7 +198,7 @@ module.exports = function (eleventyConfig) {
   });
   eleventyConfig.addFilter("videosDeLaNota", (videos, relacion, url) => {
     const nota = String(url).replace(/^\/noticias\/|\/$/g, "");
-    return (videos || []).filter((v) => ((relacion && relacion.videos[v.slug]) || []).includes(nota)).slice(0, 2);
+    return (videos || []).filter((v) => !v.oculto && ((relacion && relacion.videos[v.slug]) || []).includes(nota)).slice(0, 2);
   });
 
   // Casos del contador de Keiko, del más nuevo al más antiguo
@@ -231,7 +246,16 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("temasConPagina", (nombres, todos) => {
     const slugify = eleventyConfig.getFilter("slugify");
     const conPagina = new Set((todos || []).map((t) => t.slug));
-    return (nombres || []).map((nombre) => ({ nombre, slug: slugify(nombre) })).filter((t) => conPagina.has(t.slug));
+    return [...new Set((nombres || []).map(temaDe))].map((nombre) => ({ nombre, slug: slugify(nombre) })).filter((t) => conPagina.has(t.slug));
+  });
+  // Direcciones de temas que ya no tienen página: al tema con el que se juntaron o, si no hay, a Noticias
+  eleventyConfig.addFilter("redirigirTemas", (antiguos, todos) => {
+    const slugify = eleventyConfig.getFilter("slugify");
+    const hay = new Set((todos || []).map((t) => t.slug));
+    return (antiguos || []).filter((s) => !hay.has(s)).map((s) => {
+      const junto = ALIAS_TEMAS[s] && slugify(ALIAS_TEMAS[s]);
+      return { de: s, a: junto && hay.has(junto) ? `/temas/${junto}/` : "/noticias/" };
+    });
   });
   eleventyConfig.addFilter("limite", (lista, n) => (lista || []).slice(0, n));
   eleventyConfig.addFilter("desde", (lista, n) => (lista || []).slice(n));

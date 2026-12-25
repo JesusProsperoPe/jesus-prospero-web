@@ -1,0 +1,16 @@
+---
+permalink: /_redirects
+eleventyExcludeFromCollections: true
+---
+{# Direcciones que ya no tienen página propia (Cloudflare lee este archivo).
+   Videos sin texto suficiente → YouTube. Temas con pocas notas y páginas de videos que ya no existen → su listado. #}
+{%- for v in videos %}{% if not v.oculto and not (v | videoConTexto) %}
+/videos/{{ v.slug }}/ {{ v.youtube }} 302
+/videos/{{ v.slug }} {{ v.youtube }} 302
+{%- endif %}{% endfor %}
+{%- for t in temasAntiguos | redirigirTemas(collections.temas) %}
+/temas/{{ t.de }}/ {{ t.a }} 302
+{%- endfor %}
+{%- for p in [2, 3, 4, 5, 6, 7] %}{% if (p - 1) * 24 >= collections.videosVisibles.length %}
+/videos/pagina/{{ p }}/ /videos/ 302
+{%- endif %}{% endfor %}

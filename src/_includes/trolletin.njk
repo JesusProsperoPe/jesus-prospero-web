@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 ---
-{# Trolletín: columna de sátira. Se ve como una nota; solo una línea pequeña al final avisa que es humor
+{# Trolletín: columna de sátira. El aviso de que es humor va arriba, antes de la foto
    (y para Google es SatiricalArticle, fuera de Google Noticias). #}
 <article class="nota trolletin">
   <header class="contenedor nota-cabecera">
@@ -17,6 +17,11 @@ layout: base.njk
     </div>
   </header>
 
+  <aside class="contenedor"><div class="cruce">
+    <p class="etiqueta">Esto es sátira</p>
+    <p>Las citas y las escenas de este texto son inventadas.{% if hecho_real %} Parte de un hecho real: {{ hecho_real }}{% if hecho_real_url %} (<a href="{{ hecho_real_url }}" target="_blank" rel="noopener">fuente</a>){% endif %}.{% endif %}</p>
+  </div></aside>
+
   {% if imagen %}
   <figure class="contenedor nota-foto">
     <img src="{{ imagen | img(1600) }}" srcset="{{ imagen | srcset(480, 900, 1600) }}" sizes="(max-width: 1128px) 100vw, 1080px" fetchpriority="high" alt="{{ imagen_texto or title }}">
@@ -27,7 +32,6 @@ layout: base.njk
   <div class="contenedor">
     <div class="nota-cuerpo">
       {{ content | safe }}
-      <p class="nota-humor">Trolletín Informativo es la sección de humor de este sitio: lo que leíste es inventado.{% if hecho_real %} Lo único real: {{ hecho_real }}{% if hecho_real_url %} (<a href="{{ hecho_real_url }}" target="_blank" rel="noopener">fuente</a>){% endif %}.{% endif %}</p>
     </div>
 
     {% include "temas-nota.njk" %}

@@ -68,7 +68,7 @@
   });
 
   document.getElementById("cancelar").addEventListener("click", function () {
-    if (!confirm("¿Cancelar tu suscripción? No se harán más cobros y dejarás de ver las notas exclusivas desde ahora.")) return;
+    if (!confirm("¿Cancelar tu suscripción? No se harán más cobros y volverás a ver anuncios desde ahora.")) return;
     var b = this;
     b.disabled = true;
     fetch("/api/suscripcion/cancelar", { method: "POST", headers: { "content-type": "application/json" }, body: "{}" })

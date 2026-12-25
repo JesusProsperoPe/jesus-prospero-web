@@ -7,8 +7,8 @@ pagination:
 permalink: "/temas/{{ tema.slug }}/"
 eleventyComputed:
   title: "{{ tema.nombre }}"
-  titulo_seo: "{{ tema.nombre }}: noticias, columnas y viñetas · Jesus Prospero"
-  resumen: "Todo lo que Jesus Prospero ha publicado sobre {{ tema.nombre }}: columnas, noticias y viñetas de política peruana."
+  titulo_seo: "{{ tema.nombre }}: noticias y columnas · Jesus Prospero"
+  resumen: "Todo lo que Jesus Prospero ha publicado sobre {{ tema.nombre }}: columnas y noticias de política peruana."
   # Las páginas de temas solo listan notas (sin texto propio): ocultas de Google desde el 26-11-2026 (AdSense)
   noindex: "true"
 ---
@@ -26,7 +26,7 @@ eleventyComputed:
     {% endfor %}
   </div>
 
-  {% set otros = collections.temas | reject("equalto", tema) %}
+  {% set otros = collections.temas | reject("equalto", tema) | limite(12) %}
   {% if otros.length %}
   <nav class="temas temas-pie" aria-label="Otros temas">
     <span>Otros temas</span>

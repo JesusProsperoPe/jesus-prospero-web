@@ -24,7 +24,8 @@ eleventyExcludeFromCollections: true
         </ul>
       </div>
       <a class="boton" href="/noticias/">Leer mis noticias</a>
-      {% if site.correo %}<p class="sobre-pagina-contacto">Contacto: <a href="mailto:{{ site.correo }}"><strong>{{ site.correo }}</strong></a></p>{% endif %}
+      <p class="sobre-pagina-contacto"><strong>Responsable editorial:</strong> {{ site.yape_nombre }}. Cómo se verifica, se corrige y se usa la inteligencia artificial en este medio: <a href="/politica-editorial/">política editorial</a>.</p>
+      {% if site.correo %}<p class="sobre-pagina-contacto">Correcciones, derecho de respuesta y contacto: <a href="mailto:{{ site.correo }}"><strong>{{ site.correo }}</strong></a></p>{% endif %}
     </div>
   </div>
   {% include "apoyo.njk" %}

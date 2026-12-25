@@ -10,7 +10,7 @@ eleventyExcludeFromCollections: true
 
     <div class="ingreso-paso" id="paso-correo">
       <h1>Ingresa tu correo para iniciar sesión o crear una cuenta</h1>
-      <p class="ingreso-bajada" id="ingreso-motivo">Con tu cuenta puedes comentar en las notas y, si te suscribes, leer las notas exclusivas desde cualquier celular o computadora.</p>
+      <p class="ingreso-bajada" id="ingreso-motivo">Con tu cuenta puedes comentar en las notas y, si te suscribes, navegar sin anuncios desde cualquier celular o computadora.</p>
       <form id="form-correo" novalidate>
         <label class="campo"><span>Correo electrónico</span>
           <input type="email" name="correo" required autocomplete="email" inputmode="email" placeholder="tucorreo@ejemplo.com">
@@ -25,7 +25,7 @@ eleventyExcludeFromCollections: true
         </a>
         <p class="ingreso-nota">Sirve para entrar y también para crear tu cuenta.</p>
       </div>
-      <p class="ingreso-planes">¿Quieres leer las notas exclusivas? <a href="/suscribete/">Ver planes de suscripción</a></p>
+      <p class="ingreso-planes">¿Quieres apoyar este trabajo? <a href="/suscribete/">Ver planes de suscripción</a></p>
     </div>
 
     <div class="ingreso-paso" id="paso-entrar" hidden>
@@ -73,7 +73,7 @@ eleventyExcludeFromCollections: true
     <div class="ingreso-paso ingreso-bienvenida" id="paso-bienvenida" hidden>
       <img class="ingreso-foto" src="{{ autor.foto }}" alt="" width="120" height="120">
       <h1>¡Bienvenido a {{ site.nombre }}! Tenemos algo para ti</h1>
-      <p class="ingreso-bajada">Ya puedes comentar en las notas. Te enviamos un correo para confirmar tu cuenta. Y si te suscribes desde <strong>{{ (aportes.planes | first).monto | solesCorto }} al mes</strong>, lees completas todas las notas exclusivas y sin anuncios.</p>
+      <p class="ingreso-bajada">Ya puedes comentar en las notas. Te enviamos un correo para confirmar tu cuenta. Y si te suscribes desde <strong>{{ (aportes.planes | first).monto | solesCorto }} al mes</strong>, navegas sin anuncios y apoyas este trabajo.</p>
       <a class="boton boton-ancho" href="/suscribete/">Ver planes de suscripción</a>
       <a class="boton boton-secundario boton-ancho" id="seguir-navegando" href="/">Seguir navegando</a>
     </div>

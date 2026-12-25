@@ -43,8 +43,8 @@ const PLANES = new Map(
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
-    // Los enlaces cortos no usan la base de datos
-    if (url.pathname.startsWith("/n/")) return enlaceCorto(url, env);
+    // Los enlaces cortos responden sin esperar a la base de datos (el conteo va aparte)
+    if (url.pathname.startsWith("/n/")) return enlaceCorto(request, url, env, ctx);
     await prepararBase(env);
 
     if (url.pathname === "/api/aporte/estado") {
@@ -85,7 +85,23 @@ export default {
 // ───────── Enlaces cortos ─────────
 
 // jesusprospero.pe/n/<código> → la nota (el mapa lo genera Eleventy en /cortos.json)
-async function enlaceCorto(url, env) {
+// Para saber qué red trae lectores: /n/<código>?de=fb. Solo se suma uno al total del día por nota y red;
+// no se guarda nada de la persona (ni IP ni navegador).
+const REDES = new Set(["fb", "ig", "tt", "yt", "x", "th", "wa", "pt"]);
+
+async function contarApertura(env, codigo, red) {
+  try {
+    await prepararBase(env);
+    const dia = new Date(Date.now() - 5 * 3600 * 1000).toISOString().slice(0, 10);   // día de Lima
+    await env.DB.prepare(
+      "INSERT INTO aperturas (dia, codigo, red, veces) VALUES (?1, ?2, ?3, 1) ON CONFLICT (dia, codigo, red) DO UPDATE SET veces = veces + 1"
+    ).bind(dia, codigo, red).run();
+  } catch (e) {
+    console.error(`contar apertura: ${e.message}`);
+  }
+}
+
+async function enlaceCorto(request, url, env, ctx) {
   const codigo = url.pathname.slice(3).replace(/\/+$/, "").toLowerCase();
   const r = await env.ASSETS.fetch(new Request(new URL("/cortos.json", url)));
   const mapa = r.ok ? await r.json() : {};
@@ -94,7 +110,14 @@ async function enlaceCorto(url, env) {
     const p = await env.ASSETS.fetch(new Request(new URL("/404.html", url)));
     return new Response(p.body, { status: 404, headers: { "content-type": "text/html; charset=utf-8" } });
   }
-  return Response.redirect(new URL(destino + url.search, url).toString(), 301);
+  const de = (url.searchParams.get("de") || "").toLowerCase();
+  const red = REDES.has(de) ? de : "sin-marca";
+  const robot = /bot|crawl|spider|preview|facebookexternalhit|whatsapp|telegram/i.test(request.headers.get("user-agent") || "");
+  if (env.DB && request.method === "GET" && !robot) ctx.waitUntil(contarApertura(env, codigo, red));
+  url.searchParams.delete("de");
+  const final = new URL(destino + url.search, url).toString();
+  // Con marca de red va como temporal: así el navegador vuelve a pasar por aquí y se cuenta
+  return REDES.has(de) ? Response.redirect(final, 302) : Response.redirect(final, 301);
 }
 
 // ───────── Notas exclusivas ─────────

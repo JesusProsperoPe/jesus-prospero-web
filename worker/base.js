@@ -19,6 +19,8 @@ const TABLAS = [
      enlace TEXT, nombre TEXT, contacto TEXT, origen TEXT NOT NULL, estado TEXT NOT NULL DEFAULT 'nueva', nota TEXT, creado_en TEXT NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS idx_pistas_estado ON pistas (estado, creado_en)`,
   `CREATE INDEX IF NOT EXISTS idx_pistas_origen ON pistas (origen, creado_en)`,
+  `CREATE TABLE IF NOT EXISTS aperturas (dia TEXT NOT NULL, codigo TEXT NOT NULL, red TEXT NOT NULL, veces INTEGER NOT NULL DEFAULT 0,
+     PRIMARY KEY (dia, codigo, red))`,
 ];
 
 // Solo se guarda un "sí, ya está lista". No se comparte una promesa entre visitas:

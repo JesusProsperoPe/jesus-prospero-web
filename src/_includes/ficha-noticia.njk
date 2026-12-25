@@ -2,7 +2,7 @@
    Las notas exclusivas avisan que parte del texto es solo para suscriptores. #}
 {% set ficha = {
   "@context": "https://schema.org",
-  "@type": "NewsArticle",
+  "@type": "NewsArticle" if tipo == "Noticia" else "OpinionNewsArticle",
   "headline": (titulo_seo or title) | truncate(110, true, "…"),
   "description": resumen or imagen_texto or site.descripcion,
   "datePublished": date | fechaIso,
@@ -11,7 +11,7 @@
   "image": [site.url + imagen] if imagen else [site.url + autor.foto],
   "inLanguage": "es-PE",
   "keywords": temas or [],
-  "author": { "@type": "Person", "name": site.nombre, "url": site.url + "/sobre-mi/" },
+  "author": { "@type": "Person", "@id": site.url + "/#persona", "name": site.nombre, "url": site.url + "/sobre-mi/" },
   "publisher": { "@type": "Person", "name": site.nombre, "url": site.url + "/", "image": site.url + autor.foto }
 } %}
 {% if exclusivo %}
