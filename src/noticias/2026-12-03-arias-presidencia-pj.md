@@ -7,7 +7,7 @@ resumen: "El juez supremo obtuvo 11 votos y sucederá a Janet Tello desde enero.
 imagen: /img/uploads/arias-3dic-portada-real.jpg
 imagen_texto: "Fachada del Palacio de Justicia de Lima. Foto de archivo de 2011."
 imagen_fuente: "Foto: Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0)."
-actualizado: 2026-12-25T10:40:00-05:00
+actualizado: 2026-12-25T10:30:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "arias-presidencia-pj"
@@ -54,7 +54,7 @@ carrusel:
 
 [El Comercio](https://elcomercio.pe/politica/poder-judicial-en-vivo-nuevo-presidente-2027-2028-sala-plena-de-la-corte-suprema-carlos-arias-lazarte-ramiro-bustamante-zegarra-ulises-yaya-zumaeta-noticia/) confirmó la elección de este jueves 3 de diciembre y recogió los resultados anunciados por el juez supremo Víctor Prado Saldarriaga: **11 votos para Arias Lazarte, siete para Ramiro Bustamante y uno para Ulises Yaya**.
 
-[La República](https://larepublica.pe/politica/2026/12/03/carlos-arias-lazarte-es-elegido-como-nuevo-presidente-del-poder-judicial-para-el-periodo-20272028-hnews-127104) corroboró el resultado y señaló que Arias Lazarte asumirá oficialmente el 1 de enero de 2027. Su mandato termina el 31 de diciembre de 2028.
+[La República](https://larepublica.pe/politica/2026/12/03/carlos-arias-lazarte-es-elegido-como-nuevo-presidente-del-poder-judicial-para-el-periodo-20272028-hnews-127104) corroboró el resultado. Arias Lazarte asumirá el primer día útil de 2027, [según El Peruano](https://elperuano.pe/noticia/310330-poder-judicial-proclama-a-carlos-arias-lazarte-como-presidente-de-la-institucion-para-el-periodo-2027-2028): el lunes 4 de enero.
 
 ## Quién es Carlos Arias Lazarte
 
@@ -62,9 +62,11 @@ Es juez superior titular desde abril de 2003 y juez supremo titular desde diciem
 
 ## El proceso penal y el audio con Hinostroza
 
-Arias tiene un **proceso por presunto tráfico de influencias agravado**. Según colaboradores eficaces, la red Los Cuellos Blancos del Puerto lo favoreció en 2017 para que lo nombraran juez supremo. En octubre, el fiscal supremo provisional Gilmer Jara pidió archivar el caso por falta de elementos suficientes. Al 1 de diciembre, el juez Juan Carlos Checkley todavía no había resuelto, [informó Infobae](https://www.infobae.com/peru/2026/12/01/fiscalia-pide-archivar-proceso-contra-el-juez-supremo-carlos-arias-candidato-a-la-presidencia-del-pj).
+Arias tiene un **proceso por presunto tráfico de influencias agravado**, en investigación preparatoria. Según colaboradores eficaces, la red Los Cuellos Blancos del Puerto lo favoreció en 2017 para que lo nombraran juez supremo. En octubre, el fiscal supremo provisional Gilmer Jara, promovido por Tomás Gálvez en mayo, pidió archivar el caso por falta de elementos suficientes. Al 1 de diciembre, el juez Juan Carlos Checkley todavía no había resuelto, [informó Infobae](https://www.infobae.com/peru/2026/12/01/fiscalia-pide-archivar-proceso-contra-el-juez-supremo-carlos-arias-candidato-a-la-presidencia-del-pj).
 
-También hay un audio del 27 de marzo de 2018, difundido por El Foco. En él, Arias acepta la invitación de César Hinostroza, hoy prófugo, a una cena en homenaje a Orlando Velásquez, entonces presidente del Consejo Nacional de la Magistratura, el organismo que nombraba a los jueces.
+También hay un audio del 27 de marzo de 2018, [difundido por El Foco](https://elfoco.pe/2026/12/reportajes/audio-prueba-la-cercania-entre-carlos-arias-lazarte-y-cesar-hinostroza/). En él, Arias acepta la invitación de César Hinostroza, hoy prófugo, a una cena en homenaje a Orlando Velásquez, entonces presidente del Consejo Nacional de la Magistratura, el organismo que nombraba a los jueces.
+
+Arias niega vínculos irregulares con el caso y sostiene que la anterior Junta Nacional de Justicia y el Ministerio Público archivaron las investigaciones en su contra, [según RPP](https://rpp.pe/politica/judiciales/carlos-arias-lazarte-tras-ser-elegido-presidente-del-pj-un-juez-tiene-que-tener-garantias-para-ejercer-de-modo-independiente-noticia-1721235). Pero el pedido de archivo que la Fiscalía presentó en octubre seguía pendiente ante el juez al 1 de diciembre.
 
 ## La independencia, bajo escrutinio
 
@@ -80,6 +82,6 @@ Entre los compromisos figuran un plan nacional para ejecutar sentencias, el desp
 
 ![Extracto de los cuatro ejes del plan de gobierno de Carlos Arias Lazarte.](/img/uploads/arias-3dic-plan.jpg "Extracto del Plan de Gobierno 2027-2028, página impresa 3, quinta página del PDF publicado por el Poder Judicial. Documento del candidato; describe propuestas de gestión, no resultados alcanzados. Reproducción.")
 
-**Fuentes:** [El Comercio: elección y resultados](https://elcomercio.pe/politica/poder-judicial-en-vivo-nuevo-presidente-2027-2028-sala-plena-de-la-corte-suprema-carlos-arias-lazarte-ramiro-bustamante-zegarra-ulises-yaya-zumaeta-noticia/) · [La República: relevo y declaraciones](https://larepublica.pe/politica/2026/12/03/carlos-arias-lazarte-es-elegido-como-nuevo-presidente-del-poder-judicial-para-el-periodo-20272028-hnews-127104) · [Poder Judicial: planes originales](https://www.pj.gob.pe/wps/wcm/connect/CorteSuprema/s_cortes_suprema_home/as_poder_judicial/as_corte_suprema/as_presidencia/as_plan_de_trabajo_candidatos_pj_2027_2028/).
+**Fuentes:** [El Comercio: elección y resultados](https://elcomercio.pe/politica/poder-judicial-en-vivo-nuevo-presidente-2027-2028-sala-plena-de-la-corte-suprema-carlos-arias-lazarte-ramiro-bustamante-zegarra-ulises-yaya-zumaeta-noticia/) · [La República: relevo y declaraciones](https://larepublica.pe/politica/2026/12/03/carlos-arias-lazarte-es-elegido-como-nuevo-presidente-del-poder-judicial-para-el-periodo-20272028-hnews-127104) · [El Peruano: proclamación](https://elperuano.pe/noticia/310330-poder-judicial-proclama-a-carlos-arias-lazarte-como-presidente-de-la-institucion-para-el-periodo-2027-2028) · [Infobae: proceso penal](https://www.infobae.com/peru/2026/12/01/fiscalia-pide-archivar-proceso-contra-el-juez-supremo-carlos-arias-candidato-a-la-presidencia-del-pj/) · [El Foco: audio de 2018](https://elfoco.pe/2026/12/reportajes/audio-prueba-la-cercania-entre-carlos-arias-lazarte-y-cesar-hinostroza/) · [RPP: respuesta de Arias](https://rpp.pe/politica/judiciales/carlos-arias-lazarte-tras-ser-elegido-presidente-del-pj-un-juez-tiene-que-tener-garantias-para-ejercer-de-modo-independiente-noticia-1721235) · [Poder Judicial: planes originales](https://www.pj.gob.pe/wps/wcm/connect/CorteSuprema/s_cortes_suprema_home/as_poder_judicial/as_corte_suprema/as_presidencia/as_plan_de_trabajo_candidatos_pj_2027_2028/).
 
 **Imágenes:** portada, [Palais de justice de Lima en 2011 (2)](https://commons.wikimedia.org/wiki/File:Palais_de_justice_de_Lima_en_2011_%282%29.jpg), Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0), recortada.
