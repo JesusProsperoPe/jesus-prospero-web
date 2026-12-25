@@ -3,10 +3,11 @@ title: "Sueros por más de S/31 millones bajo cuestionamiento: Congreso cita a D
 titulo_seo: "Congreso cita a Luis Dyer, Digemid, Cenares e INS por fallas reportadas en sueros fisiológicos"
 temas: ["Minsa", "Congreso", "Salud pública"]
 date: 2026-11-18T07:33:00-05:00
-resumen: "La Comisión de Salud acordó por unanimidad invitar al ministro y a autoridades sanitarias. También llamó al exministro César Vásquez y al exviceministro Henry Rebaza por la compra y distribución cuestionadas."
+resumen: "Cuatro lotes comprados a Alkofarma no pasaron las pruebas del INS. Dyer faltó a la primera sesión de Diputados y acudió a otra en diciembre. El Senado también lo citó."
 imagen: /img/uploads/suero-citacion-2026-0.jpg
 imagen_texto: "Sede del Ministerio de Salud en Lima, en una fotografía de archivo de abril de 2022."
 imagen_fuente: "Foto: Lenin Domínguez E / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9."
+actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "suero-citacion-dyer"
@@ -48,32 +49,50 @@ carrusel:
     foto: /img/uploads/suero-citacion-2026-1.jpg
     foto_texto: "Sede del INS. El Surquillano / Wikimedia Commons (CC0)."
 ---
-La Comisión de Salud de la Cámara de Diputados acordó **invitar al ministro Luis Dyer y a los titulares de Digemid, Cenares e INS** para explicar el caso de los sueros fisiológicos con fallas reportadas. El acuerdo fue aprobado por unanimidad el martes 17 de noviembre, según la [comunicación oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/acuerdan-citar-a-titulares-del-minsa-digemid-cenares-e-ins-por-caso-de-suero-fisiologico-defectuoso/).
 
-La convocatoria alcanza también al exministro César Vásquez y al exviceministro Henry Rebaza Iparraguirre. La fiscalización debe aclarar tanto las condiciones de la compra como las decisiones adoptadas después de las alertas sobre el producto.
+La Comisión de Salud de la Cámara de Diputados acordó **invitar al ministro Luis Dyer y a los titulares de Digemid, Cenares e INS** para explicar el caso de los sueros fisiológicos con fallas reportadas. El acuerdo fue unánime, el martes 17 de noviembre, según la [comunicación oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/acuerdan-citar-a-titulares-del-minsa-digemid-cenares-e-ins-por-caso-de-suero-fisiologico-defectuoso/). También llamó al exministro César Vásquez y al exviceministro Henry Rebaza.
 
-### Una adquisición de septiembre de 2025
+La sesión fue una semana después. **Dyer no acudió**, [informó Panamericana](https://m.panamericana.pe/24horas/politica/477921-comision-salud-solicita-sustento-compra-suero-fisiologico-defectuoso-importado-china).
 
-El reporte parlamentario atribuye al diputado Leo De Paz Lancho, de Renovación Popular, la denuncia sobre una contratación directa de Cenares por **más de siete millones de unidades de cloruro de sodio al 0,9 %, por más de S/31 millones**. Según esa versión, la adquisición a Alkofarma se realizó en septiembre de 2025 y correspondía a productos fabricados en China.
+Sí se presentó ante la comisión en una sesión posterior, junto con la jefa de Cenares, Patricia Suárez, [según informó el Congreso el 2 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/diputados-exigen-a-ministro-de-salud-acciones-frente-al-dengue-deficit-de-camas-uci-y-medicamentos-oncologicos/). Los lotes de suero [estaban entre los temas de la invitación](https://rpp.pe/politica/congreso/comision-de-salud-invita-al-ministro-luis-dyer-para-que-informe-sobre-el-dengue-camas-uci-y-lotes-de-suero-observados-noticia-1719820), pero los reportes del Congreso que revisamos no recogen qué dijo sobre ellos.
 
-**Esa fecha importa:** la compra cuestionada antecede al actual Gobierno. La citación al ministro en funciones exige explicar la respuesta del sector, pero no demuestra que él haya autorizado aquella adquisición.
+### Qué se compró
+
+Cenares, la central de compras del Ministerio de Salud, contrató sin concurso a la droguería Alkofarma en septiembre de 2025: **más de siete millones de unidades de cloruro de sodio al 0,9 %, fabricadas en China, por más de S/31 millones**. La compra es anterior al actual Gobierno.
+
+Hubo una segunda parte. El portal [Altavoz publicó](https://altavoz.pe/locales/negocio-comprometido-suero-defectuoso-de-alkofarma-el-entramado-en-cenares-y-el-hilo-rojo-que-conduce-a-app/) que el 1 de julio de 2026 Cenares aprobó una ampliación por S/7,66 millones para la misma empresa: 1,76 millones de unidades más. Según ese medio, para entonces la entidad ya conocía las quejas por el producto. No encontramos una respuesta de Cenares ni de Alkofarma sobre esa ampliación.
+
+### Qué falló
+
+El Instituto Nacional de Salud halló **cuatro lotes no conformes**. El problema estaba en el cierre de los envases, que podía causar filtraciones. Las primeras alertas salieron del Instituto Nacional de Salud del Niño de San Borja; una nota ya las reportaba el 11 de junio, [según Gestión](https://gestion.pe/peru/ins-detecto-fallas-en-cuatro-lotes-de-suero-fisiologico-de-origen-chino-noticia/).
+
+Después reportaron incidencias los hospitales Hipólito Unanue, Santa Rosa, San Bartolomé y Regional de Huamanga, además del instituto oncológico IREN Centro.
 
 ![Edificio del Instituto Nacional de Salud en Jesús María, Lima.](/img/uploads/suero-citacion-2026-1.jpg "Sede del INS en octubre de 2026. Foto: El Surquillano / Wikimedia Commons (CC0). Imagen institucional de archivo; no muestra los productos investigados.")
 
-### Qué se ha reportado sobre los lotes
+### Qué respondieron
 
-[Gestión](https://gestion.pe/peru/suero-defectuoso-citan-al-ministro-de-salud-luis-dyer-y-titulares-del-ins-y-digemid-a-comision-de-salud-de-diputados-noticia/), al recoger la investigación de Panorama y la información parlamentaria, señala que un informe del INS observó cuatro lotes. También reporta que cinco hospitales alertaron sobre fallas en los envases y filtraciones, y que Cenares habría inmovilizado unas 26.000 unidades en tres regiones.
+- **Cenares** sostiene que falló el cierre, no la solución. Inmovilizó 26.854 envases, el 0,30 % de los 8,9 millones adquiridos, y dijo que no recibió reportes de daños en pacientes. Alkofarma ofreció canjear el producto, [recogió Infobae](https://www.infobae.com/peru/2026/11/18/comision-de-salud-de-diputados-acuerda-citar-al-ministro-luis-dyer-por-fallas-detectadas-en-lotes-de-suero-fisiologico/).
+- **César Vásquez** afirmó que se eligió la oferta más barata entre tres postores y que su despacho no intervino en la elección del proveedor.
+- **Henry Rebaza** dijo que, tras el reporte del 22 de julio, se inspeccionaron almacenes y se inmovilizaron los lotes sospechosos. Su renuncia fue aceptada el 5 de agosto.
+- **Lida Hildebrandt**, directora de Digemid, informó que se inmovilizaron ocho lotes con 60.000 frascos y que se reevalúa el registro sanitario.
 
-Estos datos describen lo informado por esas fuentes. **Esta publicación no ha accedido al informe técnico completo ni a los expedientes de contratación**, por lo que no puede establecer por cuenta propia el alcance de los productos afectados, su distribución o eventuales responsabilidades.
+Las tres últimas versiones constan en el [reporte del Congreso del 24 de noviembre](https://comunicaciones.congreso.gob.pe/?p=481274).
 
 ![Vista panorámica del hemiciclo del Congreso peruano en 2011.](/img/uploads/suero-citacion-2026-2.jpg "Hemiciclo del Congreso, fotografía de archivo de 2011. No corresponde a la sesión de la Comisión de Salud del 17 de noviembre. Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0).")
 
-### Explicaciones pendientes
+### Lo que no cuadra
 
-La prioridad de la fiscalización es esclarecer qué establecimientos recibieron los lotes observados, cuándo se conocieron las alertas y qué medidas se aplicaron para proteger a los pacientes.
+Las cifras bailan: 26.854 envases según Cenares, 60.000 frascos según el reporte del Congreso y 31.358 según Panamericana, que cubrió la misma sesión. Esta última recoge, además, que para la jefa de Digemid los productos observados **no llegaron a los establecimientos de salud**. Seis de ellos habían reportado problemas, según Gestión.
 
-La nota oficial consultada no precisa una fecha para la comparecencia ni incorpora los descargos de todas las autoridades y de la empresa mencionada. Las explicaciones que presenten deberán contrastarse con los documentos técnicos y las decisiones de compra y control sanitario.
+El presidente de la comisión, Miguel Huamán, dejó constancia de dos preguntas sin respuesta: quién autorizó la salida de los lotes y por qué no se exigió control de calidad desde la primera entrega. La diputada Marleny Arminta pidió que intervenga la Contraloría.
 
-**Fuentes:** [Congreso, acuerdo del 17 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/acuerdan-citar-a-titulares-del-minsa-digemid-cenares-e-ins-por-caso-de-suero-fisiologico-defectuoso/) · [Gestión, cobertura del caso](https://gestion.pe/peru/suero-defectuoso-citan-al-ministro-de-salud-luis-dyer-y-titulares-del-ins-y-digemid-a-comision-de-salud-de-diputados-noticia/).
+El 24 de noviembre, una comisión del Senado [también acordó citar a Dyer](https://comunicaciones.congreso.gob.pe/noticias/citan-al-ministro-de-salud-y-a-la-jefa-de-cenares-por-distribucion-de-suero-fisiologico-defectuoso/) y a Patricia Suárez. Al 25 de diciembre no encontramos reportes de que hayan acudido a esa comisión del Senado.
+
+### Por qué preocupa
+
+El antecedente es reciente. En 2025, otro suero defectuoso, el de Medifarma, dejó [siete muertos y decenas de afectados](https://gestion.pe/peru/suero-defectuoso-citan-al-ministro-de-salud-luis-dyer-y-titulares-del-ins-y-digemid-a-comision-de-salud-de-diputados-noticia/). Son casos y empresas distintas.
+
+**Fuentes:** [Congreso, acuerdo del 17 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/acuerdan-citar-a-titulares-del-minsa-digemid-cenares-e-ins-por-caso-de-suero-fisiologico-defectuoso/) · [Congreso, sesión del 24 de noviembre](https://comunicaciones.congreso.gob.pe/?p=481274) · [Congreso, sesión con Dyer, 2 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/diputados-exigen-a-ministro-de-salud-acciones-frente-al-dengue-deficit-de-camas-uci-y-medicamentos-oncologicos/) · [RPP: temas de esa invitación](https://rpp.pe/politica/congreso/comision-de-salud-invita-al-ministro-luis-dyer-para-que-informe-sobre-el-dengue-camas-uci-y-lotes-de-suero-observados-noticia-1719820) · [Congreso, citación del Senado](https://comunicaciones.congreso.gob.pe/noticias/citan-al-ministro-de-salud-y-a-la-jefa-de-cenares-por-distribucion-de-suero-fisiologico-defectuoso/) · [Gestión: resultados del INS](https://gestion.pe/peru/ins-detecto-fallas-en-cuatro-lotes-de-suero-fisiologico-de-origen-chino-noticia/) · [Gestión: citaciones y antecedente de 2025](https://gestion.pe/peru/suero-defectuoso-citan-al-ministro-de-salud-luis-dyer-y-titulares-del-ins-y-digemid-a-comision-de-salud-de-diputados-noticia/) · [Infobae: descargos de Cenares](https://www.infobae.com/peru/2026/11/18/comision-de-salud-de-diputados-acuerda-citar-al-ministro-luis-dyer-por-fallas-detectadas-en-lotes-de-suero-fisiologico/) · [Panamericana](https://m.panamericana.pe/24horas/politica/477921-comision-salud-solicita-sustento-compra-suero-fisiologico-defectuoso-importado-china) · [Altavoz: contratos de Cenares](https://altavoz.pe/locales/negocio-comprometido-suero-defectuoso-de-alkofarma-el-entramado-en-cenares-y-el-hilo-rojo-que-conduce-a-app/).
 
 **Fotografías:** [Minsa, Lenin Domínguez E](https://commons.wikimedia.org/wiki/File:Ministerio_de_salud.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recorte; [INS, El Surquillano](https://commons.wikimedia.org/wiki/File:Instituto_Nacional_de_Salud_-_20261008_162454.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/); [hemiciclo, Congreso del Perú](https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_del_Hemiciclo_de_sesiones_del_Congreso_del_Peru.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Fotografías de archivo.

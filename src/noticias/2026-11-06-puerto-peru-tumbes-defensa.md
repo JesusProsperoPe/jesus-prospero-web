@@ -3,10 +3,11 @@ title: "Familias de Puerto Perú piden una defensa ribereña y Fujimori anuncia 
 titulo_seo: "Tumbes: Fujimori anuncia evaluación de defensa ribereña o reubicación en Puerto Perú"
 temas: ["Tumbes", "Fenómeno El Niño", "Keiko Fujimori"]
 date: 2026-11-06T19:02:00-05:00
-resumen: "Durante su visita a Aguas Verdes, la presidenta anunció que enviará un equipo técnico la próxima semana para evaluar el riesgo y decidir si corresponde una obra de protección o la reubicación."
+resumen: "El 6 de noviembre, Keiko Fujimori prometió enviar técnicos en una semana para decidir entre una obra y la reubicación. Dos semanas después el río volvió a inundar Puerto Perú. No ubicamos la evaluación ni un terreno."
 imagen: "/img/uploads/tumbes-ribera-desborde-2012-4k.jpg"
 imagen_texto: "Vecinos en la ribera del río Tumbes durante una visita a zonas afectadas por su desborde, en marzo de 2012. Foto de archivo."
 imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0). Recorte 16:9 a 3840 × 2160."
+actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "puerto-peru-tumbes"
@@ -40,7 +41,7 @@ carrusel:
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Ministerio de la Producción. Dominio público. Archivo."
   - titular: "Un padrón de afectados"
-    texto: "La mandataria dispuso identificar a las familias."
+    texto: "Fujimori dispuso identificar a las familias."
     foto: /img/uploads/puente-tumbes-archivo.jpg
     foto_texto: "yonelcampos / Wikimedia Commons, CC BY 2.0. Puente de Tumbes, archivo."
   - titular: "El siguiente paso"
@@ -48,32 +49,49 @@ carrusel:
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Ministerio de la Producción. Dominio público. Archivo."
 ---
-Familias damnificadas del asentamiento humano Puerto Perú, en Aguas Verdes, pidieron una defensa ribereña para poder regresar a sus viviendas. Keiko Fujimori recibió el pedido este viernes 6 de noviembre en el albergue Villa Primavera, en Zarumilla. Según el reporte de Andina, el pedido fue formulado por 120 familias. [Andina, recorrido presidencial](https://andina.pe/agencia/noticia-aca-hay-un-gobierno-esta-la-cancha-afirma-presidenta-fujimori-tumbes-1098909.aspx).
+Las familias de Puerto Perú, en Aguas Verdes, pidieron una defensa ribereña para volver a sus casas. **Keiko Fujimori anunció el 6 de noviembre que en una semana llegaría un equipo técnico**, que definiría si se construye la obra o se las reubica, [según El Peruano](https://elperuano.pe/noticia/308486-presidenta-fujimori-aca-hay-un-gobierno-que-esta-en-la-cancha-y-responde-a-la-poblacion). Catorce días después, el río Zarumilla volvió a entrar en el asentamiento.
 
-La mandataria anunció que la próxima semana enviará un equipo técnico para evaluar si es viable construir la defensa o si corresponde reubicar definitivamente a las familias. También dispuso identificarlas mediante un padrón. La decisión sobre la obra o el traslado queda pendiente del resultado de la evaluación. [Andina](https://andina.pe/agencia/noticia-aca-hay-un-gobierno-esta-la-cancha-afirma-presidenta-fujimori-tumbes-1098909.aspx).
+**Hasta el 25 de diciembre no ubicamos el resultado de esa evaluación, un terreno ni un cronograma.**
+
+## Un riesgo advertido
+
+| Fecha | Qué pasó |
+| --- | --- |
+| 15 de octubre | La Defensoría [advierte del riesgo](https://www.defensoria.gob.pe/wp-content/uploads/2026/10/NP-641-2026.pdf) para unas 80 familias de Puerto Perú y más de cien de Tomás Arizola, por falta de limpieza del cauce y de defensas |
+| 2 de noviembre | El río [inunda el lugar](https://caretas.pe/nacional/tumbes-desborde-del-rio-zarumilla-inunda-puerto-peru-y-deja-mas-de-300-familias-afectadas/). Los vecinos hablan de más de 300 familias perjudicadas y reclaman un muro prometido |
+| 6 de noviembre | Fujimori visita el albergue, recibe el pedido de 120 familias y ordena hacer un padrón |
+| 20 de noviembre | [Nuevo desborde](https://www.apnoticias.pe/emergencia-en-tumbes-rio-zarumilla-inunda-puerto-peru-y-deja-135-personas-damnificadas-1524514): 135 personas rescatadas y 30 metros de muro de contención destruidos en Aguas Verdes |
+
+La Defensoría también lamentó en octubre que el río Zarumilla no figurara en la lista de intervenciones de la Autoridad Nacional del Agua y del proyecto Puyango-Tumbes en la región.
+
+## El Gobierno tenía dos respuestas
+
+El mismo 6 de noviembre, el ministro de Defensa, Rafael Belaúnde, ya había descartado la obra. Dijo [en Exitosa](https://www.exitosanoticias.pe/exitosa-peru/ministro-defensa-advierte-puerto-peru-debe-ser-reubicado-definitivamente-riesgo-inundaciones-n187680) que Puerto Perú está por debajo del nivel del río, que el Zarumilla puede desbordarse desde los 300 metros cúbicos por segundo, aun con defensas, y que **«la única solución es lograr una reubicación definitiva»**.
+
+El 20 de noviembre el caudal llegó a [531 metros cúbicos por segundo](https://canaln.pe/peru/rio-zarumilla-se-desborda-inunda-viviendas-aguas-verdes-n496383).
+
+Fujimori ofreció que, si los técnicos recomendaban el traslado, el ministro de Vivienda trabajaría en una casa para cada familia. No dio lugar, costo ni plazo.
 
 ![Pedido de las familias y evaluación anunciada](/img/uploads/tumbes-puerto-peru-evaluacion.png "Elaboración propia con información de Andina sobre los anuncios del 6 de noviembre.")
 
-## La respuesta temporal
+## Carpas mientras tanto
 
-Indeci llevó agua y alimentos no perecibles al albergue Villa Primavera. Fujimori también recorrió el colegio El Gran Chilimasa, donde se instalaron carpas, y el hospital de campaña de la institución educativa María Mafalda de Lama. [Andina](https://andina.pe/ingles/noticia-president-keiko-fujimori-travels-to-tumbes-to-oversee-preparations-for-nino-phenomenon-1098891.aspx) · [El Comercio](https://elcomercio.pe/peru/tumbes/fenomeno-el-nino-keiko-fujimori-lleva-ayuda-humanitaria-a-afectados-por-lluvias-en-tumbes-apuesplan-ultimas-noticia/).
+El albergue de Villa Primavera se instaló con [16 carpas para 48 familias](https://elperuano.pe/noticia/308553-tumbes-cuenta-con-tres-albergues-temporales-para-familias-damnificadas-por-las-lluvias) de Puerto Perú. Hay otros espacios en el colegio El Gran Chilimasa y en el complejo Alberto Terranova. Las cifras de afectados varían según quién las da: 48 familias albergadas, 120 que hicieron el pedido o más de 300, como dicen los vecinos. De ahí la importancia del padrón.
 
 ![Puntos de atención temporal en Tumbes](/img/uploads/tumbes-puerto-peru-atencion.png "Elaboración propia con información de Andina sobre los albergues y el hospital de campaña.")
 
-## Defensa ya habla de reubicación
+## Un bono que pueden revisar
 
-La evaluación todavía no se ha publicado, pero dentro del propio Gobierno ya hay una postura. El ministro de Defensa, **Rafael Belaúnde**, sostuvo que Puerto Perú está por debajo del nivel del río Zarumilla y que la única salida es la reubicación definitiva, según [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/ministro-defensa-advierte-puerto-peru-debe-ser-reubicado-definitivamente-riesgo-inundaciones-n187680).
+El 22 de diciembre se publicó el [Decreto de Urgencia 025-2026](https://busquedas.elperuano.pe/dispositivo/NL/2585819-1), que da **S/500 por única vez a cada familia damnificada** por las lluvias de El Niño en los distritos declarados en emergencia. Aguas Verdes [figura en esa lista](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4). Se paga en dos partes: S/300 y luego S/200.
 
-La presidenta, por su parte, ofreció que si se opta por el traslado el ministro de Vivienda trabajará en una vivienda para cada familia, según [El Peruano](https://elperuano.pe/noticia/308486-presidenta-fujimori-aca-hay-un-gobierno-que-esta-en-la-cancha-y-responde-a-la-poblacion). No se ha informado dónde estaría el nuevo terreno, cuánto costaría ni en qué plazo se entregarían las casas.
+No exige clasificación de pobreza, pero sí que la municipalidad o el gobierno regional haya registrado los daños en el sistema de Indeci. El primer corte toma lo registrado desde que rigió la emergencia, [publicada el 3 de noviembre](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4), un día después de la primera inundación. Conviene preguntar en la municipalidad de Aguas Verdes si el registro está hecho y con qué fecha.
+
+El bono alivia una urgencia. No reemplaza una casa segura.
 
 ## Lo que viene
 
-El riesgo no ha pasado. El [comunicado oficial 20-2026 del ENFEN](https://enfen.imarpe.gob.pe/2026/11/13/comunicado-oficial-enfen-n20-2026/), del 13 de noviembre, prevé que El Niño costero siga con **magnitud extraordinaria hasta febrero de 2027** y que entre noviembre y enero las lluvias superen lo normal en la costa norte. Para Tumbes eso significa ríos más cargados justo en los meses en que las familias siguen en albergues.
+El [último pronóstico del ENFEN](https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/), del 14 de diciembre, prevé ríos muy por encima de lo normal hasta marzo, de Tumbes a Lambayeque. El plazo anunciado para la evaluación venció a mediados de noviembre y la temporada fuerte recién llega.
 
-La experiencia de otros desastres muestra que las reubicaciones suelen tardar años. Por eso, además del anuncio, las familias necesitan un padrón público, un terreno identificado y un cronograma con responsables.
-
-La atención temporal cubre necesidades inmediatas de alojamiento y salud. Para las familias de Puerto Perú, el siguiente hito será conocer la evaluación del riesgo y el plazo de la medida que se elija.
-
-**Fuentes:** [Andina](https://andina.pe/agencia/noticia-aca-hay-un-gobierno-esta-la-cancha-afirma-presidenta-fujimori-tumbes-1098909.aspx) · [El Peruano](https://elperuano.pe/noticia/308486-presidenta-fujimori-aca-hay-un-gobierno-que-esta-en-la-cancha-y-responde-a-la-poblacion) · [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/ministro-defensa-advierte-puerto-peru-debe-ser-reubicado-definitivamente-riesgo-inundaciones-n187680) · [El Comercio](https://elcomercio.pe/peru/tumbes/fenomeno-el-nino-keiko-fujimori-lleva-ayuda-humanitaria-a-afectados-por-lluvias-en-tumbes-apuesplan-ultimas-noticia/) · [ENFEN](https://enfen.imarpe.gob.pe/2026/11/13/comunicado-oficial-enfen-n20-2026/).
+**Fuentes:** El Peruano: [visita a Tumbes](https://elperuano.pe/noticia/308486-presidenta-fujimori-aca-hay-un-gobierno-que-esta-en-la-cancha-y-responde-a-la-poblacion) y [albergues](https://elperuano.pe/noticia/308553-tumbes-cuenta-con-tres-albergues-temporales-para-familias-damnificadas-por-las-lluvias) · [Andina](https://andina.pe/agencia/noticia-aca-hay-un-gobierno-esta-la-cancha-afirma-presidenta-fujimori-tumbes-1098909.aspx) · [Defensoría del Pueblo](https://www.defensoria.gob.pe/wp-content/uploads/2026/10/NP-641-2026.pdf) · [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/ministro-defensa-advierte-puerto-peru-debe-ser-reubicado-definitivamente-riesgo-inundaciones-n187680) · [Caretas](https://caretas.pe/nacional/tumbes-desborde-del-rio-zarumilla-inunda-puerto-peru-y-deja-mas-de-300-familias-afectadas/) · [AP Noticias](https://www.apnoticias.pe/emergencia-en-tumbes-rio-zarumilla-inunda-puerto-peru-y-deja-135-personas-damnificadas-1524514) · [Canal N](https://canaln.pe/peru/rio-zarumilla-se-desborda-inunda-viviendas-aguas-verdes-n496383) · [DU 025-2026](https://busquedas.elperuano.pe/dispositivo/NL/2585819-1) · [Emergencia por lluvias](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4) · [ENFEN](https://enfen.imarpe.gob.pe/download/comunicado-oficial-enfen-n-22-2026/).
 
 **Portada:** [fotografía del Congreso de la República en Tumbes](https://commons.wikimedia.org/wiki/File:Congresista_Merino_visita_lugares_afectados_por_el_r%C3%ADo_Tumbes_%286881854862%29.jpg), CC BY 2.0.

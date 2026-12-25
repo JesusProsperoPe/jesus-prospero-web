@@ -3,10 +3,11 @@ title: "Diputados aprueba acceso de trabajadores municipales de bajos ingresos a
 titulo_seo: "Promuvi: Diputados aprueba que trabajadores municipales de bajos ingresos postulen a vivienda"
 temas: ["Congreso", "Trabajadores municipales", "Vivienda", "Promuvi"]
 date: 2026-12-09T12:31:00-05:00
-resumen: "La propuesta obtuvo 120 votos y pasará al Senado. Exige ingresos de hasta una remuneración mínima vital, no tener inmueble y no haber recibido subsidio estatal de vivienda; prohíbe el trato preferencial."
+resumen: "Obtuvo 120 votos y pasa al Senado. Podrían postular quienes ganen hasta una remuneración mínima, hoy S/1.230, no tengan inmueble ni hayan recibido subsidio de vivienda. Falta saber cuántos cumplirían esos requisitos."
 imagen: /img/uploads/promuvi-9dic-portada-real.jpg
 imagen_texto: "Palacio Municipal de Lima y plaza, con palmeras y bancas en primer plano. Foto de archivo de 2021."
 imagen_fuente: "Foto: Marco Cordori / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T11:29:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "promuvi-trabajadores-municipales"
@@ -48,26 +49,42 @@ carrusel:
     foto: /img/uploads/promuvi-9dic-municipalidad.jpg
     foto_texto: "Archivo institucional, 3 de agosto de 2021. Marco Cordori / Wikimedia Commons, CC BY-SA 4.0."
 ---
-El **Pleno de la Cámara de Diputados aprobó por unanimidad, con 120 votos**, una propuesta para permitir que servidores, empleados y obreros municipales de bajos ingresos postulen a los **Programas Municipales de Vivienda (Promuvi) de la comuna donde trabajan**. El acuerdo fue adoptado este miércoles 9 de diciembre y será enviado al Senado, informó el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/).
+La **Cámara de Diputados aprobó por unanimidad, con 120 votos**, que los trabajadores municipales de bajos ingresos puedan postular a los Programas Municipales de Vivienda (Promuvi) de la municipalidad donde trabajan. La votación fue el 9 de diciembre y la propuesta [pasa al Senado](https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/). **Todavía no es ley.**
 
-El dictamen de la proposición legislativa **00030-2026-2031-CD** modifica la Ley Orgánica de Municipalidades para establecer una excepción a la prohibición de adquirir bienes de la propia entidad. **Todavía no es ley: Diputados la aprobó y falta el resto del trámite.**
+## Por qué hoy no pueden
 
-## Requisitos y límites
+El artículo 63 de la Ley Orgánica de Municipalidades prohíbe a quienes trabajan en una comuna adquirir los bienes de esa misma entidad. La regla busca evitar que una autoridad se beneficie de su cargo.
 
-Según el reporte oficial, contrastado con [Andina](https://andina.pe/agencia/noticia-diputados-trabajadores-municipales-bajos-ingresos-postularan-a-programas-vivienda-1103150.aspx), el texto exige tres condiciones: **percibir como máximo una remuneración mínima vital, carecer de inmueble en el país y no haber recibido subsidio estatal de vivienda**.
+El problema es que también alcanza a personal de limpieza, serenazgo, parques y apoyo administrativo, que no decide nada sobre los lotes. Lo explicó al sustentar el dictamen **Paola Martínez Paitán, de Renovación Popular**, que preside la comisión a cargo.
 
-La postulación se evaluaría con los mismos requisitos, puntajes y criterios socioeconómicos de los demás vecinos. La adjudicación dependería de esa evaluación y de la disponibilidad de lotes. La autora de la iniciativa, **Marleny Arminta, de Ahora Nación**, precisó durante el debate que los adjudicatarios asumirían el valor del predio y las tasas correspondientes.
+La iniciativa es de **Marleny Arminta, diputada de Ahora Nación por Arequipa**. En comisión no fue unánime: pasó el 25 de noviembre con [10 votos a favor, uno en contra y cinco abstenciones](https://comunicaciones.congreso.gob.pe/despacho-informa/trabajadores-municipales-de-bajos-ingresos-podrian-postular-a-viviendas-sociales/).
 
-## Controles frente a conflictos de interés
+## Los tres requisitos
 
-La propuesta excluye a **alcaldes, regidores, funcionarios de confianza y servidores con capacidad de decisión sobre el programa**. También prohíbe el trato preferencial y la participación directa o indirecta de los postulantes en la evaluación, selección, adjudicación o supervisión.
+El texto agrega un artículo 63-A y exige cumplir todo esto:
 
-Al sustentar el dictamen, la presidenta de la comisión, **Paola Martínez Paitán, de Renovación Popular**, explicó que la prohibición general busca prevenir conflictos de interés, pero alcanza también a personal de limpieza, serenazgo, mantenimiento de áreas verdes y apoyo administrativo sin poder sobre las adjudicaciones.
+- Ganar como máximo una remuneración mínima vital, que desde octubre es de [S/1.230](https://elperuano.pe/noticia/305879-desde-hoy-rige-la-nueva-rmv-sueldo-minimo-sube-a-s-1230-y-cambia-otros-conceptos-laborales).
+- No tener un inmueble en ningún lugar del país.
+- No haber recibido un subsidio estatal de vivienda.
 
-El acuerdo busca permitir la postulación de esos trabajadores bajo controles comunes. No dispone la entrega automática ni gratuita de viviendas. El [documento de agenda del Pleno, página 7](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16021-Nk0Fj5Er0Ke1Va2.pdf), identifica la iniciativa y su procedencia de la Comisión de Modernización de la Gestión del Estado. **El Senado debe continuar su evaluación legislativa.**
+Quien los cumpla competirá con los mismos puntajes que cualquier vecino. No hay lote gratis ni asegurado: Arminta precisó que el adjudicatario paga el valor del predio y las tasas.
+
+Quedan fuera alcaldes, regidores, funcionarios de confianza y servidores con poder de decisión sobre el programa. Los postulantes tampoco podrán participar en la evaluación, la selección o la supervisión.
 
 ![Extracto de la agenda del Pleno con la proposición legislativa 30 sobre programas municipales de vivienda.](/img/uploads/promuvi-9dic-agenda.jpg "Agenda del Pleno de la Cámara de Diputados para el 9, 10 y 11 de diciembre de 2026, página 7, punto 9. Documento previo al debate: acredita la inclusión del tema, no el resultado de la votación. Reproducción.")
 
-**Fuentes:** [Congreso: aprobación y condiciones](https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/) · [Andina: cobertura de la votación](https://andina.pe/agencia/noticia-diputados-trabajadores-municipales-bajos-ingresos-postularan-a-programas-vivienda-1103150.aspx) · [Agenda oficial del Pleno, página 7](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16021-Nk0Fj5Er0Ke1Va2.pdf).
+## La pregunta que quedó sin respuesta
+
+Según las cifras del Renamu 2026 que citó Arminta, 319.140 personas trabajan en 1.892 municipalidades. **Casi cuatro de cada diez, el 39,1 %, son locadores**, y otro 22,2 % es CAS.
+
+Ese dato importa, porque la propuesta habla de «servidores, empleados y obreros». El resumen oficial del debate no aclara si un locador podría acogerse. El diputado Gilmer Trujillo pidió precisar qué pasa con el personal CAS y propuso exigir un tiempo mínimo de servicio. Jaime Abensur preguntó cuántos trabajadores cumplirían los requisitos y cómo se garantizará la imparcialidad.
+
+Hubo otras advertencias. Fernando García Huby pidió que los lotes tengan antes agua, saneamiento y electricidad. Amalia Palomino, de Juntos por el Perú, planteó revisar también los inmuebles de los familiares directos.
+
+## Qué debe pasar ahora
+
+El Senado tiene que evaluar el texto. Si lo aprueba y se promulga, cada municipalidad seguirá dependiendo de que tenga un Promuvi en marcha y lotes disponibles. Mientras tanto, un trabajador municipal que quiera postular en su propia comuna **sigue sujeto a la prohibición vigente**. No ubicamos un debate del Senado sobre esta propuesta hasta el 25 de diciembre.
+
+**Fuentes:** [Congreso: aprobación y debate en el Pleno](https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/) · [Despacho de Marleny Arminta: votación en comisión](https://comunicaciones.congreso.gob.pe/despacho-informa/trabajadores-municipales-de-bajos-ingresos-podrian-postular-a-viviendas-sociales/) · [Andina](https://andina.pe/agencia/noticia-diputados-trabajadores-municipales-bajos-ingresos-postularan-a-programas-vivienda-1103150.aspx) · [Agenda del Pleno, página 7](https://www3.congreso.gob.pe/Storage/modsnw/pdf/16021-Nk0Fj5Er0Ke1Va2.pdf) · [El Peruano: remuneración mínima](https://elperuano.pe/noticia/305879-desde-hoy-rige-la-nueva-rmv-sueldo-minimo-sube-a-s-1230-y-cambia-otros-conceptos-laborales).
 
 **Imágenes:** portada, [Municipalidad de Lima 2021.08.03](https://commons.wikimedia.org/wiki/File:Municipalidad_de_Lima_2021.08.03.jpg), Marco Cordori / Wikimedia Commons (CC BY-SA 4.0), recortada.

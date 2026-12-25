@@ -3,10 +3,11 @@ title: "Keiko nombra embajador en Marruecos a Rodríguez Mackay, excanciller de 
 titulo_seo: "Miguel Rodríguez Mackay es nombrado embajador en Marruecos por el Gobierno de Keiko Fujimori"
 temas: ["Keiko Fujimori", "Cancillería", "Miguel Rodríguez Mackay"]
 date: "2026-11-09T06:10:00-05:00"
-resumen: "La Resolución Suprema 179-2026-RE oficializó el nombramiento. La fecha para asumir funciones se fijará después y los gastos se cargarán al presupuesto de Relaciones Exteriores."
+resumen: "Rodríguez Mackay dirigía la Cancillería de Pedro Castillo en 2022, cuando el Perú rompió con la República Saharaui y respaldó a Marruecos. La Resolución Suprema 179-2026-RE lo nombra embajador; falta fijar cuándo asume."
 imagen: "/img/uploads/mackay-embajador-marruecos-4k.jpg"
 imagen_texto: "Miguel Rodríguez Mackay, a la izquierda, interviene en una conferencia sobre operaciones de paz en agosto de 2022. A la derecha, el entonces ministro de Defensa, Luis Gavidia. Foto de archivo."
 imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte horizontal; no corresponde al nombramiento de 2026."
+actualizado: 2026-12-25T11:41:00-05:00
 tipo: "Noticia"
 exclusivo: false
 corto: "mackay-marruecos"
@@ -48,32 +49,41 @@ carrusel:
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
     foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
 ---
-El gobierno de **Keiko Fujimori nombró a Miguel Ángel Rodríguez Mackay como embajador extraordinario y plenipotenciario del Perú en Marruecos**. El nuevo representante fue ministro de Relaciones Exteriores durante la presidencia de Pedro Castillo, entre agosto y septiembre de 2022.
+**Keiko Fujimori nombró a Miguel Ángel Rodríguez Mackay embajador del Perú en Marruecos.** Fue canciller de Pedro Castillo durante cinco semanas, entre agosto y septiembre de 2022, y en ese lapso la Cancillería tomó una decisión que favoreció al país donde ahora representará al Perú.
 
-El nombramiento se formalizó mediante la [Resolución Suprema 179-2026-RE](https://busquedas.elperuano.pe/dispositivo/NL/2572851-2), fechada el 6 de noviembre y publicada el domingo 8 en El Peruano. La norma consigna el voto aprobatorio del Consejo de Ministros y lleva las firmas de Fujimori y de **Guillermo Shinno Huamaní**, ministro de Energía y Minas encargado del despacho de Relaciones Exteriores.
+El nombramiento está en la [Resolución Suprema 179-2026-RE](https://busquedas.elperuano.pe/dispositivo/NL/2572851-2), fechada el 6 de noviembre y publicada el 8. La firman Fujimori y Guillermo Shinno, ministro de Energía y Minas, que estaba a cargo de Relaciones Exteriores por el viaje del canciller Carlos Espá a Rusia.
 
-## La fecha para asumir aún debe fijarse
+## El antecedente que pesa: el Sahara Occidental
 
-El artículo 1 dispone el nombramiento y el segundo ordena extender las cartas credenciales y plenos poderes correspondientes. **La resolución no fija el día en que Rodríguez Mackay asumirá funciones**: su artículo 3 establece que esa fecha se determinará mediante una resolución ministerial.
+Marruecos controla gran parte del Sahara Occidental, territorio que reclama la República Árabe Saharaui Democrática (RASD). El Perú cambió de posición varias veces:
 
-![Artículos y firmas del nombramiento de Rodríguez Mackay](/img/uploads/mackay-marruecos-resolucion.png "Fragmento de la Resolución Suprema 179-2026-RE, publicado en la página 33 de Normas Legales del 8 de noviembre de 2026. Fuente: El Peruano. Márgenes blancos para presentación horizontal.")
+- **Septiembre de 2021:** el gobierno de Castillo [establece relaciones con la RASD](https://caretas.pe/mundo/peru-rompe-relaciones-diplomaticas-con-la-republica-arabe-saharaui-democratica).
+- **18 de agosto de 2022:** con Rodríguez Mackay de canciller, el Perú le retira el reconocimiento tras un diálogo con su par marroquí. El comunicado [respalda la integridad territorial de Marruecos](https://www.expreso.com.pe/politica/gobierno-rectifica-y-rompe-relaciones-con-rsd/844739/) y su plan de autonomía.
+- **Septiembre de 2022:** Castillo reafirma el reconocimiento a la RASD y Rodríguez Mackay renuncia el día 9. El día 15 el Gobierno [anuncia que retoma las relaciones](https://www.expreso.com.pe/politica/cancilleria-sigue-sin-brujula-en-su-politica-tras-restablecer-relaciones-con-saharaui/854166/).
+- **8 de septiembre de 2023:** el gobierno de Dina Boluarte [suspende otra vez las relaciones](https://www.exitosanoticias.pe/politica/cancilleria-peru-rompe-relaciones-diplomaticas-republica-arabe-saharaui-democratica-n108172).
 
-El Gobierno ya eligió a su representante; **todavía debe asumir el cargo en Rabat**. La designación también fue reportada por [El Comercio](https://elcomercio.pe/politica/internacional/miguel-angel-rodriguez-mackay-excanciller-de-pedro-castillo-es-nombrado-embajador-del-peru-en-marruecos-ultimas-noticia/) y [La República](https://larepublica.pe/politica/2026/11/08/gobierno-de-keiko-fujimori-nombra-a-exministro-de-pedro-castillo-como-embajador-de-peru-en-marruecos-hnews-799768).
-
-## Su paso por el gobierno de Castillo
-
-Rodríguez Mackay dirigió la Cancillería durante una breve etapa de 2022. [El Peruano informó el 9 de septiembre de ese año](https://elperuano.pe/noticia/190459-canciller-miguel-rodriguez-mackay-presento-su-carta-renuncia) que presentó su carta de renuncia al cargo. Ese antecedente corresponde a su gestión ministerial anterior, no al inicio de funciones en Marruecos.
+Hubo otro desacuerdo público. Él defendía que el Perú se adhiriera a la Convención del Mar, y Castillo [lo contradijo el mismo día](https://diariocorreo.pe/politica/canciller-miguel-angel-rodriguez-mackay-presenta-su-renuncia-irrevocable-al-cargo-pedro-castillo-republica-arabe-saharaui-convemar-rmmn-noticia/) al afirmar que no había nada que discutir sobre las 200 millas.
 
 ![Rodríguez Mackay en una conferencia de operaciones de paz de 2022](/img/uploads/mackay-canciller-archivo-2022.jpg "Rodríguez Mackay, cuarto desde la izquierda, durante la Primera Conferencia Latinoamericana y del Caribe sobre Operaciones de Paz, el 16 de agosto de 2022. Foto de archivo: Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0; recorte horizontal.")
 
-La resolución de nombramiento invoca la facultad presidencial de designar embajadores con aprobación del Consejo de Ministros y con cargo a dar cuenta al Congreso. También cita las normas sobre designación de funcionarios y el Servicio Diplomático de la República. [Texto oficial](https://busquedas.elperuano.pe/dispositivo/NL/2572851-2).
+## No es diplomático de carrera
 
-## Los gastos se cargarán a Relaciones Exteriores
+[El Comercio](https://elcomercio.pe/politica/internacional/miguel-angel-rodriguez-mackay-excanciller-de-pedro-castillo-es-nombrado-embajador-del-peru-en-marruecos-ultimas-noticia/) precisó que no pertenece al servicio diplomático, aunque tiene larga trayectoria como internacionalista. La Constitución permite estos nombramientos: requieren la aprobación del Consejo de Ministros y luego se da cuenta al Congreso.
 
-El artículo 4 dispone que los gastos derivados del nombramiento se apliquen a las partidas correspondientes del presupuesto del Ministerio de Relaciones Exteriores. **La resolución no establece un monto específico ni detalla una agenda de trabajo para la nueva representación**.
+El anterior embajador, Luis Alberto Castro Joo, sí era de carrera. Había asumido en julio de 2025 y el Gobierno [dio por terminadas sus funciones](https://busquedas.elperuano.pe/dispositivo/NL/2541927-6) en agosto de este año, trece meses después.
 
-Los siguientes documentos y actuaciones permitirán conocer cuándo empezará la misión y cuáles serán sus prioridades. El nombramiento es una decisión del Gobierno; sus resultados deberán evaluarse a partir de las gestiones que efectivamente realice.
+## Qué encontrará en Rabat
 
-**Fuentes:** [Resolución Suprema 179-2026-RE](https://busquedas.elperuano.pe/dispositivo/NL/2572851-2) · [El Comercio](https://elcomercio.pe/politica/internacional/miguel-angel-rodriguez-mackay-excanciller-de-pedro-castillo-es-nombrado-embajador-del-peru-en-marruecos-ultimas-noticia/) · [La República](https://larepublica.pe/politica/2026/11/08/gobierno-de-keiko-fujimori-nombra-a-exministro-de-pedro-castillo-como-embajador-de-peru-en-marruecos-hnews-799768) · [El Peruano, renuncia de 2022](https://elperuano.pe/noticia/190459-canciller-miguel-rodriguez-mackay-presento-su-carta-renuncia).
+La agenda más concreta es comercial. En marzo, los dos países acordaron [estudiar un tratado de libre comercio](https://agraria.pe/noticias/peru-y-marruecos-iniciaran-estudio-de-factibilidad-para-un-t-41962). El intercambio rondó los US$100 millones en 2025 y el Perú vendió algo más de US$20 millones, con productos como pota, óxido de zinc, palta y mango. La diferencia sugiere que compramos bastante más de lo que vendemos.
+
+## Lo que falta
+
+La norma no dice cuándo asumirá: su artículo 3 deja la fecha a una resolución ministerial, que no ubicamos hasta el 25 de diciembre. Los gastos irán al presupuesto de Relaciones Exteriores, sin un monto indicado.
+
+![Artículos y firmas del nombramiento de Rodríguez Mackay](/img/uploads/mackay-marruecos-resolucion.png "Fragmento de la Resolución Suprema 179-2026-RE, publicado en la página 33 de Normas Legales del 8 de noviembre de 2026. Fuente: El Peruano. Márgenes blancos para presentación horizontal.")
+
+Tampoco se ha explicado qué instrucciones llevará sobre el Sahara Occidental. Con su historial, es la primera pregunta que debería responder la Cancillería.
+
+**Fuentes:** El Peruano: [nombramiento](https://busquedas.elperuano.pe/dispositivo/NL/2572851-2), [cese de Castro Joo](https://busquedas.elperuano.pe/dispositivo/NL/2541927-6) y [renuncia de 2022](https://elperuano.pe/noticia/190459-canciller-miguel-rodriguez-mackay-presento-su-carta-renuncia) · [El Comercio](https://elcomercio.pe/politica/internacional/miguel-angel-rodriguez-mackay-excanciller-de-pedro-castillo-es-nombrado-embajador-del-peru-en-marruecos-ultimas-noticia/) · [La República](https://larepublica.pe/politica/2026/11/08/gobierno-de-keiko-fujimori-nombra-a-exministro-de-pedro-castillo-como-embajador-de-peru-en-marruecos-hnews-799768) · [Expreso, agosto](https://www.expreso.com.pe/politica/gobierno-rectifica-y-rompe-relaciones-con-rsd/844739/) y [septiembre de 2022](https://www.expreso.com.pe/politica/cancilleria-sigue-sin-brujula-en-su-politica-tras-restablecer-relaciones-con-saharaui/854166/) · [Correo, septiembre de 2022](https://diariocorreo.pe/politica/canciller-miguel-angel-rodriguez-mackay-presenta-su-renuncia-irrevocable-al-cargo-pedro-castillo-republica-arabe-saharaui-convemar-rmmn-noticia/) · [Caretas, septiembre de 2023](https://caretas.pe/mundo/peru-rompe-relaciones-diplomaticas-con-la-republica-arabe-saharaui-democratica) · [Exitosa, septiembre de 2023](https://www.exitosanoticias.pe/politica/cancilleria-peru-rompe-relaciones-diplomaticas-republica-arabe-saharaui-democratica-n108172) · [Agraria.pe, marzo de 2026](https://agraria.pe/noticias/peru-y-marruecos-iniciaran-estudio-de-factibilidad-para-un-t-41962).
 
 **Imágenes:** fotografías del Ministerio de Defensa del Perú del 16 de agosto de 2022: [portada](https://commons.wikimedia.org/wiki/File:MINISTRO_DE_DEFENSA,_LUIS_GAVIDIA_ARRASCUE,_PARTICIPA_EN_LA_PRIMERA_CONFERENCIA_LATINOAMERICANA_Y_DEL_CARIBE_SOBRE_OPERACIONES_DE_PAZ_1.1.jpg) e [imagen interior](https://commons.wikimedia.org/wiki/File:MINISTRO_DE_DEFENSA,_LUIS_GAVIDIA_ARRASCUE,_PARTICIPA_EN_LA_PRIMERA_CONFERENCIA_LATINOAMERICANA_Y_DEL_CARIBE_SOBRE_OPERACIONES_DE_PAZ.jpg), bajo [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortadas a formato horizontal. El documento es un fragmento de la publicación oficial del nombramiento.

@@ -7,6 +7,8 @@ resumen: "El aviso por vientos comprende sectores de Cusco, Huánuco, Junín, Ma
 imagen: "/img/uploads/friaje-puerto-maldonado-4k.jpg"
 imagen_texto: "Vista de Puerto Maldonado, en Madre de Dios, tomada en enero de 2010. Fotografía de archivo: no muestra las condiciones meteorológicas actuales."
 imagen_fuente: "Foto: rheinausox / Wikimedia Commons (CC BY-SA 4.0). Recorte horizontal de la panorámica original."
+actualizado: 2026-12-25T11:41:00-05:00
+vencida: true
 tipo: "Noticia"
 exclusivo: false
 corto: "friaje-selva"
@@ -75,6 +77,12 @@ Ante los vientos fuertes, el organismo pide **asegurar techos y vigas**, protege
 
 Las oficinas de gestión del riesgo deben difundir el aviso a la población. Para decisiones locales, corresponde consultar las actualizaciones del Senamhi y las indicaciones de las autoridades y los centros de operaciones de emergencia.
 
-**Fuentes:** [Indeci/COEN, aviso 461](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-METEOROL%C3%93GICO-N%C2%B0461-2026-DEL-06-11-2026.pdf) · [Indeci/COEN, aviso 459](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-METEOROL%C3%93GICO-N%C2%B0459-2026-DEL-06-11-2026.pdf) · [RPP](https://rpp.pe/peru/actualidad/senamhi-decimoquinto-friaje-del-ano-se-aproxima-al-peru-y-alterara-el-clima-en-distintas-regiones-noticia-1716334).
+## Después llegó otro: el decimosexto
+
+La temporada no terminó ahí. El **4 y 5 de diciembre** entró el decimosexto friaje del año, con avisos para zonas de Cusco, Huánuco, Junín, Madre de Dios, Pasco, Puno y Ucayali y ráfagas previstas cercanas a 50 km/h, [informó Infobae](https://www.infobae.com/peru/2026/12/03/senamhi-el-decimosexto-friaje-ingresara-al-peru-el-4-de-diciembre-y-afectara-estas-regiones-durante-dos-dias/). No encontramos un balance oficial de daños del de noviembre.
+
+El patrón se repite. El friaje es aire frío que viene del sur del continente, pasa por Argentina, Paraguay y Brasil, y entra al Perú por Madre de Dios, [explica el Senamhi](https://www.senamhi.gob.pe/?p=heladas-y-friajes-preguntas). Primero trae lluvia y viento y las nubes bajan la temperatura del día. Cuando el cielo se despeja, el termómetro cae en pocas horas.
+
+**Fuentes:** [Indeci/COEN, aviso 461](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-METEOROL%C3%93GICO-N%C2%B0461-2026-DEL-06-11-2026.pdf) · [Indeci/COEN, aviso 459](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-METEOROL%C3%93GICO-N%C2%B0459-2026-DEL-06-11-2026.pdf) · [RPP](https://rpp.pe/peru/actualidad/senamhi-decimoquinto-friaje-del-ano-se-aproxima-al-peru-y-alterara-el-clima-en-distintas-regiones-noticia-1716334) · [Infobae: decimosexto friaje](https://www.infobae.com/peru/2026/12/03/senamhi-el-decimosexto-friaje-ingresara-al-peru-el-4-de-diciembre-y-afectara-estas-regiones-durante-dos-dias/) · [Senamhi: qué es un friaje](https://www.senamhi.gob.pe/?p=heladas-y-friajes-preguntas).
 
 **Imágenes:** [panorámica de Puerto Maldonado de rheinausox](https://commons.wikimedia.org/wiki/File:Panorama_Puerto_Maldonado.jpg), bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada de una fotografía de 2010. Los interiores reproducen fragmentos de los boletines oficiales, sin cambiar sus mapas ni cifras.

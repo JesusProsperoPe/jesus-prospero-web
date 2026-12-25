@@ -3,10 +3,11 @@ title: "PGE cambia defensa estatal en procesos vinculados a Villarán y designa 
 titulo_seo: "Susana Villarán: PGE cambia procuraduría en procesos y designa a Omar Rojas como ad hoc"
 temas: ["Susana Villarán", "Procuraduría General del Estado", "Municipalidad de Lima", "Lava Jato"]
 date: 2026-12-10T09:46:00-05:00
-resumen: "La resolución publicada el 8 de diciembre encarga tres expedientes a Omar Kadafi Jesús Rojas Silva. Ordena transferir los documentos en diez días hábiles y mantener la defensa del Estado hasta concluir el traslado."
+resumen: "Omar Rojas Silva, abogado de la Municipalidad de Lima, asume la defensa del Estado en tres casos: el juicio a Susana Villarán, Rutas de Lima y Westfield Capital, contra Kuczynski."
 imagen: /img/uploads/pge-10dic-portada-real.jpg
 imagen_texto: "Palacio Municipal de Lima, el 22 de septiembre de 2023. Foto de archivo."
 imagen_fuente: "Foto: Ovruni / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "villaran-pge-procurador-ad-hoc"
@@ -48,28 +49,45 @@ carrusel:
     foto: /img/uploads/pge-10dic-susana.jpg
     foto_texto: "Susana Villarán, fotografía de 2010. Juan Manuel / Wikimedia Commons, CC BY 2.0."
 ---
-La **Procuraduría General del Estado (PGE) modificó la competencia de la procuraduría ad hoc del caso Odebrecht y otras, y encargó tres expedientes a Omar Kadafi Jesús Rojas Silva**, abogado coordinador constitucional de la Procuraduría Pública de la Municipalidad Metropolitana de Lima. La decisión consta en la [Resolución D000783-2026-JUS/PGE-PG, publicada el 8 de diciembre en la edición extraordinaria de El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2582393-1).
 
-[El Comercio informó este 10 de diciembre](https://elcomercio.pe/politica/susana-villaran-pge-retira-al-procurador-ad-hoc-en-pleno-juicio-oral-contra-exalcaldesa-noticia/) que el cambio alcanza el juicio oral contra **Susana Villarán** por los presuntos aportes ilícitos a las campañas del No a la Revocatoria de 2013 y de reelección municipal de 2014. También identificó entre los expedientes transferidos el proceso Vías Nuevas de Lima/Rutas de Lima.
+La **Procuraduría General del Estado (PGE) sacó a la procuraduría ad hoc del caso Odebrecht de tres procesos y los encargó a Omar Kadafi Jesús Rojas Silva**, abogado coordinador constitucional de la Procuraduría Pública de la Municipalidad Metropolitana de Lima. La decisión consta en la [Resolución D000783-2026-JUS/PGE-PG, publicada el 8 de diciembre en la edición extraordinaria de El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2582393-1).
+
+El cambio alcanza el juicio oral contra **Susana Villarán**, que está en pleno interrogatorio de testigos.
+
+## Los tres expedientes
+
+Ninguno tiene sentencia. La resolución solo da números de carpeta; [El Comercio](https://elcomercio.pe/politica/susana-villaran-pge-retira-al-procurador-ad-hoc-en-pleno-juicio-oral-contra-exalcaldesa-noticia/) los identificó:
+
+- **Carpeta 30-2017:** aportes de Odebrecht y OAS a las campañas del No a la revocatoria (2013) y de la reelección municipal (2014). Está en **juicio oral**.
+- **Carpeta 448-2017:** Vías Nuevas de Lima, la concesión de Rutas de Lima. La ve un juzgado de investigación preparatoria.
+- **Carpeta 31-2017:** el caso **Westfield Capital, contra Pedro Pablo Kuczynski**. Tiene auto de enjuiciamiento, es decir, la orden de ir a juicio. La Fiscalía [pide 35 años de prisión](https://caretas.pe/?p=764614).
 
 ![Susana Villarán sonríe en un retrato de archivo con bufanda multicolor.](/img/uploads/pge-10dic-susana.jpg "Susana Villarán, 10 de julio de 2010. Foto: Juan Manuel / Wikimedia Commons, CC BY 2.0. Retrato de archivo, sin edición generativa; no muestra el proceso judicial ni una actividad actual.")
 
-## Nuevo encargo y transferencia
+## Por qué el cambio genera dudas
 
-La resolución, firmada por la procuradora general **María Aurora Caruajulca**, excluye expresamente del encargo anterior las carpetas fiscales **30-2017, 448-2017 y 31-2017**, con sus respectivos expedientes judiciales y los procesos derivados. Designa a Rojas Silva para representar y defender los intereses del Estado en ellos.
+La resolución, firmada por la procuradora general **María Aurora Caruajulca**, cita informes internos y un acuerdo unánime del Consejo Directivo. No explica por qué se hace ahora, [observó Infobae](https://www.infobae.com/peru/2026/12/09/en-pleno-juicio-contra-susana-villaran-sacan-a-la-procuraduria-ad-hoc-del-caso-lava-jato/).
 
-El artículo 3 establece un plazo máximo de **diez días hábiles desde la publicación** para transferir los expedientes y el acervo físico o digital. Durante ese periodo, el procurador ad hoc adjunto que tenía el encargo debe **garantizar la defensa jurídica hasta concluir la transferencia**.
+Fuentes consultadas por El Comercio calificaron de «grave» y «contraproducente» un relevo a esta altura: la procuraduría ad hoc conoce el expediente desde hace años y el nuevo abogado tendría que empezar casi de cero. Rojas Silva trabaja en la municipalidad desde 2024, cuando el alcalde era Rafael López Aliaga, y participó en los litigios contra Rutas de Lima en Estados Unidos.
 
-## Quién debe financiar la defensa
+Infobae va más lejos: sus fuentes señalan a **Renovación Popular**, el partido de López Aliaga, detrás del cambio. El exalcalde había cuestionado muchas veces a la procuraduría por los casos de los peajes. Es la versión de ese medio; la resolución no menciona a ningún partido.
 
-La Municipalidad Metropolitana de Lima debe proporcionar los recursos operativos y logísticos necesarios, con cargo a su presupuesto institucional. La disposición precisa que las acciones ordenadas no generan gastos para la PGE.
+Hay mucho en juego para el Estado. Solo en el juicio de Villarán, la procuraduría reclama **286 millones de dólares y casi 24 millones de soles** de reparación civil, según Infobae.
 
-Los considerandos citan informes de las áreas técnicas y jurídicas de la entidad, así como el acuerdo unánime de su Consejo Directivo para modificar las competencias y efectuar la designación. Ese es el fundamento administrativo expuesto por la PGE.
+## Qué ordena la resolución
 
-El cambio de representante estatal **no es una sentencia, una absolución ni un archivo**. La resolución regula quién ejerce la defensa del Estado y cómo deben entregarse los documentos; no decide las imputaciones del proceso penal. La continuidad efectiva de esa defensa durante el traslado es una obligación expresa de la propia norma.
+El traslado de los documentos debía hacerse en un máximo de **diez días hábiles**. Descontando feriados, el plazo venció el 23 de diciembre según nuestra cuenta; no encontramos un anuncio de que haya concluido. Hasta entonces, el procurador saliente debía garantizar la defensa. La Municipalidad de Lima pone los recursos con su presupuesto.
 
 ![Artículos 2 y 3 de la resolución sobre designación del procurador y transferencia de expedientes.](/img/uploads/pge-10dic-resolucion.jpg "Resolución D000783-2026-JUS/PGE-PG, artículos 2 y 3. El Peruano, edición extraordinaria del 8 de diciembre de 2026, página 7. Texto oficial reproducido.")
 
-**Fuentes:** [Resolución PGE, texto oficial íntegro](https://busquedas.elperuano.pe/dispositivo/EX/2582393-1) · [El Comercio: cambio de procuraduría durante el juicio](https://elcomercio.pe/politica/susana-villaran-pge-retira-al-procurador-ad-hoc-en-pleno-juicio-oral-contra-exalcaldesa-noticia/).
+El cambio de abogado del Estado **no es una sentencia, una absolución ni un archivo**.
+
+## Cómo va Villarán en los tribunales
+
+En el juicio, la Fiscalía pide **29 años de cárcel** y acusa además a otras 20 personas. El tribunal prevé terminar en septiembre de 2027, según El Comercio. En 2019, Villarán reconoció que recibió aportes de Odebrecht y OAS para sus campañas, [recordó Exitosa](https://www.exitosanoticias.pe/judiciales/caso-susana-villaran-fiscalia-solicita-10-anos-carcel-jorge-nieto-presunto-lavado-activos-n190968). Pero rechaza los delitos que le imputan: en septiembre de 2025, en los primeros días del juicio, dijo que su defensa iba a [«desbaratar uno por uno los cargos»](https://rpp.pe/politica/judiciales/susana-villaran-tras-ratificacion-del-pedido-fiscal-de-29-anos-de-carcel-en-su-contra-vamos-a-desbaratar-uno-por-uno-los-cargos-noticia-1656642).
+
+El 23 de diciembre se conoció una **segunda acusación, separada**. La Fiscalía pide para ella 13 años, 9 meses y 10 días por presunto lavado de activos, y 10 años y 4 meses para Jorge Nieto, líder del Partido del Buen Gobierno, por 120.000 dólares que habría recibido de OAS, [informó Gestión](https://gestion.pe/peru/politica/fiscalia-pide-10-anos-de-prision-contra-jorge-nieto-por-presunto-lavado-de-activos-noticia/). Nieto admite que asesoró a Villarán, pero dice que [nunca le pagaron](https://www.exitosanoticias.pe/judiciales/caso-susana-villaran-fiscalia-solicita-10-anos-carcel-jorge-nieto-presunto-lavado-activos-n190968). Su defensa rechaza el cargo y alega que el colaborador que lo sustentaba murió sin que se homologara su declaración. Este caso todavía no está en juicio: [un juez dio 30 días hábiles a las partes](https://larepublica.pe/politica/2026/12/23/jorge-nieto-fiscalia-pide-mas-de-10-anos-de-carcel-por-presunto-lavado-de-activos-en-caso-villaran-hnews-1706968) para responder.
+
+**Fuentes:** [Resolución PGE, texto oficial íntegro](https://busquedas.elperuano.pe/dispositivo/EX/2582393-1) · [El Comercio: cambio de procuraduría durante el juicio](https://elcomercio.pe/politica/susana-villaran-pge-retira-al-procurador-ad-hoc-en-pleno-juicio-oral-contra-exalcaldesa-noticia/) · [Infobae: los tres casos y la reparación civil](https://www.infobae.com/peru/2026/12/09/en-pleno-juicio-contra-susana-villaran-sacan-a-la-procuraduria-ad-hoc-del-caso-lava-jato/) · [Gestión: nueva acusación, 23 de diciembre](https://gestion.pe/peru/politica/fiscalia-pide-10-anos-de-prision-contra-jorge-nieto-por-presunto-lavado-de-activos-noticia/) · [La República: etapa y plazos de esa acusación](https://larepublica.pe/politica/2026/12/23/jorge-nieto-fiscalia-pide-mas-de-10-anos-de-carcel-por-presunto-lavado-de-activos-en-caso-villaran-hnews-1706968) · [Exitosa: descargos de Nieto y reconocimiento de Villarán en 2019](https://www.exitosanoticias.pe/judiciales/caso-susana-villaran-fiscalia-solicita-10-anos-carcel-jorge-nieto-presunto-lavado-activos-n190968) · [RPP: respuesta de Villarán](https://rpp.pe/politica/judiciales/susana-villaran-tras-ratificacion-del-pedido-fiscal-de-29-anos-de-carcel-en-su-contra-vamos-a-desbaratar-uno-por-uno-los-cargos-noticia-1656642) · [Caretas: caso Westfield](https://caretas.pe/?p=764614).
 
 **Imágenes:** portada, [Palacio Municipal de Lima](https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_Lima,_Per%C3%BA_05.jpg), de Ovruni, 2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. [Susana Villarán](https://commons.wikimedia.org/wiki/File:Susana_Villar%C3%A1n-_Alcaldesa_de_Lima.jpg), de Juan Manuel, 2010, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). La otra imagen reproduce un extracto de la resolución oficial enlazada.

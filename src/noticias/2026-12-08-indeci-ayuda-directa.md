@@ -3,10 +3,11 @@ title: "Indeci podrá entregar ayuda directa en los primeros 15 días de una eme
 titulo_seo: "Indeci: Decreto Legislativo 1753 permite ayuda humanitaria directa durante los primeros 15 días"
 temas: ["Indeci", "El Niño", "Ayuda humanitaria", "Gestión del riesgo de desastres"]
 date: 2026-12-08T19:00:00-05:00
-resumen: "El decreto publicado este martes prioriza a las familias vulnerables y mantiene las responsabilidades de gobiernos regionales y locales. La intervención estará sujeta a condiciones reglamentarias."
+resumen: "El decreto permite al Indeci repartir ayuda sin esperar la declaratoria de emergencia ni al municipio. Falta el reglamento que diga en qué casos, y no trae dinero adicional."
 imagen: /img/uploads/indeci-8dic-portada-real.jpg
 imagen_texto: "Entrada de la sede del Indeci en Chorrillos, con su reja y emblema institucional. Foto de archivo de 2022."
 imagen_fuente: "Foto: Beatriz Cordova / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T11:29:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "indeci-ayuda-directa-15-dias"
@@ -48,26 +49,39 @@ carrusel:
     foto: /img/uploads/indeci-8dic-sede.jpg
     foto_texto: "Archivo institucional de 2022; no muestra una entrega actual. Beatriz Cordova / Wikimedia Commons, CC BY-SA 4.0."
 ---
+
 El **Instituto Nacional de Defensa Civil (Indeci) podrá disponer y entregar directamente bienes de ayuda humanitaria durante los primeros 15 días calendario de una emergencia o desastre**. El [Decreto Legislativo 1753, publicado este martes 8 de diciembre](https://busquedas.elperuano.pe/dispositivo/NL/2582379-1), incorpora esta facultad excepcional a la Ley del Sistema Nacional de Gestión del Riesgo de Desastres (Sinagerd).
 
-El plazo se cuenta desde la ocurrencia del evento. La disposición exige priorizar a la **población afectada y damnificada en situación de vulnerabilidad** y sujeta la intervención a los supuestos y condiciones excepcionales que establezca el reglamento de la ley.
+El plazo se cuenta desde que ocurre el evento. La norma exige priorizar a la **población afectada y damnificada en situación de vulnerabilidad**.
 
-## La demora que busca resolver
+## Qué pasaba hasta ahora
 
-En los considerandos, el Ejecutivo recoge una advertencia del Indeci: diversos gobiernos locales no cuentan con almacenes locales o adelantados de ayuda humanitaria, lo que retrasa la asistencia inicial. También señala que la entrega desde los almacenes nacionales estaba condicionada a la declaratoria de estado de emergencia.
+La ayuda hacía un recorrido de tres pasos: el municipio la pedía, el Indeci se la entregaba y el municipio la repartía. Así lo describió el ministro Marco Vinelli, que dirige la comisión de El Niño, [el 4 de diciembre](https://elperuano.pe/noticia/310369-marco-vinelli-hemos-aprobado-el-decreto-legislativo-para-que-indeci-entregue-ayuda-de-manera-directa).
 
-Según [RPP, que revisó el decreto](https://rpp.pe/politica/gobierno/gobierno-faculta-al-indeci-a-entregar-ayuda-humanitaria-directa-en-los-primeros-15-dias-de-una-emergencia-noticia-1721775), la modificación busca evitar que esa espera demore la distribución de suministros. [Andina recogió la explicación de la PCM](https://andina.pe/agencia/noticia-gobierno-agiliza-atencion-a-las-familias-afectadas-ante-emergencias-o-desastres-1103036.aspx): la asistencia podrá llegar inicialmente sin depender de la capacidad de distribución municipal, especialmente donde no existen almacenes propios.
+Había dos trabas. El propio decreto reconoce que muchos municipios no tienen almacenes de ayuda. Y el Indeci solo podía abrir los suyos cuando ya existía una declaratoria de emergencia, un trámite que **podía tardar entre una y dos semanas**, [según el Gobierno](https://elperuano.pe/noticia/310589-quien-llevara-la-ayuda-a-las-familias-damnificadas-indeci-podra-intervenir-desde-el-inicio).
 
-## Qué responsabilidades permanecen
+## Lo que falta para que funcione
 
-El decreto **no libera a los gobiernos regionales y locales de sus funciones**, previstas en el artículo 14 de la Ley del Sinagerd. La intervención excepcional del Indeci se suma a ese marco de responsabilidades.
+- **El reglamento.** La entrega directa queda sujeta a los «supuestos y condiciones excepcionales» que fije el reglamento de la ley. El decreto no los define.
+- **La adecuación de normas.** La PCM, con Defensa o el Indeci, tiene 45 días calendario desde el día siguiente de la publicación. Según nuestra cuenta, vence el **22 de enero de 2027**. Al 25 de diciembre no encontramos publicado ese ajuste.
+- **La plata.** Todo sale del presupuesto que ya tiene el Indeci, **sin recursos adicionales del Tesoro Público**.
 
-La norma dispone que la implementación se financie con el presupuesto institucional del Indeci, **sin recursos adicionales del Tesoro Público**. Por separado, encarga a la PCM, en coordinación con Defensa y/o el Indeci, adecuar los documentos normativos necesarios en un máximo de **45 días calendario desde el día siguiente de la publicación**.
-
-Ese plazo de adecuación y los 15 días de intervención tienen finalidades distintas: el primero corresponde al ajuste normativo; el segundo, al periodo inicial de cada emergencia.
+Hay además un anuncio que no llegó al papel. Vinelli dijo que, si el municipio seguía sin poder atender, el plazo se podría ampliar 15 días más. **El texto publicado no menciona esa ampliación.**
 
 ![Artículo 3 del Decreto Legislativo 1753 sobre entrega directa de ayuda y responsabilidades regionales y locales.](/img/uploads/indeci-8dic-decreto.jpg "Decreto Legislativo 1753, artículo 3. Extracto de la página 10 de Normas Legales de El Peruano, 8 de diciembre de 2026. Texto oficial.")
 
-**Fuentes:** [Decreto Legislativo 1753, texto oficial](https://busquedas.elperuano.pe/dispositivo/NL/2582379-1) · [RPP, alcance de la medida](https://rpp.pe/politica/gobierno/gobierno-faculta-al-indeci-a-entregar-ayuda-humanitaria-directa-en-los-primeros-15-dias-de-una-emergencia-noticia-1721775) · [Andina, explicación de la PCM](https://andina.pe/agencia/noticia-gobierno-agiliza-atencion-a-las-familias-afectadas-ante-emergencias-o-desastres-1103036.aspx).
+## Alcaldes y gobernadores siguen obligados
+
+El decreto no los libera de las funciones que les asigna el artículo 14 de la Ley del Sinagerd. El Indeci entra al inicio; no los reemplaza.
+
+La Secretaría de Gestión del Riesgo de Desastres ya había aprobado [reglas obligatorias para los tres niveles de gobierno](https://elperuano.pe/noticia/308429-indeci-fortalece-gestion-de-bienes-de-ayuda-humanitaria-para-atencion-de-emergencias-y-desastres), difundidas en noviembre: comprar con anticipación, guardar en condiciones adecuadas y repartir gratis, con prioridad para niños, adultos mayores, gestantes y personas con discapacidad.
+
+## Si tu familia resultó damnificada
+
+Esas mismas reglas piden que los beneficiarios estén identificados en la **Evaluación de Daños y Análisis de Necesidades (EDAN)** y registrados en el sistema Sinpad. Conviene pedirle al municipio que evalúe la vivienda y confirmar que el registro se hizo.
+
+El EDAN también es la llave del bono de S/500 por familia damnificada por El Niño, creado el 22 de diciembre con el Decreto de Urgencia 025-2026: S/300 en el primer pago y S/200 dentro de los 30 días siguientes, [según Exitosa](https://www.exitosanoticias.pe/actualidad/bono-s500-damnificados-nino-gobierno-oficializa-entrega-ayuda-economica-familias-afectadas-lluvias-n190838/amp).
+
+**Fuentes:** [Decreto Legislativo 1753, texto oficial](https://busquedas.elperuano.pe/dispositivo/NL/2582379-1) · [El Peruano: anuncio de Vinelli, 4 de diciembre](https://elperuano.pe/noticia/310369-marco-vinelli-hemos-aprobado-el-decreto-legislativo-para-que-indeci-entregue-ayuda-de-manera-directa) · [El Peruano: explicación del Gobierno](https://elperuano.pe/noticia/310589-quien-llevara-la-ayuda-a-las-familias-damnificadas-indeci-podra-intervenir-desde-el-inicio) · [El Peruano: reglas para la ayuda humanitaria](https://elperuano.pe/noticia/308429-indeci-fortalece-gestion-de-bienes-de-ayuda-humanitaria-para-atencion-de-emergencias-y-desastres) · [Exitosa: bono de S/500](https://www.exitosanoticias.pe/actualidad/bono-s500-damnificados-nino-gobierno-oficializa-entrega-ayuda-economica-familias-afectadas-lluvias-n190838/amp) · [RPP, alcance de la medida](https://rpp.pe/politica/gobierno/gobierno-faculta-al-indeci-a-entregar-ayuda-humanitaria-directa-en-los-primeros-15-dias-de-una-emergencia-noticia-1721775).
 
 **Imágenes:** portada, [Instituto Nacional de Defensa Civil - Chorrillos](https://commons.wikimedia.org/wiki/File:Instituto_Nacional_de_Defensa_Civil_-_Chorrillos.jpg), Beatriz Cordova / Wikimedia Commons (CC BY-SA 4.0), recortada.

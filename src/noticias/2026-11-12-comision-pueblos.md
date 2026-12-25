@@ -3,10 +3,11 @@ title: "Senado crea comisión para fiscalizar las políticas dirigidas a pueblos
 titulo_seo: "Senado crea Comisión Especial de Pueblos Indígenas y Afroperuanos"
 date: "2026-11-12T19:00:00-05:00"
 temas: ["Senado", "Pueblos indígenas", "Pueblo afroperuano"]
-resumen: "La medida fue aprobada por unanimidad. La comisión tendrá doce integrantes y ejercerá sus funciones durante el periodo parlamentario 2026-2027."
+resumen: "Se aprobó el 11 de noviembre sin votos en contra, dos semanas después de que la Junta de Portavoces archivara un primer pedido. El 18 de diciembre, la organización indígena ORPIO denunció que la comisión seguía sin empezar."
 imagen: "/img/uploads/comision-pueblos-1.jpg"
 imagen_texto: "Fachada del Palacio Legislativo, en Lima. Foto de archivo."
 imagen_fuente: "Jonathan M. Corredor O. / Wikimedia Commons, CC BY-SA 4.0. Recorte de original de 4288 × 2848 a portada 4K."
+actualizado: 2026-12-25T11:29:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "comision-pueblos"
@@ -48,32 +49,40 @@ carrusel:
     foto: /img/uploads/comision-pueblos-3.jpg
     foto_texto: "Franck Schneider / Wikimedia Commons, CC BY-SA 3.0. Recorte horizontal."
 ---
-El Senado aprobó por unanimidad el miércoles 11 de noviembre la creación de una comisión especial para fiscalizar las políticas públicas dirigidas a los pueblos indígenas u originarios, las comunidades campesinas y nativas y el pueblo afroperuano. La comisión estará integrada por **doce senadores titulares** y ejercerá sus funciones durante el periodo parlamentario **2026-2027**. [Comunicado del Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-acuerdo-que-crea-la-comision-especial-de-pueblos-indigenas-u-originarios-comunidades-campesinas-y-nativas-y-pueblo-afroperuano/).
+El Senado aprobó el 11 de noviembre crear una **comisión especial para fiscalizar lo que hace el Estado con los pueblos indígenas, las comunidades campesinas y nativas y el pueblo afroperuano**. Más de un mes después seguía sin funcionar, según reclamó el 18 de diciembre la [Organización Regional de Pueblos Indígenas del Oriente (ORPIO)](https://www.orpio.org.pe/orpio-exige-rectificacion-juan-carlos-del-aguila/), que representa a 16 pueblos de Loreto.
 
-## Qué podrá fiscalizar
+ORPIO escribió a los voceros de las bancadas para que **designen de urgencia a sus representantes**. No ubicamos una respuesta ni una fecha de instalación hasta el 25 de diciembre.
 
-La comisión tendrá a su cargo el seguimiento y la evaluación de los programas, proyectos y medidas que ejecutan las entidades públicas en materia de derechos de estas poblaciones. Sus integrantes deberán elegirse con criterios de pluralidad y proporcionalidad. [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-acuerdo-que-crea-la-comision-especial-de-pueblos-indigenas-u-originarios-comunidades-campesinas-y-nativas-y-pueblo-afroperuano/).
+## Qué debe hacer la comisión
+
+Tendrá doce senadores, elegidos con criterios de pluralidad y proporcionalidad, y funcionará durante el periodo 2026-2027. Podrá estudiar, evaluar y fiscalizar políticas, programas y proyectos de las entidades públicas que afecten derechos de estas poblaciones, [informó el Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-acuerdo-que-crea-la-comision-especial-de-pueblos-indigenas-u-originarios-comunidades-campesinas-y-nativas-y-pueblo-afroperuano/). Trabajará con el personal parlamentario que ya existe, para no generar gasto.
+
+Nadie votó en contra. El Congreso contó 50 votos a favor; [La República](https://larepublica.pe/politica/2026/11/11/pleno-del-senado-aprueba-la-creacion-de-una-comision-especial-de-pueblos-indigenas-hnews-998437) registró 49.
 
 ![Actividad de memoria comunitaria en Nuevo San Juan, Ucayali](/img/uploads/comision-pueblos-2.jpg "Actividad de memoria en la comunidad shipibo-konibo de Nuevo San Juan, 2025. Candy Sotomayor / Wikimedia Commons, CC BY-SA 4.0. Recorte horizontal.")
 
-## Las demandas que llegan al Senado
+## La habían archivado dos semanas antes
 
-La senadora **Mirtha Vásquez** sustentó la moción 00012-2026-2031-S. Durante el debate señaló a la minería ilegal y al narcotráfico entre las amenazas que enfrentan los territorios indígenas. La Asociación Interétnica de Desarrollo de la Selva Peruana (AIDESEP) saludó la decisión como la recuperación de un espacio institucional para llevar sus demandas al Parlamento. [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-acuerdo-que-crea-la-comision-especial-de-pueblos-indigenas-u-originarios-comunidades-campesinas-y-nativas-y-pueblo-afroperuano/) · [Pronunciamiento de AIDESEP](https://aidesep.org.pe/noticias/senado-aprueba-por-unanimidad-la-creacion-de-comision-especial-de-pueblos-indigenas-y-afroperuano/).
+El Congreso unicameral sí tenía una Comisión de Pueblos Andinos, Amazónicos y Afroperuanos. Quedó fuera cuando se aprobaron los reglamentos del Parlamento bicameral, a fines de 2025. Los entonces congresistas Alejandro Cavero y Luis Aragón lo justificaron en el gasto, recordó La República.
+
+La senadora **Mirtha Vásquez, de Ahora Nación**, pidió primero una comisión permanente y luego una especial. El 27 de octubre, la Junta de Portavoces [archivó ese pedido](https://inforegion.pe/senado-archiva-propuesta-para-crear-una-comision-especializada-en-pueblos-indigenas-y-deja-sin-recuperar-un-espacio-clave-para-fiscalizar-leyes-que-afectan-sus-derechos/) con el argumento de que ya había un grupo de trabajo sobre el tema. Vásquez respondió que esa decisión le tocaba al Pleno. Dos semanas después, el Pleno le dio la razón con los votos.
+
+## La votación fue unánime; el debate, no
+
+ORPIO cuestionó al senador **Juan Carlos del Águila, de Fuerza Popular y elegido por Loreto**. Lo acusa de haber llamado a la antigua comisión «tribuna política para la gente de la izquierda radical» y de afirmar que en Loreto no existen pueblos no contactados.
+
+La organización le respondió con normas del propio Estado: la Reserva Indígena Yavarí Tapiche fue categorizada por el Decreto Supremo 007-2021-MC. También le pidió que se rectifique. Citamos la versión de ORPIO; no encontramos una respuesta pública del senador a ese pronunciamiento.
 
 ![Músico en el distrito de El Carmen, Chincha](/img/uploads/comision-pueblos-3.jpg "Músico en El Carmen, Chincha, durante el rodaje del documental Negra, en 2005. Franck Schneider / Wikimedia Commons, CC BY-SA 3.0. Recorte horizontal.")
 
-## Un vacío que dejó la bicameralidad
+Martha Moyano, también de Fuerza Popular, pidió en el debate atender la falta de títulos de propiedad.
 
-La nueva comisión nace para cubrir un hueco. Con el paso al Congreso bicameral desapareció la antigua **Comisión de Pueblos Andinos, Amazónicos y Afroperuanos**, que existía en el Parlamento unicameral, y estas poblaciones se quedaron sin un grupo de trabajo propio en el Senado, según [Servindi](https://www.servindi.org/seccion-pueblos-indigenas-actualidad-noticias/11/11/2026/buena-noticia-senado-acuerda-comision).
+## Por qué importa que se instale
 
-La votación fue de **50 votos a favor**, sin votos en contra. Según [AIDESEP](https://aidesep.org.pe/noticias/senado-aprueba-por-unanimidad-la-creacion-de-comision-especial-de-pueblos-indigenas-y-afroperuano/), la comisión tendrá vigencia inicial hasta julio de 2027 y funciones parecidas a las de una comisión ordinaria, aunque será especial y no permanente. Funcionará con el apoyo del servicio parlamentario, por lo que no debería generar gasto adicional.
+Vásquez señaló a la minería ilegal y al narcotráfico como amenazas para estos territorios. Sin comisión, según el abogado de AIDESEP Felipe Tapia, es más difícil revisar si un proyecto de ley respeta los derechos indígenas y el Convenio 169 de la OIT.
 
-## Lo que falta
+Hay además un reloj corriendo. La comisión nació con vida [hasta julio de 2027](https://aidesep.org.pe/noticias/senado-aprueba-por-unanimidad-la-creacion-de-comision-especial-de-pueblos-indigenas-y-afroperuano/), y AIDESEP menciona un compromiso para ampliarla un año. **Cada semana sin instalarse se resta de ese plazo.** La organización insiste en que la solución de fondo es una comisión ordinaria y permanente.
 
-La aprobación es solo el primer paso. La comisión todavía debe instalarse y elegir a su presidencia, y hasta ahora el Senado no ha informado una fecha. Vásquez pidió que se instale pronto para fiscalizar las decisiones que afectan a estos pueblos, según [La República](https://larepublica.pe/politica/2026/11/11/pleno-del-senado-aprueba-la-creacion-de-una-comision-especial-de-pueblos-indigenas-hnews-998437).
-
-Los temas pendientes no son menores. Las organizaciones indígenas amazónicas vienen denunciando el avance de la minería ilegal, la tala y el narcotráfico en sus territorios, además de los derrames de petróleo. Que los doce senadores se elijan con pluralidad será clave para que la comisión no quede en manos de quienes impulsan esas actividades.
-
-**Fuentes:** [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-acuerdo-que-crea-la-comision-especial-de-pueblos-indigenas-u-originarios-comunidades-campesinas-y-nativas-y-pueblo-afroperuano/) · [AIDESEP](https://aidesep.org.pe/noticias/senado-aprueba-por-unanimidad-la-creacion-de-comision-especial-de-pueblos-indigenas-y-afroperuano/) · [Servindi](https://www.servindi.org/seccion-pueblos-indigenas-actualidad-noticias/11/11/2026/buena-noticia-senado-acuerda-comision) · [La República](https://larepublica.pe/politica/2026/11/11/pleno-del-senado-aprueba-la-creacion-de-una-comision-especial-de-pueblos-indigenas-hnews-998437).
+**Fuentes:** [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-acuerdo-que-crea-la-comision-especial-de-pueblos-indigenas-u-originarios-comunidades-campesinas-y-nativas-y-pueblo-afroperuano/) · [ORPIO, 18 de diciembre](https://www.orpio.org.pe/orpio-exige-rectificacion-juan-carlos-del-aguila/) · [AIDESEP](https://aidesep.org.pe/noticias/senado-aprueba-por-unanimidad-la-creacion-de-comision-especial-de-pueblos-indigenas-y-afroperuano/) · [Inforegión](https://inforegion.pe/senado-archiva-propuesta-para-crear-una-comision-especializada-en-pueblos-indigenas-y-deja-sin-recuperar-un-espacio-clave-para-fiscalizar-leyes-que-afectan-sus-derechos/) · [La República](https://larepublica.pe/politica/2026/11/11/pleno-del-senado-aprueba-la-creacion-de-una-comision-especial-de-pueblos-indigenas-hnews-998437) · [Servindi](https://www.servindi.org/seccion-pueblos-indigenas-actualidad-noticias/11/11/2026/buena-noticia-senado-acuerda-comision).
 
 **Créditos:** [Palacio Legislativo](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso-5.jpg) y [Nuevo San Juan](https://commons.wikimedia.org/wiki/File:Elaboraci%C3%B3n_de_l%C3%ADnea_de_tiempo_en_Comunidad_Nativa_Nuevo_San_Juan_01.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). [El Carmen](https://commons.wikimedia.org/wiki/File:Musiciens_%C3%A0_El_Carmen.JPG), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Fotografías de archivo.

@@ -3,10 +3,11 @@ title: "Senado aprueba el ingreso de un buque de entrenamiento surcoreano al Cal
 titulo_seo: "Buque surcoreano ROKS Hansando en el Callao: fechas y votación del Senado"
 date: "2026-11-11T19:00:00-05:00"
 temas: ["Congreso","Callao","Corea del Sur"]
-resumen: "El permiso obtuvo 39 votos a favor y 11 en contra. La escala del ROKS Hansando está prevista del 24 al 27 de noviembre."
+resumen: "El permiso obtuvo 39 votos a favor y 11 en contra. La escala del ROKS Hansando se autorizó del 24 al 27 de noviembre, con 412 personas y armas a bordo. El ministro de Defensa debe informar al Senado."
 imagen: "/img/uploads/hansando-callao-4k.jpg"
 imagen_texto: "El ROKS Hansando navega en el Pacífico en septiembre de 2023. Foto de archivo."
 imagen_fuente: "Chris Williamson / Marina de Estados Unidos, dominio público."
+actualizado: 2026-12-25T11:29:00-05:00
 tipo: "Noticia"
 exclusivo: false
 corto: "hansando-callao"
@@ -48,34 +49,37 @@ carrusel:
     foto: /img/uploads/hansando-callao-temas.png
     foto_texto: "Fragmento del proyecto 00017-2026-2031-S. Fuente: Congreso."
 ---
-El pleno del Senado aprobó este miércoles **con 39 votos a favor y 11 en contra** el permiso para el ingreso y tránsito del buque de entrenamiento surcoreano **ROKS Hansando (ATH-81)** y su dotación. La propuesta, presentada por el Ejecutivo, contempla el ingreso con armamento a bordo como parte de un crucero de instrucción de la Marina de Corea del Sur. [Comunicado del Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autoriza-ingreso-de-personal-militar-extranjero-al-territorio-peruano/).
 
-## Cuándo está prevista la escala
+El pleno del Senado aprobó este miércoles **con 39 votos a favor y 11 en contra** el permiso para el ingreso y tránsito del buque de entrenamiento surcoreano **ROKS Hansando (ATH-81)** y su dotación, con armas de guerra. El [comunicado del Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autoriza-ingreso-de-personal-militar-extranjero-al-territorio-peruano/) no detalla quiénes votaron en contra.
 
-La nave tiene previsto ingresar al territorio nacional el **21 de noviembre** y salir el **30 de noviembre**. Dentro de ese período, la escala en el puerto del Callao está programada del **24 al 27 de noviembre**. El anexo del proyecto consigna una dotación de 412 personas, entre ellas 144 cadetes. [Proyecto oficial](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NDUz/pdf).
+El permiso se publicó como [resolución legislativa en El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2574993-1). Fijó el ingreso a aguas peruanas para el 21 de noviembre, la **escala en el Callao del 24 al 27** y la salida para el 30.
+
+## Qué barco es y qué lleva
+
+Mide 142 metros y desplaza 6.235 toneladas a plena carga, según el [anexo del proyecto](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NDUz/pdf). Su armamento declarado es artillería de 76 milímetros, un cañón naval de 40 y un sistema de señuelos.
+
+El anexo autoriza a 412 personas: 44 oficiales, **144 cadetes**, 112 tripulantes, 58 de apoyo logístico y 54 de entidades coreanas. El objetivo es la instrucción de cadetes. No menciona ejercicios conjuntos con la Marina de Guerra del Perú.
 
 ![Artículo sobre el ingreso y la escala del ROKS Hansando](/img/uploads/hansando-callao-sesion.png "Artículo 1 del proyecto de resolución legislativa 00017-2026-2031-S. Fuente: Congreso.")
 
-## Qué contempla el proyecto para el seguimiento
+El Hansando fue entregado en 2020 y es el primer buque que Corea del Sur diseñó para formar marinos. Zarpó el 11 de septiembre para un viaje de **130 días** por siete países y diez puertos, y debe volver el 22 de enero, según [Defensa.com](https://www.defensa.com/chile/buque-hansando-ath-81-armada-corea-sur-hara-escala-chile-defensa).
 
-El texto presentado por el Ejecutivo permite modificar la fecha de inicio mediante una resolución suprema si surgen imprevistos. El cambio tendría que disponerse antes del ingreso y respetar el tiempo de permanencia autorizado. El proyecto también dispone que el ministro de Defensa informe al Senado una vez terminadas las actividades. [Proyecto oficial](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NDUz/pdf).
+## También es una vitrina de armas
+
+No todo es instrucción. A bordo viaja **un pabellón con equipos y maquetas de empresas de defensa coreanas**, y la Armada de ese país adelantó que lo usaría con más interés en las escalas de Perú y Chile, informó el mismo portal.
+
+El Perú ya construye barcos con Corea del Sur. El 17 de diciembre, tres semanas después de la escala prevista, el presidente surcoreano Lee Jae Myung visitó con Keiko Fujimori la Base Naval del Callao. Días antes, el astillero HD Hyundai había entregado a la Marina peruana dos buques de apoyo logístico, el Chimbote y el Talara, construidos con el astillero estatal SIMA. Ambas empresas firmaron un acuerdo para avanzar en **dos submarinos de 1.600 toneladas que se harían en el Perú**, [reportó The Korea Herald](https://koreaherald.com/article/10973616).
+
+## Lo que debe informar Defensa
+
+La resolución obliga al ministro de Defensa a **presentar un informe al Senado** cuando terminen las actividades. El diario argentino [El Cronista](https://www.cronista.com/en/today/south-korea-deploys-troops-to-a-latin-american-country-roks-hansando-arrives-on-the-continent-with-military-personnel-and-weapons/) dio cuenta de la llegada del buque al Perú. Al 25 de diciembre no encontramos un balance de la Marina ni ese informe publicado.
 
 ![Disposiciones sobre cambios de fecha e informe al Senado](/img/uploads/hansando-callao-temas.png "Artículo 2 del proyecto presentado por el Ejecutivo. Fuente: Congreso.")
 
-## La resolución ya se publicó
-
-Tras la votación, el permiso se oficializó mediante una [resolución legislativa publicada en El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2574993-1). La norma autoriza el ingreso y tránsito por aguas territoriales del ROKS Hansando y su dotación, con armas de guerra, y repite las fechas del proyecto: ingreso el 21 de noviembre y salida el 30.
-
-Según la ficha anexa, el objetivo es el **crucero de instrucción y entrenamiento de cadetes** de la Marina de la República de Corea. No se trata de ejercicios conjuntos con la Marina de Guerra del Perú.
-
-## Un viaje por siete países
-
-El Hansando, en servicio desde 2020, es el buque escuela más moderno de la Armada surcoreana. Zarpó el 11 de septiembre para un crucero de **130 días** que recorre siete países y diez puertos, y es la primera vez que este barco visita Chile y Perú, según [Defensa.com](https://www.defensa.com/chile/buque-hansando-ath-81-armada-corea-sur-hara-escala-chile-defensa) y [Zona Militar](https://www.zona-militar.com/2026/09/14/por-primera-vez-el-mas-avanzado-buque-de-entrenamiento-de-la-armada-de-corea-del-sur-visitara-chile-y-peru/).
-
 ## Por qué vota el Senado
 
-La Constitución exige que el Congreso autorice el ingreso de tropas extranjeras con armas al territorio nacional, siempre que no afecte la soberanía. Desde la bicameralidad, esa autorización le corresponde al Senado. Los 11 votos en contra muestran que, aunque se trate de una visita de instrucción, una parte de la cámara mantiene reparos a este tipo de permisos.
+El artículo 102-A de la Constitución, en su numeral 8, le da al Senado la decisión sobre el ingreso de tropas extranjeras, siempre que no afecte la soberanía nacional. Con ese mismo mecanismo, en diciembre aprobó [el ingreso de militares de Estados Unidos para 2027](/noticias/2026-12-13-militares-eeuu-2027/).
 
-**Fuentes:** [Resultado de la votación publicado por el Senado](https://comunicaciones.congreso.gob.pe/noticias/senado-autoriza-ingreso-de-personal-militar-extranjero-al-territorio-peruano/) · [Proyecto y anexo](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NDUz/pdf) · [Resolución legislativa](https://busquedas.elperuano.pe/dispositivo/NL/2574993-1) · [Defensa.com](https://www.defensa.com/chile/buque-hansando-ath-81-armada-corea-sur-hara-escala-chile-defensa) · [Zona Militar](https://www.zona-militar.com/2026/09/14/por-primera-vez-el-mas-avanzado-buque-de-entrenamiento-de-la-armada-de-corea-del-sur-visitara-chile-y-peru/).
+**Fuentes:** [Resultado de la votación publicado por el Senado](https://comunicaciones.congreso.gob.pe/noticias/senado-autoriza-ingreso-de-personal-militar-extranjero-al-territorio-peruano/) · [Resolución legislativa](https://busquedas.elperuano.pe/dispositivo/NL/2574993-1) · [Proyecto y anexo](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NDUz/pdf) · [Defensa.com](https://www.defensa.com/chile/buque-hansando-ath-81-armada-corea-sur-hara-escala-chile-defensa) · [The Korea Herald: visita del 17 de diciembre](https://koreaherald.com/article/10973616) · [El Cronista](https://www.cronista.com/en/today/south-korea-deploys-troops-to-a-latin-american-country-roks-hansando-arrives-on-the-continent-with-military-personnel-and-weapons/).
 
 **Portada:** [Fotografía original de Chris Williamson](https://commons.wikimedia.org/wiki/File:U.S._and_ROK_Navy_Conduct_PASSEX_(8023122).jpg), Marina de Estados Unidos, dominio público.

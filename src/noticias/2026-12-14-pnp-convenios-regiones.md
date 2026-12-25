@@ -7,7 +7,7 @@ resumen: "La norma se publicó el 24 de diciembre. Extiende el apoyo a cualquier
 imagen: /img/uploads/pnp-14dic-portada-real.jpg
 imagen_texto: "Fachada de la comisaría de Desaguadero y vehículos estacionados. Foto de archivo de 2023."
 imagen_fuente: "Foto: Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons (CC BY 4.0)."
-actualizado: 2026-12-25T11:00:00-05:00
+actualizado: 2026-12-25T11:29:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "pnp-convenios-regiones-municipios"
@@ -51,21 +51,25 @@ carrusel:
 ---
 **Las regiones y los municipios podrán apoyar con obras, bienes y servicios a cualquier unidad de la Policía, sin importar su especialidad.** Lo precisa la Ley 32758, [publicada el 24 de diciembre](https://elperuano.pe/noticia/311810-municipios-y-regiones-podran-financiar-obras-y-bienes-para-fortalecer-a-la-policia-nacional-del-peru).
 
-Financiar a la Policía ya era posible desde julio, con la [Ley 32712](https://www.elperuano.pe/noticia/299570-gobiernos-regionales-y-municipios-podran-financiar-infraestructura-y-servicios-para-la-pnp). La norma nueva modifica esa ley y la de la PNP.
-
 Diputados la aprobó con 110 votos el 3 de diciembre y el Senado, con 54, el día 12. En ninguna de las dos cámaras hubo votos en contra.
+
+## Por qué cambiaron una ley de cinco meses
+
+Financiar a la Policía ya era posible desde julio, con la [Ley 32712](https://www.elperuano.pe/noticia/299570-gobiernos-regionales-y-municipios-podran-financiar-infraestructura-y-servicios-para-la-pnp). Pero en la práctica se trabó. El Ministerio del Interior reportó **241 instrumentos de cooperación paralizados**, porque la norma se entendía limitada a comisarías y patrullaje, según explicó en Diputados [Paola Martínez Paitán](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-agiliza-colaboracion-de-gobiernos-regionales-y-locales-con-la-pnp/), de Renovación Popular.
+
+Había otro problema: ordenaba firmar los convenios con órganos policiales que, según la diputada, no tenían facultad para hacerlo. Una autoridad corría el riesgo de poner dinero en un acuerdo que después podía anularse.
 
 ## Qué pueden pagar
 
 - Infraestructura policial, como comisarías.
-- Bienes y servicios que mejoren la capacidad de trabajo de las unidades, también las de investigación criminal y criminalística.
+- Bienes y servicios para las unidades, también las de inteligencia, investigación criminal, criminalística y apoyo a la flagrancia.
 - Gasto de inversión o gasto corriente, de casi cualquier fuente de financiamiento.
 
 ## Qué está prohibido
 
 - Comprar armas de fuego, municiones y armas químicas o eléctricas.
 - Usar dinero de operaciones de crédito.
-- Usar donaciones o transferencias que no tengan un destino específico.
+- Usar donaciones o transferencias que ya tengan un destino específico.
 
 Durante el debate, el senador Héctor Ventura, de Fuerza Popular, sostuvo que la ley no entrega el mando policial a regiones ni municipios, [recogió Andina](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
 
@@ -73,9 +77,11 @@ Durante el debate, el senador Héctor Ventura, de Fuerza Popular, sostuvo que la
 
 ## Cómo funcionan los convenios
 
-La región o el municipio firma con el Ministerio del Interior, que puede delegar la firma en la Comandancia General de la PNP o en jefes policiales de la zona. El convenio debe decir qué se entrega, a qué unidad, para qué y quién paga el mantenimiento.
+La región o el municipio firma con el Ministerio del Interior, que puede delegar la firma en la Comandancia General de la PNP o en jefes policiales de la zona. El convenio debe decir qué se entrega, a qué unidad, para qué y quién se hace cargo de la operación y el mantenimiento.
 
 **El ministerio tiene 15 días hábiles para firmarlo u observarlo.** Si se pasa del plazo, el convenio no queda aprobado de forma automática, pero el retraso injustificado genera responsabilidad, según el [texto de la ley](https://www.estudio-castillo.com/2026/12/24/ley-n-32758/).
+
+Si el pedido incluye varias obras y una tiene problemas, las demás pueden avanzar. Antes de firmar se debe verificar que no estén duplicadas ni fraccionadas.
 
 ## Qué pasa con las obras que ya estaban en trámite
 
@@ -86,8 +92,10 @@ La región o el municipio firma con el Ministerio del Interior, que puede delega
 
 ## Lo que falta
 
-El Ejecutivo debe aprobar el reglamento en 15 días hábiles. Para los convenios en trámite con expediente completo, el plazo del ministerio corre desde el día siguiente a esa publicación. La ley también traslada una pregunta a cada región y municipio: cuánto de su presupuesto irá a cubrir gastos de una Policía que depende del Ministerio del Interior.
+El Ejecutivo debe aprobar el reglamento en 15 días hábiles, un plazo que se cumple en la segunda mitad de enero. Para los convenios en trámite con expediente completo, el plazo del ministerio corre desde el día siguiente a esa publicación.
 
-**Fuentes:** [El Peruano, 24 de diciembre](https://elperuano.pe/noticia/311810-municipios-y-regiones-podran-financiar-obras-y-bienes-para-fortalecer-a-la-policia-nacional-del-peru) · [Texto de la Ley 32758](https://www.estudio-castillo.com/2026/12/24/ley-n-32758/) · [Congreso](https://comunicaciones.congreso.gob.pe/noticias/firman-autografa-de-ley-para-el-fortalecimiento-de-la-colaboracion-de-los-gobiernos-regionales-y-locales-con-la-pnp/) · [Andina](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
+La ley también traslada una pregunta a cada región y municipio: cuánto de su presupuesto irá a cubrir gastos de una Policía que depende del Ministerio del Interior.
+
+**Fuentes:** [El Peruano, 24 de diciembre](https://elperuano.pe/noticia/311810-municipios-y-regiones-podran-financiar-obras-y-bienes-para-fortalecer-a-la-policia-nacional-del-peru) · [Texto de la Ley 32758](https://www.estudio-castillo.com/2026/12/24/ley-n-32758/) · Congreso: [debate en Diputados](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-agiliza-colaboracion-de-gobiernos-regionales-y-locales-con-la-pnp/), [Senado](https://comunicaciones.congreso.gob.pe/noticias/senado-aprueba-dictamen-que-agiliza-y-precisa-colaboracion-de-gobiernos-regionales-y-locales-con-la-pnp/) y [autógrafa](https://comunicaciones.congreso.gob.pe/noticias/firman-autografa-de-ley-para-el-fortalecimiento-de-la-colaboracion-de-los-gobiernos-regionales-y-locales-con-la-pnp/) · [Andina](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
 
 **Imágenes:** portada, [Comisaria de Desaguadero, Perú 25](https://commons.wikimedia.org/wiki/File:Comisaria_de_Desaguadero,_Per%C3%BA_25.jpg), Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons (CC BY 4.0), recortada; interior, [Police vehicle - PNP - COMISARIA - Cusco - Peru - Toyota HiLux](https://commons.wikimedia.org/wiki/File:Police_vehicle_-_PNP_-_COMISARIA_-_Cusco_-_Peru_-_Toyota_HiLux.jpg), AgainErick (CC BY-SA 4.0).
