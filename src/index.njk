@@ -69,9 +69,9 @@ resumen: "Columnas y noticias de política peruana por Jesus Prospero: el Congre
 </section>
 {% endif %}
 
-{# Viñetas: las 4 más recientes, solo si ya hay alguna #}
+{# Viñetas: las 4 más recientes, solo si ya hay 6 o más #}
 {% set vinetas = collections.vinetas | limite(4) %}
-{% if vinetas.length %}
+{% if collections.vinetas.length >= 6 %}
 <section class="contenedor seccion" aria-labelledby="vinetas-titulo">
   <div class="seccion-cabeza">
     <h2 class="seccion-titulo" id="vinetas-titulo">Viñetas</h2>

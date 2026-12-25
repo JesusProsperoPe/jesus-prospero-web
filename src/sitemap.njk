@@ -23,7 +23,7 @@ eleventyExcludeFromCollections: true
   <url><loc>{{ site.url }}/videos/{{ v.slug }}/</loc><lastmod>{{ v.fecha }}</lastmod></url>
   {%- endif %}{% endfor %}
   {%- endif %}
-  {%- if collections.vinetas.length %}
+  {%- if collections.vinetas.length >= 6 %}
   <url><loc>{{ site.url }}/vinetas/</loc></url>
   {%- for v in collections.vinetas %}
   <url><loc>{{ site.url }}{{ v.url }}</loc><lastmod>{{ v.date | fechaIso }}</lastmod></url>
