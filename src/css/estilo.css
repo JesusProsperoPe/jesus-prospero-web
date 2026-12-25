@@ -233,7 +233,7 @@ a:hover .vineta-marco img { transform: scale(1.03); }
 .tarjeta-destacada.tarjeta-sinfoto .tarjeta-enlace { grid-template-columns: minmax(0, 1fr); }
 .tarjeta-destacada.tarjeta-sinfoto h3 { font-size: clamp(30px, 3.2vw, 42px); }
 
-.ver-todas { display: flex; justify-content: center; padding-bottom: 72px; }
+.ver-todas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding-bottom: 72px; }
 
 /* ───────── Sobre mí + apoyo (bloque negro) ───────── */
 .presentacion { background: var(--tinta); color: #fff; margin-bottom: 64px; }
