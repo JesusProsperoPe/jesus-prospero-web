@@ -52,7 +52,7 @@ León XIV iniciará este miércoles 11 de noviembre su visita al Perú. El progr
 
 ## La primera jornada
 
-La ceremonia en Palacio de Gobierno está programada para las **6:15 p. m.** y la reunión con la presidenta **Keiko Fujimori** para las **6:45 p. m.**. Después, a las **7:45 p. m.**, el pontífice tiene previsto dirigirse a autoridades, representantes de la sociedad civil y miembros del cuerpo diplomático en el Gran Teatro Nacional. [Agenda oficial](https://www.vatican.va/content/leo-xiv/es/travels/2026/documents/uruguay-argentina-peru-6-17novembre2026.html).
+La ceremonia en Palacio de Gobierno está programada para las **6:15 p. m.** y la reunión con **Keiko Fujimori** para las **6:45 p. m.**. Después, a las **7:45 p. m.**, el pontífice tiene previsto dirigirse a autoridades, representantes de la sociedad civil y miembros del cuerpo diplomático en el Gran Teatro Nacional. [Agenda oficial](https://www.vatican.va/content/leo-xiv/es/travels/2026/documents/uruguay-argentina-peru-6-17novembre2026.html).
 
 ![Exterior del Gran Teatro Nacional en Lima](/img/uploads/leon-xiv-peru-1.jpg "Gran Teatro Nacional, sede del encuentro previsto para esta noche. Foto de archivo: QM Keen / Wikimedia Commons, CC BY-SA 4.0. Recorte.")
 
@@ -66,7 +66,7 @@ La agenda del sábado 14 incluye un rito de coronación de la Virgen Inmaculada 
 
 ## Cómo terminó la visita
 
-*Actualización.* León XIV cumplió la agenda prevista. En su discurso ante la presidenta Keiko Fujimori, las autoridades y la sociedad civil en el Gran Teatro Nacional, llamó a la unidad, el diálogo, la honestidad, la justicia y el respeto a la dignidad humana, según [Vatican News](https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-xiv-discurso-autoridades-sociedad-civil-lima-peru.html). "Regreso como Sucesor de Pedro", dijo al iniciar su etapa peruana, en referencia a los años que vivió en el país como misionero y obispo de Chiclayo.
+*Actualización.* León XIV cumplió la agenda prevista. En su discurso ante Keiko Fujimori, las autoridades y la sociedad civil en el Gran Teatro Nacional, llamó a la unidad, el diálogo, la honestidad, la justicia y el respeto a la dignidad humana, según [Vatican News](https://www.vaticannews.va/es/papa/news/2026-11/papa-leon-xiv-discurso-autoridades-sociedad-civil-lima-peru.html). "Regreso como Sucesor de Pedro", dijo al iniciar su etapa peruana, en referencia a los años que vivió en el país como misionero y obispo de Chiclayo.
 
 La gira peruana sumó **seis días, nueve misas y 36 discursos** en la costa, la sierra y la selva, según [Willax](https://willax.pe/actualidad/papa-leon-xiv-concluyo-visita-peru-tras-recorrer-tres-regiones). En Pucallpa escuchó a comunidades amazónicas que denunciaron la contaminación de sus ríos, los derrames de petróleo y el avance del narcotráfico.
 

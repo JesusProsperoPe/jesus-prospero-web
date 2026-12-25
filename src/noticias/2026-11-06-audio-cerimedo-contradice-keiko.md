@@ -5,7 +5,7 @@ temas: ["Fernando Cerimedo", "Keiko Fujimori", "Ultraderecha", "Elecciones"]
 date: 2026-11-06T22:00:00-05:00
 resumen: "En una presunta conversación con el presidente de Bolivia, el operador argentino asegura que Keiko \"ganó con los votos del extranjero\" y que él le prestó a su equipo un sistema de conteo de votos con inteligencia artificial."
 imagen: /img/uploads/keiko-microfono-reque-septiembre-2026.jpg
-imagen_texto: "La presidenta Keiko Fujimori habla durante la inauguración del Mercado Modelo de Reque (Lambayeque), en septiembre de 2026. Foto de archivo."
+imagen_texto: "Keiko Fujimori habla durante la inauguración del Mercado Modelo de Reque (Lambayeque), en septiembre de 2026. Foto de archivo."
 imagen_fuente: "Foto: Ministerio de la Producción / Wikimedia Commons (dominio público). Bordes laterales completados con un fondo difuminado de la misma foto."
 tipo: Noticia
 exclusivo: false

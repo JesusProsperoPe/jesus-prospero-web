@@ -49,7 +49,7 @@ carrusel:
     foto: /img/uploads/keiko-respaldo-23nov-archivo.jpg
     foto_texto: "Archivo del 28 de septiembre. Ministerio de la Producción / Wikimedia Commons, dominio público."
 ---
-La presidenta **Keiko Fujimori respaldó este lunes 23 de noviembre al canciller Carlos Espá**, mientras diputados promueven su interpelación por las fallas técnicas en la misa del papa León XIV en la Base Aérea Las Palmas. La mandataria pidió disculpas a los afectados, pero mantuvo su apoyo al ministro y al gabinete.
+**Keiko Fujimori respaldó este lunes 23 de noviembre al canciller Carlos Espá**, mientras diputados promueven su interpelación por las fallas técnicas en la misa del papa León XIV en la Base Aérea Las Palmas. La mandataria pidió disculpas a los afectados, pero mantuvo su apoyo al ministro y al gabinete.
 
 En sus [declaraciones a la prensa difundidas por RPP](https://rpp.pe/politica/gobierno/keiko-fujimori-respalda-al-canciller-carlos-espa-ante-criticas-por-deficiencias-en-misa-del-papa-leon-xiv-en-las-palmas-noticia-1719263), Fujimori reconoció problemas de audio y video durante la ceremonia del **16 de noviembre**. Al mismo tiempo, destacó el desarrollo de la visita del pontífice en otras regiones.
 

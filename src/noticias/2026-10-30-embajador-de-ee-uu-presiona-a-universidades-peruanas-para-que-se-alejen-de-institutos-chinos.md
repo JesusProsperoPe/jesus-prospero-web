@@ -48,7 +48,7 @@ Ya en febrero, el columnista Mirko Lauer [advertía en La República](https://la
 
 El nuevo mensaje llega en un momento de acercamiento entre el gobierno de Keiko Fujimori y Washington. En julio, Navarro [saludó a la entonces presidenta electa](https://gestion.pe/peru/politica/embajador-bernie-navarro-de-estados-unidos-saluda-a-keiko-fujimori-y-nombre-de-donald-trump-dice-que-trabajaran-unidos-en-seguridad-regional-y-comercio-noticia/) y expresó la expectativa de su país de mantener la colaboración.
 
-![La presidenta Keiko Fujimori, el secretario de Estado Marco Rubio y el embajador Bernie Navarro saludan en la puerta de Palacio de Gobierno](/img/uploads/bernie-navarro-rubio-keiko-palacio.jpg "La presidenta Keiko Fujimori y el secretario de Estado de EE. UU., Marco Rubio, en Palacio de Gobierno el 10 de setiembre. A la derecha, el embajador Bernie Navarro; a la izquierda, el canciller Carlos Espá. Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público).")
+![Keiko Fujimori, el secretario de Estado Marco Rubio y el embajador Bernie Navarro saludan en la puerta de Palacio de Gobierno](/img/uploads/bernie-navarro-rubio-keiko-palacio.jpg "Keiko Fujimori y el secretario de Estado de EE. UU., Marco Rubio, en Palacio de Gobierno el 10 de setiembre. A la derecha, el embajador Bernie Navarro; a la izquierda, el canciller Carlos Espá. Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público).")
 
 ## Las preguntas que quedan
 

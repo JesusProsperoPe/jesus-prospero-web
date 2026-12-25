@@ -74,7 +74,7 @@ No es el primer intento del exmagistrado por librarse de sus procesos. En 2023 b
 
 Hinostroza abandonó el Perú en 2018 pese a tener una orden de impedimento de salida, y cruzó la frontera con Ecuador rumbo a España. Pasó años en Europa y fue ubicado en Bruselas. En noviembre de 2025 el Gobierno [aprobó su extradición desde Bélgica](https://larepublica.pe/politica/2025/11/20/cesar-hinostroza-gobierno-oficializa-su-extradicion-desde-belgica-para-ser-procesado-por-delito-de-corrupcion-hnews-1492220), y en enero de este año el Poder Judicial [ratificó su prisión preventiva por 36 meses](https://larepublica.pe/politica/2026/01/27/cesar-hinostroza-seguira-con-prision-preventiva-pj-ratifica-medida-por-36-meses-hnews-482220).
 
-Sus audios de 2018, que destaparon la red de Los Cuellos Blancos, incluían además menciones a una reunión con la "señora K". Los investigadores la vincularon con Keiko Fujimori, hoy presidenta de la República, quien siempre negó cualquier relación.
+Sus audios de 2018, que destaparon la red de Los Cuellos Blancos, incluían además menciones a una reunión con la "señora K". Los investigadores la vincularon con Keiko Fujimori, quien siempre negó cualquier relación.
 
 ## Las preguntas que quedan
 

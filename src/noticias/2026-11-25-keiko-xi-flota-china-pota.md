@@ -11,7 +11,7 @@ tipo: Noticia
 exclusivo: false
 corto: "flota-china-pota"
 ---
-El 17 de noviembre, tras reunirse con Xi Jinping en Shenzhen, la presidenta **Keiko Fujimori** anunció que China donará al Perú **22.5 millones de dólares** para enfrentar el Fenómeno El Niño. Calificó el encuentro como "fructífero". Lo que no se tocó en esa reunión fue el problema que más golpea a miles de pescadores artesanales de la costa peruana: la pesca masiva de la flota china frente a nuestro mar.
+El 17 de noviembre, tras reunirse con Xi Jinping en Shenzhen, **Keiko Fujimori** anunció que China donará al Perú **22.5 millones de dólares** para enfrentar el Fenómeno El Niño. Calificó el encuentro como "fructífero". Lo que no se tocó en esa reunión fue el problema que más golpea a miles de pescadores artesanales de la costa peruana: la pesca masiva de la flota china frente a nuestro mar.
 
 Así lo advirtió el excongresista y especialista en temas pesqueros **Roberto Vieira**. "La materia delicada no estuvo presente en la agenda con los chinos y se trata de la pesca ilegal de la flota china en el borde de las 200 millas del Perú y dentro de su jurisdicción", sostuvo, según [Infobae](https://www.infobae.com/peru/2026/11/21/alertan-que-recursos-de-barcos-pesqueros-chinos-obtenidos-por-pesca-ilegal-superarian-los-us-4000-millones/).
 

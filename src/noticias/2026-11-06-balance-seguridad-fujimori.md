@@ -5,7 +5,7 @@ temas: ["Keiko Fujimori", "Seguridad ciudadana"]
 date: "2026-11-06T06:16:00-05:00"
 resumen: "La mandataria presentó la cifra en su mensaje del 5 de noviembre. El discurso no precisó qué delitos integran el indicador ni las fechas exactas de comparación."
 imagen: "/img/uploads/keiko-fujimori-sonrisa-octubre-2026.jpg"
-imagen_texto: "La presidenta Keiko Fujimori en un acto público, el 7 de octubre de 2026. Foto de archivo."
+imagen_texto: "Keiko Fujimori en un acto público, el 7 de octubre de 2026. Foto de archivo."
 imagen_fuente: "Foto: Ministerio de la Producción / Wikimedia Commons (dominio público). Bordes laterales completados con un fondo difuminado de la misma foto."
 tipo: "Noticia"
 exclusivo: false

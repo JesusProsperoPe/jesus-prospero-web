@@ -51,7 +51,7 @@ carrusel:
     foto: /img/uploads/colegio-alfonso-ugarte-patio-4k.jpg
     foto_texto: "Colegio Alfonso Ugarte, San Isidro. Futuropopular / Wikimedia Commons, CC BY-SA 4.0."
 ---
-Las aulas peruanas vuelven al pasado. Este sábado 7 de noviembre, la presidenta Keiko Fujimori firmó en el colegio emblemático Alfonso Ugarte, en San Isidro, el decreto supremo que aprueba los nuevos lineamientos de disciplina escolar para colegios públicos y privados de todo el país. Con él regresan la nota de conducta de 0 a 20, las suspensiones y las expulsiones.
+Las aulas peruanas vuelven al pasado. Este sábado 7 de noviembre, Keiko Fujimori firmó en el colegio emblemático Alfonso Ugarte, en San Isidro, el decreto supremo que aprueba los nuevos lineamientos de disciplina escolar para colegios públicos y privados de todo el país. Con él regresan la nota de conducta de 0 a 20, las suspensiones y las expulsiones.
 
 "Nuevamente, las notas estarán calificadas de cero a veinte", anunció Keiko junto al ministro de Educación, José Antonio Chang. "Va a ser mucho más práctico, didáctico, directo para los profesores, para los alumnos y para los padres de familia".
 
