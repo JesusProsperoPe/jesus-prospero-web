@@ -1,5 +1,7 @@
 const markdownIt = require("markdown-it");
 const imagenes = require("./imagenes.js");
+const textosVideos = require("./src/_data/textosVideos.js");
+const introTemas = require("./src/_data/introTemas.json");
 const md = markdownIt({ html: false, linkify: true, typographer: false });
 
 module.exports = function (eleventyConfig) {
@@ -62,9 +64,10 @@ module.exports = function (eleventyConfig) {
   // Nota vigente: ni superada por otra (nota_actual) ni de una fecha ya pasada (vencida).
   // Las de archivo conservan su página y sus enlaces, pero no salen en listados, temas ni portada.
   const vigente = (n) => !(n.data.nota_actual || n.data.vencida || n.data.noindex === true);
-  // Texto propio de un video: su descripción sin hashtags ni enlaces
-  const conTexto = (v) =>
-    String((v && v.descripcion) || "").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").replace(/\s+/g, " ").trim().length >= 600;
+  // Un video tiene página si suma 300 palabras propias o más: su descripción (sin hashtags ni enlaces)
+  // más el texto de textos-videos/<slug>.md
+  const palabras = (t) => String(t || "").replace(/\]\([^)]*\)/g, "]").replace(/#\S+/g, "").replace(/https?:\/\/\S+/g, "").split(/\s+/).filter(Boolean).length;
+  const conTexto = (v) => !!v && palabras(v.descripcion) + palabras(textosVideos[v.slug]) >= 300;
 
   // Todas las noticias, de la más nueva a la más antigua
   eleventyConfig.addCollection("noticias", (api) =>
@@ -119,8 +122,8 @@ module.exports = function (eleventyConfig) {
     }
     return [...vistos].map(([codigo, url]) => ({ codigo, url }));
   });
-  // Páginas por tema (/temas/<tema>/): solo los temas con 5 o más publicaciones vigentes,
-  // para no crear páginas casi vacías. Los nombres repetidos de un mismo tema se juntan aquí.
+  // Páginas por tema (/temas/<tema>/): solo los temas con 5 o más publicaciones vigentes
+  // y una introducción escrita en _data/introTemas.json ({ "slug": "texto" }), para no crear páginas casi vacías. Los nombres repetidos de un mismo tema se juntan aquí.
   const ALIAS_TEMAS = {
     "fenomeno-el-nino": "El Niño", "nino-costero": "El Niño",
     "fiscalia": "Ministerio Público", "fiscalia-de-la-nacion": "Ministerio Público",
@@ -142,12 +145,12 @@ module.exports = function (eleventyConfig) {
       }
     }
     return [...temas.values()]
-      .filter((t) => t.items.length >= 5)
+      .filter((t) => t.items.length >= 5 && introTemas[t.slug])
       .map((t) => ({ ...t, items: t.items.sort((a, b) => b.date - a.date) }))
       .sort((a, b) => b.items.length - a.items.length || a.nombre.localeCompare(b.nombre, "es"));
   });
   // Videos (src/_data/videos.json, lo arma scripts/videos_desde_youtube.py), del más nuevo al más antiguo.
-  // Solo tienen página los que llevan texto propio (600 caracteres o más): una página con el reproductor
+  // Solo tienen página los que llevan texto propio (300 palabras o más): una página con el reproductor
   // y dos líneas es "contenido de bajo valor" para AdSense. Los demás redirigen a YouTube (src/redirects.njk)
   // y su página vuelve sola cuando se amplía su descripción.
   eleventyConfig.addCollection("videosVisibles", (api) => {

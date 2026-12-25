@@ -25,7 +25,7 @@ permalink: "/videos/{% if pagination.pageNumber > 0 %}pagina/{{ pagination.pageN
 
   {% if lista.length %}
   <div class="rejilla rejilla-videos">
-    {% for v in lista %}{% include "tarjeta-video.njk" %}{% endfor %}
+    {% set conResumen = true %}{% for v in lista %}{% include "tarjeta-video.njk" %}{% endfor %}
   </div>
   {% else %}
   <p class="vacio">Pronto, los primeros videos.</p>

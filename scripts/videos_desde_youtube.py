@@ -98,8 +98,14 @@ def main():
         if ts:
             fecha = datetime.fromtimestamp(ts, LIMA)
         else:
-            d = info.get("upload_date") or "20260101"
-            fecha = datetime(int(d[:4]), int(d[4:6]), int(d[6:]), 12, 0, tzinfo=LIMA)
+            d = info.get("upload_date")
+            if d:
+                fecha = datetime(int(d[:4]), int(d[4:6]), int(d[6:]), 12, 0, tzinfo=LIMA)
+            elif previo.get("fecha"):
+                fecha = datetime.fromisoformat(previo["fecha"])
+            else:
+                print(f"AVISO: {vid} no trae fecha; no se agrega. Vuelve a bajar su .info.json")
+                continue
         s = previo.get("slug")
         if not s:
             base = slug(titulo)
@@ -114,7 +120,7 @@ def main():
             "titulo": titulo,
             "fecha": fecha.isoformat(),
             "tipo": tipo,
-            "duracion": int(info.get("duration") or 0),
+            "duracion": int(info.get("duration") or previo.get("duracion") or 0),
             "descripcion": descripcion,
             "miniatura": miniatura(info, tipo),
             "youtube": f"https://www.youtube.com/{'shorts/' if tipo == 'short' else 'watch?v='}{vid}",

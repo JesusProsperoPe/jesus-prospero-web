@@ -103,7 +103,7 @@ resumen: "Columnas y noticias de política peruana por Jesus Prospero: el Congre
 <p class="contenedor ver-todas">
   <a class="boton boton-secundario" href="/columnas/">Ver todas las columnas</a>
   {% if collections.soloNoticias.length %}<a class="boton boton-secundario" href="/noticias/">Ver todas las noticias</a>{% endif %}
-  {% if collections.trolletines.length %}<a class="boton boton-secundario" href="/trolletines/">Ver todos los trolletines</a>{% endif %}
+  {% if collections.trolletines.length >= 6 %}<a class="boton boton-secundario" href="/trolletines/">Ver todos los trolletines</a>{% endif %}
 </p>
 
 {% else %}

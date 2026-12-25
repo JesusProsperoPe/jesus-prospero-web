@@ -19,6 +19,8 @@ eleventyComputed:
     <p>{{ tema.items.length }} publicaciones sobre {{ tema.nombre }}, de la más reciente a la más antigua.</p>
   </header>
 
+  <div class="nota-cuerpo">{{ introTemas[tema.slug] | markdown | safe }}</div>
+
   <div class="rejilla">
     {% for n in tema.items %}
       {% if "vineta" in n.data.tags %}{% set v = n %}{% include "tarjeta-vineta.njk" %}

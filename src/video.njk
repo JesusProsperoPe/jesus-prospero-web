@@ -41,6 +41,10 @@ eleventyComputed:
     <div class="nota-cuerpo video-texto">{{ v.descripcion | textoVideo | safe }}</div>
     {% endif %}
 
+    {% if textosVideos[v.slug] %}
+    <div class="nota-cuerpo video-investigacion">{{ textosVideos[v.slug] | markdown | safe }}</div>
+    {% endif %}
+
     {% set suyas = collections.noticias | notasDelVideo(relacionados, v.slug) %}
     {% if suyas.length %}
     <nav class="cruce" aria-labelledby="cruce-titulo">

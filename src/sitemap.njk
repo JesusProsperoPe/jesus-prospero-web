@@ -30,7 +30,9 @@ eleventyExcludeFromCollections: true
   {%- endfor %}
   {%- endif %}
   {%- if collections.trolletines.length %}
+  {%- if collections.trolletines.length >= 6 %}
   <url><loc>{{ site.url }}/trolletines/</loc></url>
+  {%- endif %}
   {%- for t in collections.trolletines %}
   <url><loc>{{ site.url }}{{ t.url }}</loc><lastmod>{{ t.date | fechaIso }}</lastmod></url>
   {%- endfor %}

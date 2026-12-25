@@ -1,4 +1,4 @@
-{# Tarjeta de video. Antes de incluirla, define `v` (un elemento de videos.json). #}
+{# Tarjeta de video. Antes de incluirla, define `v` (un elemento de videos.json); con `conResumen` muestra también de qué trata. #}
 <article class="tarjeta tarjeta-video">
   <a class="tarjeta-enlace" href="/videos/{{ v.slug }}/">
     <div class="video-mini video-mini-{{ v.tipo }}">
@@ -9,6 +9,7 @@
     <div class="tarjeta-texto">
       <p class="meta"><time datetime="{{ v.fecha }}">{{ v.fecha | fecha }}</time></p>
       <h3>{{ v.titulo }}</h3>
+      {% if conResumen %}<p class="tarjeta-resumen">{{ v.descripcion | resumenVideo }}</p>{% endif %}
     </div>
   </a>
 </article>

@@ -7,8 +7,8 @@
 <title>{% if titulo_seo %}{{ titulo_seo }}{{ numPagina }}{% elif title %}{{ title }} · {{ site.nombre }}{% else %}{{ site.nombre }}{% if site.lema %} · {{ site.lema }}{% endif %}{% endif %}</title>
 <meta name="description" content="{{ resumen or site.descripcion }}{{ numPagina }}">
 <meta name="theme-color" content="#ffffff">
-{# Con menos de 6 viñetas, la sección no sale en el menú, la portada ni Google. Vuelve sola al llegar a 6 #}
-{% if noindex or (page.url and page.url.startsWith("/vinetas/") and collections.vinetas.length < 6) or (page.url == "/trolletines/" and not collections.trolletines.length) or (page.url == "/noticias/" and not collections.soloNoticias.length) %}<meta name="robots" content="noindex">
+{# Con menos de 6 viñetas o trolletines, la sección no sale en el menú, la portada ni Google. Vuelve sola al llegar a 6 #}
+{% if noindex or (page.url and page.url.startsWith("/vinetas/") and collections.vinetas.length < 6) or (page.url == "/trolletines/" and collections.trolletines.length < 6) or (page.url == "/noticias/" and not collections.soloNoticias.length) %}<meta name="robots" content="noindex">
 {# Permite que Google muestre las fotos en grande (Discover) #}
 {% else %}<meta name="robots" content="max-image-preview:large">{% endif %}
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
@@ -99,7 +99,7 @@
       <a href="/columnas/"{% if esColumna %} aria-current="page"{% endif %}>Columnas</a>
       <a href="/videos/"{% if page.url.startsWith("/videos/") %} aria-current="page"{% endif %}>Videos</a>
       {% if collections.vinetas.length >= 6 %}<a href="/vinetas/"{% if page.url.startsWith("/vinetas/") %} aria-current="page"{% endif %}>Viñetas</a>{% endif %}
-      <a href="/trolletines/"{% if page.url.startsWith("/trolletines/") %} aria-current="page"{% endif %}>Trolletín Informativo</a>
+      {% if collections.trolletines.length >= 6 %}<a href="/trolletines/"{% if page.url.startsWith("/trolletines/") %} aria-current="page"{% endif %}>Trolletín Informativo</a>{% endif %}
       <a href="/sobre-mi/"{% if page.url == "/sobre-mi/" %} aria-current="page"{% endif %}>Sobre mí</a>
     </nav>
     <a class="boton boton-secundario boton-cabecera boton-cuenta" id="menu-cuenta" href="/ingresar/"{% if page.url == "/ingresar/" or page.url == "/mi-cuenta/" %} aria-current="page"{% endif %}>
@@ -129,10 +129,9 @@
         <li><a href="/columnas/">Columnas</a></li>
         <li><a href="/videos/">Videos</a></li>
         {% if collections.vinetas.length >= 6 %}<li><a href="/vinetas/">Viñetas</a></li>{% endif %}
-        <li><a href="/trolletines/">Trolletín Informativo</a></li>
+        {% if collections.trolletines.length >= 6 %}<li><a href="/trolletines/">Trolletín Informativo</a></li>{% endif %}
         <li><a href="/sobre-mi/">Sobre mí</a></li>
         <li><a href="/suscribete/">Suscríbete</a></li>
-        <li><a href="/mi-cuenta/">Mi cuenta</a></li>
         <li><a href="/aporte/gestionar/">Consultar o cancelar mi aporte</a></li>
         <li><a href="/contacto/">Contacto</a></li>
         <li><a href="/politica-editorial/">Política editorial</a></li>

@@ -3,7 +3,7 @@ title: "Tragedia en Ascensión: 25 fallecidos y un informe del Ingemmet que adve
 titulo_seo: "Huancavelica: 25 fallecidos en Ascensión y qué advirtió el Ingemmet en 2018 sobre el cerro Aparinacu"
 temas: ["Huancavelica", "Ascensión", "Indeci", "Estado de emergencia", "Deslizamientos"]
 date: 2026-12-19T06:05:38-05:00
-actualizado: 2026-12-23T15:00:00-05:00
+actualizado: 2026-12-25T14:04:00-05:00
 resumen: "La búsqueda terminó el 21 de diciembre. Un estudio de 2018 ya había calificado la Quinta Boliviana como zona crítica y recomendaba drenaje y monitoreo."
 imagen: /img/uploads/ascension-19dic-portada-real.jpg
 imagen_texto: "Vista de Huancavelica en agosto de 2008. Foto de archivo; no muestra el deslizamiento."
@@ -17,12 +17,12 @@ carrusel:
     texto: "El Ejecutivo declaró 60 días de emergencia tras el deslizamiento."
     foto: /img/uploads/ascension-19dic-vista.jpg
     foto_texto: "Vista de Huancavelica, archivo de 2008. David Alexis / Wikimedia Commons, CC BY-SA 2.0."
-  - titular: "21 personas fallecidas"
-    texto: "El balance fue difundido por el COER y recogido por RPP el viernes."
+  - titular: "25 personas fallecidas"
+    texto: "Es la cifra de la Diresa Huancavelica publicada por Correo el 21 de diciembre. Diez eran menores de edad."
     foto: /img/uploads/ascension-19dic-plaza.jpg
     foto_texto: "Plaza de Huancavelica, archivo de 2022. Manuel Canales Quiñonez / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "13 personas desaparecidas"
-    texto: "La cifra es preliminar y continúa la búsqueda."
+  - titular: "La búsqueda terminó"
+    texto: "El 21 de diciembre fue hallada la última persona desaparecida."
     foto: /img/uploads/ascension-19dic-vista.jpg
     foto_texto: "Vista de Huancavelica, archivo de 2008. David Alexis / Wikimedia Commons, CC BY-SA 2.0."
   - titular: "190 personas damnificadas"
@@ -66,7 +66,7 @@ La Municipalidad de Ascensión pidió la evaluación después de una caída de r
 
 ![Conclusión 11 del informe del Ingemmet sobre la Quinta Boliviana](/img/uploads/ascension-23dic-ingemmet-2018.jpg "Conclusión 11 del Informe Técnico A6854. Fuente: Ingemmet, 2018.")
 
-El documento se centró en la caída de rocas, pero también registró deslizamientos y flujos antiguos en la ladera. En las fuentes consultadas para esta nota no hay todavía un informe técnico que determine la causa de lo ocurrido el 16 de diciembre.
+El documento se centró en la caída de rocas, pero también registró deslizamientos y flujos antiguos en la ladera. El equipo del Cenepred evaluó la zona el 17 de diciembre. Según [la información publicada por El Peruano](https://elperuano.pe/noticia/311472-cenepred-recomienda-el-reasentamiento-de-las-familias-afectadas-por-deslizamiento-en-huancavelica), lo ocurrido la víspera fue la reactivación de un deslizamiento antiguo, que el Ingemmet ya había calificado como de peligro muy alto. El terreno estaba saturado por las lluvias. El estudio completo de riesgo seguía en elaboración el 19 de diciembre.
 
 ## Las seis recomendaciones
 
@@ -98,8 +98,8 @@ El Ejecutivo declaró el **estado de emergencia por 60 días** en Ascensión med
 
 El dinero saldrá de los presupuestos que esas entidades ya tienen, sin recursos adicionales del Tesoro Público. El decreto permite intervenir, pero no añade fondos nuevos para las familias que perdieron su casa.
 
-*Nota actualizada el 23 de diciembre de 2026 con la cifra reportada al cierre de la búsqueda y el contenido del informe del Ingemmet.*
+*Nota actualizada el 25 de diciembre de 2026 con la explicación del Cenepred sobre el deslizamiento. El 23 de diciembre se había actualizado con la cifra reportada al cierre de la búsqueda y el contenido del informe del Ingemmet.*
 
-**Fuentes:** [Informe Técnico A6854, Ingemmet](https://sigrid.cenepred.gob.pe/sigridv3/documento/6095/descargar) · [Decreto Supremo 160-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2585001-1) · [Correo](https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-aumenta-cifra-de-fallecidos-a-25-noticia/) · [Andina](https://andina.pe/agencia/noticia-huancavelica-aumenta-a-24-cifra-fallecidos-deslizamiento-y-hay-un-desaparecido-1104559.aspx) · [RPP](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381) · [El Búho](https://elbuho.pe/2026/12/informe-tecnico-del-ingemment-del-2018-advertia-del-peligro-en-huancavelica-donde-ya-hay-23-muertos-por-huaico/).
+**Fuentes:** [Informe Técnico A6854, Ingemmet](https://sigrid.cenepred.gob.pe/sigridv3/documento/6095/descargar) · [Decreto Supremo 160-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2585001-1) · [Correo](https://diariocorreo.pe/edicion/huancavelica/huancavelica-deslizamiento-en-ascension-aumenta-cifra-de-fallecidos-a-25-noticia/) · [Andina](https://andina.pe/agencia/noticia-huancavelica-aumenta-a-24-cifra-fallecidos-deslizamiento-y-hay-un-desaparecido-1104559.aspx) · [RPP](https://rpp.pe/peru/huancavelica/huancavelica-a-21-asciende-cifra-de-fallecidos-tras-deslizamiento-de-cerro-en-ascension-noticia-1723381) · [El Búho](https://elbuho.pe/2026/12/informe-tecnico-del-ingemment-del-2018-advertia-del-peligro-en-huancavelica-donde-ya-hay-23-muertos-por-huaico/) · [El Peruano](https://elperuano.pe/noticia/311472-cenepred-recomienda-el-reasentamiento-de-las-familias-afectadas-por-deslizamiento-en-huancavelica).
 
 **Imágenes:** portada, [Panorámica de Huancavelica](https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_de_Huancavelica.jpg), de David Alexis, 2008, [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/), recortada. [Plaza de Huancavelica](https://commons.wikimedia.org/wiki/File:Plaza_de_Armas_de_la_ciudad_de_Huancavelica_por_la_independencia.jpg), de Manuel Canales Quiñonez, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Son fotos de archivo y no muestran la emergencia. El fragmento del informe es del Ingemmet.
