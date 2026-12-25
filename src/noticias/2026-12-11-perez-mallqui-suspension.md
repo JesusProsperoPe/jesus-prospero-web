@@ -1,12 +1,13 @@
 ---
 title: "Diputados aprueba suspender a Pérez Mallqui por 120 días; JP pide reconsiderar"
-titulo_seo: "Julián Pérez Mallqui: Diputados aprueba suspensión de 120 días de legislatura y JP pide reconsideración"
+titulo_seo: "Julián Pérez Mallqui suspendido 120 días: quiénes votaron en contra y quiénes se abstuvieron"
 temas: ["Julián Pérez Mallqui", "Congreso", "Ética parlamentaria", "Violencia contra la mujer"]
 date: 2026-12-11T12:34:00-05:00
 resumen: "La sanción, con descuento de haberes, obtuvo 73 votos a favor, 29 en contra y 13 abstenciones. El legislador negó la agresión; su bancada invoca el archivo fiscal para solicitar una nueva votación."
 imagen: /img/uploads/mallqui-11dic-portada-real.jpg
 imagen_texto: "Palacio del Congreso con la estatua de Bolívar y personas en la vía pública. Foto de archivo de 2007."
 imagen_fuente: "Foto: Rafajs77 / Wikimedia Commons (dominio público)."
+actualizado: 2026-12-25T10:40:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "perez-mallqui-suspension-120"
@@ -57,6 +58,12 @@ La bancada de JP presentó después un pedido para **reconsiderar la votación**
 El presidente de la comisión, **Henry Albañil, del Partido Cívico Obras**, sustentó el informe del Expediente 001-2026-2027/CEP-CD.
 
 Según la reseña oficial, la comisión se basó en actas policiales, testimonios, certificados médico legales y actuaciones del procedimiento. Dio por acreditada una agresión física en una dependencia policial y concluyó que se vulneraron los principios de respeto, responsabilidad, integridad y justicia. Esas son las conclusiones del órgano parlamentario, no una sentencia penal.
+
+## Quiénes votaron en contra
+
+De los 29 votos en contra, 28 fueron de Juntos por el Perú, su bancada, y uno de Nora Llaque, de Buen Gobierno. Entre los que se abstuvieron hubo ocho diputados de Obras, incluido Heber López, a quien la Cámara [suspendió también 120 días](/n/legislatura-21-diciembre-etica) once días después. El detalle lo publicó [El Comercio](https://elcomercio.pe/politica/julian-perez-mallqui-suspendido-por-120-dias-quienes-intentaron-blindarlo-hasta-el-final-en-el-pleno-de-diputados-noticia/).
+
+La sanción se oficializó el 15 de diciembre, con la [Resolución Legislativa 002-2026-2027-CD](https://elperuano.pe/noticia/311019-diputado-julian-perez-mallqui-recibe-120-dias-de-suspension-y-descuento-de-haberes-por-decision-del-pleno). No encontramos que el pedido de reconsideración haya prosperado.
 
 ## La defensa y el pedido de su bancada
 

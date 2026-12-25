@@ -7,6 +7,7 @@ resumen: "La ratificación obtuvo 103 votos de diputados y 43 de senadores. Migu
 imagen: /img/uploads/presupuesto-congreso-2027-0.jpg
 imagen_texto: "Palacio Legislativo en una fotografía de archivo de 2014; no corresponde a la sesión de este martes."
 imagen_fuente: "Foto: Silvia alcocer / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9."
+nota_actual: "/noticias/2026-11-21-presupuesto-2027-aprobado/"
 tipo: Noticia
 exclusivo: false
 corto: "presupuesto-congreso-2027"
@@ -67,8 +68,6 @@ Durante la [sustentación ante la Cámara de Diputados](https://comunicaciones.c
 En el [Senado](https://comunicaciones.congreso.gob.pe/noticias/presupuesto-del-congreso-para-el-2027-fue-elaborado-en-base-a-los-principios-de-austeridad-eficiencia-y-transparencia/), Alejandro Muñante defendió la propuesta con argumentos de austeridad, eficiencia y transparencia, y sostuvo que permitirá cumplir las funciones de representación, legislación y fiscalización.
 
 ![Otra vista de la fachada del Palacio Legislativo desde la avenida Abancay.](/img/uploads/presupuesto-congreso-2027-2.jpg "Fotografía de archivo de enero de 2017. Foto: Pitxiquin / Wikimedia Commons (CC BY-SA 4.0).")
-
- Para la ciudadanía, el control del gasto parlamentario requiere conocer su destino y sus resultados, además del monto global.
 
 **Fuentes:** [Congreso: ratificación](https://comunicaciones.congreso.gob.pe/noticias/congreso-ratifica-su-presupuesto-de-s-1405-4-millones-para-el-2027-con-amplio-respaldo-bicameral/) · [Andina](https://andina.pe/agencia/noticia-pleno-del-congreso-ratifico-presupuesto-institucional-del-2027-s-1405-millones-1100404.aspx) · [Cámara de Diputados](https://comunicaciones.congreso.gob.pe/noticias/camara-de-diputados-aprueba-presupuesto-del-congreso-para-el-ano-fiscal-2027/) · [Senado](https://comunicaciones.congreso.gob.pe/noticias/presupuesto-del-congreso-para-el-2027-fue-elaborado-en-base-a-los-principios-de-austeridad-eficiencia-y-transparencia/).
 

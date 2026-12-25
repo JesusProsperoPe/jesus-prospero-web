@@ -7,6 +7,7 @@ resumen: "La JNJ informó dos indagaciones por hechos distintos: una resolución
 imagen: /img/uploads/jnj-5dic-portada-real.jpg
 imagen_texto: "Palacio de Justicia de Lima, el 28 de octubre de 2021. Foto de archivo; no muestra una diligencia de la JNJ."
 imagen_fuente: "Foto: Gatodemichi / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T10:40:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "jnj-tello-galvez-investigacion"
@@ -70,6 +71,12 @@ En el caso del titular del Ministerio Público, la Junta informó que investigar
 [RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257) y [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx) coinciden en esa descripción. El comunicado no detalla un monto ni individualiza gastos concretos.
 
 ![Sede del Ministerio Público en Lima, en una imagen de archivo.](/img/uploads/jnj-5dic-fiscalia.jpg "Archivo del 28 de julio de 2015. Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0. La imagen no documenta el uso de recursos que se investiga.")
+
+## Qué viene ahora
+
+Los dos casos quedan a cargo de miembros instructores. La etapa preliminar sirve para «determinar si existen elementos que justifiquen el inicio de procedimientos disciplinarios», [recogió Gestión](https://gestion.pe/peru/politica/janet-tello-y-tomas-galvez-bajo-investigacion-de-la-jnj-por-presuntas-faltas-disciplinarias-noticia/). La Junta no informó plazos.
+
+El tema ya era público. El 13 de noviembre contamos que, [según trabajadores de la Fiscalía](/noticias/2026-11-13-galvez-redes-oficina-imagen-fondos-publicos/), un productor contratado por la institución editaba los videos personales de Gálvez. El 19, en Willax, el fiscal [admitió que un locador del Ministerio Público manejaba sus cuentas](/noticias/2026-11-27-galvez-admite-locador-redes/).
 
 **Fuentes:** [JNJ: comunicado oficial](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-aprobo-abrir-investigacion-preliminar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion) · [RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257) · [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx).
 
