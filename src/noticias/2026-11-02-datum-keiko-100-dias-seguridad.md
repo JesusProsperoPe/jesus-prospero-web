@@ -3,7 +3,8 @@ title: "Encuesta Datum: solo el 10 % califica como buena la gestión de Keiko"
 titulo_seo: "Encuesta Datum: solo el 10 % califica como buena la gestión de Keiko"
 temas: ["Keiko Fujimori", "Datum", "Seguridad ciudadana", "Encuestas"]
 date: 2026-11-02T00:27:12-05:00
-resumen: "Solo uno de cada diez encuestados evalúa favorablemente la gestión: 47 % la considera regular y 38 %, mala. Además, 68 % no percibe avances contra la delincuencia."
+actualizado: 2026-12-25T11:43:00-05:00
+resumen: "A los cien días, 47 % calificó la gestión como regular y 38 % como mala; 68 % no veía avances contra la delincuencia. En diciembre, la desaprobación llegó a 57 % en Datum."
 imagen: "/img/uploads/plaza-mayor-lima-palacio-2024-4k.jpg"
 imagen_texto: "Palacio de Gobierno visto desde la Plaza Mayor de Lima, en junio de 2024."
 imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
@@ -19,7 +20,7 @@ carrusel:
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Keiko, archivo de octubre de 2026. Ministerio de la Producción / Wikimedia Commons, dominio público."
   - titular: "Empleo: **60 % no ve avances**"
-    texto: "Balance ciudadano difundido por Cuarto Poder."
+    texto: "No identifica avances en generación de empleo."
     foto: /img/uploads/mtpe-sede-foto-real.jpg
     foto_texto: "Sede del MTPE. Lenin Dominguez / Wikimedia Commons, CC BY-SA 4.0. Archivo."
   - titular: "Economía: **58 % responde nada**"
@@ -68,16 +69,39 @@ La evaluación general tampoco favorece a Palacio: **10 % considera buena la ges
 
 El estudio registra, además, un 51 % que considera que Fujimori no demuestra capacidad, frente a 44 % que opina lo contrario. Aun así, 41 % espera una mejora futura.
 
+Por zonas, el centro del país fue el más duro: 51 % calificó la gestión como mala y solo 6 % como buena. En Lima y Callao la nota buena subió a 15 %, el valor más alto entre las regiones, según el mismo diario.
+
+Cuando se preguntó por aciertos, la respuesta más repetida fue que **todavía no hay ninguno (31 %)**. Después aparecen el orden en las escuelas, con 21 %, y la prevención ante El Niño, con 10 %. Entre los errores, 21 % respondió que el Gobierno no ha hecho nada y 17 % cuestionó a los ministros elegidos, detalló [América Noticias](https://www.americatv.com.pe/noticias/actualidad/datum-47-califica-regular-gestion-keiko-fujimori-n524045).
+
 ![Fachada de Palacio de Gobierno en una fotografía de archivo](/img/uploads/datum-palacio-gobierno-archivo.jpg "Palacio de Gobierno, 28 de julio de 2015. Foto: Diego Delso, delso.photo / Wikimedia Commons, CC BY-SA 4.0. Recorte horizontal; fotografía de archivo, no corresponde a una actividad actual.")
+
+## Qué pasó después: la desaprobación llegó a 57 % en diciembre
+
+La inseguridad siguió pesando. En la medición de Datum difundida el 20 de diciembre, **la falta de lucha contra la delincuencia fue el principal error del Gobierno**, con 23 % de menciones, muy por encima de la mala gestión ante El Niño (6 %). Un 46 % dijo que la gestión no ha tenido ningún acierto, [informó América Noticias](https://www.americatv.com.pe/noticias/actualidad/datum-aprobacion-keiko-fujimori-cae-al-34-diciembre-n525546).
+
+Esa encuesta y las anteriores de Datum permiten ver la caída:
+
+| Medición de Datum | Aprueba | Desaprueba |
+|---|---|---|
+| Agosto | 60 % | 24 % |
+| Setiembre | 42 % | 44 % |
+| Octubre | 37 % | 51 % |
+| Noviembre | 38 % | 55 % |
+| Diciembre, primera quincena | 37 % | 55 % |
+| Diciembre, segunda quincena | 34 % | 57 % |
+
+La cifra de setiembre es de [América Noticias](https://www.americatv.com.pe/noticias/actualidad/datum-aprobacion-keiko-fujimori-cae-42-septiembre-n522772); las de agosto, octubre, noviembre y la primera quincena de diciembre fueron [recopiladas por Caretas](https://caretas.pe/politica/encuesta-datum-55-desaprueba-la-gestion-de-keiko-fujimori-al-cierre-de-2026/), que cita además a Ipsos: 33 % de aprobación y 56 % de desaprobación en diciembre. Dos encuestadoras distintas llegan casi al mismo resultado.
+
+El rechazo no es parejo. En el sur alcanza 69 %, en el centro 68 % y en el norte 60 %, frente a 48 % en Lima y Callao, según el [desglose publicado por El Búho](https://elbuho.pe/2026/12/desaprobacion-a-keiko-fujimori-aumenta-a-57-a-solo-cinco-meses-de-gestion/).
 
 ## Qué se puede concluir y qué no
 
-Las cifras describen **percepciones ciudadanas por áreas**. No son un conteo de obras ejecutadas ni prueban que más del 60 % rechace toda la gestión. Tampoco permiten atribuir apoyo a una vacancia: ninguna de las preguntas citadas mide esa posición.
+Las cifras describen **percepciones ciudadanas por áreas**. No son un conteo de obras ejecutadas ni prueban que más del 60 % rechace toda la gestión. Tampoco permiten atribuir apoyo a una vacancia: ninguna de las preguntas citadas mide esa posición. Y no conviene mezclar los dos cuadros: calificar una gestión como buena, regular o mala no es lo mismo que aprobarla o desaprobarla.
 
-El dato políticamente relevante es otro: frente a una administración que hizo del orden su bandera, la seguridad concentra la mayor percepción de falta de avances entre los sectores reportados.
+El dato políticamente relevante es otro: frente a una administración que hizo del orden su bandera, la seguridad concentra la mayor percepción de falta de avances entre los sectores reportados. Sobre las cifras de homicidios que presentó el propio Gobierno, [aquí explicamos qué quedó sin precisar](/noticias/2026-11-06-balance-seguridad-fujimori/).
 
 **Ficha técnica:** América Noticias informa que se entrevistó a 1.200 personas de 18 a 70 años, a escala nacional, entre el 28 y el 30 de octubre de 2026. Reporta un margen de error de ±2,8 puntos porcentuales y un nivel de confianza de 95 %. Son los datos técnicos publicados por el canal; el trabajo de campo precede a la difusión del balance.
 
-**Fuentes:** [América Noticias / Cuarto Poder](https://www.americatv.com.pe/noticias/actualidad/datum-47-califica-regular-gestion-keiko-fujimori-n524045) · [El Comercio](https://elcomercio.pe/politica/gobierno/primeros-100-dias-de-keiko-fujimori-47-califica-su-gestion-como-regular-noticia/). El cuadro es de elaboración propia con datos de Datum difundidos por Cuarto Poder.
+**Fuentes:** [América Noticias / Cuarto Poder](https://www.americatv.com.pe/noticias/actualidad/datum-47-califica-regular-gestion-keiko-fujimori-n524045) · [El Comercio](https://elcomercio.pe/politica/gobierno/primeros-100-dias-de-keiko-fujimori-47-califica-su-gestion-como-regular-noticia/) · [América Noticias: Datum, 20 de diciembre](https://www.americatv.com.pe/noticias/actualidad/datum-aprobacion-keiko-fujimori-cae-al-34-diciembre-n525546) · [Caretas: Datum e Ipsos, diciembre](https://caretas.pe/politica/encuesta-datum-55-desaprueba-la-gestion-de-keiko-fujimori-al-cierre-de-2026/) · [El Búho: resultados por zona](https://elbuho.pe/2026/12/desaprobacion-a-keiko-fujimori-aumenta-a-57-a-solo-cinco-meses-de-gestion/). El cuadro es de elaboración propia con datos de Datum difundidos por Cuarto Poder.
 
 **Imágenes:** la portada es una [fotografía de la Plaza Mayor de Lima de AlejandroFC](https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Lima_2024.jpg), CC BY-SA 4.0. El cuadro interior es de elaboración propia con datos de Datum; conserva los porcentajes de la encuesta y no utiliza una captura de redes sociales.

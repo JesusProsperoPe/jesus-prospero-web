@@ -1,9 +1,10 @@
 ---
-title: "Luis Neyra deberá explicar hoy ante Diputados el uso de recursos frente a El Niño"
-titulo_seo: "Luis Neyra es citado hoy al Congreso por recursos y obras de prevención en Piura"
+title: "Luis Neyra rindió cuentas ante Diputados por El Niño: 45,5 % de ejecución y un final a gritos"
+titulo_seo: "Luis Neyra en el Congreso: 45,5 % de ejecución en prevención y obras paralizadas en Piura"
 temas: ["Piura", "Luis Neyra", "Congreso", "Fenómeno El Niño"]
 date: 2026-12-10T12:43:00-05:00
-resumen: "La convocatoria obligatoria está prevista para las 5 p. m. Fue aprobada con 117 votos y exige informar sobre presupuesto, obras y dos inasistencias a una comisión."
+actualizado: 2026-12-25T11:43:00-05:00
+resumen: "El gobernador de Piura dijo que destinó S/773 millones a El Niño desde 2023. Diputados le mostraron 29 proyectos con 0 % de avance financiero y 361 observaciones de control sin corregir. Él culpa a entidades del Ejecutivo y a un recorte de S/450 millones."
 imagen: /img/uploads/neyra-10dic-portada-real.jpg
 imagen_texto: "Plaza de Armas de Piura con su monumento, árboles y catedral. Foto de archivo de 2006."
 imagen_fuente: "Foto atribuida a Alfredobi / Wikimedia Commons (dominio público)."
@@ -11,19 +12,19 @@ tipo: Noticia
 exclusivo: false
 corto: "neyra-piura-diputados-nino"
 carrusel:
-  - titular: "Neyra deberá **rendir cuentas**"
-    texto: "Luis Neyra fue convocado al Pleno de Diputados para informar sobre la prevención y atención de El Niño."
+  - titular: "Neyra **rindió cuentas** ante Diputados"
+    texto: "Se presentó el 10 de diciembre para informar sobre la prevención y atención de El Niño."
     foto: /img/uploads/neyra-10dic-piura.jpg
     foto_texto: "Plaza de Armas de Piura, 11 de marzo de 2006. Alfredobi / Wikimedia Commons, dominio público. No muestra la emergencia actual."
-  - titular: "La cita es hoy **a las 5 p. m.**"
-    texto: "La comparecencia del jueves 10 de diciembre es obligatoria y bajo responsabilidad, informó el Congreso."
+  - titular: "El programa iba en **45,5 %**"
+    texto: "Es la ejecución del programa de emergencias en Piura al cierre de noviembre, según la diputada Jessica Benítez."
     foto: /img/uploads/neyra-10dic-mocion.jpg
     foto_texto: "Sumilla de la Moción 1337, presentada el 7 de diciembre de 2026. Documento parlamentario."
   - titular: "La convocatoria recibió **117 votos**"
     texto: "El Pleno la aprobó por unanimidad el miércoles 9. Antes fue admitida a debate con 109 votos."
     foto: /img/uploads/neyra-10dic-mocion.jpg
     foto_texto: "Sumilla de la moción; el resultado de votación figura en el reporte oficial enlazado en la nota."
-  - titular: "Debe explicar **dos inasistencias**"
+  - titular: "Faltó a **dos citaciones**"
     texto: "La comisión lo citó para el 30 de noviembre y el 7 de diciembre. Neyra no concurrió."
     foto: /img/uploads/neyra-10dic-mocion.jpg
     foto_texto: "Moción 1337, sumilla sobre comparecencia e inasistencias. Documento oficial."
@@ -43,29 +44,47 @@ carrusel:
     texto: "La citación incluye las observaciones de control y la coordinación entre los tres niveles de gobierno."
     foto: /img/uploads/neyra-10dic-mocion.jpg
     foto_texto: "Moción 1337, documento parlamentario presentado el 7 de diciembre. Extracto."
-  - titular: "La audiencia **seguía pendiente al mediodía**"
-    texto: "La convocatoria no equivale a una sanción ni acredita por sí sola una responsabilidad penal."
+  - titular: "La sesión **terminó a gritos**"
+    texto: "Neyra llamó «geishas 2.0» a parte de Fuerza Popular. La presentación no fue una sanción ni prueba un delito."
     foto: /img/uploads/neyra-10dic-piura.jpg
     foto_texto: "Piura, archivo de marzo de 2006. Alfredobi / Wikimedia Commons, dominio público. No muestra una audiencia parlamentaria."
 ---
-El gobernador regional de Piura, **Luis Ernesto Neyra León, deberá acudir este jueves 10 de diciembre a las 5 p. m. al Pleno de la Cámara de Diputados** para informar sobre los recursos destinados a prevenir y atender el fenómeno El Niño. La comparecencia es obligatoria y bajo responsabilidad, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/gobernador-de-piura-debera-informar-manana-ante-el-pleno-sobre-acciones-frente-al-fenomeno-el-nino/).
 
-La convocatoria fue aprobada el miércoles con **117 votos a favor, por unanimidad**, después de ser admitida a debate con 109 votos. [RPP confirmó la fecha y el carácter obligatorio de la presentación](https://rpp.pe/peru/piura/luis-neyra-camara-de-diputados-aprobo-invitar-al-gobernador-de-piura-para-que-informe-sobre-acciones-ante-lluvias-noticia-1722034). Al cierre de esta nota, al mediodía, la audiencia todavía estaba programada para la tarde.
+El gobernador regional de Piura, **Luis Neyra León, se presentó el jueves 10 de diciembre ante el Pleno de la Cámara de Diputados** para explicar en qué usó el dinero destinado a El Niño. Dijo que la región destinó **S/773 millones entre 2023 y 2026**, [informó América Noticias](https://www.americatv.com.pe/noticias/actualidad/gobernador-regional-piura-rinde-cuentas-ante-pleno-diputados-n525251). Los diputados le respondieron con otra cifra: al cierre de noviembre, el programa para reducir la vulnerabilidad y atender emergencias iba en **45,5 % de ejecución** en Piura, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/diputados-cuestionan-baja-ejecucion-presupuestal-y-obras-paralizadas-durante-presentacion-del-gobernador-de-piura/). Son cuentas distintas: ese porcentaje corresponde solo al programa presupuestal 068, no a los S/773 millones.
 
-## Recursos, obras y respuestas pendientes
+La asistencia era obligatoria. El Pleno la había aprobado un día antes, por unanimidad, con [117 votos](https://comunicaciones.congreso.gob.pe/noticias/gobernador-de-piura-debera-informar-manana-ante-el-pleno-sobre-acciones-frente-al-fenomeno-el-nino/).
 
-La [Moción 01337-2026-2031-CD](https://www.openperu.org.pe/motions/01337-2026-2031-CD/document/42418/37467), presentada por **Paola Martínez Paitán, de Renovación Popular**, solicita detallar los presupuestos asignados y ejecutados en 2025 y 2026, las fuentes de financiamiento y los saldos disponibles.
+## Las cifras que le pusieron delante
 
-También exige información sobre **obras ejecutadas, en marcha, suspendidas o paralizadas**, con avances físicos y financieros. Incluye las causas de los retrasos, medidas correctivas y plazos previstos, además de la coordinación con el Gobierno nacional y las municipalidades. El documento pide responder a observaciones de control sobre la gestión regional del riesgo.
+Los reclamos vinieron de casi todas las bancadas, según el [mismo reporte](https://comunicaciones.congreso.gob.pe/noticias/diputados-cuestionan-baja-ejecucion-presupuestal-y-obras-paralizadas-durante-presentacion-del-gobernador-de-piura/):
 
-## Las razones comunicadas por Neyra
+- **Jessica Benítez (Buen Gobierno):** 29 proyectos figuran con 0 % de avance financiero. De 479 situaciones adversas que reportó este año la Gerencia Regional de Control, 361 siguen sin corregirse.
+- **Paola Martínez (Renovación Popular),** autora de la moción: hay 43 observaciones de control sobre descolmatación, dengue y almacenes que no se habrían subsanado.
+- **Marleny Arminta (Ahora Nación):** cuatro hospitales a cargo de la región están paralizados. El de Los Algarrobos, desde 2021.
+- **Gabriel Gonzales (Juntos por el Perú):** la responsabilidad es compartida con entidades del Ejecutivo, como la Autoridad Nacional del Agua, pero todavía queda bastante dinero sin gastar.
 
-La citación también busca esclarecer sus ausencias ante la Comisión de Modernización de la Gestión del Estado y Contraloría. Según la moción, Neyra justificó la del **30 de noviembre** por la necesidad de permanecer en Piura durante la emergencia. Para el **7 de diciembre**, el gobierno regional comunicó motivos de salud y avisos meteorológicos, y solicitó reprogramar su participación para el día 10, condicionada a la evolución de esas circunstancias.
-
-La convocatoria abre un espacio de control político sobre el uso de dinero público en la emergencia. **No constituye una sanción ni determina responsabilidad penal**: las explicaciones del gobernador y los documentos que las respalden forman parte de lo pendiente de examinar.
+El problema venía del año anterior. En marzo, la Contraloría advirtió que en 2025 la región ejecutó el **31,6 % de casi S/17 millones** del programa de emergencias y que ninguno de sus 66 procesos convocados ese año era para obras contra lluvias o desbordes, [recordó América Noticias](https://www.americatv.com.pe/noticias/actualidad/nino-licitaciones-cuestionadas-y-obras-inconclusas-piura-n525126).
 
 ![Sumilla de la moción que solicita la comparecencia obligatoria del gobernador de Piura.](/img/uploads/neyra-10dic-mocion.jpg "Moción 01337-2026-2031-CD, sumilla de la página 1 y sello de recepción del 7 de diciembre de 2026. Documento parlamentario. No es una transcripción de la audiencia.")
 
-**Fuentes:** [Congreso: convocatoria y votación](https://comunicaciones.congreso.gob.pe/noticias/gobernador-de-piura-debera-informar-manana-ante-el-pleno-sobre-acciones-frente-al-fenomeno-el-nino/) · [Moción íntegra, PDF](https://www.openperu.org.pe/motions/01337-2026-2031-CD/document/42418/37467) · [RPP: presentación por emergencia de lluvias](https://rpp.pe/peru/piura/luis-neyra-camara-de-diputados-aprobo-invitar-al-gobernador-de-piura-para-que-informe-sobre-acciones-ante-lluvias-noticia-1722034).
+## Qué respondió Neyra
+
+El gobernador repartió la responsabilidad. Sostuvo que el drenaje pluvial y el manejo integral del río le tocan a la Autoridad Nacional de Infraestructura, y la limpieza de cauces, a la Autoridad Nacional del Agua y al Ministerio de Desarrollo Agrario. Reconoció ocho proyectos detenidos, aunque dijo que los heredó, y atribuyó parte de los retrasos a un recorte de S/450 millones, [recogió El Búho](https://elbuho.pe/2026/12/gobernador-de-piura-se-va-entre-gritos-deja-furiosos-a-fujimoristas-video/). Martínez rechazó que no haya obras paradas de su gestión y citó la represa Caspampa y defensas ribereñas.
+
+También afirmó que el Gobierno de Keiko Fujimori no transfirió a las regiones dinero del fondo de contingencia. Y admitió una falla propia: hubo drenes que tuvieron que limpiarse más de una vez porque, al terminar los tramos más largos, los primeros ya tenían otra vez basura y maleza, [según Caretas](https://caretas.pe/politica/gobernador-de-piura-responde-a-pedido-para-declararlo-persona-no-grata-seria-un-reconocimiento-viniendo-del-congreso-luis-neyra/).
+
+Sobre sus dos faltas a la Comisión de Modernización, el 30 de noviembre y el 7 de diciembre, pidió disculpas. Las explicó por las lluvias y por un problema de salud.
+
+## El final, a gritos
+
+Neyra llamó «geishas 2.0» a parte de la bancada de Fuerza Popular y el hemiciclo estalló. La diputada Roxana Rocha, de Renovación Popular, pidió declararlo persona no grata; él contestó que, viniendo del Congreso, «sería una condecoración».
+
+Días después, César Revilla, de Fuerza Popular, dijo que el procurador del Congreso debía denunciarlo si encontraba alguna falta. Rocha planteó que la comisión pida facultades para investigar su gestión, [publicó Expreso](https://www.expreso.com.pe/politica/congreso-evalua-denunciar-al-gobernador-de-piura-por-su-cuestionada-conducta-en-el-legislativo-noticia/1339366/). Hasta el 25 de diciembre no encontramos registro público de que alguna de esas medidas se haya aprobado.
+
+La presentación **no fue una sanción ni prueba un delito**. Lo que deja es una lista concreta por revisar: la [moción 1337](https://www.openperu.org.pe/motions/01337-2026-2031-CD/document/42418/37467) pidió el detalle de presupuestos de 2025 y 2026, saldos, avances físicos y plazos de cada obra. De eso depende saber qué se pudo hacer antes de que Piura se inundara.
+
+Las obras municipales tienen su propia historia: [el alcalde de Piura reclama fondos al Gobierno para tres intervenciones](/noticias/2026-11-01-piura-obras-presupuesto-el-nino/).
+
+**Fuentes:** [Congreso: presentación de Neyra](https://comunicaciones.congreso.gob.pe/noticias/diputados-cuestionan-baja-ejecucion-presupuestal-y-obras-paralizadas-durante-presentacion-del-gobernador-de-piura/) · [Congreso: convocatoria y votación](https://comunicaciones.congreso.gob.pe/noticias/gobernador-de-piura-debera-informar-manana-ante-el-pleno-sobre-acciones-frente-al-fenomeno-el-nino/) · [Moción íntegra, PDF](https://www.openperu.org.pe/motions/01337-2026-2031-CD/document/42418/37467) · [América Noticias: exposición](https://www.americatv.com.pe/noticias/actualidad/gobernador-regional-piura-rinde-cuentas-ante-pleno-diputados-n525251) · [América Noticias: obras en Piura](https://www.americatv.com.pe/noticias/actualidad/nino-licitaciones-cuestionadas-y-obras-inconclusas-piura-n525126) · [El Búho](https://elbuho.pe/2026/12/gobernador-de-piura-se-va-entre-gritos-deja-furiosos-a-fujimoristas-video/) · [Caretas](https://caretas.pe/politica/gobernador-de-piura-responde-a-pedido-para-declararlo-persona-no-grata-seria-un-reconocimiento-viniendo-del-congreso-luis-neyra/) · [Expreso](https://www.expreso.com.pe/politica/congreso-evalua-denunciar-al-gobernador-de-piura-por-su-cuestionada-conducta-en-el-legislativo-noticia/1339366/).
 
 **Imágenes:** portada, [Piura Plaza de Armas](https://commons.wikimedia.org/wiki/File:Piura_Plaza_de_Armas.jpg), atribuida a Alfredobi / Wikimedia Commons (dominio público), recortada.
