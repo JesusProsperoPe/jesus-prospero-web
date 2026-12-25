@@ -5,21 +5,21 @@ temas: ["Keiko Fujimori", "Elmer Cuba", "Trabajo"]
 date: 2026-11-10T10:00:00-05:00
 resumen: "El ministro de Economía, Elmer Cuba, anunció que los proyectos llegarán al Congreso en el verano de 2027. Él mismo admite que una de las medidas \"posiblemente no pase\", pero dijo que la presentará igual."
 imagen: /img/uploads/onp-reforma-portada-real.jpg
-imagen_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
+imagen_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP) en San Juan de Miraflores, Lima, en abril de 2022. Foto de archivo."
 imagen_fuente: "Foto: Amelia Grisshell Coarita Platero / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "cuba-despidos"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con la foto del ministro Elmer Cuba frente al MEF"
+  - nota: "debe causar mucho impacto: titular gigante con la foto del centro de atención de la ONP"
     titular: "Gobierno de Keiko alista reforma para **facilitar despidos**"
     texto: "Y recortar aportes a pensiones."
     foto: /img/uploads/onp-reforma-portada-real.jpg
-    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
+    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP) en San Juan de Miraflores, Lima, en abril de 2022. Foto de archivo. Amelia Grisshell Coarita Platero / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "Llega en el **verano de 2027**"
     texto: "Lo anunció el ministro de Economía, Elmer Cuba, en Cuarto Poder."
     foto: /img/uploads/onp-reforma-portada-real.jpg
-    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
+    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP) en San Juan de Miraflores, Lima, en abril de 2022. Foto de archivo. Amelia Grisshell Coarita Platero / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "Despidos más fáciles para **\"los formales arriba\"**"
     texto: "No dijo desde qué sueldo ni cuánto recibirían los despedidos."
     foto: /img/uploads/essalud-rebagliati-corredor-2017-4k.jpg
@@ -27,7 +27,7 @@ carrusel:
   - titular: "\"Posiblemente **no pase**\""
     texto: "\"Pero no vamos a dudar en presentarla\", dijo Cuba."
     foto: /img/uploads/onp-reforma-portada-real.jpg
-    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
+    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP) en San Juan de Miraflores, Lima, en abril de 2022. Foto de archivo. Amelia Grisshell Coarita Platero / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "Aporte a pensiones: **del 10% al 5%**"
     texto: "Para los que menos ganan en las microempresas."
     foto: /img/uploads/comercio-informal-centro-lima-2022-4k.jpg

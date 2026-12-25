@@ -4,26 +4,26 @@ titulo_seo: "Keiko Fujimori y Xi Jinping: China donará 22,5 millones de dólare
 temas: ["Keiko Fujimori", "China", "Fenómeno El Niño"]
 date: 2026-11-17T10:00:00-05:00
 resumen: "Así lo anunció Keiko Fujimori tras reunirse con el mandatario chino en Shenzhen. La presidenta, que hizo campaña advirtiendo sobre el «comunismo», pidió apoyo para enfrentar El Niño."
-imagen: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-imagen_texto: "Keiko Fujimori y Xi Jinping en su reunión bilateral en Shenzhen, en el marco de la cumbre APEC."
-imagen_fuente: "Foto: Presidencia del Perú."
+imagen: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+imagen_texto: "Xi Jinping en la cumbre de líderes de APEC en Shenzhen, el 19 de noviembre de 2026, dos días después de su reunión con Keiko Fujimori."
+imagen_fuente: "Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "xi-keiko"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante sobre la foto del apretón de manos entre Keiko y Xi"
+  - nota: "debe causar mucho impacto: titular gigante sobre la foto de Xi Jinping en la cumbre APEC"
     titular: "El gobierno **comunista** de Xi Jinping le dona **22,5 millones** a Keiko"
     texto: "Lo anunció la propia presidenta tras reunirse con el líder chino en Shenzhen."
-    foto: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-    foto_texto: "Foto: Presidencia del Perú."
+    foto: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+    foto_texto: "Xi Jinping en la cumbre APEC de Shenzhen, 19 de noviembre de 2026. Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
   - titular: "**15 millones** sin devolver"
     texto: "Y otros **7,5 millones** en maquinaria para enfrentar El Niño."
-    foto: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-    foto_texto: "Foto: Presidencia del Perú."
+    foto: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+    foto_texto: "Xi Jinping en la cumbre APEC de Shenzhen, 19 de noviembre de 2026. Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
   - titular: "Ella **pidió** la ayuda"
     texto: "\"Al Perú y a Ecuador los va a golpear **mucho más fuerte**\", le dijo a Xi."
-    foto: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-    foto_texto: "Foto: Presidencia del Perú."
+    foto: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+    foto_texto: "Xi Jinping en la cumbre APEC de Shenzhen, 19 de noviembre de 2026. Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
   - titular: "En 2021, el enemigo era **el comunismo**"
     texto: "Su campaña contra Pedro Castillo giró en torno al miedo a la izquierda."
     foto: /img/uploads/cartel-segunda-vuelta-2021-castillo-keiko.jpg
@@ -34,20 +34,20 @@ carrusel:
     foto_texto: "Cartel de la segunda vuelta 2021. Foto: Txolo / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "Cinco años después, **mano a mano con Xi**"
     texto: "El secretario general del **Partido Comunista Chino** la invitó a una visita de Estado."
-    foto: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-    foto_texto: "Foto: Presidencia del Perú."
+    foto: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+    foto_texto: "Xi Jinping en la cumbre APEC de Shenzhen, 19 de noviembre de 2026. Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
   - titular: "\"Esa invitación **está abierta**\""
     texto: "Así llamó a los inversionistas chinos a llegar al Perú."
-    foto: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-    foto_texto: "Foto: Presidencia del Perú."
+    foto: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+    foto_texto: "Xi Jinping en la cumbre APEC de Shenzhen, 19 de noviembre de 2026. Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
   - titular: "Una gota frente a **El Niño**"
     texto: "La reconstrucción tras el Niño Costero de 2017 se presupuestó en **más de 25 mil millones de soles**."
     foto: /img/uploads/ayuda-humanitaria-nino-costero-2017.jpg
     foto_texto: "Ayuda humanitaria en 2017. Foto: Cancillería / Wikimedia Commons (CC BY-SA 2.0)."
   - titular: "China **no ha dicho nada**"
     texto: "Toda la información sale de la presidenta. **¿El anticomunismo era solo de campaña?**"
-    foto: /img/uploads/keiko-fujimori-xi-jinping-shenzhen.jpg
-    foto_texto: "Foto: Presidencia del Perú."
+    foto: /img/uploads/xi-jinping-apec-shenzhen-2026.jpg
+    foto_texto: "Xi Jinping en la cumbre APEC de Shenzhen, 19 de noviembre de 2026. Foto: Oficina del Primer Ministro de Japón / Wikimedia Commons (PDL 1.0), recortada."
 ---
 La presidenta Keiko Fujimori anunció este martes 17 de noviembre que la República Popular China entregará al Perú **US$ 22,5 millones** para enfrentar el Fenómeno El Niño. El anuncio llegó después de su reunión bilateral con Xi Jinping, presidente de China y **secretario general del Partido Comunista Chino**, en la ciudad de Shenzhen, provincia de Cantón, en el marco de la cumbre del Foro de Cooperación Económica Asia-Pacífico (APEC), según [RPP](https://rpp.pe/politica/gobierno/keiko-fujimori-anuncia-que-china-entregara-225-millones-de-dolares-al-peru-para-enfrentar-el-fenomeno-el-nino-noticia-1718146).
 

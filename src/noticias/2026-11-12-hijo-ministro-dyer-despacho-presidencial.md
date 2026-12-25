@@ -4,17 +4,17 @@ titulo_seo: "Allan Dyer, hijo del ministro de Salud Luis Dyer, se reúne con min
 temas: ["Keiko Fujimori", "Luis Dyer", "Ministerio de Economía y Finanzas"]
 date: 2026-11-12T12:00:00-05:00
 resumen: "Allan Dyer, hijo del ministro de Salud Luis Dyer, se reunió con ministros y viceministros como parte de un \"Equipo de Cumplimiento\" de Palacio. Su nombre no figura en ningún portal de Transparencia y no existe norma pública que respalde el cargo."
-imagen: /img/uploads/dyer-hijo-portada-real.jpg
-imagen_texto: "Keiko Fujimori y Luis Dyer Fernández, padre de Allan Dyer, tras su juramentación como ministro de Salud, en julio de 2026."
-imagen_fuente: "Foto: Presidencia del Perú, recortada."
+imagen: /img/uploads/dyer-hijo-portada-produce.jpg
+imagen_texto: "Luis Dyer Fernández, ministro de Salud y padre de Allan Dyer (a la izquierda), en una reunión con el Ministerio de la Producción, el 30 de septiembre de 2026."
+imagen_fuente: "Foto: Ministerio de la Producción / Flickr (dominio público), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "hijo-dyer"
 carrusel:
   - titular: "El hijo de 22 años de un ministro **recorre ministerios** a nombre de Palacio"
     texto: "Sin cargo, sin planilla y sin norma que lo respalde."
-    foto: /img/uploads/dyer-hijo-portada-real.jpg
-    foto_texto: "Keiko Fujimori y Luis Dyer Fernández, padre de Allan Dyer, tras su juramentación como ministro de Salud, en julio de 2026."
+    foto: /img/uploads/dyer-hijo-portada-produce.jpg
+    foto_texto: "Luis Dyer Fernández, ministro de Salud y padre de Allan Dyer (a la izquierda), en una reunión con el Ministerio de la Producción, el 30 de septiembre de 2026. Foto: Ministerio de la Producción / Flickr (dominio público), recortada."
   - titular: "**Diez visitas** en quince días"
     texto: "Del 19 de octubre al 3 de noviembre, en MEF, Vivienda, Minem, Minedu y PCM."
     foto: /img/uploads/registro-visitas-allan-dyer-ministerios.jpg
@@ -33,8 +33,8 @@ carrusel:
     foto_texto: "Convocatoria interna del MEF. Captura de Karla de Miércoles."
   - titular: "El **\"arma secreta\"** de la campaña"
     texto: "Trabajó en datos y proyecciones electorales para Fuerza Popular."
-    foto: /img/uploads/keiko-luis-dyer-juramentacion-minsa.jpg
-    foto_texto: "Keiko Fujimori y Luis Dyer en su juramentación como ministro de Salud. Presidencia del Perú."
+    foto: /img/uploads/dyer-hijo-portada-produce.jpg
+    foto_texto: "Luis Dyer Fernández, ministro de Salud y padre de Allan Dyer (a la izquierda), en una reunión con el Ministerio de la Producción, el 30 de septiembre de 2026. Foto: Ministerio de la Producción / Flickr (dominio público), recortada."
   - titular: "Sin títulos en la **Sunedu**"
     texto: "Y en la declaración jurada de su padre figura como empleado de la empresa familiar."
     foto: /img/uploads/sunedu-allan-dyer-sin-resultados.jpg
@@ -45,8 +45,8 @@ carrusel:
     foto_texto: "Declaración jurada del ministro Luis Dyer. Captura de Karla de Miércoles."
   - titular: "Las lealtades **valen más que las reglas**"
     texto: "Ni el ministro, ni la Presidencia, ni la PCM se han pronunciado."
-    foto: /img/uploads/keiko-luis-dyer-juramentacion-minsa.jpg
-    foto_texto: "Keiko Fujimori y Luis Dyer. Presidencia del Perú."
+    foto: /img/uploads/dyer-hijo-portada-produce.jpg
+    foto_texto: "Luis Dyer Fernández, ministro de Salud y padre de Allan Dyer (a la izquierda), en una reunión con el Ministerio de la Producción, el 30 de septiembre de 2026. Foto: Ministerio de la Producción / Flickr (dominio público), recortada."
 ---
 **Tiene 22 años, no figura en la planilla de ninguna entidad pública** y, sin embargo, se sienta frente a ministros y viceministros para pedirles cuentas en nombre de la Presidencia. Se llama Allan Dyer Quiñones y es **hijo de Luis Dyer Fernández, ministro de Salud** del gobierno de Keiko Fujimori.
 

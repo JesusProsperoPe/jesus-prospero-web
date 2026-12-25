@@ -11,7 +11,7 @@ tipo: Noticia
 exclusivo: false
 corto: "yestelin"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con la foto de Yestelin y el lazo morado"
+  - nota: "debe causar mucho impacto: titular gigante con la imagen de la denuncia policial"
     titular: "El presunto asesino de Yestelin **ya tenía dos denuncias**"
     texto: "Por violencia sexual y acoso. Ninguna avanzó."
     foto: /img/uploads/chahuayo-portada-documento.jpg

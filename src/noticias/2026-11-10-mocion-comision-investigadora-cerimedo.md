@@ -6,7 +6,7 @@ date: 2026-11-10T22:30:00-05:00
 resumen: "Juntos por el Perú presentó una moción para crear una comisión investigadora sobre la \"presunta organización criminal\" del operador argentino. Llega cuatro días después del audio donde Cerimedo asegura que le prestó un sistema de conteo de votos al equipo de Keiko."
 imagen: /img/uploads/mocion-cerimedo-portada-documento.jpg
 imagen_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
-imagen_fuente: "Documento del Congreso de la República."
+imagen_fuente: "Documento del Congreso de la República (copia con marca de agua de Epicentro)."
 tipo: Noticia
 exclusivo: false
 corto: "comision-cerimedo"
@@ -14,39 +14,39 @@ carrusel:
   - titular: "Piden investigar a la **red de Cerimedo** en el Congreso"
     texto: "Por su presunta intervención en la elección de Keiko Fujimori."
     foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
-    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "Moción N.° **00981-2026-2031-CD**"
     texto: "Registrada este martes 10 de noviembre a las 2:39 p. m."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-1.jpg
-    foto_texto: "Primera página de la moción presentada en la Cámara de Diputados."
+    foto_texto: "Primera página de la moción presentada en la Cámara de Diputados. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "\"Presunta **organización criminal**\""
     texto: "Así llama la moción a la red de Fernando Cerimedo."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-1.jpg
-    foto_texto: "Primera página de la moción presentada en la Cámara de Diputados."
+    foto_texto: "Primera página de la moción presentada en la Cámara de Diputados. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "Firmada por **Paredes y Zunini**"
     texto: "De Juntos por el Perú. La comisión tendría 180 días para investigar."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-2.jpg
-    foto_texto: "Segunda página de la moción, con las firmas digitales."
+    foto_texto: "Segunda página de la moción, con las firmas digitales. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "\"Le presté un **sistema de conteo** de votos\""
     texto: "Dice la voz atribuida a Cerimedo en el audio con Rodrigo Paz."
     foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
-    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "Keiko dijo que **no participó** en su campaña"
     texto: "\"Ni en primera ni en segunda vuelta\", aseguró en septiembre."
     foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
-    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "**Cuatro ingresos** al Perú"
     texto: "El último coincidió con la juramentación de Keiko el 28 de julio."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-1.jpg
-    foto_texto: "Primera página de la moción presentada en la Cámara de Diputados."
+    foto_texto: "Primera página de la moción presentada en la Cámara de Diputados. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "Necesita el **35%** para ser debatida"
     texto: "Y el 45% para aprobarse. Fuerza Popular y sus aliados pueden frenarla."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-2.jpg
-    foto_texto: "Segunda página de la moción, con las firmas digitales."
+    foto_texto: "Segunda página de la moción, con las firmas digitales. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
   - titular: "Quien no tiene nada que ocultar **no debería tener miedo**"
     texto: "Ese es el verdadero examen para el Congreso."
     foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
-    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026. Documento del Congreso de la República (copia con marca de agua de Epicentro)."
 ---
 El caso Cerimedo llegó formalmente a la Cámara de Diputados. Este martes 10 de noviembre, a las 2:39 de la tarde, el área de Trámite Documentario registró la **Moción de Orden del Día N.° 00981-2026-2031-CD**, que propone crear una Comisión Investigadora Multipartidaria para investigar "la intervención de la **presunta organización criminal dirigida por Fernando Cerimedo** en las elecciones presidenciales 2026 de la República del Perú".
 

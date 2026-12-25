@@ -4,9 +4,9 @@ titulo_seo: "Tomás Gálvez, fiscal de la Nación, fue abogado de Víctor Gálve
 temas: ["Tomás Gálvez", "Ministerio Público", "Extinción de dominio"]
 date: 2026-11-25T12:00:00-05:00
 resumen: "Documentos judiciales revelan que el hoy fiscal de la Nación peleó para que el Estado no se quedara con el dinero de un empresario sentenciado a 26 años de cárcel. Ahora, desde la Fiscalía, impulsa una reforma que debilita esa misma herramienta."
-imagen: /img/uploads/galvez-abogado-senado.jpg
-imagen_texto: "Tomás Gálvez expone ante la Comisión de Justicia del Senado su propuesta para cambiar la extinción de dominio."
-imagen_fuente: "Foto: Congreso de la República (difusión)."
+imagen: /img/uploads/tomas-galvez-fiscal-portada-2017.jpg
+imagen_texto: "Tomás Gálvez Villegas en una ceremonia del Ministerio Público, en noviembre de 2017. Foto de archivo."
+imagen_fuente: "Foto: Ministerio Público - Fiscalía de la Nación / Wikimedia Commons (CC BY 2.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "galvez-abogado-lavado"

@@ -27,19 +27,18 @@ carrusel:
     texto: "Sus publicaciones lo confirman: firma con **#Provida, #Profamilia, #OrgulloHetero** y #NoALasAgendasProgres."
     foto: /img/uploads/subiria-hashtags.jpg
     foto_texto: "Hashtags de la publicación de Álvaro Subiria en Facebook. Captura de pantalla."
-  - nota: "Mostrar las cuatro selfis juntas en este mismo slide: subiria-lucas-ghersi.jpg, subiria-frank-krklec.jpg, subiria-adriana-tudela.jpg y subiria-pancho-de-pierola.jpg."
-    titular: "Se llama **Álvaro Francisco Subiria Alegría**"
+  - titular: "Se llama **Álvaro Francisco Subiria Alegría**"
     texto: "Es integrante de **La Resistencia**, colectivo de ultraderecha que acosa a periodistas, políticos y activistas desde 2018. En su Facebook aparece con Lucas Ghersi, Frank Krklec, Adriana Tudela y Pancho de Piérola."
-    foto: /img/uploads/subiria-pancho-de-pierola.jpg
-    foto_texto: "Selfis del perfil de Facebook de Álvaro Subiria, con calidad mejorada con IA."
+    foto: /img/uploads/subiria-parque-kennedy-cuadro-video.jpg
+    foto_texto: "Álvaro Subiria Alegría en el Parque Kennedy. Cuadro del video original publicado por @codexperspective en Instagram."
   - titular: "Se fotografió haciendo **el saludo nazi**"
     texto: "Aparece con el brazo en alto junto a otros miembros de La Resistencia. Es **el de polera verde**, el más alto del grupo."
     foto: /img/uploads/subiria-saludo-nazi.jpg
     foto_texto: "Foto difundida en redes sociales, con calidad mejorada con IA."
   - titular: "En 2021 le gritó **de cerca** a una periodista de Canal N"
     texto: "Encaró a Fátima Chávez durante una cobertura. Luego pidió disculpas por TikTok y se describió como una persona de carácter **\"eufórico\"**."
-    foto: /img/uploads/subiria-gritando.jpg
-    foto_texto: "Álvaro Subiria gritando en una manifestación. Foto difundida en redes sociales, con calidad mejorada con IA."
+    foto: /img/uploads/subiria-parque-kennedy-cuadro-video.jpg
+    foto_texto: "Álvaro Subiria Alegría en el Parque Kennedy. Cuadro del video original publicado por @codexperspective en Instagram."
   - titular: "El Poder Judicial le prohibió acercarse a **dos víctimas de las esterilizaciones forzadas**"
     texto: "Las víctimas denunciaron que las agravió y golpeó. El juez también le ordenó **evaluación y terapia psicológica obligatoria**."
     foto: /img/uploads/carrusel-palacio-de-justicia.jpg
@@ -59,6 +58,8 @@ Un nuevo episodio de intolerancia se registró en el Parque Kennedy de Miraflore
 
 La autora de la publicación relató que, al intervenir para proteger a los ancianos, el hombre se volvió contra ella de manera violenta. En el video se le escucha gritarle **"Lee a Agustín Laje, tarada"**, en alusión al escritor argentino conocido por sus posturas contra los derechos de las personas LGBTI. Según la denunciante, el agresor se presentaba como religioso y "pro familia".
 
+![Hashtags usados por Álvaro Subiria en Facebook](/img/uploads/subiria-hashtags.jpg "Hashtags de una publicación de Álvaro Subiria en Facebook: #OrgulloHetero, #VaronYMujer, #Provida, #Profamilia y #NoALasAgendasProgres. Captura de pantalla.")
+
 En la grabación se observa que el serenazgo de Miraflores llegó al lugar, pero el hombre siguió atacando.
 
 <figure style="margin:1.5em auto;max-width:420px">
@@ -75,14 +76,6 @@ Este medio identificó al hombre del video como **Álvaro Francisco Subiria Aleg
 En su perfil de Facebook, Subiria se muestra como seguidor de figuras de la derecha y la ultraderecha peruana: aparece en selfis con el abogado Lucas Ghersi, el diputado Frank Krklec, la excongresista Adriana Tudela y Pancho de Piérola. **También se fotografió junto a otros miembros de La Resistencia haciendo el saludo nazi.**
 
 ![Grupo de integrantes de La Resistencia con el brazo en alto haciendo el saludo nazi](/img/uploads/subiria-saludo-nazi.jpg "Álvaro Subiria (de polera verde, al centro, el más alto, con la mano más arriba) junto a otros miembros de La Resistencia haciendo el saludo nazi. Foto difundida en redes sociales, con calidad mejorada con inteligencia artificial.")
-
-![Selfi de Álvaro Subiria con Lucas Ghersi](/img/uploads/subiria-lucas-ghersi.jpg "Álvaro Subiria con el abogado Lucas Ghersi. Foto: perfil de Facebook de Álvaro Subiria, con calidad mejorada con inteligencia artificial.")
-
-![Selfi de Álvaro Subiria con Frank Krklec](/img/uploads/subiria-frank-krklec.jpg "Frank Krklec y Álvaro Subiria. Foto: perfil de Facebook de Álvaro Subiria, con calidad mejorada con inteligencia artificial.")
-
-![Álvaro Subiria con Adriana Tudela en una marcha](/img/uploads/subiria-adriana-tudela.jpg "Álvaro Subiria con Adriana Tudela en una marcha. Foto: perfil de Facebook de Álvaro Subiria, con calidad mejorada con inteligencia artificial.")
-
-![Selfi de Álvaro Subiria con Pancho de Piérola](/img/uploads/subiria-pancho-de-pierola.jpg "Pancho de Piérola y Álvaro Subiria. Foto: perfil de Facebook de Álvaro Subiria, con calidad mejorada con inteligencia artificial.")
 
 ## Sus descargos
 
