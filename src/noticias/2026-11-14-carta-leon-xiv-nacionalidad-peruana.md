@@ -45,12 +45,12 @@ carrusel:
     texto: "El Ministerio de Cultura lo declaró así el **10 de noviembre**."
     foto: /img/uploads/carta-prevost-nacionalidad-p3.jpg
     foto_texto: "Tercera página de la carta. Expediente de Migraciones."
-  - titular: "Puedes verla **gratis**"
+  - titular: "Se exhibió **gratis**"
     texto: "En la sede del Ministerio del Interior, en San Isidro, **hasta el 24 de noviembre**."
     foto: /img/uploads/carta-prevost-nacionalidad-p1.jpg
     foto_texto: "Primera página de la carta. Expediente de Migraciones."
 ---
-"Señor Presidente de la República del Perú". Así empieza la carta que Robert Francis Prevost, hoy papa León XIV, escribió a mano para pedir la nacionalidad peruana. El documento, redactado en papel membretado del **Obispado de Chiclayo**, fue declarado **Patrimonio Cultural de la Nación** esta semana, en plena visita del pontífice al Perú.
+"Señor Presidente de la República del Perú". Así empieza la carta que Robert Francis Prevost, hoy papa León XIV, escribió a mano para pedir la nacionalidad peruana. El documento, redactado en papel membretado del **Obispado de Chiclayo**, fue declarado **Patrimonio Cultural de la Nación** en noviembre de 2026, en plena visita del pontífice al Perú.
 
 En la primera página, el entonces obispo se presenta como "Monseñor Robert Francis Prevost de nacionalidad norteamericano (EE.UU.)", con carné de extranjería y **calidad migratoria de inmigrante**, soltero y con domicilio en Chiclayo. "Que siendo mi deseo naturalizarme peruano, a Usted solicito que previos los trámites de ley se me otorgue la nacionalidad invocada", escribió, citando el artículo 52 de la Constitución y las leyes de nacionalidad.
 
@@ -87,10 +87,10 @@ La carta también resume su formación. Pasó sus primeros años en Illinois, es
 
 El Ministerio de Cultura declaró Patrimonio Cultural de la Nación el expediente de nacionalización de Prevost mediante la **Resolución Viceministerial N.° 000317-2026-VMPCIC/MC**, del 10 de noviembre y publicada en El Peruano el 11, según [Infobae](https://www.infobae.com/peru/2026/11/11/declaran-patrimonio-cultural-los-documentos-con-los-que-el-papa-leon-xiv-obtuvo-la-nacionalidad-peruana/). La declaratoria incluye la solicitud manuscrita, que lleva su firma y su huella digital, y el título de nacionalización que Migraciones le otorgó en 2015. El expediente se guarda en el Archivo Central de Migraciones.
 
-La carta puede verse de forma gratuita en la muestra **"Papa León XIV y el legado de la migración en el Perú"**, en el segundo piso de la sede del Ministerio del Interior, en San Isidro, **hasta el 24 de noviembre**. Hay que reservar al (01) 200-1000, anexo 1680, según [Infobae](https://www.infobae.com/peru/2026/11/12/exhiben-la-carta-en-la-que-leon-xiv-pidio-ser-peruano-tengo-la-intencion-de-quedarme-por-toda-la-vida/).
+La carta se exhibió de forma gratuita en la muestra **"Papa León XIV y el legado de la migración en el Perú"**, en el segundo piso de la sede del Ministerio del Interior, en San Isidro, **hasta el 24 de noviembre**, según [Infobae](https://www.infobae.com/peru/2026/11/12/exhiben-la-carta-en-la-que-leon-xiv-pidio-ser-peruano-tengo-la-intencion-de-quedarme-por-toda-la-vida/).
 
-Pocas veces un trámite migratorio dice tanto de una persona. En estas páginas no habla el papa, sino un misionero que vivió los comedores, el terrorismo y el cólera junto a los peruanos y que, después de tres décadas yendo y viniendo, pidió quedarse. **Once años después, ese peruano por decisión propia volvió al país como León XIV.**
+En estas páginas no habla el papa, sino un misionero que vivió los comedores, el terrorismo y el cólera junto a los peruanos y que, después de tres décadas yendo y viniendo, pidió quedarse. **Once años después, ese peruano por decisión propia volvió al país como León XIV.**
 
-Lee también: [León XIV inicia su visita al Perú con una reunión en Palacio de Gobierno](/n/leon-xiv-peru).
+Lee también: [Pantallas apagadas, audio cortado y fieles que se iban: así fue la despedida del Papa en Las Palmas](/n/misa-las-palmas).
 
 **Fuentes:** Solicitud de nacionalidad de Robert Francis Prevost, expediente de Migraciones · [Infobae: declaratoria de Patrimonio Cultural](https://www.infobae.com/peru/2026/11/11/declaran-patrimonio-cultural-los-documentos-con-los-que-el-papa-leon-xiv-obtuvo-la-nacionalidad-peruana/) · [Infobae: exhibición de la carta](https://www.infobae.com/peru/2026/11/12/exhiben-la-carta-en-la-que-leon-xiv-pidio-ser-peruano-tengo-la-intencion-de-quedarme-por-toda-la-vida/) · [La Noticia: el manuscrito](https://lanoticia.com.pe/migraciones-conoce-el-historico-manuscrito-con-la-que-el-papa-leon-xiv-solicito-la-nacionalidad-peruana/)

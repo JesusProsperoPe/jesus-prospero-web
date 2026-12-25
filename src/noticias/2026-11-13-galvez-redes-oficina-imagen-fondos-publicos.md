@@ -7,6 +7,7 @@ resumen: "Trabajadores de la Fiscalía denuncian que Luis Gallardo, productor co
 imagen: /img/uploads/galvez-redes-portada-real.jpg
 imagen_texto: "Sede del Ministerio Público en el jirón Azángaro, en Lima, el 2 de agosto de 2025. Foto de archivo."
 imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T12:36:43-05:00
 tipo: Noticia
 exclusivo: false
 corto: "galvez-redes"
@@ -49,7 +50,7 @@ carrusel:
     foto: /img/uploads/gallardo-ordenes-servicio-mp-lista.jpg
     foto_texto: "Órdenes de servicio a Gallardo. Fuente: Buscador de Proveedores del Estado."
 ---
-*Actualización, 14 de noviembre: este medio comprobó que Luis Gallardo está detrás de las cuentas "Seguridad Peruana" e "Infiltrado". [Ver las pruebas](#pruebas).*
+**Luis Gallardo, un productor pagado por la Fiscalía, está detrás de dos cuentas de TikTok que aplauden al fiscal de la Nación.** Este medio lo comprobó siguiendo los comentarios de "Seguridad Peruana" e "Infiltrado" ([aquí están las pruebas](#pruebas)). Trabajadores de la institución denuncian además que edita en horario laboral los videos personales de Tomás Gálvez. Seis días después, en Willax, el fiscal [admitió que un contratado por el Ministerio Público manejaba sus redes](/n/galvez-locador), aunque dijo que fue iniciativa de la Oficina de Imagen. El 4 de diciembre, la Junta Nacional de Justicia [anunció una investigación preliminar](/noticias/2026-12-05-jnj-tello-galvez-investigacion/) por ese presunto uso de recursos.
 
 El fiscal de la Nación, Tomás Gálvez Villegas, aparece en sus redes sociales bajando de un helicóptero en el VRAEM, recorriendo la selva de Madre de Dios o dando entrevistas en la azotea de la sede del Ministerio Público. Son videos cuidadosamente producidos que no figuran en las cuentas oficiales de la Fiscalía. Según una investigación de Territorio Tomado y testimonios recogidos por este medio, ese material habría sido grabado y editado por personal de la Oficina de Imagen Institucional, **pagado con fondos públicos, para alimentar las cuentas personales del fiscal**.
 
@@ -141,8 +142,6 @@ El fiscal también les contesta. Cuando "Seguridad Peruana" le escribió "Buena 
 <figcaption>Gálvez le responde a "Seguridad Peruana" en su cuenta personal. Captura de TikTok.</figcaption>
 </figure>
 
-Mientras los trabajadores denuncian que un productor pagado por la Fiscalía edita los videos personales del fiscal, estas dos cuentas se dedican a celebrarlos. Quedaba una pregunta: quién está detrás de ellas.
-
 <a id="pruebas"></a><a id="actualizacion"></a>
 
 ## Las pruebas: Luis Gallardo está detrás de las cuentas
@@ -198,4 +197,4 @@ Lee también: [Fiscalía pide archivar caso contra César Hinostroza en el que t
 
 **Fuentes:** Investigación de Territorio Tomado · Testimonios recogidos por este medio · Resolución de la Fiscalía de la Nación N.° 1026-2026-MP-FN · Buscador de Proveedores del Estado · [Nota anterior: Gálvez y el terreno de Gold Fields en Hualgayoc](/n/galvez-gold-fields)
 
-**Imágenes:** portada, [sede del Ministerio Público](https://commons.wikimedia.org/wiki/File:Sede_del_Ministerio_P%C3%BAblico_en_la_calle_Beytia_01.jpg), de AlejandroFC, 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. Las demás son documentos oficiales y capturas acreditadas en sus pies.
+**Imágenes:** portada, [sede del Ministerio Público](https://commons.wikimedia.org/wiki/File:Sede_del_Ministerio_P%C3%BAblico_en_la_calle_Beytia_01.jpg), de AlejandroFC, 2025, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Las demás son documentos oficiales y capturas acreditadas en sus pies.

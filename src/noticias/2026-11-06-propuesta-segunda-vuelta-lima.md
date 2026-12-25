@@ -3,10 +3,11 @@ title: "Proponen segunda vuelta para la alcaldía de Lima si ninguna lista alcan
 titulo_seo: "Segunda vuelta en Lima Metropolitana: proyecto propone umbral del 30 %"
 temas: ["Congreso", "Elecciones", "Lima"]
 date: 2026-11-06T12:30:00-05:00
+vencida: true
 resumen: "La iniciativa de Ahora Nación plantea una segunda elección en un plazo de 30 días y encarga a la ONPE y al JNE precisar la distribución de regidores."
 imagen: "/img/uploads/cartel-onpe-segunda-vuelta-2021-4k.jpg"
 imagen_texto: "Cartel de la ONPE con los candidatos de la segunda vuelta presidencial de 2021, en Lima. Foto de archivo."
-imagen_fuente: "Foto: Txolo / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Txolo / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "balotaje-lima"

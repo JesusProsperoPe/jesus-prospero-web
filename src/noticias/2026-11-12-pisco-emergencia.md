@@ -6,7 +6,7 @@ temas: ["Senado","Ica","Seguridad ciudadana"]
 resumen: "El Senado extendió la medida por 60 días, hasta el 17 de enero. Desde que empezó la emergencia, los homicidios en la provincia subieron de 20 a 26 frente al mismo periodo de 2025."
 imagen: "/img/uploads/pisco-emergencia-4k.jpg"
 imagen_texto: "Plaza de Armas de Pisco, en Ica. Foto de archivo de 2016."
-imagen_fuente: "Okumura4 / Wikimedia Commons, CC BY-SA 4.0. Original de 3840 × 2160 píxeles, optimizado para web."
+imagen_fuente: "Okumura4 / Wikimedia Commons, CC BY-SA 4.0."
 actualizado: 2026-12-25T11:52:00-05:00
 tipo: "Noticia"
 exclusivo: false

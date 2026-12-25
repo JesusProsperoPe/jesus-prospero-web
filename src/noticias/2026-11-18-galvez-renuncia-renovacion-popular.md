@@ -7,6 +7,7 @@ resumen: "Jesús Gálvez, alcalde de Jesús María y tercer regidor electo de Li
 imagen: /img/uploads/galvez-renuncia-portada-real.jpg
 imagen_texto: "Municipalidad de Jesús María, distrito que gobierna Gálvez."
 imagen_fuente: "Foto: AbrahamMendoza2021 / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 tipo: Noticia
 exclusivo: false
 corto: "galvez-renuncia"

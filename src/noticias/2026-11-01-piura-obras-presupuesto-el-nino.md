@@ -1,12 +1,13 @@
 ---
-title: "Piura votó por Keiko Fujimori y hoy su alcalde denuncia falta de fondos para tres obras ante El Niño"
-titulo_seo: "Piura: alcalde anuncia denuncias contra Vivienda e Interior por tres obras sin financiamiento"
+title: "De cinco obras a ninguna: cómo se achicó la promesa de Keiko Fujimori a la ciudad de Piura"
+titulo_seo: "Piura: de cinco obras prometidas por Keiko Fujimori ante El Niño a ninguna financiada, según su alcalde"
 temas: ["Piura", "Keiko Fujimori", "Fenómeno El Niño", "Presupuesto público"]
 date: 2026-11-01T19:04:36-05:00
-resumen: "La municipalidad anuncia acciones contra Vivienda e Interior por proyectos con convenios firmados. El alcalde reclama menos de S/20 millones para concluir tres intervenciones que, según afirma, superan el 95 % de avance."
+actualizado: 2026-12-25T12:40:00-05:00
+resumen: "En julio, el alcalde esperaba S/47 millones para seis obras. En septiembre, Fujimori se comprometió con cinco. Después quedaron tres. El 1 de noviembre el alcalde dijo que ninguna recibió dinero y anunció denuncias contra Vivienda e Interior. Reconstruimos la promesa paso a paso."
 imagen: "/img/uploads/piura-inundacion-2017-grifo-4k.jpg"
 imagen_texto: "Calles y un grifo inundados en Piura durante El Niño costero, en marzo de 2017. Foto de archivo."
-imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "piura-obras"
@@ -25,12 +26,12 @@ carrusel:
     foto_texto: "Palacio de Gobierno. Diego Delso, delso.photo / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "LA PRIMERA PROMESA"
     texto: |
-      En julio, antes de asumir, Keiko recibió a los alcaldes de Piura y les prometió dos decretos de urgencia para enfrentar El Niño. Nunca llegaron.
+      En julio, antes de asumir, Keiko recibió a los alcaldes de Piura y les prometió dos decretos para enfrentar El Niño y continuar obras. El alcalde de Piura esperaba **47 millones** para seis proyectos.
     foto: /img/uploads/piura-comunicado-municipal.png
     foto_texto: "Comunicado de la Municipalidad Provincial de Piura del 16 de julio de 2026. Captura de Gob.pe."
   - titular: "LA SEGUNDA PROMESA"
     texto: |
-      El 2 de septiembre viajó a Piura y se comprometió a destrabar cinco obras. Luego el premier redujo la lista a tres. Al final, ninguna recibió un sol.
+      El 2 de septiembre viajó a Piura y se comprometió a destrabar cinco obras. Luego el premier redujo la lista a tres. Según el alcalde, ninguna recibió dinero.
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Keiko Fujimori, archivo de octubre de 2026. Ministerio de la Producción / Wikimedia Commons, dominio público."
   - titular: "OBRAS AL 95% Y 99%"
@@ -50,7 +51,7 @@ carrusel:
     foto_texto: "Piura inundada durante El Niño costero, marzo de 2017. Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0."
   - titular: "MIENTRAS PIURA SE INUNDA"
     texto: |
-      Keiko pasó tres días en El Salvador visitando la cárcel de Bukele. Recién canceló su viaje a España cuando aumentaron las lluvias.
+      Keiko pasó tres días en El Salvador visitando la cárcel de Bukele. Canceló su viaje a España cuando aumentaron las lluvias.
     foto: /img/uploads/piura-rio-archivo-2025.jpg
     foto_texto: "Río Piura, archivo de 2025. El Surquillano / Wikimedia Commons, CC0."
   - titular: "PIURA LA DENUNCIARÁ"
@@ -60,53 +61,49 @@ carrusel:
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Keiko Fujimori, archivo de octubre de 2026. Ministerio de la Producción / Wikimedia Commons, dominio público."
 ---
+**En julio, el alcalde esperaba dinero para seis obras. En septiembre, Fujimori se comprometió con cinco. Después quedaron tres. El 1 de noviembre, el alcalde de Piura dijo que ninguna había recibido el dinero.** Así se fue achicando, según la autoridad municipal, la ayuda que Keiko Fujimori ofreció a la ciudad antes de que llegaran las lluvias de El Niño.
 
-En la segunda vuelta del 7 de junio, **Keiko Fujimori obtuvo el 56,95 % en Piura**, según el [análisis electoral de Infomercado](https://infomercado.pe/el-fujimorismo-pierde-peso-en-piura-que-dicen-los-datos-de-las-ultimas-cuatro-elecciones/), elaborado a partir del conteo de la ONPE. Casi cinco meses después, el alcalde provincial reclama que su gobierno cumpla con financiar obras que considera urgentes frente a El Niño y la inseguridad.
+El alcalde provincial, Juan Francisco Cevallos, anunció entonces que denunciaría a los ministerios de Vivienda y del Interior por dejar fuera del crédito suplementario proyectos con convenios firmados, [informó La República](https://larepublica.pe/politica/2026/11/01/municipalidad-de-piura-denunciara-al-gobierno-de-fujimori-por-no-incluir-a-region-en-obras-por-fen-han-desfinanciado-convenios-89356).
 
-La **Municipalidad Provincial de Piura anunció que presentará denuncias contra los ministerios de Vivienda y del Interior**. El alcalde Juan Francisco Cevallos sostuvo ante [La República, este 1 de noviembre](https://larepublica.pe/politica/2026/11/01/municipalidad-de-piura-denunciara-al-gobierno-de-fujimori-por-no-incluir-a-region-en-obras-por-fen-han-desfinanciado-convenios-89356), que el crédito suplementario no incluyó proyectos con convenios de financiamiento firmados con esos sectores.
+## La promesa, paso a paso
 
-## Las promesas
+| Fecha | Qué se dijo | Obras |
+|---|---|---|
+| 16 de julio | La municipalidad [advierte que cinco obras están paralizadas](https://www.gob.pe/institucion/munipiura/noticias/1419999-alcalde-cevallos-lidera-gestiones-para-garantizar-recursos-y-exige-al-gobierno-nacional-financiamiento-para-obras-prioritarias) por falta de financiamiento | 5 |
+| 20 de julio | Antes de asumir, Fujimori [ofrece dos decretos a los alcaldes](https://www.infobae.com/peru/2026/07/20/keiko-fujimori-anuncia-dos-decretos-supremos-por-el-fenomeno-de-el-nino-a-alcaldes-de-piura/): uno para la emergencia y otro para continuar obras | Sin número |
+| 22 de julio | Cevallos [espera S/47 millones](https://eltiempo.pe/local/piura-los-s-2-5-millones-de-obra-del-malecon-irian-a-emergencias/) en los primeros días del Gobierno, para terminar antes de diciembre | 6 |
+| 2 de septiembre | En su visita a Piura, Fujimori [se compromete a destrabar](https://caretas.pe/politica/alcalde-de-piura-pide-a-keiko-cumplir-promesas-ante-emergencia-por-inseguridad-y-el-nino-no-podemos-seguir-de-reunion-en-reunion/) la mayoría de los proyectos | 5 |
+| Después de la visita | Según el alcalde, el premier Luis Galarreta le comunica una primera etapa | 3 |
+| 1 de noviembre | Cevallos afirma que el crédito suplementario [no incluyó ninguna](https://larepublica.pe/politica/2026/11/01/municipalidad-de-piura-denunciara-al-gobierno-de-fujimori-por-no-incluir-a-region-en-obras-por-fen-han-desfinanciado-convenios-89356) | 0 |
 
-El compromiso viene de antes de la toma de mando. El 20 de julio, [Infobae informó del anuncio de dos decretos](https://www.infobae.com/peru/2026/07/20/keiko-fujimori-anuncia-dos-decretos-supremos-por-el-fenomeno-de-el-nino-a-alcaldes-de-piura/) para atender la emergencia y dar continuidad a obras, según lo explicado por los alcaldes después de reunirse con la entonces presidenta electa.
+La secuencia de septiembre a noviembre es la versión del alcalde. No encontramos una respuesta pública de Vivienda ni de Interior sobre estos convenios.
 
-La falta de recursos ya constaba en una [comunicación oficial de la municipalidad del 16 de julio](https://www.gob.pe/institucion/munipiura/noticias/1419999-alcalde-cevallos-lidera-gestiones-para-garantizar-recursos-y-exige-al-gobierno-nacional-financiamiento-para-obras-prioritarias). Allí la comuna advertía que cinco obras de infraestructura permanecían paralizadas por problemas de financiamiento y anunciaba gestiones ante la futura mandataria.
+![Encabezado de la comunicación oficial de la Municipalidad Provincial de Piura sobre financiamiento de obras](/img/uploads/piura-comunicado-municipal.png "Nota municipal del 16 de julio de 2026, anterior al inicio del gobierno de Fujimori. Fuente: Municipalidad Provincial de Piura / Gob.pe.")
 
-![Encabezado de la comunicación oficial de la Municipalidad Provincial de Piura sobre financiamiento de obras](/img/uploads/piura-comunicado-municipal.png "El reclamo por recursos ya aparecía en esta nota municipal del 16 de julio de 2026, anterior al inicio del gobierno de Fujimori. Captura de un extracto de la publicación institucional. Fuente: Municipalidad Provincial de Piura / Gob.pe.")
+## Qué obras son
 
-Según Cevallos, en su visita a la región del **2 de septiembre**, Fujimori se comprometió a destrabar cinco de seis proyectos pendientes. En una entrevista con RPP, [recogida por Caretas el 30 de octubre](https://caretas.pe/politica/alcalde-de-piura-pide-a-keiko-cumplir-promesas-ante-emergencia-por-inseguridad-y-el-nino-no-podemos-seguir-de-reunion-en-reunion/), el alcalde relató que después se le comunicó la priorización de tres iniciativas. Su denuncia es que ninguna de esas tres recibió los recursos esperados.
+De las seis, cinco dependían del Ministerio de Vivienda: **Túpac Amaru, Los Almendros, Los Educadores, la avenida BD y la urbanización Piura**. La sexta es el **sistema de videovigilancia de la ciudad**, a cargo de Interior, según [El Tiempo](https://eltiempo.pe/local/piura-los-s-2-5-millones-de-obra-del-malecon-irian-a-emergencias/).
 
-## Obras casi terminadas
+Las tres que quedaron en la lista corta fueron Los Almendros, Los Educadores y la videovigilancia. El alcalde sostiene que tienen un avance de 95 % o más, y que al sistema de cámaras casi solo le falta conectarse: «enchufar el sistema y comenzar a trabajar», dijo en una entrevista [recogida por Caretas](https://caretas.pe/politica/alcalde-de-piura-pide-a-keiko-cumplir-promesas-ante-emergencia-por-inseguridad-y-el-nino-no-podemos-seguir-de-reunion-en-reunion/).
 
-Dos corresponden al sector Vivienda: **Los Almendros y Educadores**. La tercera es el **sistema de videovigilancia del distrito de Piura**, vinculado al sector Interior. Según el alcalde, las tres tienen un avance igual o superior al 95 %. En el sistema de seguridad, sostuvo que prácticamente falta completar la conexión para ponerlo en funcionamiento.
+Para cerrarlas pedía menos de S/20 millones. Lo comparó con las pérdidas que estima por El Niño: S/15.000 millones.
 
-Cevallos calcula que se requieren **menos de S/20 millones** para concluirlas. Contrapuso ese pedido con su estimación de pérdidas por El Niño en el norte, que situó en **S/15 000 millones**.
+## Lo que respondía el entorno de Fujimori
 
-«Ni siquiera somos capaces de invertir 20 millones de soles», lamentó en la entrevista con La República.
+En julio, Carlos Neuhaus, del equipo técnico de Fujimori, cuestionó otra prioridad del alcalde: un malecón ribereño. «Ese dinero estaría mejor utilizado en limpiar el cauce del río», dijo. Cevallos contestó que ya no lo consideraba viable y que pediría reorientar sus S/2,5 millones a la emergencia, [según El Tiempo](https://eltiempo.pe/local/piura-los-s-2-5-millones-de-obra-del-malecon-irian-a-emergencias/).
 
-El alcalde también afirmó que otros proyectos con expedientes incompletos sí recibieron recursos.
+![Vista de archivo del río Piura, sus márgenes y un puente al fondo](/img/uploads/piura-rio-archivo-2025.jpg "Río Piura con caudal bajo, el 7 de febrero de 2025. Foto de archivo: El Surquillano / Wikimedia Commons (CC0 1.0).")
 
-## La emergencia y los viajes presidenciales
+## Una región que votó por ella
 
-El reclamo coincide con la alerta por lluvias intensas en el norte. El especialista del Senamhi Javier Chiong advirtió que algunos episodios podrían superar los **100 milímetros en determinadas localidades de Piura y Tumbes**, según [Gestión, que recogió sus declaraciones el 30 de octubre](https://gestion.pe/peru/lluvias-en-piura-y-tumbes-podrian-superar-los-100-mm-en-noviembre-advierte-senamhi-noticia/).
+Fujimori obtuvo el **56,95 % en Piura** en la segunda vuelta del 7 de junio, menos que el 60,05 % de 2021, según el [análisis de Infomercado](https://infomercado.pe/el-fujimorismo-pierde-peso-en-piura-que-dicen-los-datos-de-las-ultimas-cuatro-elecciones/) con datos de la ONPE. El 1 de noviembre [canceló un viaje a España](https://larepublica.pe/politica/2026/11/01/keiko-fujimori-cancela-su-viaje-a-espana-por-incremento-de-lluvias-por-el-fenomeno-el-nino-hnews-83199) por el aumento de las lluvias.
 
-![Vista de archivo del río Piura, sus márgenes y un puente al fondo](/img/uploads/piura-rio-archivo-2025.jpg "Río Piura con caudal bajo, fotografiado el 7 de febrero de 2025. Imagen de archivo para ubicar el entorno del río; no muestra las lluvias de noviembre de 2026. Foto: El Surquillano / Wikimedia Commons (CC0 1.0), sin modificaciones.")
+## Después llegó el agua
 
-Fujimori anunció este domingo que **cancelaba su viaje a España, previsto del 2 al 6 de noviembre**, para atender la emergencia. Según [La República](https://larepublica.pe/politica/2026/11/01/keiko-fujimori-cancela-su-viaje-a-espana-por-incremento-de-lluvias-por-el-fenomeno-el-nino-hnews-83199), la mandataria atribuyó la decisión al incremento de precipitaciones reportado por el Comando FEN. La cancelación se produce después de su reciente visita a El Salvador para conocer medidas de seguridad y reunirse con Nayib Bukele.
+La ciudad se inundó el 26 de noviembre y otra vez en diciembre. Los sistemas que debían sacar el agua no dieron abasto, y el Gobierno recién autorizó el 25 de diciembre que Vivienda los opere: [lo contamos aquí](/noticias/2026-12-07-piura-sare-vinelli/). El gobernador regional, Luis Neyra, [también tuvo que explicar su gasto ante Diputados](/noticias/2026-12-10-neyra-piura-diputados/).
 
-La vulnerabilidad de Piura no comenzó este año. Antes del cambio de gobierno, los alcaldes de Cura Mori y Morropón ya [reclamaban intervenciones frente a El Niño y advertían de las secuelas de 2017](https://nortesostenible.com/alcaldes-de-piura-piden-a-keiko-fujimori-priorizar-obras-contra-el-nino-apenas-asuma-el-gobierno/).
+Hasta el 25 de diciembre no encontramos registro público de que la municipalidad haya presentado las denuncias que anunció ni de que las tres obras hayan recibido el dinero. Cevallos deja el cargo el 31 de diciembre.
 
-## El respaldo electoral y el reclamo pendiente
-
-Piura ha sido una región importante para Fujimori, aunque su respaldo en segunda vuelta bajó del **60,05 % en 2021 al 56,95 % en 2026**, de acuerdo con Infomercado. El mismo análisis identificó quince distritos que cambiaron su preferencia hacia Roberto Sánchez entre la primera y la segunda vuelta de este año.
-
-Cevallos aseguró que sigue confiando en la presidenta y reclamó que sus ministros y funcionarios concreten los compromisos. Señaló, además, que está a dos meses de dejar el cargo. La presentación de las denuncias es el siguiente paso anunciado por el alcalde.
-
-## Las preguntas que quedan
-
-¿Qué explicación darán Vivienda e Interior sobre el financiamiento pendiente de los convenios? ¿Cuándo tendrán recursos las tres obras que el alcalde considera casi terminadas? ¿Y qué respuesta recibirán los piuranos si las lluvias llegan antes que las transferencias prometidas?
-
-**Fuentes:** [La República: anuncio de denuncias](https://larepublica.pe/politica/2026/11/01/municipalidad-de-piura-denunciara-al-gobierno-de-fujimori-por-no-incluir-a-region-en-obras-por-fen-han-desfinanciado-convenios-89356) · [Caretas: entrevista del alcalde en RPP](https://caretas.pe/politica/alcalde-de-piura-pide-a-keiko-cumplir-promesas-ante-emergencia-por-inseguridad-y-el-nino-no-podemos-seguir-de-reunion-en-reunion/) · [Municipalidad Provincial de Piura, 16 de julio](https://www.gob.pe/institucion/munipiura/noticias/1419999-alcalde-cevallos-lidera-gestiones-para-garantizar-recursos-y-exige-al-gobierno-nacional-financiamiento-para-obras-prioritarias) · [Infobae: anuncio de julio](https://www.infobae.com/peru/2026/07/20/keiko-fujimori-anuncia-dos-decretos-supremos-por-el-fenomeno-de-el-nino-a-alcaldes-de-piura/) · [Infomercado: resultados electorales](https://infomercado.pe/el-fujimorismo-pierde-peso-en-piura-que-dicen-los-datos-de-las-ultimas-cuatro-elecciones/) · [Gestión: declaraciones del Senamhi](https://gestion.pe/peru/lluvias-en-piura-y-tumbes-podrian-superar-los-100-mm-en-noviembre-advierte-senamhi-noticia/) · [Norte Sostenible](https://nortesostenible.com/alcaldes-de-piura-piden-a-keiko-fujimori-priorizar-obras-contra-el-nino-apenas-asuma-el-gobierno/).
-
-
+**Fuentes:** [La República: anuncio de denuncias](https://larepublica.pe/politica/2026/11/01/municipalidad-de-piura-denunciara-al-gobierno-de-fujimori-por-no-incluir-a-region-en-obras-por-fen-han-desfinanciado-convenios-89356) · [Caretas: entrevista del alcalde](https://caretas.pe/politica/alcalde-de-piura-pide-a-keiko-cumplir-promesas-ante-emergencia-por-inseguridad-y-el-nino-no-podemos-seguir-de-reunion-en-reunion/) · [El Tiempo: seis obras y S/47 millones](https://eltiempo.pe/local/piura-los-s-2-5-millones-de-obra-del-malecon-irian-a-emergencias/) · [Municipalidad Provincial de Piura, 16 de julio](https://www.gob.pe/institucion/munipiura/noticias/1419999-alcalde-cevallos-lidera-gestiones-para-garantizar-recursos-y-exige-al-gobierno-nacional-financiamiento-para-obras-prioritarias) · [Infobae: anuncio de julio](https://www.infobae.com/peru/2026/07/20/keiko-fujimori-anuncia-dos-decretos-supremos-por-el-fenomeno-de-el-nino-a-alcaldes-de-piura/) · [Infomercado: resultados electorales](https://infomercado.pe/el-fujimorismo-pierde-peso-en-piura-que-dicen-los-datos-de-las-ultimas-cuatro-elecciones/).
 
 **Portada:** [fotografía del Ministerio de Defensa en Piura, 2017](https://commons.wikimedia.org/wiki/File:ALISTAN_SEIS_REFUGIOS_EN_PIURA_PARA_ALBERGAR_A_DAMNIFICADOS_%2833481846661%29.jpg), CC BY 2.0.

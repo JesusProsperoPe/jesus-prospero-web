@@ -7,6 +7,7 @@ resumen: "En Willax, el fiscal de la Nación reconoció que sus cuentas personal
 imagen: /img/uploads/galvez-locadores-portada-real.jpg
 imagen_texto: "Tomás Gálvez en Contracorriente, de Willax, el jueves 19 de noviembre."
 imagen_fuente: "Captura de Willax."
+actualizado: 2026-12-25T12:38:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "galvez-locador"
@@ -14,6 +15,8 @@ corto: "galvez-locador"
 El fiscal de la Nación, Tomás Gálvez, terminó confirmando lo que [jesusprospero.pe reveló el 13 de noviembre](/n/galvez-redes). En una entrevista con Willax, **admitió que la Oficina de Imagen del Ministerio Público usó sus cuentas personales para difundir material institucional** y que la persona que las manejaba fue contratada por la Fiscalía.
 
 Pero Gálvez intentó deslindar. Dijo que todo fue iniciativa de la Oficina de Imagen y que él recién se enteró cuando les preguntó. Fuentes del Ministerio Público consultadas por este medio sostienen lo contrario. Según su versión, **el esquema sigue funcionando, ahora con otro locador**.
+
+**Qué pasó después:** el 4 de diciembre, la Junta Nacional de Justicia anunció una [investigación preliminar a Gálvez](/noticias/2026-12-05-jnj-tello-galvez-investigacion/) por el presunto uso de recursos de la Oficina de Imagen para fines particulares. Todavía no hay sanción.
 
 ## Lo que dijo en Willax
 
@@ -107,7 +110,7 @@ Que una persona figure en estos registros no implica responsabilidad penal. Gali
 
 ## Un posible delito
 
-Si se comprobara que personal y recursos del Ministerio Público se usan para alimentar las cuentas personales del fiscal de la Nación, podría configurarse el delito de **peculado de uso**, que sanciona con cárcel e inhabilitación al funcionario que utiliza bienes, trabajadores o recursos del Estado para fines particulares.
+Si se comprobara que equipos y otros recursos del Ministerio Público se usan para alimentar las cuentas personales del fiscal de la Nación, podría configurarse el delito de **peculado de uso**, que sanciona al funcionario que usa, o deja que otro use, vehículos, máquinas u otros instrumentos de trabajo del Estado para fines ajenos al servicio. La pena va de dos a cuatro años de cárcel, más inhabilitación y multa, según el [artículo 388 del Código Penal](https://jurispol.pe/articulo-388-del-codigo-penal-peruano-peculado-de-uso/).
 
 Gálvez no habló de Huarcaya en la entrevista. Sobre Gallardo, insistió en que solo ayudó a la institución. "Con eso nos ha ayudado muy bien al Ministerio Público, no a mí", dijo.
 
@@ -115,4 +118,4 @@ Gálvez no habló de Huarcaya en la entrevista. Sobre Gallardo, insistió en que
 
 Lee también la primera parte de esta investigación: [El productor que edita los videos de Tomás Gálvez maneja las cuentas que lo aplauden en TikTok](/n/galvez-redes).
 
-**Fuentes:** Entrevista a Tomás Gálvez en Contracorriente (Willax), 19 de noviembre de 2026 · Testimonios de fuentes del Ministerio Público recogidos por este medio · Buscador de Proveedores del Estado · Consulta de casos del Ministerio Público · Resolución de la Fiscalía de la Nación N.° 1026-2026-MP-FN
+**Fuentes:** Entrevista a Tomás Gálvez en Contracorriente (Willax), 19 de noviembre de 2026 · Testimonios de fuentes del Ministerio Público recogidos por este medio · Buscador de Proveedores del Estado · Consulta de casos del Ministerio Público · Resolución de la Fiscalía de la Nación N.° 1026-2026-MP-FN · [Comunicado de la JNJ, 4 de diciembre](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-aprobo-abrir-investigacion-preliminar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion)

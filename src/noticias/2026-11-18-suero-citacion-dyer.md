@@ -6,7 +6,7 @@ date: 2026-11-18T07:33:00-05:00
 resumen: "Cuatro lotes comprados a Alkofarma no pasaron las pruebas del INS. Dyer faltó a la primera sesión de Diputados y acudió a otra en diciembre. El Senado también lo citó."
 imagen: /img/uploads/suero-citacion-2026-0.jpg
 imagen_texto: "Sede del Ministerio de Salud en Lima, en una fotografía de archivo de abril de 2022."
-imagen_fuente: "Foto: Lenin Domínguez E / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9."
+imagen_fuente: "Foto: Lenin Domínguez E / Wikimedia Commons (CC BY-SA 4.0), recortada."
 actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false

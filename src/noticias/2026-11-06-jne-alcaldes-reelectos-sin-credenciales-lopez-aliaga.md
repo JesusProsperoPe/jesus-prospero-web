@@ -3,6 +3,7 @@ title: "JNE anuncia que alcaldes reelectos no recibirán credenciales de alcalde
 titulo_seo: "JNE: alcaldes reelectos como primer regidor no recibirán credencial y López Aliaga queda a un paso de perder Lima"
 temas: ["Rafael López Aliaga", "Renovación Popular", "JNE", "Elecciones"]
 date: 2026-11-06T21:10:00-05:00
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 resumen: "El nuevo criterio deja a Rafael López Aliaga a un paso de quedarse sin la alcaldía de Lima, que pasaría al segundo regidor de Renovación Popular."
 imagen: /img/uploads/lopez-aliaga-discurso-europa-viva-2025.jpg
 imagen_texto: "Rafael López Aliaga, líder de Renovación Popular, durante un discurso en el evento Europa Viva 25, en Madrid, el 14 de septiembre de 2025."

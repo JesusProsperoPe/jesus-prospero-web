@@ -3,10 +3,11 @@ title: "Gobierno de Keiko autoriza a militares a bloquear señales y neutralizar
 titulo_seo: "Decreto Legislativo 1742: militares podrán bloquear señales y neutralizar drones en penales"
 temas: ["Keiko Fujimori", "Seguridad ciudadana", "Sistema penitenciario"]
 date: "2026-11-08T12:35:00-05:00"
-resumen: "La norma publicada hoy regula la intervención excepcional en la seguridad externa de las cárceles. Exige respetar los límites de la emergencia y evitar interferencias en las telecomunicaciones de los alrededores."
+resumen: "El decreto 1742 también permite que los militares apoyen fuera de un estado de emergencia, en traslados de internos y ante amenazas de fuga, y que participen en controles de identidad alrededor de los penales. No les da presupuesto adicional."
 imagen: "/img/uploads/dl1742-lurigancho-4k.jpg"
-imagen_texto: "Vista aérea del penal de Lurigancho en marzo de 2020. Foto de archivo: no registra un despliegue dispuesto por la nueva norma."
-imagen_fuente: "Foto: Luis Enrique Saldaña / Ministerio de Defensa del Perú, vía Wikimedia Commons (CC BY 2.0). Recorte horizontal."
+imagen_texto: "Vista aérea del penal de Lurigancho en marzo de 2020. Foto de archivo."
+imagen_fuente: "Foto: Luis Enrique Saldaña / Ministerio de Defensa del Perú, vía Wikimedia Commons (CC BY 2.0)."
+actualizado: 2026-12-25T12:28:52-05:00
 tipo: "Noticia"
 exclusivo: false
 corto: "militares-penales"
@@ -14,7 +15,7 @@ carrusel:
   - titular: "Militares: **bloqueo de señales y control de drones**"
     texto: "El Gobierno publicó el Decreto Legislativo 1742 sobre seguridad externa de penales en emergencia."
     foto: "/img/uploads/dl1742-lurigancho-4k.jpg"
-    foto_texto: "Foto: Luis Enrique Saldaña / Ministerio de Defensa del Perú, vía Wikimedia Commons (CC BY 2.0). Recorte horizontal."
+    foto_texto: "Foto: Luis Enrique Saldaña / Ministerio de Defensa del Perú, vía Wikimedia Commons (CC BY 2.0)."
   - titular: "Una norma nueva"
     texto: "Fue publicada este domingo 8 de noviembre. Regula la participación excepcional y temporal de las Fuerzas Armadas."
     foto: "/img/uploads/dl1742-alcance.png"
@@ -43,14 +44,24 @@ carrusel:
     texto: "La delimitación operativa no puede modificar ni ampliar el ámbito geográfico autorizado."
     foto: "/img/uploads/dl1742-condiciones.png"
     foto_texto: "Fragmento del Decreto Legislativo 1742. Fuente: Diario Oficial El Peruano, 8/11/2026."
-  - titular: "El control que toca exigir"
-    texto: "La publicación de la norma no demuestra resultados: su ejecución y el respeto de estos límites deben verificarse."
+  - titular: "Sin dinero adicional"
+    texto: "El artículo 7 carga los equipos y el despliegue al presupuesto que ya tiene cada entidad."
     foto: "/img/uploads/dl1742-alcance.png"
     foto_texto: "Fragmento del Decreto Legislativo 1742. Fuente: Diario Oficial El Peruano, 8/11/2026."
 ---
-El gobierno de **Keiko Fujimori** publicó este domingo 8 de noviembre el **Decreto Legislativo 1742**, que regula la participación excepcional y temporal de las Fuerzas Armadas en la seguridad externa de establecimientos penitenciarios declarados en emergencia. La norma contempla inhibidores de señales, control de drones no autorizados, patrullajes y anillos de seguridad, dentro de las competencias y autorizaciones legales correspondientes. [Texto oficial](https://busquedas.elperuano.pe/dispositivo/NL/2572852-1).
+**Los militares podrán apoyar en la seguridad de los penales incluso sin estado de emergencia.** El [Decreto Legislativo 1742](https://busquedas.elperuano.pe/dispositivo/NL/2572852-1), publicado por el gobierno de Keiko Fujimori el 8 de noviembre, se presentó como una norma para cárceles declaradas en emergencia. Su tercera disposición final va más lejos: autoriza el apoyo de las Fuerzas Armadas ante amenazas de fuga o rescate, desastres «y otras contingencias», y en el traslado de internos de alta peligrosidad.
 
-La disposición, firmada el 7 de noviembre, utiliza las facultades legislativas delegadas por el Congreso. Su publicación introduce un marco legal para estas actuaciones. **Falta que los equipos se instalen y que se mida el resultado.**
+En esos casos el apoyo es de transporte, evacuación, comunicaciones y soporte logístico. El propio decreto aclara que esas situaciones, por sí solas, no dan a los militares facultades para controlar el orden interno ni usar la fuerza.
+
+## Qué pueden hacer y dónde
+
+| Situación | Qué autoriza el decreto |
+|---|---|
+| Penal en estado de emergencia | Quince tipos de acción externa: anillos de seguridad, patrullaje, inteligencia, torreones, control de drones, bloqueo de señales y acciones militares ante ataques o fugas |
+| Zona en emergencia con un penal dentro | Las mismas acciones, si guardan relación con el motivo de la emergencia |
+| Otras emergencias penitenciarias y traslados | Transporte, evacuación, asistencia, comunicaciones y soporte logístico |
+
+Varias de las quince acciones alcanzan a personas que no están presas. Los militares pueden **apoyar a la Policía en controles de identidad y registro de personas y vehículos** en las zonas cercanas a los penales, y apoyar en la revisión de visitas, proveedores y trabajadores que ingresan.
 
 ## Seguridad externa y límites al uso de la fuerza
 
@@ -72,10 +83,10 @@ La quinta disposición final exige cumplir las condiciones técnicas aplicables 
 
 Dentro de los cinco días calendario siguientes a una declaratoria de emergencia, el INPE, en coordinación con las demás entidades competentes, debe delimitar las zonas de influencia penitenciaria. Esa delimitación se basa en riesgos y criterios técnicos: **no puede modificar ni ampliar el ámbito geográfico autorizado por la emergencia**. [Primera disposición final](https://busquedas.elperuano.pe/dispositivo/NL/2572852-1).
 
-El artículo 7 establece que la implementación se financiará con los presupuestos de las entidades involucradas, sin recursos adicionales del Tesoro Público. [El Peruano](https://elperuano.pe/noticia/308560-gobierno-regula-la-participacion-de-las-ff-aa-en-el-refuerzo-de-la-seguridad-externa-de-los-penales) e [Infobae](https://www.infobae.com/peru/2026/11/08/gobierno-usa-facultades-legislativas-fuerzas-armadas-vigilaran-penales-se-permite-uso-de-inhibidores-de-senal-y-neutralizar-drones/) reportaron hoy los alcances de la nueva disposición.
+El artículo 7 establece que todo se pagará con los presupuestos de las entidades involucradas, **sin recursos adicionales del Tesoro Público**. Eso incluye los equipos para bloquear señales y neutralizar drones. [El Peruano](https://elperuano.pe/noticia/308560-gobierno-regula-la-participacion-de-las-ff-aa-en-el-refuerzo-de-la-seguridad-externa-de-los-penales) e [Infobae](https://www.infobae.com/peru/2026/11/08/gobierno-usa-facultades-legislativas-fuerzas-armadas-vigilaran-penales-se-permite-uso-de-inhibidores-de-senal-y-neutralizar-drones/) informaron sobre la norma el día de su publicación.
 
-La norma se suma a la [prórroga de emergencia en cinco penales ya informada por este medio](/n/penales-emergencia). Ahora corresponde verificar qué equipos y personal se despliegan, qué resultados producen y cómo se cumplen los límites y las obligaciones técnicas que el propio Gobierno ha establecido.
+El decreto se suma a la [emergencia en cinco penales](/n/penales-emergencia), prorrogada desde el 5 de noviembre por 60 días.
 
 **Fuentes:** [Decreto Legislativo 1742, texto oficial](https://busquedas.elperuano.pe/dispositivo/NL/2572852-1) · [El Peruano](https://elperuano.pe/noticia/308560-gobierno-regula-la-participacion-de-las-ff-aa-en-el-refuerzo-de-la-seguridad-externa-de-los-penales) · [Infobae](https://www.infobae.com/peru/2026/11/08/gobierno-usa-facultades-legislativas-fuerzas-armadas-vigilaran-penales-se-permite-uso-de-inhibidores-de-senal-y-neutralizar-drones/).
 
-**Imágenes:** portada de [Luis Enrique Saldaña / Ministerio de Defensa del Perú](https://commons.wikimedia.org/wiki/File:Establecimiento_Penitenciario_Lurigancho.jpg), bajo [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada de una fotografía de marzo de 2020. Las imágenes interiores son fragmentos auténticos del decreto, con márgenes blancos para su presentación horizontal.
+**Imágenes:** portada de [Luis Enrique Saldaña / Ministerio de Defensa del Perú](https://commons.wikimedia.org/wiki/File:Establecimiento_Penitenciario_Lurigancho.jpg), bajo [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada de una fotografía de marzo de 2020. Las imágenes interiores son fragmentos del decreto.

@@ -6,7 +6,7 @@ date: "2026-11-09T13:20:00-05:00"
 resumen: "El Decreto Legislativo 1744 castiga con la pena de la extorsión, de 10 a 15 años, a quien preste su cuenta sabiendo para qué es o debiendo presumirlo. En diciembre ya hubo 59 detenidos en dos operativos."
 imagen: "/img/uploads/cuentas-extorsion-banco-4k.jpg"
 imagen_texto: "Oficina del Banco de la Nación en San Isidro, fotografiada en mayo de 2011. Imagen de archivo del sector bancario; no identifica al banco ni a las personas como involucrados en un delito."
-imagen_fuente: "Foto: Miguel Angel Chong / Wikimedia Commons (CC BY 3.0). Recorte y ajuste de tamaño; exportación ampliada a 4K."
+imagen_fuente: "Foto: Miguel Angel Chong / Wikimedia Commons (CC BY 3.0), recortada."
 actualizado: 2026-12-25T11:29:00-05:00
 tipo: "Noticia"
 exclusivo: false
@@ -15,7 +15,7 @@ carrusel:
   - titular: "Cuentas y billeteras **para extorsiones**"
     texto: "El Gobierno publicó nuevas sanciones en el Decreto Legislativo 1744."
     foto: "/img/uploads/cuentas-extorsion-banco-4k.jpg"
-    foto_texto: "Foto: Miguel Angel Chong / Wikimedia Commons (CC BY 3.0). Recorte y ajuste de tamaño; exportación ampliada a 4K."
+    foto_texto: "Foto: Miguel Angel Chong / Wikimedia Commons (CC BY 3.0), recortada."
   - titular: "Hay una condición clave"
     texto: "La persona debe conocer la finalidad delictiva o deber presumirla, según el texto legal."
     foto: "/img/uploads/dl1744-cuentas.png"
@@ -95,4 +95,4 @@ En paralelo, el Gobierno cambió [las reglas de la legítima defensa](/n/legitim
 
 **Fuentes:** [Decreto Legislativo 1744, texto oficial](https://busquedas.elperuano.pe/dispositivo/EX/2572858-2) · [Código Penal, artículo 200](https://www.conceptosjuridicos.com/pe/articulos/codigo-penal-articulo-200/) · [El Peruano: contenido del decreto](https://www.elperuano.pe/noticia/308625-prestar-tu-cuenta-bancaria-para-recibir-dinero-de-extorsiones-puede-llevarte-a-prision-conoce-el-d-leg-1744) · [El Peruano: declaraciones de Astudillo](https://elperuano.pe/noticia/308718-ministro-astudillo-quien-preste-su-cuenta-bancaria-tambien-se-va-preso-como-el-extorsionador) · [El Peruano: operativos de diciembre](https://elperuano.pe/noticia/311379-mininter-pnp-asesta-duro-golpe-a-la-extorsion-con-captura-de-mas-de-30-prestacuentas-en-lima-y-callao) · [Gob.pe: cómo denunciar](https://www.gob.pe/573-denunciar-llamadas-extorsionadoras) · [Gestión](https://gestion.pe/peru/gobierno-de-keiko-fujimori-establece-sanciones-por-facilitar-billeteras-digitales-para-extorsiones-noticia/).
 
-**Imágenes:** [fotografía bancaria de Miguel Angel Chong](https://commons.wikimedia.org/wiki/File:Banco_de_la_Nacion_San_Isidro.jpg), tomada el 7 de mayo de 2011, bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). La exportación a 4K amplía el archivo original y no recupera detalle documental. Los interiores reproducen fragmentos auténticos del decreto.
+**Imágenes:** [fotografía bancaria de Miguel Angel Chong](https://commons.wikimedia.org/wiki/File:Banco_de_la_Nacion_San_Isidro.jpg), tomada el 7 de mayo de 2011, bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recortada. Los interiores reproducen fragmentos auténticos del decreto.

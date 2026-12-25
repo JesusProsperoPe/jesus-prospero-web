@@ -6,7 +6,7 @@ date: 2026-11-17T19:00:00-05:00
 resumen: "La ratificación obtuvo 103 votos de diputados y 43 de senadores. Miguel Torres celebró una reducción frente a la propuesta inicial; el monto aún será considerado por la Comisión Bicameral de Presupuesto."
 imagen: /img/uploads/presupuesto-congreso-2027-0.jpg
 imagen_texto: "Palacio Legislativo en una fotografía de archivo de 2014; no corresponde a la sesión de este martes."
-imagen_fuente: "Foto: Silvia alcocer / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9."
+imagen_fuente: "Foto: Silvia alcocer / Wikimedia Commons (CC BY-SA 4.0), recortada."
 nota_actual: "/noticias/2026-11-21-presupuesto-2027-aprobado/"
 tipo: Noticia
 exclusivo: false

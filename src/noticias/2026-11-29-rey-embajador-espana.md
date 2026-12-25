@@ -10,6 +10,7 @@ imagen_fuente: "Foto: Departamento de Defensa de Estados Unidos / Wikimedia Comm
 tipo: Noticia
 exclusivo: false
 corto: "rey-embajador-espana"
+vencida: true
 carrusel:
   - titular: "Rafael Rey pasa del MTC a un **nombramiento diplomático**"
     texto: "El Gobierno lo nombró embajador del Perú en España."
@@ -62,7 +63,7 @@ La resolución dispone extenderle las cartas credenciales y los plenos poderes c
 
 La nueva designación llega después de su breve paso por Transportes. En una entrevista con Punto Final, recogida por [Perú21 el 20 de septiembre](https://m.peru21.pe/politica/rafael-rey-explica-por-que-renuncio-al-mtc-me-voy-para-evitar-estar-mal/), Rey explicó que había advertido a Fujimori y al premier Luis Galarreta que el esfuerzo físico requerido por el ministerio le estaba haciendo daño.
 
-“Me voy para evitar estar mal”, afirmó entonces. En esa misma entrevista negó que su renuncia tuviera una motivación política y descartó desavenencias con la presidenta. Son las razones que dio sobre su salida en septiembre, no una evaluación médica de su situación actual.
+“Me voy para evitar estar mal”, afirmó entonces. En esa misma entrevista negó que su renuncia tuviera una motivación política y descartó desavenencias con Fujimori. Son las razones que dio sobre su salida en septiembre, no una evaluación médica de su situación actual.
 
 ## Un vínculo político anterior a este Gobierno
 
@@ -75,8 +76,6 @@ Ese antecedente permite situar el nuevo nombramiento dentro de una trayectoria p
 ## Osterling también recibe un nombramiento
 
 En la misma edición se publicó la [Resolución Suprema 196-2026-RE](https://busquedas.elperuano.pe/dispositivo/NL/2579446-3), que nombra a **Madeleine Osterling Letts embajadora ante el Reino Unido de Gran Bretaña e Irlanda del Norte**. Su fecha de inicio también queda sujeta a una resolución ministerial.
-
- El seguimiento de las misiones deberá contrastar sus objetivos, gastos y resultados con la representación del interés público peruano.
 
 **Fuentes:** [RS 198-2026-RE: nombramiento de Rey](https://busquedas.elperuano.pe/dispositivo/NL/2579446-5/) · [RS 196-2026-RE: nombramiento de Osterling](https://busquedas.elperuano.pe/dispositivo/NL/2579446-3) · [El Peruano: ambos nombramientos](https://elperuano.pe/noticia/309890-rafael-rey-y-madeleine-osterling-son-los-nuevos-embajadores-en-espana-y-reino-unido-respectivamente) · [Perú21: designación](https://peru21.pe/politica/rafael-rey-es-nombrado-embajador-del-peru-en-espana-por-el-gobierno-de-keiko-fujimori/) · [Perú21: explicación de la renuncia en septiembre](https://m.peru21.pe/politica/rafael-rey-explica-por-que-renuncio-al-mtc-me-voy-para-evitar-estar-mal/) · [RPP: antecedente de la fórmula electoral de 2011](https://rpp.pe/politica/actualidad/rey-y-yoshiyama-integran-plancha-presidencial-de-keiko-fujimori-noticia-316934).
 

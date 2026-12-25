@@ -7,12 +7,13 @@ resumen: "La partida registral muestra que Tomás Gálvez figura como dueño del
 imagen: /img/uploads/galvez-gold-fields-portada-real.jpg
 imagen_texto: "Instalaciones de la mina Cerro Corona, de Gold Fields, en Hualgayoc (Cajamarca), en 2019."
 imagen_fuente: "Foto: Thayne Tuason / Wikimedia Commons (CC BY 4.0)."
+actualizado: 2026-12-25T12:36:43-05:00
 tipo: Noticia
 exclusivo: false
 corto: "galvez-gold-fields"
 carrusel:
   - nota: "debe causar mucho impacto: titular gigante con la foto de Tomás Gálvez"
-    titular: "El fiscal de la Nación es **dueño del terreno** donde perfora una minera"
+    titular: "El fiscal de la Nación es **copropietario del terreno** donde explora una minera"
     texto: "Junto a una escuela y una laguna en Hualgayoc."
     foto: /img/uploads/galvez-senado-comision-justicia-portada.jpg
     foto_texto: "Tomás Gálvez en el Senado. Captura de la transmisión del Senado."
@@ -58,7 +59,7 @@ La denuncia la presentó la senadora Mirtha Vásquez, de Ahora Nación, durante 
 
 ## "No soy propietario, soy heredero"
 
-Frente a la senadora, Gálvez reconoció su vínculo con el predio, pero minimizó su responsabilidad. "**Es terreno de mi madre. Soy heredero**", dijo, según [La República](https://larepublica.pe/politica/2026/11/12/mirtha-vasquez-denuncia-presunto-conflicto-de-interes-de-tomas-galvez-en-terreno-usado-para-actividades-mineras-hnews-1017888). "No soy propietario". También negó participar en cualquier trámite del proyecto y sostuvo que no existe incompatibilidad porque no hay un proceso penal de por medio. Cuando la senadora le recordó las restricciones que impone la ley a los fiscales, respondió: "No sé de qué ley orgánica se refiere".
+Frente a la senadora, Gálvez reconoció su vínculo con el predio, pero minimizó su responsabilidad. "**Es terreno de mi madre. Soy heredero**", dijo, según [La República](https://larepublica.pe/politica/2026/11/12/mirtha-vasquez-denuncia-presunto-conflicto-de-interes-de-tomas-galvez-en-terreno-usado-para-actividades-mineras-hnews-1017888). "No soy propietario, soy heredero", insistió, según [Infobae](https://www.infobae.com/peru/2026/11/12/senadora-mirtha-vasquez-revela-que-un-proyecto-minero-opera-en-predio-del-fiscal-de-la-nacion-cerca-de-una-escuela-y-laguna/): alega que la herencia no se ha dividido. También negó participar en cualquier trámite del proyecto y sostuvo que no existe incompatibilidad porque no hay un proceso penal de por medio. Cuando la senadora le recordó las restricciones que impone la ley a los fiscales, respondió: "No sé de qué ley orgánica se refiere".
 
 ![Tomás Gálvez responde en el Senado](/img/uploads/galvez-senado-comision-justicia-portada.jpg "El fiscal de la Nación, Tomás Gálvez, responde a la senadora Mirtha Vásquez en la Comisión de Justicia y Derechos Humanos del Senado. Captura de la transmisión de la sesión, 12 de noviembre de 2026.")
 
@@ -104,12 +105,20 @@ Tomás Gálvez asumió como fiscal de la Nación interino en septiembre de 2025,
 
 ![Tomás Gálvez en 2017](/img/uploads/tomas-galvez-fiscal-portada-2017.jpg "Tomás Gálvez Villegas en una ceremonia del Ministerio Público, en 2017. Foto: Ministerio Público - Fiscalía de la Nación / Wikimedia Commons (CC BY 2.0).")
 
-El propio Gálvez advirtió alguna vez que Hualgayoc podría convertirse en "el nuevo Pataz" por la minería. Hoy su apellido aparece en uno de los predios donde se perfora.
+El propio Gálvez advirtió alguna vez que Hualgayoc podría convertirse en "el nuevo Pataz" por la minería. Hoy su apellido aparece en uno de los predios donde se explora.
 
-Hasta el cierre de esta nota, Gold Fields no se había pronunciado.
+## La minera estuvo en su despacho
 
-El caso deja una pregunta que el Ministerio Público no puede esquivar. Si el agua de Tumbacucho se contamina, si los comuneros denuncian abusos o si se cuestionan los acuerdos de la empresa con los propietarios, la investigación quedará en manos de una institución dirigida por uno de esos propietarios. Gálvez asegura que no hace negocios, pero **el conflicto de interés no depende de sus intenciones, depende de su posición**. Mientras tanto, las familias de Tumbacucho, que dijeron no a la minería desde el inicio, ven cómo las máquinas avanzan junto a la escuela de sus hijos y a la fuente de agua de la que dependen. Ellas no tienen ni el poder del fiscal ni los recursos de la minera. Solo tienen su voz, y ya la levantaron.
+Después de esta nota se conoció que representantes de Gold Fields visitaron a Gálvez en la sede de la Fiscalía el 16 de enero, antes de que el Ministerio de Energía y Minas autorizara la exploración. Lo reveló Hildebrandt en sus trece y lo explicamos con el registro de visitas y la partida registral de 2026 en [esta nota](/n/galvez-gold-fields-despacho).
+
+Gálvez admitió después que la empresa lo buscó en la Fiscalía por el alquiler del terreno familiar. «Eso lo ven mis hermanos», dice que les respondió, según [La República](https://larepublica.pe/politica/2026/11/23/tomas-galvez-admite-que-minera-lo-visito-en-la-fiscalia-para-alquilar-terreno-familiar-eso-lo-ven-mis-hermanos-hnews-1770931). También lo recogió [Canal N](https://canaln.pe/actualidad/fiscal-nacion-confirmo-que-se-reunio-empresarios-mineros-n496434), que identifica a los visitantes como representantes de Gold Fields.
+
+La senadora Ruth Luque mostró después un video grabado por comuneros el 15 de octubre. Cuando le preguntan quién dio el permiso, un trabajador de Gold Fields responde: **«Llámale al fiscal, a Tomás Gálvez, que ha dado permiso»**, según [El Búho](https://elbuho.pe/?p=444150). Gálvez sostiene que de eso se encargan sus hermanos.
+
+No encontramos un pronunciamiento público de Gold Fields.
+
+Si el agua de Tumbacucho se contamina, si los comuneros denuncian abusos o si se cuestionan los acuerdos de la empresa con los propietarios, la investigación quedará en manos de una institución dirigida por uno de esos propietarios. Gálvez asegura que no hace negocios, pero **el conflicto de interés no depende de sus intenciones, depende de su posición**.
 
 Lee también: [Fiscalía pide archivar el caso contra César Hinostroza en el que aparecía Tomás Gálvez](/n/hinostroza-archivo).
 
-**Fuentes:** [La República](https://larepublica.pe/politica/2026/11/12/mirtha-vasquez-denuncia-presunto-conflicto-de-interes-de-tomas-galvez-en-terreno-usado-para-actividades-mineras-hnews-1017888) · [Infobae](https://www.infobae.com/peru/2026/11/12/senadora-mirtha-vasquez-revela-que-un-proyecto-minero-opera-en-predio-del-fiscal-de-la-nacion-cerca-de-una-escuela-y-laguna/) · [Energiminas](https://energiminas.com/2026/01/07/nueva-esperanza-gold-fields-renueva-su-interes-en-cajamarca-con-proyecto-recien-aprobado/) · Partida registral N.° 02248491 (Sunarp, Oficina Registral de Chota) · Ficha Técnica Ambiental del proyecto Nueva Esperanza · Convoca · Prensa en Acción (videos de la protesta)
+**Fuentes:** [El Búho: el video de los comuneros](https://elbuho.pe/?p=444150) · [Canal N: la reunión con Gold Fields](https://canaln.pe/actualidad/fiscal-nacion-confirmo-que-se-reunio-empresarios-mineros-n496434) · [La República: la visita de la minera](https://larepublica.pe/politica/2026/11/23/tomas-galvez-admite-que-minera-lo-visito-en-la-fiscalia-para-alquilar-terreno-familiar-eso-lo-ven-mis-hermanos-hnews-1770931) · [La República](https://larepublica.pe/politica/2026/11/12/mirtha-vasquez-denuncia-presunto-conflicto-de-interes-de-tomas-galvez-en-terreno-usado-para-actividades-mineras-hnews-1017888) · [Infobae](https://www.infobae.com/peru/2026/11/12/senadora-mirtha-vasquez-revela-que-un-proyecto-minero-opera-en-predio-del-fiscal-de-la-nacion-cerca-de-una-escuela-y-laguna/) · [Energiminas](https://energiminas.com/2026/01/07/nueva-esperanza-gold-fields-renueva-su-interes-en-cajamarca-con-proyecto-recien-aprobado/) · Partida registral N.° 02248491 (Sunarp, Oficina Registral de Chota) · Ficha Técnica Ambiental del proyecto Nueva Esperanza · Convoca · Prensa en Acción (videos de la protesta)

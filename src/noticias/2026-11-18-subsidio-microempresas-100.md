@@ -6,7 +6,8 @@ date: 2026-11-18T12:30:00-05:00
 resumen: "El decreto autoriza hasta S/29 millones para empresas de dos a diez trabajadores. El dinero se entrega al empleador, por única vez, y no puede descontarse de salarios, beneficios ni aportes."
 imagen: /img/uploads/subsidio-microempresas-2026-portada.jpg
 imagen_texto: "Sede del Ministerio de Economía y Finanzas en Lima, fotografía de archivo de abril de 2022."
-imagen_fuente: "Foto: Carlos Conislla / Wikimedia Commons (CC BY-SA 4.0). Recorte a 3840 × 2160."
+imagen_fuente: "Foto: Carlos Conislla / Wikimedia Commons (CC BY-SA 4.0), recortada."
+nota_actual: "/noticias/2026-11-30-bonomype-padron-cci/"
 tipo: Noticia
 exclusivo: false
 corto: "subsidio-microempresas-100"
@@ -64,7 +65,7 @@ Es una distinción importante para los trabajadores: el apoyo estatal a la empre
 
 El decreto exige ventas anuales de hasta **150 UIT**, entre dos y diez trabajadores del régimen privado declarados en la planilla de agosto de 2026, y el cumplimiento de las declaraciones de EsSalud y retenciones de quinta categoría que correspondan. El RUC debía estar activo y el domicilio fiscal habido al 30 de septiembre de 2026.
 
-Para calcular el monto, se consideran trabajadores cuya remuneración básica mensual declarada en agosto era **exactamente S/1130**, en la planilla presentada hasta el 30 de septiembre. Además, deben mantener vínculo laboral con la empresa a la fecha de publicación del decreto. La cifra de agosto es un criterio de selección; **no debe confundirse con una autorización para mantener un salario inferior al mínimo vigente**.
+Para calcular el monto, se consideran trabajadores cuya remuneración básica mensual declarada en agosto era **exactamente S/1130**, en la planilla presentada hasta el 30 de septiembre. Además, deben mantener vínculo laboral con la empresa a la fecha de publicación del decreto.
 
 Tener de dos a diez empleados no basta: hay que cumplir los demás requisitos.
 
@@ -80,8 +81,6 @@ El Banco de la Nación validará las cuentas y realizará los abonos. El decreto
 
 El decreto sustenta la medida en las presiones sobre las microempresas por el encarecimiento de combustibles y El Niño Costero. [RPP informó](https://rpp.pe/economia/economia/gobierno-otorga-subsidio-extraordinario-de-100-soles-por-trabajador-de-las-microempresas-noticia-1718326) que el MEF vinculó el subsidio con el apoyo anunciado para aliviar el costo adicional del aumento del sueldo mínimo.
 
-La ejecución deberá permitir comprobar si los recursos llegan oportunamente a las empresas elegibles y cumplen su objetivo declarado de preservar empleo formal. La autorización presupuestal es el inicio del proceso, no la confirmación de que los pagos ya se realizaron.
-
 **Fuentes:** [DU 017-2026, texto oficial en PDF alojado por LP](https://img.lpderecho.pe/wp-content/uploads/2026/11/Decreto-de-Urgencia-017-2026-LPDerecho.pdf) · [El Peruano: requisitos](https://www.elperuano.pe/noticia/309229-tienes-una-microempresa-conoce-los-requisitos-para-acceder-al-subsidio-de-s-100-por-trabajador) · [RPP](https://rpp.pe/economia/economia/gobierno-otorga-subsidio-extraordinario-de-100-soles-por-trabajador-de-las-microempresas-noticia-1718326).
 
-**Portada:** [Carlos Conislla / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ministerio_de_Econom%C3%ADa_y_Finanzas_(MEF).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotografía de archivo de 2022, recortada a 16:9.
+**Portada:** [Carlos Conislla / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ministerio_de_Econom%C3%ADa_y_Finanzas_(MEF).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Foto de archivo de 2022.

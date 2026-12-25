@@ -6,7 +6,7 @@ date: 2026-11-19T06:05:00-05:00
 resumen: 'El ministro respaldó la nueva Ley MAPE durante una entrevista en RPP. Su declaración expresa la posición del Ejecutivo; no equivale a una decisión ya aprobada por el Congreso sobre otra prórroga.'
 imagen: /img/uploads/huaroc-reinfo-2026-portada.jpg
 imagen_texto: 'Actividad minera en Madre de Dios, fotografía de archivo de octubre de 2020. No muestra la situación actual de un inscrito en el Reinfo.'
-imagen_fuente: 'Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte a 16:9.'
+imagen_fuente: 'Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0), recortada.'
 nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false

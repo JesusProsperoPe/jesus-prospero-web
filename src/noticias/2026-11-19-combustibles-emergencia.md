@@ -1,12 +1,13 @@
 ---
-title: "Combustibles y GLP en emergencia por El Niño: qué autoriza la medida del Minem"
-titulo_seo: "Minem declara emergencia del abastecimiento de combustibles y GLP por hasta ocho meses"
+title: "Combustibles y GLP en emergencia por El Niño: qué controles relajó Osinergmin y hasta cuándo"
+titulo_seo: "Emergencia de combustibles y GLP por El Niño: qué excepciones aprobó Osinergmin (resoluciones 202 y 216-2026)"
 temas: ["Combustibles", "El Niño", "Minem", "Osinergmin"]
 date: 2026-11-19T12:40:00.000-05:00
-resumen: "La emergencia empieza este 19 de noviembre y alcanza toda la cadena de suministro. Osinergmin podrá evaluar excepciones temporales a reglas de comercialización y seguridad."
+resumen: "Quien necesite combustible en zonas de emergencia puede almacenarlo o transportarlo sin inscribirse en el Registro de Hidrocarburos, por 60 días renovables. Guía de las excepciones, los requisitos y lo que sigue prohibido."
 imagen: /img/uploads/combustibles-19nov-portada.jpg
-imagen_texto: "Tanques de la Estación 1 de Petroperú, en una fotografía de archivo. La declaratoria comprende el abastecimiento nacional y no acredita una interrupción en esta instalación."
-imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte a 16:9."
+imagen_texto: "Tanques de la Estación 1 de Petroperú. Foto de archivo."
+imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0), recortada."
+actualizado: 2026-12-25T12:42:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "combustibles-emergencia"
@@ -49,32 +50,45 @@ carrusel:
     foto: /img/uploads/combustibles-19nov-portada.jpg
     foto_texto: "Estación 1 de Petroperú. Archivo. Ministerio de Defensa del Perú / Commons (CC BY 2.0)."
 ---
-El abastecimiento de combustibles líquidos y gas licuado de petróleo (GLP) está bajo una **declaratoria de emergencia nacional por hasta ocho meses**, a partir de este jueves 19 de noviembre. El Ministerio de Energía y Minas (Minem) adoptó la medida ante el riesgo de que El Niño 2026-2027 afecte instalaciones y rutas de suministro.
+Durante la emergencia por El Niño, municipios, entidades y empresas de las zonas afectadas pueden **almacenar combustible para su propio uso sin inscribirse en el Registro de Hidrocarburos**. También se puede transportar sin registrar el vehículo: hasta 1.000 galones de combustible líquido en contenedores intermedios, o GLP en cilindros. Lo permite la [Resolución 216-2026-OS/CD de Osinergmin](https://busquedas.elperuano.pe/dispositivo/NL/2583026-1), que se suma a otra de noviembre. La inscripción se reemplaza por una declaración jurada, un seguro vigente y una revisión de papeles en un día hábil como máximo.
 
-La decisión figura en la [Resolución Ministerial 490-2026-MINEM/DM](https://busquedas.elperuano.pe/dispositivo/NL/2575709-1), fechada el 13 de noviembre y publicada el miércoles 18 en *El Peruano*. Su artículo 1 dispone que el plazo se cuente desde el día siguiente de la publicación. La resolución lleva la firma del ministro Guillermo Shinno Huamaní.
+La base es la [Resolución Ministerial 490-2026-MINEM/DM](https://busquedas.elperuano.pe/dispositivo/NL/2575709-1), que declaró en emergencia el abastecimiento de combustibles y GLP en todo el país **por hasta ocho meses desde el 19 de noviembre de 2026**, es decir, hasta julio de 2027.
 
-## Qué actividades comprende
+## Qué se permite ahora
 
-El alcance es nacional y cubre la cadena que va desde el procesamiento, la refinación y el almacenamiento hasta la comercialización. La norma sustenta esa amplitud en que las instalaciones y los inventarios de una región también abastecen a otras: una interrupción puede trasladar sus efectos más allá del lugar donde ocurre.
+| Quién | Qué puede hacer | Límite |
+| --- | --- | --- |
+| Entidades, empresas y personas en zonas declaradas en emergencia por El Niño | Almacenar combustible líquido para consumo propio sin registro | No pueden revenderlo. No vale para combustible de aviación |
+| Entidades, empresas y personas | Transportar combustible en contenedores intermedios o GLP en cilindros sin registrar el vehículo | Líquidos: 1.000 galones o la carga útil, lo que sea menor. GLP: hasta la carga útil. Vehículos terrestres de categoría N. No vale a granel ni para combustible de aviación. No se pueden mezclar GLP y líquidos en el mismo vehículo |
+| Grifos de zonas en emergencia | Usar tanques inscritos como G84, kerosene o «sin producto» para otros combustibles | Avisar antes, limpiar y verificar que sean herméticos |
+| Operadores ya inscritos | Combinar tractos y cisternas de fichas distintas y llevar diésel en unidades de gasolina | Mantener seguros y condiciones técnicas |
+| Importadores de combustible y GLP | Usar unidades con placa extranjera sin registrarlas | Solo para operaciones de importación |
 
-El objeto es anticiparse a dificultades de suministro. La [explicación difundida por Andina](https://andina.pe/agencia/noticia-minem-adopta-medidas-para-garantizar-abastecimiento-combustibles-ante-fenomeno-nino-1100595.aspx) presenta la decisión como una acción preventiva para preservar la continuidad del abastecimiento. **Declarar la emergencia no significa que ya falte combustible en todo el país.**
+Las tres primeras filas salen de la resolución 216; las dos últimas, de la [resolución 202](https://busquedas.elperuano.pe/dispositivo/NL/2578807-1).
 
-![Artículos de la resolución que establecen la emergencia y las facultades de Osinergmin.](/img/uploads/combustibles-19nov-articulos.jpg "Artículos 1 y 2 de la RM 490-2026-MINEM/DM. Recorte de la página 14 de Normas Legales del 18 de noviembre. Fuente: El Peruano. Texto oficial de dominio público, artículo 9 del Decreto Legislativo 822.")
+## Cómo se pide y cuánto dura
 
-## Qué podrá hacer Osinergmin
+1. Se avisa a Osinergmin por mesa de partes o ventanilla virtual.
+2. Para almacenar o transportar sin registro se presenta una declaración jurada con **firma legalizada ante notario** y copia de la póliza de seguro. Para almacenar, el seguro debe cubrir al menos **100 UIT** y hay que añadir un plano de las instalaciones.
+3. Los privados necesitan, además, **una comunicación de una autoridad** local, regional o nacional que vincule su actividad con la emergencia, los servicios básicos o una producción afectada.
+4. La oficina regional verifica los documentos en **un día hábil** como máximo y habilita al usuario en el sistema de pedidos.
 
-El artículo 2 ordena notificar al Organismo Supervisor de la Inversión en Energía y Minería (Osinergmin) para que evalúe y establezca las medidas transitorias necesarias, dentro de sus competencias. Estas pueden incluir excepciones a determinados artículos de los reglamentos de comercialización y seguridad de hidrocarburos, así como disposiciones alternativas.
+El permiso dura **60 días calendario desde que se presenta la solicitud**, si no es observada. Para seguir, hay que presentar una nueva. Quien almacena o transporta sin registro debe afiliarse además a la casilla electrónica de Osinergmin en cinco días hábiles, o le suspenden la habilitación.
 
-La resolución **no enumera excepciones concretas ni elimina de manera general las obligaciones de seguridad**. Encarga su evaluación al regulador. En sus considerandos recuerda que el marco aplicable permite medidas urgentes bajo condiciones técnicas de seguridad.
+## El riesgo: menos control previo
 
-## Por qué importa para las familias
+Lo que se suprime es la revisión anterior: el informe técnico favorable y las actas de verificación de pruebas y de conformidad, que normalmente se exigen antes de almacenar combustible. Las reglas técnicas y de seguridad siguen vigentes. Un caso conserva un filtro más estricto: los tanques parados por **más de tres años** necesitan un resultado «hermético» registrado antes de volver a usarse.
 
-El sustento del Minem identifica amenazas como lluvias intensas, inundaciones, huaicos y deslizamientos para la infraestructura energética. También advierte que una interrupción podría encarecer el transporte, afectar actividades domésticas y productivas y comprometer servicios esenciales. Son consecuencias potenciales señaladas por el ministerio, no daños que esta resolución constate como ya ocurridos.
+Osinergmin tampoco publicó antes el proyecto para recibir comentarios. Lo justificó en la urgencia.
 
-![Sustento oficial sobre los riesgos climáticos y la dependencia energética de los hidrocarburos.](/img/uploads/combustibles-19nov-riesgos.jpg "Considerandos de la resolución, página 13 de Normas Legales del 18 de noviembre. Fuente: El Peruano. Recorte documental, sin reconstrucción. Texto oficial de dominio público, artículo 9 del Decreto Legislativo 822.")
+![Artículos de la resolución que establecen la emergencia y las facultades de Osinergmin.](/img/uploads/combustibles-19nov-articulos.jpg "Artículos 1 y 2 de la RM 490-2026-MINEM/DM, que declaran la emergencia. Fuente: El Peruano, 18 de noviembre de 2026, página 14.")
 
-Según la cifra que emplea el ministerio en la norma, **el 67 % de la matriz energética depende de los hidrocarburos**. El documento sostiene que no existe capacidad instalada para reemplazar ese volumen de energía con otras fuentes si se interrumpe el suministro. Por eso, el alcance práctico de la emergencia dependerá de las disposiciones que adopte Osinergmin para mantener el abastecimiento sin descuidar la seguridad.
+## Por qué se declaró la emergencia
 
-**Fotografía de portada:** [Estación 1 de Petroperú](https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_1_Petroper%C3%BA_MG_1235.jpg), archivo del Ministerio de Defensa del Perú, vía Wikimedia Commons, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Se presenta como imagen de infraestructura del sector, no como registro de un incidente actual.
+El Minem teme que lluvias, inundaciones y huaicos corten rutas e instalaciones. Según su resolución, **el 67 % de la matriz energética depende de los hidrocarburos** y no hay capacidad instalada para reemplazarlos si se interrumpe el suministro. Los inventarios de una región abastecen a otras, así que un corte puede sentirse lejos de donde ocurre.
 
-**Fuentes:** [Resolución oficial y PDF original — El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2575709-1) · [Andina: declaratoria y facultades del regulador](https://andina.pe/agencia/noticia-peru-declara-emergencia-actividades-vinculadas-al-abastecimiento-combustibles-1100500.aspx) · [Andina: explicación preventiva del Minem](https://andina.pe/agencia/noticia-minem-adopta-medidas-para-garantizar-abastecimiento-combustibles-ante-fenomeno-nino-1100595.aspx).
+![Sustento oficial sobre los riesgos climáticos y la dependencia energética de los hidrocarburos.](/img/uploads/combustibles-19nov-riesgos.jpg "Considerandos de la RM 490-2026-MINEM/DM. Fuente: El Peruano, 18 de noviembre de 2026, página 13.")
+
+**Fuentes:** [RM 490-2026-MINEM/DM, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2575709-1) · [Resolución 216-2026-OS/CD, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2583026-1) · [Resolución 202-2026-OS/CD, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2578807-1) · [Osinergmin: resumen](https://www.gob.pe/institucion/osinergmin/noticias/1481901-osinergmin-aprueba-medidas-excepcionales-para-facilitar-el-transporte-y-almacenamiento-de-combustibles-ante-el-nino) · [El Peruano: resumen de la resolución 216](https://elperuano.pe/noticia/310974-el-nino-2026-2027-establecen-medidas-para-facilitar-el-abastecimiento-de-combustibles-y-glp) · [Andina: declaratoria](https://andina.pe/agencia/noticia-peru-declara-emergencia-actividades-vinculadas-al-abastecimiento-combustibles-1100500.aspx).
+
+**Portada:** [Estación 1 de Petroperú](https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_1_Petroper%C3%BA_MG_1235.jpg), Ministerio de Defensa del Perú, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Foto de archivo.

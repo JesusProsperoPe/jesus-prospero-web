@@ -6,7 +6,7 @@ date: 2026-10-29T12:50:00.000-05:00
 resumen: "Mirtha Vásquez, Jaime Quito e Indira Huilca lo denunciaron ante la Comisión de Acusaciones Constitucionales. El hombre que quería barrer el Poder Judicial ahora tiene que explicar para qué compró tantas escobas."
 imagen: "/img/uploads/palacio-justicia-lima-art-dino-4k.jpg"
 imagen_texto: "El Palacio de Justicia de Lima, sede del Poder Judicial."
-imagen_fuente: "Foto: Art DiNo / Wikimedia Commons (CC BY-SA 2.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Art DiNo / Wikimedia Commons (CC BY-SA 2.0), recortada."
 tipo: Columna
 exclusivo: false
 ---

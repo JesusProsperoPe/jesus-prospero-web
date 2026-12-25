@@ -10,6 +10,7 @@ imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (C
 tipo: Noticia
 exclusivo: false
 corto: "lima-demanda-jne-tc"
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 carrusel:
   - titular: "Lima lleva al TC el impedimento a **López Aliaga**"
     texto: "La municipalidad presentó una demanda contra el JNE el viernes 27 de noviembre."

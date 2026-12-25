@@ -7,7 +7,7 @@ resumen: "La sesión está convocada para mañana a las 10 a. m. El Ejecutivo pl
 imagen: /img/uploads/colombia-26nov-portada-real.jpg
 imagen_texto: "Keiko Fujimori, en junio de 2026. Foto de archivo."
 imagen_fuente: "Foto: Dikilucario / Wikimedia Commons (CC BY-SA 4.0)."
-nota_actual: "/noticias/2026-11-27-keiko-posterga-colombia-piura/"
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "keiko-colombia-permiso"

@@ -1,12 +1,13 @@
 ---
-title: "Keiko prolonga la emergencia en cinco penales: su propio decreto reconoce que persisten fallas de control"
-titulo_seo: "Emergencia en cinco penales: prórroga de 60 días rige desde el 5 de noviembre"
+title: "El decreto de los penales contó 28 celulares; una sola requisa en Ancón I halló más de 35"
+titulo_seo: "Emergencia en cinco penales: el decreto cuenta 28 celulares, pero solo en Ancón I hallaron más de 35"
 temas: ["Keiko Fujimori", "Seguridad ciudadana", "INPE"]
 date: 2026-11-05T06:00:00-05:00
-resumen: "Challapalca, Cochamarca, Castro Castro, Ancón I y Trujillo Varones siguen bajo el régimen excepcional. La norma reconoce vulnerabilidades y exige un balance policial al finalizar la prórroga."
+actualizado: 2026-12-25T12:40:00-05:00
+resumen: "Keiko Fujimori prorrogó 60 días la emergencia en Challapalca, Cochamarca, Castro Castro, Ancón I y Trujillo Varones con un balance que no cuadra con las requisas publicadas. La medida vence el 3 de enero."
 imagen: "/img/uploads/penal-abancay-4k.jpg"
-imagen_texto: "Establecimiento penitenciario de Abancay (Apurímac), en 2019. Foto de archivo; no necesariamente es uno de los cinco penales del decreto."
-imagen_fuente: "Foto: Thayne Tuason / Wikimedia Commons (CC BY 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_texto: "Establecimiento penitenciario de Abancay (Apurímac), en 2019. Foto de archivo; no es uno de los cinco penales del decreto."
+imagen_fuente: "Foto: Thayne Tuason / Wikimedia Commons (CC BY 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "penales-emergencia"
@@ -35,8 +36,8 @@ carrusel:
     texto: "El decreto reconoce vulnerabilidades en los controles ordinarios."
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Ministerio de la Producción / Wikimedia Commons, dominio público. Archivo de octubre de 2026."
-  - titular: "Hubo incautaciones"
-    texto: "El balance citado en la norma incluye teléfonos, routers y armas blancas."
+  - titular: "**28 celulares**, dice el decreto"
+    texto: "Una sola requisa en Ancón I, el 23 de septiembre, halló **más de 35**."
     foto: /img/uploads/carrusel-palacio-de-gobierno.jpg
     foto_texto: "Diego Delso / Wikimedia Commons, CC BY-SA 4.0. Palacio de Gobierno, archivo de 2015."
   - titular: "Los derechos **siguen vigentes**"
@@ -48,38 +49,54 @@ carrusel:
     foto: /img/uploads/keiko-fujimori-octubre-2026.jpg
     foto_texto: "Ministerio de la Producción / Wikimedia Commons, dominio público. Archivo de octubre de 2026."
 ---
-Desde este jueves 5 de noviembre, **cinco penales continúan en emergencia por otros 60 días**. El gobierno de Keiko Fujimori prolonga una medida excepcional cuyo propio sustento admite que los controles siguen siendo vulnerables.
+**El decreto con el que Keiko Fujimori prorrogó la emergencia en cinco penales dice que en la primera etapa se incautaron 28 celulares. Una sola requisa en uno de esos penales, Ancón I, halló más de 35.** Comparamos el [Decreto Supremo 148-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-3) con los operativos que se informaron en esas mismas semanas, y las cuentas no cuadran.
 
-El [Decreto Supremo 148-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-3), publicado el 3 de noviembre, reconoce que persisten problemas de seguridad pese a las incautaciones efectuadas durante el periodo anterior. El documento cita un balance policial que incluye 60 armas blancas, 28 celulares y siete routers.
+La prórroga rige desde el 5 de noviembre por 60 días. Vence el **3 de enero de 2027**.
 
-## Cinco penales y sus alrededores
+## Las cuentas que no cuadran
 
-La prórroga comprende Challapalca, Cochamarca, Miguel Castro Castro, Ancón I y Trujillo Varones. **También abarca un radio exterior de 200 metros**, según confirmó [El Peruano](https://elperuano.pe/noticia/308200-estado-de-emergencia-en-penales-conoce-donde-regira-y-que-medidas-se-aplicaran-durante-60-dias).
+El decreto cita un informe policial del 16 de octubre sobre los resultados obtenidos desde que empezó la emergencia, en septiembre: 60 armas blancas, 28 celulares y siete routers. Pero esto es lo que se informó en ese periodo:
 
-![Los cinco penales incluidos en la prórroga](/img/uploads/penales-5nov-ambito.png "Elaboración propia con datos del DS 148-2026-PCM, artículos 1 y 2. No es una fotografía ni un documento oficial.")
+| Operativo | Quién lo hizo | Celulares |
+|---|---|---|
+| Noche del 16 al 17 de septiembre, [los cinco penales](https://elperuano.pe/noticia/304938-realizan-requisa-simultanea-en-los-cinco-penales-declarados-en-emergencia) | INPE, con policías y fiscales | 19, todos en Castro Castro |
+| 23 de septiembre, [Ancón I](https://caretas.pe/sociedad/penal-ancon-i-hallan-celulares-droga-y-armas-blancas-ocultas-en-medias-y-techos-durante-operativo/) | Fiscalía contra la Criminalidad Organizada y Policía | Más de 35 |
+| Informado el 26 de septiembre, [los cinco penales](https://elperuano.pe/noticia/305550-incautan-celulares-routers-y-drogas-durante-megaoperativo-en-penales-declarados-en-emergencia) | INPE, con policías y fiscales | 5: tres en Castro Castro, uno en Cochamarca y uno en Trujillo |
 
-La PNP mantiene el control del orden interno con apoyo militar; el INPE conserva la administración y custodia. Se prevén controles de acceso, requisas y acciones de inteligencia para impedir fugas y actividades delictivas.
+Son **al menos 60 celulares, más del doble** de los que figuran en el sustento del decreto. La Policía, autora del informe de los 28, también participó en la requisa que halló más de 35. La norma no explica qué operativos sumó ni por qué el total es menor. Puede haber contado solo una parte; en ese caso, el Gobierno prorrogó una medida que restringe derechos con un balance incompleto.
 
-## La excepción tiene límites
+La cifra nacional es todavía mayor: el INPE informó [434 celulares y 66 antenas](https://larepublica.pe/sociedad/2026/11/05/como-entraron-434-celulares-de-las-carceles-del-pais-carceles-hnews-479115) en 1.982 requisas hechas en los 68 penales del país desde el 3 de septiembre.
 
-Las restricciones de tránsito, reunión y libertad personal alcanzan a quienes ingresen o circulen por el perímetro señalado. Para los internos, la norma preserva los derechos a la vida, integridad, salud, defensa y debido proceso.
+![Los cinco penales incluidos en la prórroga](/img/uploads/penales-5nov-ambito.png "Elaboración propia con datos del DS 148-2026-PCM, artículos 1 y 2.")
 
-![Responsabilidades institucionales durante la emergencia](/img/uploads/penales-5nov-controles.png "Elaboración propia con datos del DS 148-2026-PCM, artículos 3, 4 y 5. Resumen informativo.")
+## Lo que el decreto admite
 
-La PNP deberá entregar al ministro del Interior un informe de resultados dentro de los cinco días hábiles posteriores al término de la prórroga. **Ese balance permitirá contrastar la nueva extensión con sus resultados**, más allá del anuncio de operativos.
+El mismo texto que defiende «la eficacia de las medidas adoptadas» reconoce «la persistencia de las vulnerabilidades en los mecanismos ordinarios de control». Y da estos datos:
 
-## Una emergencia que ya venía de septiembre
+- **Hacinamiento de 156 %.**
+- **Un agente por cada 45 internos**, en promedio.
+- En Castro Castro y Ancón I están **559 de los 1.037 internos por extorsión** de Lima y Callao, más de la mitad.
+- En esos dos penales están también 59 de los 88 internos por sicariato del área metropolitana.
+- Hubo atentados con explosivos en los accesos de ambos.
 
-Esta es una prórroga. La emergencia en los cinco penales se declaró en septiembre con el Decreto Supremo 128-2026-PCM, con el objetivo declarado de **cortar las comunicaciones clandestinas** desde las cárceles, según [El Comercio](https://elcomercio.pe/lima/estado-de-emergencia-en-cinco-penales-del-pais-que-antecedentes-se-registraron-en-cada-uno-de-los-establecimientos-penitenciarios-apuesplan--noticia/), que repasó los antecedentes de cada establecimiento.
+## Qué restringe
 
-Las requisas han mostrado el tamaño del problema. En Ancón I, un operativo en el pabellón vinculado a la banda La Confederación halló **más de 35 celulares**, además de drogas y armas blancas, según [Trome](https://trome.com/actualidad/policiales/requisa-en-ancon-i-hallan-mas-de-35-celulares-drogas-y-armas-en-pabellon-ligado-a-la-confederacion-video-historias-de-policiales-noticia/). En Castro Castro, los agentes rompieron parte de un muro y encontraron una caleta con teléfonos.
+La emergencia comprende Challapalca, Cochamarca, Miguel Castro Castro, Ancón I y Trujillo Varones, además de **200 metros alrededor** de cada uno. Quien entre o circule por ese perímetro tiene restringidas la libertad de tránsito, de reunión y la libertad personal.
 
-## La pregunta de fondo
+La Policía controla el orden interno con apoyo militar. El INPE sigue a cargo de la administración y la custodia. Los internos conservan sus derechos a la vida, la salud, la defensa y el debido proceso.
 
-A nivel nacional, el problema va más allá de estos cinco penales. [La República](https://larepublica.pe/sociedad/2026/11/05/como-entraron-434-celulares-de-las-carceles-del-pais-carceles-hnews-479115) se preguntó cómo ingresaron **434 celulares** a las cárceles del país, una cifra que apunta a fallas de control en los accesos y a posibles complicidades internas.
+![Responsabilidades institucionales durante la emergencia](/img/uploads/penales-5nov-controles.png "Elaboración propia con datos del DS 148-2026-PCM, artículos 3, 4 y 5.")
 
-Gran parte de las extorsiones que golpean a transportistas y comerciantes se coordinan desde prisión. Por eso, más allá de las incautaciones, la medida debería evaluarse por su efecto fuera de los muros: si bajan o no las denuncias de extorsión vinculadas a internos de estos penales.
+## Siguen entrando
 
-**Fuentes:** [Decreto Supremo 148-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-3) · [El Peruano, 3 de noviembre](https://elperuano.pe/noticia/308200-estado-de-emergencia-en-penales-conoce-donde-regira-y-que-medidas-se-aplicaran-durante-60-dias) · [El Comercio](https://elcomercio.pe/lima/estado-de-emergencia-en-cinco-penales-del-pais-que-antecedentes-se-registraron-en-cada-uno-de-los-establecimientos-penitenciarios-apuesplan--noticia/) · [Trome](https://trome.com/actualidad/policiales/requisa-en-ancon-i-hallan-mas-de-35-celulares-drogas-y-armas-en-pabellon-ligado-a-la-confederacion-video-historias-de-policiales-noticia/) · [La República](https://larepublica.pe/sociedad/2026/11/05/como-entraron-434-celulares-de-las-carceles-del-pais-carceles-hnews-479115).
+La segunda etapa tampoco los ha frenado. El 21 de diciembre, 133 agentes del INPE y la Policía volvieron a revisar Ancón I y encontraron [seis celulares, 175 envoltorios de droga, cargadores y microchips](https://andina.pe/agencia/noticia-comando-unificado-inpe-y-pnp-golpean-las-comunicaciones-ilicitas-penal-ancon-i-1104612.aspx).
 
-**Imágenes:** la portada es una [fotografía del penal de Abancay de Thayne Tuason](https://commons.wikimedia.org/wiki/File:Abancay_Peru-_penitentiary.jpg), CC BY 4.0, usada como referencia. Los gráficos son propios y sintetizan el decreto; no representan escenas dentro de las cárceles.
+En noviembre, el Gobierno autorizó además a los militares a bloquear señales y neutralizar drones alrededor de los penales en emergencia. La tercera disposición final de ese decreto permite que apoyen también [sin que haya emergencia](/n/militares-penales), por ejemplo en traslados de internos de alta peligrosidad.
+
+## Qué viene en enero
+
+La Policía debe entregar al ministro del Interior un informe de resultados dentro de los cinco días hábiles posteriores al fin de la prórroga (artículo 5). Hasta el 25 de diciembre no encontramos un decreto que la extienda otra vez. Si el Gobierno la renueva, el nuevo sustento mostrará si esta vez cuenta todos los celulares.
+
+**Fuentes:** [Decreto Supremo 148-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-3) · El Peruano: [requisa del 17 de septiembre](https://elperuano.pe/noticia/304938-realizan-requisa-simultanea-en-los-cinco-penales-declarados-en-emergencia) y [requisa del 26 de septiembre](https://elperuano.pe/noticia/305550-incautan-celulares-routers-y-drogas-durante-megaoperativo-en-penales-declarados-en-emergencia) · [Caretas: Ancón I, 23 de septiembre](https://caretas.pe/sociedad/penal-ancon-i-hallan-celulares-droga-y-armas-blancas-ocultas-en-medias-y-techos-durante-operativo/) · [América Noticias: Ancón I](https://www.americatv.com.pe/noticias/actualidad/hallan-celulares-y-drogas-requisa-realizada-penal-ancon-n522929) · [La República: cifras nacionales del INPE](https://larepublica.pe/sociedad/2026/11/05/como-entraron-434-celulares-de-las-carceles-del-pais-carceles-hnews-479115) · [Andina: Ancón I, 21 de diciembre](https://andina.pe/agencia/noticia-comando-unificado-inpe-y-pnp-golpean-las-comunicaciones-ilicitas-penal-ancon-i-1104612.aspx).
+
+**Imágenes:** portada, [penal de Abancay](https://commons.wikimedia.org/wiki/File:Abancay_Peru-_penitentiary.jpg), Thayne Tuason (CC BY 4.0), foto de archivo. Los gráficos son de elaboración propia.

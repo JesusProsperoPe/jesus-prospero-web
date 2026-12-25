@@ -7,6 +7,7 @@ resumen: "El balance comprende las ferias, los encuentros con empresas y los Cen
 imagen: /img/uploads/mtpe-empleo-portada-real.jpg
 imagen_texto: "El balance del Ministerio de Trabajo en cien días: 24.100 personas colocadas, 171 ferias y más de 1,25 millones de certificados."
 imagen_fuente: "Elaboración propia con cifras del MTPE, El Peruano y Andina."
+vencida: true
 tipo: Noticia
 exclusivo: false
 corto: "mtpe-empleo"

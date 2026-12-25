@@ -10,6 +10,7 @@ imagen_fuente: "Foto: Ciudades / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "peru-bolivia-acuerdos-lima"
+vencida: true
 carrusel:
   - titular: "Perú y Bolivia **retoman el gabinete**"
     texto: "Keiko Fujimori y Rodrigo Paz encabezaron el encuentro en Lima."
@@ -58,7 +59,7 @@ La [comunicación de Bolivia TV, atribuida a la Unidad de Comunicación Estraté
 
 El mismo medio señala que buscan dinamizar el intercambio, las inversiones y la conectividad. **Son compromisos firmados, no obras terminadas.**
 
-![Rodrigo Paz en un retrato de enero de 2026](/img/uploads/bolivia-27nov-retrato.jpg "Rodrigo Paz, 28 de enero de 2026, durante una reunión en Panamá. Foto: Ricardo Stuckert / PR, Lula Oficial / Wikimedia Commons, CC BY-SA 4.0. Retrato de archivo, sin edición generativa; no corresponde al encuentro de hoy en Lima.")
+![Rodrigo Paz en un retrato de enero de 2026](/img/uploads/bolivia-27nov-retrato.jpg "Rodrigo Paz, 28 de enero de 2026, durante una reunión en Panamá. Foto: Ricardo Stuckert / PR, Lula Oficial / Wikimedia Commons, CC BY-SA 4.0. Foto de archivo.")
 
 ## Los puertos y los corredores comerciales
 
@@ -66,15 +67,13 @@ Según [EFE](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-a
 
 El presidente boliviano también anunció proyectos de conexión amazónica y andina, incluida una carretera hacia la frontera amazónica y la ampliación de la vía entre La Paz y Desaguadero. Son anuncios recogidos al cierre del encuentro, no una constatación de obras concluidas.
 
-La comunicación estatal boliviana menciona **Ilo, Matarani, Callao y Chancay** como parte de la oferta logística peruana. Esa referencia no convierte en intercambiables sus condiciones de operación ni permite afirmar que todos cuentan ya con nuevas facilidades para la carga.
+La comunicación estatal boliviana menciona **Ilo, Matarani, Callao y Chancay** como parte de la oferta logística peruana.
 
 ## Seguridad y Titicaca
 
 El [reporte estatal del encuentro](https://www.boliviatv.bo/principal/nota.php?noticia=37621d956cc8092e8b8d75250536c001) también informa de medidas de coordinación policial y militar contra el narcotráfico, el contrabando y la minería ilegal. En materia ambiental, ambos gobiernos acordaron impulsar la modernización de la **Autoridad Binacional Autónoma del Sistema Hídrico del Lago Titicaca (ALT)**.
 
-[Fujimori presentó la reanudación como una oportunidad para fortalecer la relación bilateral y Paz defendió la integración económica](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-acceso-puertos/). La coincidencia política de los gobernantes acompaña el relanzamiento, pero no sustituye la evaluación de sus efectos sobre el empleo, el comercio y la población fronteriza.
-
- En el Titicaca, el criterio será la mejora verificable de la gestión ambiental; en puertos y fronteras, los cambios efectivos en las condiciones de transporte y tránsito. La ceremonia abre una agenda que todavía debe traducirse en resultados.
+[Fujimori presentó la reanudación como una oportunidad para fortalecer la relación bilateral y Paz defendió la integración económica](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-acceso-puertos/).
 
 **Fuentes:** [Bolivia TV / Unidad de Comunicación Estratégica: acuerdos y prioridades](https://www.boliviatv.bo/principal/nota.php?noticia=37621d956cc8092e8b8d75250536c001) · [EFE: cierre del Gabinete Binacional y anuncios de infraestructura](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-acceso-puertos/) · [Erbol: instrumentos suscritos](https://erbol.com.bo/nacional/bolivia-y-per%C3%BA-suscriben-acuerdos-de-desarrollo-y-proyectan-integraci%C3%B3n-bioce%C3%A1nica).
 

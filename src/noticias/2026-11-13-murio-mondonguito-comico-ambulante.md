@@ -6,7 +6,8 @@ date: 2026-11-13T14:00:00-05:00
 resumen: "José Lorenzo Zubiate Zegarra tenía 67 años y luchaba contra una fibrosis pulmonar. Empezó como payaso de circo a los 9 años, hizo reír a Lima en las plazas y conquistó la televisión en los años noventa."
 imagen: /img/uploads/mondonguito-parque-universitario-portada.jpg
 imagen_texto: "José Lorenzo Zubiate, «Mondonguito», habla a la cámara con el pulgar en alto en una calle de Lima. Foto de archivo."
-imagen_fuente: "Captura de video (foto de archivo). Bordes laterales completados con un fondo difuminado de la misma imagen."
+imagen_fuente: "Captura de video. Foto de archivo."
+actualizado: 2026-12-25T12:36:43-05:00
 tipo: Noticia
 exclusivo: false
 corto: "mondonguito"
@@ -42,11 +43,11 @@ carrusel:
     foto: /img/uploads/mondonguito-parque-universitario-portada.jpg
     foto_texto: "José Lorenzo Zubiate, «Mondonguito». Foto de archivo."
   - titular: "**\"Hierba mala nunca muere\"**"
-    texto: "Bromeó en octubre desde la UCI. \"No me odien, no le hice daño a nadie\"."
+    texto: "Bromeó en octubre desde la UCI."
     foto: /img/uploads/mondonguito-parque-universitario-portada.jpg
     foto_texto: "José Lorenzo Zubiate, «Mondonguito». Foto de archivo."
-  - titular: "Sin seguro **y sin pensión**"
-    texto: "Los artistas populares dependen de colectas. **El Perú le debe más** de lo que le dio."
+  - titular: "**Colectas** para su medicina"
+    texto: "**El Perú le debe más** de lo que le dio."
     foto: /img/uploads/mondonguito-parque-universitario-portada.jpg
     foto_texto: "José Lorenzo Zubiate, «Mondonguito». Foto de archivo."
 ---
@@ -76,10 +77,10 @@ En 2015 regresó al Perú para reencontrarse con su familia, y volvió a donde t
 
 En los últimos meses, su salud se deterioró. Según contó su hija Patricia Zubiate, Mondonguito había ocultado su enfermedad a la familia. Tras sufrir una descompensación en Chiclayo, fue internado de emergencia y pasó por cuidados intensivos. Sus colegas organizaron colectas para costear **un medicamento de unos 13 mil soles**, y figuras como Cachay lo visitaron en la UCI.
 
-Incluso desde la cama de un hospital, mantuvo el humor que lo hizo famoso. "Hierba mala nunca muere", bromeó en octubre. Días después, conmovido por la solidaridad de la gente, pidió algo más sencillo. "No me odien, no le hice daño a nadie".
+Incluso desde la cama de un hospital, mantuvo el humor que lo hizo famoso. "Hierba mala nunca muere", bromeó en octubre.
 
-Una de sus últimas voluntades era recibir el último adiós en el Ministerio de Cultura. Según Líbero, se hicieron gestiones para que sus restos sean velados en el Museo de la Nación, pero hasta el cierre de esta nota la familia no había confirmado la fecha ni el lugar del velorio.
+Una de sus últimas voluntades era recibir el último adiós en el Ministerio de Cultura. **Su velorio se programó ahí**, en la sede de San Borja, para la tarde del 13 de noviembre y la mañana del 14, informó [El Popular](https://elpopular.pe/espectaculos/2026/11/13/fallecio-mondonguito-donde-y-a-que-hora-sera-el-velatorio-del-querido-comico-ambulante-633880).
 
-La muerte de Mondonguito deja al descubierto una realidad que se repite con demasiada frecuencia. Los artistas populares que hicieron reír a generaciones enteras llegan a la vejez **sin seguro, sin pensión y dependiendo de colectas** para pagar sus medicinas. Mondonguito no fue un cómico de élite ni de grandes producciones. Fue un artista de la calle, de la gente común, que convirtió una plaza en escenario y la risa en un derecho para quienes no podían pagar una entrada. **El Perú le debe más de lo que le dio**.
+Quien hizo reír a generaciones enteras terminó **dependiendo de colectas** para pagar su medicina. Fue un artista de la calle, de la gente común, que convirtió una plaza en escenario y la risa en un derecho para quienes no podían pagar una entrada. **El Perú le debe más de lo que le dio**.
 
-**Fuentes:** [Líbero: fallecimiento](https://libero.pe/ocio/famosos/2026/11/13/fallecio-mondonguito-famoso-comico-ambulante-67-anos-complicaciones-de-salud-693030) · [Wapa: fallecimiento](https://wapa.pe/espectaculos-y-tv/farandula/2026/11/13/dolor-en-comedia-peruana-fallecio-comico-mondonguito-delicado-estado-salud-grave-enfermedad-pulmonar-270829) · [RPP: internamiento en el Cayetano Heredia](https://rpp.pe/famosos/celebridades/que-paso-con-mondonguito-el-comico-permanece-internado-tras-sufrir-una-descompensacion-noticia-1711654) · [Infobae: "Hierba mala nunca muere"](https://www.infobae.com/peru/2026/10/12/mondonguito-reaparece-internado-en-uci-y-agradece-visita-de-cachay-hierba-mala-nunca-muere/) · [Trome: su vida en Europa](https://trome.com/espectaculos/mondonguito-y-su-dura-historia-cuando-augusto-ferrando-lo-descubrio-fue-detenido-por-piratear-discos-en-italia-y-le-confiscaron-180-mil-euros-farandula-noticia/)
+**Fuentes:** [El Popular: velorio](https://elpopular.pe/espectaculos/2026/11/13/fallecio-mondonguito-donde-y-a-que-hora-sera-el-velatorio-del-querido-comico-ambulante-633880) · [Líbero: fallecimiento](https://libero.pe/ocio/famosos/2026/11/13/fallecio-mondonguito-famoso-comico-ambulante-67-anos-complicaciones-de-salud-693030) · [Wapa: fallecimiento](https://wapa.pe/espectaculos-y-tv/farandula/2026/11/13/dolor-en-comedia-peruana-fallecio-comico-mondonguito-delicado-estado-salud-grave-enfermedad-pulmonar-270829) · [RPP: internamiento en el Cayetano Heredia](https://rpp.pe/famosos/celebridades/que-paso-con-mondonguito-el-comico-permanece-internado-tras-sufrir-una-descompensacion-noticia-1711654) · [Infobae: "Hierba mala nunca muere"](https://www.infobae.com/peru/2026/10/12/mondonguito-reaparece-internado-en-uci-y-agradece-visita-de-cachay-hierba-mala-nunca-muere/) · [Trome: su vida en Europa](https://trome.com/espectaculos/mondonguito-y-su-dura-historia-cuando-augusto-ferrando-lo-descubrio-fue-detenido-por-piratear-discos-en-italia-y-le-confiscaron-180-mil-euros-farandula-noticia/)

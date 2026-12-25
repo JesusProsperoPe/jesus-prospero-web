@@ -3,6 +3,7 @@ title: "Golpe a Trump: los demócratas le arrebatan la Cámara de Representantes
 titulo_seo: "Elecciones en EE. UU. 2026: demócratas ganan la Cámara y Trump pierde el control del Congreso"
 temas: ["Donald Trump", "Estados Unidos", "Elecciones"]
 date: 2026-11-03T23:30:00-05:00
+vencida: true
 resumen: "CNN, CBS, NBC y Telemundo proyectan que los demócratas recuperan la Cámara. NBC, CBS y ABC proyectan que también ganan el Senado."
 imagen: /img/uploads/capitolio-eeuu.jpg
 imagen_texto: "El Capitolio de Estados Unidos, sede del Congreso, en Washington."

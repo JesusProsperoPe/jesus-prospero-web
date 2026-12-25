@@ -1,12 +1,12 @@
 ---
-title: "Fiscalía cambia reglas de reemplazo temporal y retira referencia al fiscal más antiguo"
+title: "La Fiscalía cambia la regla: hasta 15 días de ausencia, el despacho de Tomás Gálvez elige a su reemplazo"
 titulo_seo: "Fiscal de la Nación: nuevas reglas de reemplazo temporal según Resolución 120-2026"
 temas: ["Ministerio Público", "Fiscalía de la Nación", "Tomás Gálvez"]
 date: 2026-11-20T12:32:53.000-05:00
-resumen: "Hasta 15 días de ausencia, el despacho de la Fiscalía de la Nación dispondrá el reemplazo; por encima de ese plazo, decidirá la Junta de Fiscales Supremos. La resolución fue publicada hoy."
+resumen: "La Junta de Fiscales Supremos quitó del reglamento la mención al fiscal supremo más antiguo. Solo si la ausencia pasa de 15 días decidirá la Junta en pleno. La resolución lleva la firma del propio Gálvez."
 imagen: /img/uploads/fiscal-reemplazo-20nov-portada.jpg
-imagen_texto: "Sede central del Ministerio Público en Lima. Fotografía de archivo de 2017."
-imagen_fuente: "Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9."
+imagen_texto: "Sede central del Ministerio Público en Lima. Foto de archivo de 2017."
+imagen_fuente: "Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "fiscal-reemplazo-temporal"
@@ -48,9 +48,9 @@ carrusel:
     foto: /img/uploads/fiscal-reemplazo-20nov-portada.jpg
     foto_texto: "Ministerio Público. Archivo. Felipe Restrepo Acosta / Commons (CC BY-SA 4.0)."
 ---
-La Junta de Fiscales Supremos cambió las reglas para el reemplazo temporal del fiscal de la Nación y **retiró la referencia expresa al fiscal supremo más antiguo**. La nueva redacción distingue quién decide según la duración de la ausencia: hasta 15 días lo dispone el despacho de la Fiscalía de la Nación; si supera ese plazo, lo decide el pleno de la Junta.
+Cuando el fiscal de la Nación se ausente hasta 15 días, **su propio despacho dispondrá quién lo reemplaza**. La Junta de Fiscales Supremos quitó del reglamento la referencia al fiscal supremo más antiguo y se reservó la decisión solo para ausencias más largas.
 
-El cambio figura en la [Resolución 120-2026-MP-FN-JFS](https://busquedas.elperuano.pe/dispositivo/NL/2576674-1), publicada este viernes 20 de noviembre en *El Peruano*. El documento está fechado el 11 de noviembre, recoge un acuerdo adoptado por mayoría ese día y lleva la firma de Tomás Gálvez como fiscal de la Nación y presidente de la Junta.
+El cambio figura en la [Resolución 120-2026-MP-FN-JFS](https://busquedas.elperuano.pe/dispositivo/NL/2576674-1), publicada el viernes 20 de noviembre en *El Peruano*. El documento está fechado el 11 de noviembre, recoge un acuerdo adoptado **por mayoría** ese día y lleva la firma de Tomás Gálvez como fiscal de la Nación y presidente de la Junta.
 
 ## Cómo se decidirá el reemplazo
 
@@ -58,20 +58,20 @@ La resolución modifica el artículo 42.2 del Reglamento de Sesiones, Actas y Tr
 
 Para las licencias, impedimentos o situaciones análogas **superiores a 15 días**, el reemplazo quedará en manos del pleno de la Junta. Para ausencias o impedimentos **iguales o menores a 15 días**, corresponderá al despacho de la Fiscalía de la Nación disponer al reemplazante. Esa distinción también es recogida en la [explicación publicada por El Peruano](https://www.elperuano.pe/noticia/309382-quien-reemplaza-al-fiscal-de-la-nacion-si-se-ausenta-conoce-las-nuevas-reglas).
 
-![Artículos modificados del reglamento sobre reemplazo temporal del fiscal de la Nación.](/img/uploads/fiscal-reemplazo-20nov-articulos.jpg "Artículos primero y segundo de la Resolución 120-2026-MP-FN-JFS, página 90 de Normas Legales del 20 de noviembre. Fuente: El Peruano. Recorte documental sin reconstrucción. Texto oficial de dominio público, artículo 9 del Decreto Legislativo 822.")
+![Artículos modificados del reglamento sobre reemplazo temporal del fiscal de la Nación.](/img/uploads/fiscal-reemplazo-20nov-articulos.jpg "Artículos primero y segundo de la Resolución 120-2026-MP-FN-JFS, página 90 de Normas Legales del 20 de noviembre. Fuente: El Peruano.")
 
 ## Qué decía antes
 
 El propio documento reproduce la redacción anterior: al conceder la licencia, la Junta designaba al fiscal supremo más antiguo o a quien correspondiera conforme a ley. Esa fórmula ya no aparece en el artículo sustituido.
 
-Como sustento, la resolución señala que la Ley Orgánica del Ministerio Público no impone la antigüedad para el reemplazo temporal y que ese criterio provenía del reglamento y de la práctica institucional. También cita un informe de Asesoría Jurídica que advierte falta de claridad en la expresión legal referida al turno siguiente. Se trata de los argumentos que la Junta emplea para justificar la modificación.
+Como sustento, la resolución señala que la Ley Orgánica del Ministerio Público no impone la antigüedad para el reemplazo temporal y que ese criterio provenía del reglamento y de la práctica institucional. También cita un informe de Asesoría Jurídica que advierte falta de claridad en la expresión legal referida al turno siguiente.
 
-![Fundamentos de la resolución sobre la antigüedad y el reemplazo temporal.](/img/uploads/fiscal-reemplazo-20nov-sustento.jpg "Considerandos quinto y sexto de la resolución, página 90 de Normas Legales. Fuente: El Peruano. Texto oficial de dominio público, artículo 9 del Decreto Legislativo 822.")
+![Fundamentos de la resolución sobre la antigüedad y el reemplazo temporal.](/img/uploads/fiscal-reemplazo-20nov-sustento.jpg "Considerandos quinto y sexto de la resolución, página 90 de Normas Legales. Fuente: El Peruano.")
 
 ## También afecta la conducción de las sesiones
 
-El artículo 20 queda vinculado al mismo procedimiento para determinar quién preside las sesiones de la Junta cuando falta el fiscal de la Nación. **La resolución no designa a una persona concreta como sustituta ni anuncia una ausencia del titular**: establece las reglas que se aplicarán cuando corresponda un reemplazo temporal.
+El artículo 20 queda vinculado al mismo procedimiento para determinar quién preside las sesiones de la Junta cuando falta el fiscal de la Nación. La resolución no nombra a ningún sustituto.
 
-**Portada y licencia:** [Sede central del Ministerio Público, fotografía de Felipe Restrepo Acosta](https://commons.wikimedia.org/wiki/File:2017_Lima_-_Sede_central_del_Ministerio_P%C3%BAblico_del_Per%C3%BA.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Imagen de archivo de 2017, recortada a formato horizontal.
+**Portada:** [Sede central del Ministerio Público, fotografía de Felipe Restrepo Acosta](https://commons.wikimedia.org/wiki/File:2017_Lima_-_Sede_central_del_Ministerio_P%C3%BAblico_del_Per%C3%BA.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Foto de archivo.
 
 **Fuentes:** [Resolución oficial — El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2576674-1) · [El Peruano: explicación de las nuevas reglas](https://www.elperuano.pe/noticia/309382-quien-reemplaza-al-fiscal-de-la-nacion-si-se-ausenta-conoce-las-nuevas-reglas) · [LP: texto y análisis del cambio reglamentario](https://lpderecho.pe/junta-de-fiscales-supremos-establece-nuevos-criterios-de-reemplazo-temporal-del-fiscal-de-la-nacion-resolucion-120-2026-mp-fn-jfs/).

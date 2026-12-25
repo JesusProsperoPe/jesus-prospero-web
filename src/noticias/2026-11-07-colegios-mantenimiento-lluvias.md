@@ -6,7 +6,8 @@ date: "2026-11-07T19:10:00-05:00"
 resumen: "La resolución publicada este sábado aprueba los locales beneficiarios. El programa contempla subvenciones directas y comprende ocho ámbitos territoriales, entre ellos Tumbes, Piura y Lima Metropolitana."
 imagen: "/img/uploads/minedu-mantenimiento-lluvias-4k.jpg"
 imagen_texto: "Detalle de la sede del Ministerio de Educación en San Borja. Fotografía de archivo de 2015."
-imagen_fuente: "Foto de BrunoLocatelli / Wikimedia Commons, CC BY-SA 4.0. Recorte horizontal de la fotografía original."
+imagen_fuente: "Foto de BrunoLocatelli / Wikimedia Commons, CC BY-SA 4.0."
+vencida: true
 tipo: "Noticia"
 exclusivo: false
 corto: "colegios-lluvias"

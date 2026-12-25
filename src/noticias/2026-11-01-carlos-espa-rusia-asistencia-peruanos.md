@@ -39,4 +39,4 @@ Durante su ausencia, **Guillermo Shinno**, ministro de Energía y Minas, estará
 
 
 
-**Procedencia de la portada:** [Fotografía original del 31 de julio de 2026](https://commons.wikimedia.org/wiki/File:Carlos_Esp%C3%A1_2026.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). No corresponde a una visita a Rusia.
+**Imagen de portada:** [Fotografía original del 31 de julio de 2026](https://commons.wikimedia.org/wiki/File:Carlos_Esp%C3%A1_2026.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). No corresponde a una visita a Rusia.

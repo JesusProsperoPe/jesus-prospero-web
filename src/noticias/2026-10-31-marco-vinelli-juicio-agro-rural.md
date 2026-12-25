@@ -6,7 +6,7 @@ date: 2026-10-31T19:51:02-05:00
 resumen: "El ministro de Desarrollo Agrario y Riego afrontará un juicio por hechos de su anterior gestión en Agro Rural. La Fiscalía solicita hasta cinco años y cuatro meses de prisión. Su abogado informó que impugnó la decisión."
 imagen: "/img/uploads/midagri-sede-2026-4k.jpg"
 imagen_texto: "Sede del Ministerio de Desarrollo Agrario y Riego (Midagri), del que depende Agro Rural, en agosto de 2026."
-imagen_fuente: "Foto: Mayimbú / Wikimedia Commons (CC0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Mayimbú / Wikimedia Commons (CC0), recortada."
 actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false

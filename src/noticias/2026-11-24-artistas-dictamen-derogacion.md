@@ -1,79 +1,87 @@
 ---
-title: "Comisión del Senado avala derogar la ley del Colegio Profesional de Artistas"
-titulo_seo: "Senado: comisión aprueba dictamen para derogar la Ley 32645 del Colegio Profesional de Artistas del Perú"
+title: "Ley 32754: el Colegio Profesional de Artistas dejó de existir sin haberse instalado nunca"
+titulo_seo: "Ley 32754 deroga el Colegio Profesional de Artistas del Perú: qué cambia para los artistas"
 temas: ["Senado", "Artistas", "Cultura", "Derechos laborales"]
 date: 2026-11-24T08:56:14.000-05:00
-resumen: "El dictamen fue aprobado por unanimidad el 23 de noviembre. Sus promotores cuestionan barreras para artistas autodidactas y populares. Falta el voto del Pleno."
+resumen: "La ley que lo creó duró menos de seis meses. Se publicó el 13 de junio y se derogó el 2 de diciembre, sin un solo voto en contra en las dos cámaras. Los artistas siguen sin seguro ni jubilación propios."
 imagen: /img/uploads/artistas-24nov-portada-real.jpg
 imagen_texto: "Fachada del Teatro Municipal de Lima. Foto de archivo de 2018."
 imagen_fuente: "Foto: Gatodemichi / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T12:38:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "artistas-dictamen-derogacion"
 carrusel:
-  - titular: "Avanza la **derogación**"
-    texto: "Una comisión del Senado aprobó el dictamen sobre la ley del Colegio Profesional de Artistas."
+  - titular: "El Colegio de Artistas **ya no existe**"
+    texto: "La Ley 32754 lo eliminó el 2 de diciembre."
     foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
     foto_texto: "Teatro Municipal de Lima, archivo 2018. Gatodemichi / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "Votación **unánime**"
-    texto: "El acuerdo de comisión fue informado por el Congreso el 23 de noviembre."
-    foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
-    foto_texto: "Imagen de contexto cultural. No registra la sesión parlamentaria."
-  - titular: "Todavía **no es derogación vigente**"
-    texto: "La aprobación de un dictamen en comisión es una etapa del trámite legislativo."
-    foto: /img/uploads/artistas-24nov-acta.jpg
-    foto_texto: "Antecedente documental: acta de Diputados del 22 de octubre, página 64."
-  - titular: "¿Y los **autodidactas**?"
-    texto: "Susana Matute cuestionó las barreras para artistas populares y quienes aprendieron por tradición familiar."
-    foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
-    foto_texto: "Fotografía de archivo. Gatodemichi / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "La ley exige **título**"
-    texto: "Para incorporarse al colegio, la Ley 32645 pide título profesional o licenciatura en arte o educación artística."
-    foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
-    foto_texto: "Teatro Municipal de Lima. Imagen de contexto."
-  - titular: "La colegiación es **voluntaria**"
-    texto: "La crítica de Matute apunta al riesgo de que se convierta en preferencia para contrataciones."
+  - titular: "Duró **menos de seis meses**"
+    texto: "La ley que lo creó se publicó el 13 de junio."
     foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
     foto_texto: "Gatodemichi / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "Diputados ya la **aprobaron**"
-    texto: "El acta del 22 de octubre registra 109 votos favorables a la propuesta."
-    foto: /img/uploads/artistas-24nov-acta.jpg
-    foto_texto: "Cámara de Diputados, página 64. Documento parlamentario oficial de dominio público."
-  - titular: "¿Qué decía ese **texto**?"
-    texto: "Derogar la Ley 32645 y dejar sin efecto las acciones de su comisión organizadora."
-    foto: /img/uploads/artistas-24nov-acta.jpg
-    foto_texto: "Texto aprobado en Diputados en octubre. No es una ley de derogación publicada."
-  - titular: "Un debate sobre **acceso y creación**"
-    texto: "La discusión comprende a quienes desarrollan su arte fuera de la formación académica."
+  - titular: "Nunca **se instaló**"
+    texto: "La comisión que debía organizarlo no llegó a funcionar, informó la senadora Susana Matute."
     foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
-    foto_texto: "Archivo del Teatro Municipal de Lima. Gatodemichi, CC BY-SA 4.0."
+    foto_texto: "Teatro Municipal de Lima. Foto de archivo."
+  - titular: "Exigía **título**"
+    texto: "Quedaban fuera quienes aprendieron en su familia, en su comunidad o por su cuenta."
+    foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
+    foto_texto: "Gatodemichi / Wikimedia Commons, CC BY-SA 4.0."
+  - titular: "El **43,4 %** aprendió por tradición"
+    texto: "Son trabajadores de la cultura. Otro 42 % es autodidacta, según las cifras que citó Matute."
+    foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
+    foto_texto: "Teatro Municipal de Lima. Foto de archivo."
+  - titular: "Diputados: **109 a favor**"
+    texto: "Nadie votó en contra el 22 de octubre."
+    foto: /img/uploads/artistas-24nov-acta.jpg
+    foto_texto: "Acta de la Cámara de Diputados, página 64."
+  - titular: "Senado: **51 a favor**"
+    texto: "Tampoco hubo votos en contra."
+    foto: /img/uploads/artistas-24nov-acta.jpg
+    foto_texto: "Acta de la Cámara de Diputados, página 64."
+  - titular: "Todo lo hecho **queda sin efecto**"
+    texto: "La ley anula los actos administrativos realizados para crear el colegio."
+    foto: /img/uploads/artistas-24nov-acta.jpg
+    foto_texto: "Acta de la Cámara de Diputados, página 64."
+  - titular: "Siguen **sin seguro ni jubilación** propios"
+    texto: "Senadores de oposición lo reclamaron en el debate. La ley no lo aborda."
+    foto: /img/uploads/artistas-24nov-teatro-archivo.jpg
+    foto_texto: "Teatro Municipal de Lima. Foto de archivo."
 ---
-Una comisión del Senado **aprobó por unanimidad el dictamen que propone derogar la Ley 32645**, creadora del Colegio Profesional de Artistas del Perú (CPAP). La decisión fue comunicada por el Congreso el lunes 23 de noviembre y abre otra etapa del debate sobre las barreras que la norma podría generar para artistas sin formación académica formal.
+**El Colegio Profesional de Artistas del Perú fue eliminado sin haberse instalado nunca.** La [Ley 32754](https://busquedas.elperuano.pe/dispositivo/NL/2580518-3), publicada el 2 de diciembre, derogó la norma que lo había creado el 13 de junio. Duró en el papel menos de seis meses. La comisión que debía organizarlo no llegó a funcionar, según informó en el debate la senadora [Susana Matute](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-deroga-ley-de-creacion-del-colegio-profesional-de-artistas-del-peru/).
 
-**La ley sigue vigente: falta que vote el Pleno.** La noticia es el avance de una propuesta legislativa, no la publicación de una norma que haya eliminado el colegio.
+La ley tiene un solo artículo. Una disposición adicional deja sin efecto a esa comisión y cualquier acto administrativo hecho para poner en marcha el colegio.
 
-## El cuestionamiento sobre los artistas autodidactas
+## De la creación a la derogación
 
-Según la [comunicación oficial del Senado](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-propone-derogar-la-ley-del-colegio-profesional-del-artista-del-peru/), Susana Matute Charún, presidenta de la Comisión de Asuntos de Salud, Educación, Cultura, Mujer y Desarrollo Social y Digital, advirtió efectos sobre artistas autodidactas, populares y comunitarios, incluidos quienes aprendieron mediante tradición familiar o saberes ancestrales.
+| Fecha | Qué pasó |
+|---|---|
+| 13 de junio | Se publica la [Ley 32645](https://busquedas.elperuano.pe/dispositivo/NL/2525534-1/), que crea el colegio |
+| 22 de octubre | Diputados aprueba derogarla: [109 votos a favor, ninguno en contra](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/09-0622.oct_.2026-CD.pdf) |
+| 23 de noviembre | La comisión de Salud, Educación y Cultura del Senado [la respalda por unanimidad](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-propone-derogar-la-ley-del-colegio-profesional-del-artista-del-peru/) |
+| 27 de noviembre | El Pleno del Senado la aprueba: [51 a favor, ninguno en contra](https://canaln.pe/actualidad/senado-deroga-ley-que-creo-colegio-profesional-artistas-peru-51-votos-favor-n496526) |
+| 2 de diciembre | Se publica la [Ley 32754](https://busquedas.elperuano.pe/dispositivo/NL/2580518-3) |
 
-Matute reconoció que la colegiación es voluntaria, pero alertó que podría convertirse en una preferencia para contratar. El reporte también recoge el respaldo a la derogación del senador **Segundo Tapia, de Fuerza Popular**, en defensa de la libertad de creación.
+![Página 64 del acta de Diputados con la votación y el texto de derogación](/img/uploads/artistas-24nov-acta.jpg "Acta del Pleno de Diputados del 22 de octubre de 2026, página 64.")
 
-## Qué establece la ley cuestionada
+## Por qué generó rechazo
 
-La [Ley 32645, publicada el 13 de junio de 2026](https://busquedas.elperuano.pe/dispositivo/NL/2525534-1/), creó una entidad gremial autónoma de derecho público interno, sin fines de lucro y con alcance nacional. Su artículo 1 incluye a profesionales egresados de escuelas superiores de formación artística, institutos y universidades en disciplinas como música, danza, artes visuales y escénicas.
+Para entrar había que tener **título profesional o licenciatura** en arte o educación artística. Según las cifras del debate, eso dejaba fuera a la mayoría. Matute citó en el Pleno que el 43,4 % de los trabajadores de la cultura aprendió por tradición familiar o comunal, y el 42 %, por su cuenta.
 
-Entre sus fines figuran defender a sus miembros, supervisar el ejercicio profesional, brindar asesoría y pronunciarse ante actos de censura. Para ingresar exige **título profesional o licenciatura en arte o educación artística**, además de otros requisitos. El [Diario Oficial El Peruano](https://elperuano.pe/noticia/297879-eres-artista-profesional-conoce-la-nueva-ley-que-crea-tu-colegio-profesional) explicó esos alcances al publicarse la norma.
+La ley no precisaba si la colegiatura era obligatoria. La comisión del Senado habló de su [«carácter voluntario»](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-propone-derogar-la-ley-del-colegio-profesional-del-artista-del-peru/), pero el temor de la senadora era que en la práctica se volviera un filtro para conseguir contratos y que la supervisión del ejercicio profesional terminara en censura.
 
-## El antecedente en Diputados
+La norma también le daba al colegio la tarea de defender a sus miembros, asesorarlos y pronunciarse contra la censura, como explicó [El Peruano](https://elperuano.pe/noticia/297879-eres-artista-profesional-conoce-la-nueva-ley-que-crea-tu-colegio-profesional) cuando se publicó.
 
-El [acta oficial de la Cámara de Diputados del 22 de octubre](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/09-0622.oct_.2026-CD.pdf), en su página 64, registra **109 votos favorables** a la propuesta de derogación, sin votos en contra ni abstenciones.
+## Qué cambia para un artista
 
-Ese texto planteaba eliminar la Ley 32645 y dejar sin efecto la conformación y acciones de la comisión organizadora encargada del estatuto y de las primeras elecciones del colegio, además de los actos administrativos ejecutados bajo esa norma. Es el antecedente aprobado por Diputados; debe distinguirse del nuevo acuerdo de comisión en el Senado.
+- Nadie puede exigirle colegiatura del CPAP para contratarlo: esa entidad no existe.
+- No hay una entidad que la reemplace. La ley solo deroga.
 
-![Página64 del acta de Diputados con la votación y el texto de derogación propuesto](/img/uploads/artistas-24nov-acta.jpg "Acta oficial del Pleno de Diputados del 22 de octubre de 2026, página 64. El texto corresponde a una propuesta aprobada en esa cámara, no a una ley de derogación publicada.")
+## Lo que sigue sin resolverse
 
-La discusión afecta al reconocimiento de trayectorias artísticas que se desarrollan dentro y fuera de las instituciones educativas. El seguimiento debe diferenciar **la protección de derechos y la libertad de organización** de los requisitos de acceso a un colegio profesional.
+El consenso fue para borrar una ley, no para mejorar las condiciones de trabajo. En el mismo debate, **Mirtha Vásquez, de Ahora Nación**, pidió seguridad social y pagos dignos. **Hugo Ccahuana, de Juntos por el Perú**, reclamó una vía para que los artistas accedan a un seguro y a una jubilación. Nada de eso está en la Ley 32754.
 
-**Fuentes:** [Congreso, acuerdo del 23 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-propone-derogar-la-ley-del-colegio-profesional-del-artista-del-peru/) · [Ley 32645](https://busquedas.elperuano.pe/dispositivo/NL/2525534-1/) · [Acta oficial de Diputados, página 64](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/09-0622.oct_.2026-CD.pdf) · [El Peruano, explicación de la ley](https://elperuano.pe/noticia/297879-eres-artista-profesional-conoce-la-nueva-ley-que-crea-tu-colegio-profesional).
+**Fuentes:** [Ley 32754](https://busquedas.elperuano.pe/dispositivo/NL/2580518-3) y [Ley 32645](https://busquedas.elperuano.pe/dispositivo/NL/2525534-1/), El Peruano · Congreso: [debate en el Pleno del Senado](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-deroga-ley-de-creacion-del-colegio-profesional-de-artistas-del-peru/) y [dictamen de la comisión](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-propone-derogar-la-ley-del-colegio-profesional-del-artista-del-peru/) · [Acta de Diputados, página 64](https://diputados.congreso.gob.pe/wp-content/uploads/2026/11/09-0622.oct_.2026-CD.pdf) · [Canal N: votación](https://canaln.pe/actualidad/senado-deroga-ley-que-creo-colegio-profesional-artistas-peru-51-votos-favor-n496526) · [El Peruano: fecha del Pleno](https://elperuano.pe/noticia/309858-pleno-del-senado-deroga-ley-que-creo-el-colegio-profesional-de-artistas-del-peru).
 
 **Imágenes:** portada, [Teatro municipal Lima](https://commons.wikimedia.org/wiki/File:Teatro_municipal_Lima.jpg), Gatodemichi / Wikimedia Commons (CC BY-SA 4.0), recortada.

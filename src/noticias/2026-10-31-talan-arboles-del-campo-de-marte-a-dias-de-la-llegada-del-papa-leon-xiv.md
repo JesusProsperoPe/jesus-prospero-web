@@ -3,10 +3,11 @@ title: "Talan árboles del Campo de Marte a días de la llegada del papa León X
 titulo_seo: "Campo de Marte: vecinos denuncian tala de árboles en la obra de la Municipalidad de Lima antes de la visita del papa"
 temas: ["Campo de Marte", "Municipalidad de Lima", "Medio ambiente", "Papa León XIV"]
 date: 2026-10-31T16:00:00.000-05:00
+vencida: true
 resumen: "Vecinos grabaron cómo trabajadores de la obra cortaban y se llevaban cuatro árboles. Uno tenía brotes nuevos. Es el último golpe a un parque que ya perdió decenas de ejemplares en menos de un año."
 imagen: "/img/uploads/campo-de-marte-jardines-2017-4k.jpg"
 imagen_texto: "Jardines y árboles del Campo de Marte, en Jesús María (Lima). Foto de archivo de 2017."
-imagen_fuente: "Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 corto: "campo-de-marte"
 ---

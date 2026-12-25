@@ -6,7 +6,7 @@ temas: ["Elecciones regionales","JNE"]
 resumen: "Se elegirá a gobernadores y vicegobernadores. En cada circunscripción competirán las dos fórmulas más votadas de la primera jornada."
 imagen: "/img/uploads/segunda-vuelta-regional-4k.jpg"
 imagen_texto: "Edificio del Jurado Nacional de Elecciones en Lima."
-imagen_fuente: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0). Foto de archivo, recortada y reducida a 3840 × 2160."
+imagen_fuente: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0), recortada. Foto de archivo."
 vencida: true
 tipo: "Noticia"
 exclusivo: false
@@ -15,7 +15,7 @@ carrusel:
   - titular: "Segunda vuelta regional"
     texto: "El Ejecutivo convocó a votar el domingo 6 de diciembre."
     foto: /img/uploads/segunda-vuelta-regional-4k.jpg
-    foto_texto: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0). Foto de archivo, recortada y reducida a 3840 × 2160."
+    foto_texto: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0), recortada. Foto de archivo."
   - titular: "Quince regiones"
     texto: "El JNE informó al Ejecutivo que requieren una segunda elección."
     foto: /img/uploads/segunda-vuelta-regional-sesion.png
@@ -39,7 +39,7 @@ carrusel:
   - titular: "Cuatro años de mandato"
     texto: "Las autoridades electas asumirán para el período 2027–2030."
     foto: /img/uploads/segunda-vuelta-regional-4k.jpg
-    foto_texto: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0). Foto de archivo, recortada y reducida a 3840 × 2160."
+    foto_texto: "Omar Vega Ramos / Wikimedia Commons (CC BY-SA 4.0), recortada. Foto de archivo."
   - titular: "El JNE solicitó la convocatoria"
     texto: "El decreto cita el informe remitido por el organismo electoral."
     foto: /img/uploads/segunda-vuelta-regional-sesion.png

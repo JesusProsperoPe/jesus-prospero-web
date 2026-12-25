@@ -3,10 +3,11 @@ title: "Gobierno habilita S/1.128 millones: más de la mitad va a personal y obl
 titulo_seo: "DS 268-2026-EF: Gobierno autoriza S/1.128 millones para vivienda, seguridad y otros servicios"
 temas: ["MEF", "El Niño", "Presupuesto público", "Vivienda", "Seguridad ciudadana"]
 date: 2026-11-29T12:35:00-05:00
-resumen: "El decreto beneficia a siete entidades y contempla bonos habitacionales, subvenciones pesqueras y gastos de seguridad. S/623 millones corresponden a personal y obligaciones sociales."
+resumen: "El decreto reparte el dinero entre siete entidades. S/623 millones, el 55,2 %, pagan personal y obligaciones sociales. También hay bonos de vivienda y una subvención para pescadores."
 imagen: /img/uploads/mef-29nov-portada-real.jpg
 imagen_texto: "Edificio del Ministerio de Economía y Finanzas, en el Centro de Lima. Foto de archivo de 2025."
 imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T12:29:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "credito-1128-millones"
@@ -48,9 +49,9 @@ carrusel:
     foto: /img/uploads/mef-29nov-control.jpg
     foto_texto: "Decreto presupuestal firmado por el Ejecutivo. No es un informe de ejecución."
 ---
-**El Gobierno autorizó un crédito suplementario de hasta S/1.128.172.153 para siete entidades nacionales**, con recursos destinados a vivienda, seguridad, respuesta sanitaria, infraestructura y otros servicios. El [Decreto Supremo 268-2026-EF](https://busquedas.elperuano.pe/dispositivo/EX/2579443-1) incorpora los fondos al presupuesto de 2026 y consigna **S/623.077.074 para personal y obligaciones sociales**, aproximadamente el **55,2% del total**.
+**De los S/1.128 millones que el Gobierno sumó al presupuesto de 2026, más de la mitad paga personal y obligaciones sociales: S/623 millones, el 55,2 %.** A la compra de activos, como obras y equipos, van S/140,7 millones, el 12,5 %. Los montos salen del cuadro del [Decreto Supremo 268-2026-EF](https://busquedas.elperuano.pe/dispositivo/EX/2579443-1), que reparte los fondos entre siete entidades. Entre los gastos que lo sustentan hay bonificaciones para policías y militares en zonas de emergencia.
 
-La norma fue publicada en la **edición extraordinaria de El Peruano del viernes 27 de noviembre**. Su difusión periodística se produjo también el sábado, como muestran [Gestión](https://gestion.pe/economia/gobierno-autoriza-credito-suplementario-de-s1154-millones-para-atender-efectos-de-el-nino-noticia/) y [Andina](https://andina.pe/agencia/noticia-mef-autoriza-creditos-suplementarios-y-transferencias-mas-s-1154-millones-1101830.aspx). La fecha de publicación se verifica en el registro oficial y en el propio documento.
+La norma salió en la **edición extraordinaria de El Peruano del viernes 27 de noviembre**. [Gestión](https://gestion.pe/economia/gobierno-autoriza-credito-suplementario-de-s1154-millones-para-atender-efectos-de-el-nino-noticia/) presentó el crédito, sumado a otras transferencias, como dinero para atender los efectos de El Niño. El detalle del decreto muestra que financia bastante más.
 
 ## Qué entidades reciben financiamiento
 
@@ -58,24 +59,24 @@ El artículo primero comprende a los ministerios del **Interior, Defensa y Vivie
 
 Los considerandos identifican finalidades diferentes. Interior solicitó recursos para bonificaciones por alto riesgo de vida del personal policial desplegado en zonas de emergencia. Defensa incluyó bonificaciones del Ejército, atención sanitaria de Cosale y participación militar en la custodia de locales y material de la segunda elección regional.
 
-Por ello, el crédito no debe leerse como una bolsa dedicada únicamente a construir obras o exclusivamente a atender inundaciones. También financia obligaciones de personal y continuidad de servicios.
+El Ministerio Público recibe dinero para la lucha contra el crimen, y el Reniec, para que sus servicios no se detengan. ANIN financiará cuatro proyectos de inversión. **El decreto no dice cuánto le toca a cada entidad**: remite a un anexo en la web del MEF.
 
-![Página del decreto con las finalidades de financiamiento, el total autorizado y la clasificación del gasto](/img/uploads/mef-29nov-montos.jpg "Decreto Supremo 268-2026-EF, Normas Legales, edición extraordinaria de El Peruano del 27 de noviembre de 2026, página 8. El cuadro distingue las categorías del gasto. Reproducción de un documento oficial público.")
+![Página del decreto con las finalidades de financiamiento, el total autorizado y la clasificación del gasto](/img/uploads/mef-29nov-montos.jpg "Decreto Supremo 268-2026-EF, Normas Legales, edición extraordinaria de El Peruano del 27 de noviembre de 2026, página 8. Texto oficial.")
 
 ## Cómo se distribuye por categoría de gasto
 
 El cuadro del [decreto](https://busquedas.elperuano.pe/dispositivo/EX/2579443-1) presenta esta composición:
 
-| Categoría | Monto autorizado |
-|---|---:|
-| Personal y obligaciones sociales | S/623.077.074 |
-| Bienes y servicios | S/119.413.557 |
-| Otros gastos | S/45.012.000 |
-| Donaciones y transferencias —gasto de capital— | S/200.000.000 |
-| Adquisición de activos no financieros | S/140.669.522 |
-| **Total** | **S/1.128.172.153** |
+| Categoría | Monto autorizado | Parte del total |
+|---|---:|---:|
+| Personal y obligaciones sociales | S/623.077.074 | 55,2 % |
+| Bienes y servicios | S/119.413.557 | 10,6 % |
+| Otros gastos | S/45.012.000 | 4,0 % |
+| Donaciones y transferencias —gasto de capital— | S/200.000.000 | 17,7 % |
+| Adquisición de activos no financieros | S/140.669.522 | 12,5 % |
+| **Total** | **S/1.128.172.153** | **100 %** |
 
-El porcentaje de 55,2% es un cálculo sobre esos importes.
+Los porcentajes son un cálculo nuestro sobre esos importes.
 
 ## Vivienda y pesca: apoyos con destinos específicos
 
@@ -83,15 +84,13 @@ Para Vivienda, el sustento menciona el **Bono Familiar Habitacional** en constru
 
 En el caso de Fondepes, contempla la **primera armada de la subvención para pescadores artesanales** comprendidos en el padrón previsto por los artículos 11 y 12 del Decreto de Urgencia 019-2026, junto con los gastos necesarios para implementarla.
 
-Esos destinos no convierten el decreto en un bono general de libre acceso para toda persona afectada por las lluvias. El financiamiento está vinculado a programas y finalidades determinados.
+Si usted fue afectado por las lluvias, las ayudas directas van por otras normas: el [bono FEN de S/200 y el de S/500 para damnificados](/noticias/2026-12-07-bono-fen-200-requisitos/).
 
-![Fragmento del decreto que establece la limitación al uso de los recursos y muestra las firmas del Ejecutivo](/img/uploads/mef-29nov-control.jpg "DS 268-2026-EF, fragmento de la columna izquierda de la página 9 de la edición extraordinaria de El Peruano del 27 de noviembre. Incluye el artículo tercero y las firmas del Ejecutivo. Recorte documental; el original completo está enlazado.")
+![Fragmento del decreto que establece la limitación al uso de los recursos y muestra las firmas del Ejecutivo](/img/uploads/mef-29nov-control.jpg "DS 268-2026-EF, página 9 de El Peruano, 27 de noviembre. Artículo tercero y firmas. Texto oficial.")
 
-## El control pendiente es sobre la ejecución
+## Qué prohíbe el decreto
 
 Los titulares de las entidades deben aprobar la desagregación de los recursos dentro de los cinco días calendario de vigencia del dispositivo. El artículo tercero prohíbe, bajo responsabilidad, destinarlos a fines distintos de los autorizados.
-
- Para evaluar la respuesta del Gobierno de Keiko Fujimori será necesario comprobar cuánto se ejecuta, a quién llega y con qué resultados.
 
 **Fuentes:** [DS 268-2026-EF: texto y fecha oficial](https://busquedas.elperuano.pe/dispositivo/EX/2579443-1) · [PDF oficial, páginas 7-9](https://busquedas.elperuano.pe/api/archivo/file/1BAsnT5WKFuBn6Hkw4DhGa/*/2579443-1.PDF) · [Gestión: cobertura del crédito y otras medidas](https://gestion.pe/economia/gobierno-autoriza-credito-suplementario-de-s1154-millones-para-atender-efectos-de-el-nino-noticia/) · [Andina: entidades y finalidades](https://andina.pe/agencia/noticia-mef-autoriza-creditos-suplementarios-y-transferencias-mas-s-1154-millones-1101830.aspx).
 

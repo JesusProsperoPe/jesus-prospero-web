@@ -30,4 +30,4 @@ Y la pregunta es simple. **¿Quiénes fueron?**
 **Si la reunión fue para algo bueno, no debería costar nada decir los nombres.** Los propios asistentes podrían contarlo en su próximo en vivo, entre un saludo a Huancayo y un "denle like". Lo raro sería que los mismos que se ganan la vida opinando de todo justo de esto prefieran no opinar.
 
 
-**Procedencia de la portada:** [Luis Galarreta, archivo de 2010](https://commons.wikimedia.org/wiki/File:Luis_Galarreta.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). No corresponde a la reunión de San Borja.
+**Imagen de portada:** [Luis Galarreta, archivo de 2010](https://commons.wikimedia.org/wiki/File:Luis_Galarreta.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). No corresponde a la reunión de San Borja.

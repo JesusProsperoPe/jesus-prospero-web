@@ -52,4 +52,4 @@ El Gobierno ya tiene las facultades. Ojalá las use bien y pronto. **Porque el p
 **Fuentes:** [Texto oficial de la Ley 32743](https://busquedas.elperuano.pe/dispositivo/EX/2567343-1) · [La República, 31 de octubre de 2026](https://larepublica.pe/amp/politica/2026/10/31/gobierno-presiono-por-facultades-pero-aun-no-presenta-decretos-urgencia-sobre-materias-aprobadas-hnews-1312080) · [El Comercio, 26 de octubre de 2026](https://elcomercio.pe/politica/gobierno/ministro-marco-vinelli-sobre-facultades-legislativas-delegadas-en-dos-a-tres-semanas-empiezan-a-salir-los-decretos-legislativos-ultimas-apuesplan-noticia/).
 
 
-**Procedencia de la portada:** Fotografía oficial del 7 de octubre de 2026 ya acreditada en el cuerpo de esta publicación. El contexto se identifica como archivo; no se agregan colegios, relojes ni documentos a la escena.
+**Imagen de portada:** Fotografía oficial del 7 de octubre de 2026 ya acreditada en el cuerpo de esta publicación. El contexto se identifica como archivo; no se agregan colegios, relojes ni documentos a la escena.

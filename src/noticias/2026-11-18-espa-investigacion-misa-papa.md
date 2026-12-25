@@ -7,6 +7,7 @@ resumen: "«Siempre tiene que haber responsables», dijo el canciller desde la c
 imagen: /img/uploads/espa-apec-portada-4k.jpg
 imagen_texto: "El canciller Carlos Espá durante su enlace desde la cumbre APEC 2026 en China."
 imagen_fuente: "Captura del enlace desde la cumbre APEC 2026."
+nota_actual: "/noticias/2026-12-02-espa-disculpas-contratos/"
 tipo: Noticia
 exclusivo: false
 corto: "espa-misa-papa"

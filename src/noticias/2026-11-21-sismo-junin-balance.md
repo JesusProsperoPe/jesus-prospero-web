@@ -7,6 +7,7 @@ resumen: "El balance oficial de las 8:20 a. m. registra la mayor parte de los da
 imagen: /img/uploads/sismo-junin-21nov-portada-4k.jpg
 imagen_texto: "Plaza Libertad de la ciudad de Junín. Fotografía de archivo; no muestra el sismo ni los daños reportados."
 imagen_fuente: "Foto: CRICOBA7 / Wikimedia Commons (CC BY 3.0)."
+nota_actual: "/noticias/2026-11-23-sismos-emergencia-22-distritos/"
 tipo: Noticia
 exclusivo: false
 corto: "sismo-junin-balance"
@@ -75,10 +76,10 @@ De acuerdo con los parámetros del IGP reproducidos en la primera página del re
 
 El mismo documento incorpora otro evento: el **21 de noviembre a las 00:12:03** se registró un sismo de **magnitud 5,0**, con la misma referencia de 30 kilómetros al noroeste de Junín, profundidad de 127 kilómetros e intensidad III en esa localidad. El [reporte 2026-0819 del Centro Sismológico Nacional](https://censis.igp.gob.pe/evento/2026-0819) identifica ese segundo movimiento. La magnitud de este evento no reemplaza ni corrige la del sismo de la noche anterior: son registros distintos.
 
-![Identificación y parámetros de los dos sismos en el documento oficial del COEN](/img/uploads/sismo-junin-21nov-parametros.jpg "Reporte complementario 16249 del COEN-Indeci, página 1. Incluye los parámetros de los reportes IGP 818 y 819. Recorte documental de texto oficial, sin reconstrucción ni edición generativa.")
+![Identificación y parámetros de los dos sismos en el documento oficial del COEN](/img/uploads/sismo-junin-21nov-parametros.jpg "Reporte complementario 16249 del COEN-Indeci, página 1. Incluye los parámetros de los reportes IGP 818 y 819.")
 
-Las cifras de esta nota corresponden al balance oficial de las 8:20 a. m. Para las familias y los servicios públicos afectados, la evaluación de necesidades sigue siendo el paso pendiente para precisar el alcance de los daños y la asistencia requerida.
+Las cifras de esta nota corresponden al balance oficial de las 8:20 a. m.
 
-**Portada:** [Plaza Libertad, CRICOBA7 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PLAZA_LIBERTAD_-_panoramio.jpg), bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Fotografía de archivo recortada y ampliada para la exportación 4K; no documenta el sismo ni sus consecuencias. Las imágenes interiores son reproducciones del reporte administrativo oficial del COEN-Indeci, enlazado a continuación.
+**Portada:** [Plaza Libertad, CRICOBA7 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:PLAZA_LIBERTAD_-_panoramio.jpg), bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Foto de archivo. Las imágenes interiores son reproducciones del reporte administrativo oficial del COEN-Indeci, enlazado a continuación.
 
 **Fuentes:** [COEN-Indeci: reporte complementario 16249, 21 de noviembre, 8:20 a. m.](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16249-21NOV2026-SISMO-DE-M-6.7-CON-EPICENTRO-EN-JUN%C3%8DN-JUNIN-3.pdf) · [IGP-Censis: evento 2026-0819](https://censis.igp.gob.pe/evento/2026-0819) · [Exitosa: entrevista al jefe del Indeci](https://www.exitosanoticias.pe/actualidad/sismo-67-junin-deja-15-heridos-mas-120-viviendas-afectadas-nuevo-balance-indeci-n188694) · [EFE, vía ABC: balance de heridos](https://www.abc.com.py/internacionales/2026/11/21/al-menos-15-personas-resultaron-heridas-tras-el-sismo-de-magnitud-67-del-viernes-en-peru/).

@@ -7,6 +7,7 @@ resumen: "Juntos por el Perú presentó una moción para crear una comisión inv
 imagen: /img/uploads/mocion-cerimedo-portada-documento.jpg
 imagen_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
 imagen_fuente: "Documento del Congreso de la República (copia con marca de agua de Epicentro)."
+nota_actual: "/noticias/2026-11-12-audios-cerimedo-todas-las-actas-onpe/"
 tipo: Noticia
 exclusivo: false
 corto: "comision-cerimedo"
@@ -62,11 +63,11 @@ La moción llega en el momento de mayor presión sobre el operador argentino. El
 
 En el audio, la voz atribuida a Cerimedo asegura que Keiko "ganó con los votos del extranjero" y afirma que le prestó a su equipo "un sistema de votación, el conteo de votos que tenemos con inteligencia artificial". En otro tramo, Paz le pregunta cuándo debería escribirle a Keiko. "En los privados se lo puedes mandar", le responde.
 
-La grabación choca con la versión de la presidenta, que en septiembre aseguró que Cerimedo "no ha participado en nuestra campaña electoral, ni en primera ni en segunda vuelta" y negó cualquier relación con él.
+La grabación choca con la versión de Keiko Fujimori, que en septiembre aseguró que Cerimedo "no ha participado en nuestra campaña electoral, ni en primera ni en segunda vuelta" y negó cualquier relación con él.
 
 ## Lo que se quiere investigar
 
-Juntos por el Perú ya había planteado una comisión similar en septiembre, con el respaldo del diputado Víctor Piñán, de la bancada Obras. Aquella propuesta se apoyaba en tres hechos. Los registros de Migraciones muestran que **Cerimedo ingresó cuatro veces al Perú**, la última coincidiendo con la juramentación de Keiko el 28 de julio. Se conocen además sus contactos con dos asesores de la presidenta, Carlos Díaz-Rosillo y Damián Valenzuela. Y está su presunto vínculo con la compra del dominio "Ojo de Cóndor", una plataforma presentada como conteo paralelo al de la ONPE.
+Juntos por el Perú ya había planteado una comisión similar en septiembre, con el respaldo del diputado Víctor Piñán, de la bancada Obras. Aquella propuesta se apoyaba en tres hechos. Los registros de Migraciones muestran que **Cerimedo ingresó cuatro veces al Perú**, la última coincidiendo con la juramentación de Keiko el 28 de julio. Se conocen además sus contactos con dos asesores de Fujimori, Carlos Díaz-Rosillo y Damián Valenzuela. Y está su presunto vínculo con la compra del dominio "Ojo de Cóndor", una plataforma presentada como conteo paralelo al de la ONPE.
 
 Si la comisión se aprueba, podrá citar testigos, levantar el secreto bancario y tributario y pedir información a Migraciones, el JNE, la ONPE, el Reniec y la Unidad de Inteligencia Financiera.
 

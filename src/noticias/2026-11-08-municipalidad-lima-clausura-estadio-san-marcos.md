@@ -1,12 +1,13 @@
 ---
 title: "Municipalidad de Lima clausura el Estadio de San Marcos por \"perturbar la tranquilidad de los vecinos\""
-titulo_seo: "Clausuran el Estadio San Marcos: qué pasa con los conciertos de The Strokes, Agua Marina y Robbie Williams"
+titulo_seo: "Clausura del Estadio San Marcos: qué pasó con los conciertos de The Strokes y Robbie Williams"
 temas: ["Municipalidad de Lima", "Renovación Popular", "San Marcos"]
 date: 2026-11-08T14:00:00-05:00
-resumen: "Una inspección de 18 minutos bastó para cerrar el estadio de la universidad pública y dejar en duda los conciertos de The Strokes, Agua Marina y Robbie Williams."
+resumen: "Una inspección de 18 minutos bastó para cerrar el estadio de la universidad pública. Menos de dos semanas después, The Strokes tocó ahí con entradas agotadas. No encontramos publicada la resolución que levantó la clausura."
 imagen: "/img/uploads/estadio-san-marcos-tribunas-2019.jpg"
 imagen_texto: "El Estadio de la Universidad Nacional Mayor de San Marcos durante un partido de fútbol en 2019. Foto de archivo."
-imagen_fuente: "Foto: Marco Carrasco / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9."
+imagen_fuente: "Foto: Marco Carrasco / Wikimedia Commons (CC BY-SA 4.0), recortada."
+actualizado: 2026-12-25T12:36:43-05:00
 tipo: Noticia
 exclusivo: false
 corto: "san-marcos-clausura"
@@ -29,7 +30,7 @@ carrusel:
     foto: /img/uploads/estadio-san-marcos-tribunas-2019.jpg
     foto_texto: "Estadio de San Marcos, 2019. Marco Carrasco / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "**Agua Marina** y **Robbie Williams** también"
-    texto: "El 28 de noviembre y el 12 de diciembre. Hasta ahora, ninguno se ha cancelado."
+    texto: "El 28 de noviembre y el 12 de diciembre. Los dos conciertos se hicieron."
     foto: /img/uploads/estadio-san-marcos-tribunas-2019.jpg
     foto_texto: "Estadio de San Marcos, 2019. Marco Carrasco / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "Acta N.° **0002336**"
@@ -44,12 +45,14 @@ carrusel:
     texto: "Así calificó la rectora Jeri Ramón aquella clausura de 2023."
     foto: /img/uploads/estadio-san-marcos-tribunas-2019.jpg
     foto_texto: "Estadio de San Marcos, 2019. Marco Carrasco / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "**¿Reabrirá** antes del 20 de noviembre?"
-    texto: "Todo depende de que San Marcos y la Municipalidad se pongan de acuerdo."
+  - titular: "Dos semanas después, **concierto lleno**"
+    texto: "The Strokes tocó ahí con entradas agotadas."
     foto: /img/uploads/estadio-san-marcos-puerta-clausurada.jpg
     foto_texto: "Puerta del estadio de San Marcos con los carteles de clausura, 8 de noviembre de 2026."
 ---
-El Estadio de la Universidad Nacional Mayor de San Marcos quedó cerrado. Este domingo 8 de noviembre, la Gerencia de Fiscalización y Control de la Municipalidad de Lima **ejecutó la clausura temporal del recinto** para cualquier evento deportivo o artístico, **un día después del concierto que ofrecieron Juan Luis Guerra y Carlos Vives**.
+La clausura del estadio de San Marcos no frenó ninguno de los tres conciertos que quedaron en duda: The Strokes tocó ahí el fin de semana del 20 de noviembre [con entradas agotadas](https://larepublica.pe/entretenimiento/2026/11/23/contrastes-en-una-semana-cargada-de-musica-656052), Agua Marina llenó el estadio [el 28 de noviembre](https://www.infobae.com/peru/2026/11/30/agua-marina-y-el-reencuentro-con-su-publico-tras-un-ano-de-pausa-asi-fue-el-regreso-de-los-hermanos-quiroga-a-los-escenarios/) y Robbie Williams se presentó [el 12 de diciembre](https://caretas.pe/ellosellas/robbie-williams-sorprende-en-concierto-de-lima-con-guino-musical-de-libido/). **No encontramos publicada la resolución que levantó la medida** ni qué corrigió la universidad para conseguirlo.
+
+El cierre había sido fulminante. El domingo 8 de noviembre, la Gerencia de Fiscalización y Control de la Municipalidad de Lima **ejecutó la clausura temporal del recinto** para cualquier evento deportivo o artístico, **un día después del concierto que ofrecieron Juan Luis Guerra y Carlos Vives**.
 
 En la puerta del estadio quedaron pegados los carteles rojos de "CLAUSURADO". El motivo escrito a mano es "**por perturbar tranquilidad de los vecinos**". La medida se sustenta en el Acta de Clausura Temporal N.° 0002336 y en la Ley N.° 31914.
 
@@ -65,11 +68,11 @@ De acuerdo con Infobae, el acta también menciona que la universidad no cumplió
 
 **La inspección duró apenas 18 minutos**, de 9:54 a 10:12 de la mañana. El representante del estadio no firmó el acta, donde figura como "No se identificó".
 
-## Los conciertos en riesgo
+## Los conciertos que quedaron en duda
 
-La clausura deja en incertidumbre la agenda de espectáculos del estadio. **The Strokes tienen previsto presentarse el viernes 20 de noviembre**, Agua Marina el sábado 28 y Robbie Williams el sábado 12 de diciembre, en una fecha reprogramada. **Hasta el momento ninguno ha sido cancelado**.
+La clausura puso en incertidumbre tres fechas: The Strokes, el viernes 20 de noviembre; Agua Marina, el sábado 28; y Robbie Williams, el sábado 12 de diciembre, en una fecha reprogramada. **Las tres se realizaron en San Marcos.** La de Agua Marina fue con lleno total, según [Infobae](https://www.infobae.com/peru/2026/11/30/agua-marina-y-el-reencuentro-con-su-publico-tras-un-ano-de-pausa-asi-fue-el-regreso-de-los-hermanos-quiroga-a-los-escenarios/).
 
-La Municipalidad exhortó a San Marcos a subsanar las observaciones para que la medida se levante "en el más breve plazo" y envió un mensaje de tranquilidad a promotores, empresarios y artistas, a quienes prometió facilidades para los próximos eventos. Hasta el cierre de esta nota, la universidad no se había pronunciado.
+La Municipalidad exhortó a San Marcos a subsanar las observaciones para que la medida se levante "en el más breve plazo" y envió un mensaje de tranquilidad a promotores, empresarios y artistas, a quienes prometió facilidades para los próximos eventos. El 8 de noviembre la universidad no se había pronunciado.
 
 ## No es la primera vez
 
@@ -77,6 +80,6 @@ La historia se repite. **En septiembre de 2023**, durante la gestión de Rafael 
 
 Hoy la Municipalidad está a cargo de **Renzo Reggiardo**, también de Renovación Popular, cuya gestión ya había clausurado y multado antes al Estadio Nacional.
 
-El cierre vuelve a enfrentar a la Municipalidad de Lima con la universidad pública más antigua de América. Los reclamos por ruido y desorden de los vecinos son legítimos, pero una inspección de menos de 20 minutos, a días de conciertos con miles de entradas vendidas, abre dudas sobre la forma en que se tomó la decisión. Ahora todo dependerá de la rapidez con que San Marcos y la comuna logren ponerse de acuerdo antes del 20 de noviembre.
+Los reclamos de los vecinos por ruido y desorden son legítimos. Por eso importa saber qué se corrigió: la Municipalidad cerró el estadio en 18 minutos, con miles de entradas vendidas, y en menos de dos semanas el local volvió a recibir un concierto lleno. El sustento de la reapertura no aparece en lo que pudimos revisar.
 
-**Fuentes:** [Infobae](https://www.infobae.com/peru/2026/11/08/municipalidad-de-lima-clausura-el-estadio-san-marcos-por-incumplimientos-y-exige-a-la-universidad-subsanar-las-observaciones-para-reabrirlo/) · [RPP](https://rpp.pe/lima/actualidad/municipalidad-de-lima-clausura-temporalmente-el-estadio-de-san-marcos-noticia-1716691) · Comunicado de la Municipalidad de Lima del 8 de noviembre de 2026
+**Fuentes:** [Infobae](https://www.infobae.com/peru/2026/11/08/municipalidad-de-lima-clausura-el-estadio-san-marcos-por-incumplimientos-y-exige-a-la-universidad-subsanar-las-observaciones-para-reabrirlo/) · [RPP](https://rpp.pe/lima/actualidad/municipalidad-de-lima-clausura-temporalmente-el-estadio-de-san-marcos-noticia-1716691) · Comunicado de la Municipalidad de Lima del 8 de noviembre de 2026 · [La República: The Strokes en San Marcos](https://larepublica.pe/entretenimiento/2026/11/23/contrastes-en-una-semana-cargada-de-musica-656052) · [Caretas: Robbie Williams en San Marcos](https://caretas.pe/ellosellas/robbie-williams-sorprende-en-concierto-de-lima-con-guino-musical-de-libido/)

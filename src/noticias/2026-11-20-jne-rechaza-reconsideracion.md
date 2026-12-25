@@ -7,6 +7,7 @@ resumen: "El tribunal declaró improcedente el pedido y archivó el expediente. 
 imagen: /img/uploads/jne-20nov-portada.jpg
 imagen_texto: "Sede del Jurado Nacional de Elecciones en Lima, en una fotografía de archivo."
 imagen_fuente: "Foto: Omar Vega Ramos (Ovruni) / Wikimedia Commons (CC BY-SA 4.0). Recorte horizontal."
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 tipo: Noticia
 exclusivo: false
 corto: "jne-rechaza-reconsideracion"

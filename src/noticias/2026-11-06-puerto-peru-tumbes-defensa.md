@@ -6,7 +6,7 @@ date: 2026-11-06T19:02:00-05:00
 resumen: "El 6 de noviembre, Keiko Fujimori prometió enviar técnicos en una semana para decidir entre una obra y la reubicación. Dos semanas después el río volvió a inundar Puerto Perú. No ubicamos la evaluación ni un terreno."
 imagen: "/img/uploads/tumbes-ribera-desborde-2012-4k.jpg"
 imagen_texto: "Vecinos en la ribera del río Tumbes durante una visita a zonas afectadas por su desborde, en marzo de 2012. Foto de archivo."
-imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0), recortada."
 actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false

@@ -1,12 +1,13 @@
 ---
-title: "Trujillo, Virú y Chepén: Gobierno prolonga 60 días la emergencia desde hoy"
-titulo_seo: "Estado de emergencia en Trujillo, Virú y Chepén desde el 22 de noviembre: restricciones y mando policial"
-temas: ["La Libertad", "Seguridad ciudadana", "Gobierno", "Derechos fundamentales"]
+title: "Estados de emergencia por seguridad: qué zonas siguen, cuándo vence cada decreto y qué no se publica"
+titulo_seo: "Estado de emergencia en Trujillo, Virú, Chepén, Pataz, Loreto, Lima y más: lista de zonas y fecha de vencimiento"
+temas: ["Estado de emergencia", "Seguridad ciudadana", "La Libertad", "Pataz", "Loreto", "Senado"]
 date: 2026-11-22T07:48:59.000-05:00
-resumen: "La Policía conserva el control del orden interno con apoyo militar. El decreto mantiene restricciones a derechos y exige un informe final de resultados al concluir la prórroga."
+resumen: "Doce decretos, sus zonas y su fecha final en una tabla. Putumayo y Mariscal Ramón Castilla suman 24 decretos desde febrero de 2023. En Trujillo, los informes policiales que sustentan la prórroga son reservados."
 imagen: /img/uploads/emergencia-libertad-22nov-portada-4k.jpg
 imagen_texto: "Encabezado del Decreto Supremo 154-2026-PCM, que prorroga la emergencia en tres provincias de La Libertad."
-imagen_fuente: "Fuente: El Peruano, 21 de noviembre de 2026, página 22. Recorte de texto legal de dominio público, renderizado desde PDF y exportado a 3840 × 2160; no es una fotografía."
+imagen_fuente: "Fuente: El Peruano, 21 de noviembre de 2026, página 22. Texto oficial."
+actualizado: 2026-12-25T12:38:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "emergencia-libertad-60-dias"
@@ -48,36 +49,73 @@ carrusel:
     foto: /img/uploads/emergencia-libertad-22nov-derechos.jpg
     foto_texto: "Artículo 4: obligación de consolidar resultados."
 ---
-Desde este **domingo 22 de noviembre**, las provincias de **Trujillo, Virú y Chepén**, en La Libertad, continúan bajo estado de emergencia por otros **60 días calendario**. El Gobierno publicó la prórroga el sábado 21 mediante el [Decreto Supremo 154-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2577205-3).
+**Putumayo y Mariscal Ramón Castilla, en la frontera de Loreto, suman 24 decretos de emergencia desde febrero de 2023.** El último, de diciembre, añade otros 60 días. La cuenta sale de los antecedentes que cita el propio [Decreto Supremo 156-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2579916-1): dos declaratorias y 22 prórrogas, con apenas unos días de corte entre una serie y otra.
 
-La **Policía Nacional mantiene el control del orden interno**, con acciones de apoyo de las Fuerzas Armadas. La medida prolonga las restricciones a derechos constitucionales y dispone que, al finalizar este periodo, las autoridades operativas presenten un balance de resultados.
+No es la única zona donde la excepción se volvió costumbre. Reunimos los decretos vigentes por criminalidad, minería ilegal y seguridad en penales.
 
-## Qué cambia para la población
+## Qué zonas están en emergencia y hasta cuándo
 
-El artículo 2 mantiene el régimen de restricción o suspensión del ejercicio de los derechos a la **inviolabilidad del domicilio, libertad de tránsito, libertad de reunión y libertad y seguridad personales** en las tres provincias. Su alcance importa tanto para quienes trabajan y se desplazan a diario como para quienes organizan actividades colectivas.
+| Zona | Decreto | Desde | Se cumple |
+|---|---|---|---|
+| Cinco penales y 200 metros alrededor | [DS 148](https://busquedas.elperuano.pe/dispositivo/NL/2571017-3) | 5 de noviembre | 3 de enero |
+| Pisco y San Andrés (Ica) | [DS 151](https://busquedas.elperuano.pe/dispositivo/NL/2574991-1) | 19 de noviembre | 17 de enero |
+| Doce distritos y ocho centros poblados del Vraem (Ayacucho, Huancavelica, Cusco y Junín), más las franjas del gas de Camisea y del río Ene | [DS 152](https://busquedas.elperuano.pe/dispositivo/NL/2576697-1) | 22 de noviembre | 20 de enero |
+| Trujillo, Virú y Chepén (La Libertad) | [DS 154](https://busquedas.elperuano.pe/dispositivo/NL/2577205-3) | 22 de noviembre | 20 de enero |
+| Provincias de Tumbes y Zarumilla (Tumbes) | [DS 153](https://busquedas.elperuano.pe/dispositivo/NL/2576697-2) | 24 de noviembre | 22 de enero |
+| Pataz (La Libertad) | [DS 157](https://busquedas.elperuano.pe/dispositivo/NL/2579916-2) | 2 de diciembre | 30 de enero |
+| Putumayo, Mariscal Ramón Castilla, Torres Causana y Napo (Loreto) | [DS 156](https://busquedas.elperuano.pe/dispositivo/NL/2579916-1) | 2 de diciembre | 30 de enero |
+| Lima Metropolitana y Callao | [DS 163](https://busquedas.elperuano.pe/dispositivo/NL/2585817-2) | 27 de diciembre | 24 de febrero |
+| Seis distritos de Tambopata y Manu (Madre de Dios) y diez distritos de Cajamarca | [DS 162](https://busquedas.elperuano.pe/dispositivo/NL/2585817-1) y [DS 164](https://busquedas.elperuano.pe/dispositivo/NL/2585817-3) | 27 de diciembre | 24 de febrero |
+| Distritos de Satipo (Junín), La Convención (Cusco) y La Mar (Ayacucho) | [DS 165](https://busquedas.elperuano.pe/dispositivo/NL/2585817-4) | 4 de enero | 4 de marzo |
+| Piura, Castilla, Veintiséis de Octubre, Catacaos, Sullana y Bellavista; provincias de Paita y Talara | [DS 166](https://busquedas.elperuano.pe/dispositivo/NL/2585817-5) | 4 de enero | 4 de marzo |
 
-La intervención policial y militar debe sujetarse a las normas sobre uso de la fuerza citadas en el artículo 3. Este también remite al protocolo estatal para intervenciones, detenciones y retenciones de mujeres y personas en condición de vulnerabilidad.
+**En Pataz, Loreto y las zonas del DS 152 en el Vraem, el orden interno lo controlan las Fuerzas Armadas.** En las demás zonas, la Policía, con apoyo militar.
 
-![Artículo 1 sobre los 60 días de prórroga y el control policial](/img/uploads/emergencia-libertad-22nov-vigencia.jpg "Artículo 1 del DS 154-2026-PCM. El Peruano, 21 de noviembre de 2026, página 23. Recorte del texto legal oficial de dominio público.")
+Todos los decretos son de 2026 y duran 60 días calendario. La fecha final es un cálculo nuestro, contando el día de inicio. Las filas que empiezan el 27 de diciembre y el 4 de enero son prórrogas: esas zonas ya estaban en emergencia. La lista es la que encontramos hasta el 25 de diciembre, podría faltar alguna norma, y deja fuera las emergencias por lluvias, sismos y salud.
 
-El medio regional [Macronorte](https://macronorte.pe/2026/11/21/gobierno-amplia-por-60-dias-el-estado-de-emergencia-en-tres-provincias-de-la-libertad/) también informó sobre la extensión y la continuidad del mando policial. La norma dispone que la PNP determine las zonas de intervención con información de inteligencia, estadísticas, indicadores y mapas del delito, entre otras herramientas.
+El detalle de Lima está en [esta nota](/noticias/2026-12-13-emergencia-lima-callao/), y el de Ica, en [la de Pisco](/noticias/2026-11-12-pisco-emergencia/).
 
-## Otra extensión y un comando policial-militar
+## La Libertad: diez meses, cinco decretos
 
-Los antecedentes del decreto recuerdan que la emergencia se declaró en marzo para Trujillo y Virú y se extendió a Chepén en mayo. Después hubo prórrogas para las tres provincias desde julio y septiembre. La decisión de este fin de semana prolonga, por tanto, un régimen de excepción que ya estaba vigente.
+| Publicación | Norma | Alcance |
+|---|---|---|
+| 26 de marzo | DS 041-2026-PCM | Trujillo y Virú |
+| 22 de mayo | DS 078-2026-PCM | Prórroga; se suma Chepén |
+| 23 de julio | DS 109-2026-PCM | Las tres provincias |
+| 19 de setiembre | DS 134-2026-PCM | Las tres provincias |
+| 21 de noviembre | [DS 154-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2577205-3) | Las tres provincias |
 
-La disposición modificatoria también regula el **Comando Unificado PNP-FFAA contra el Crimen Organizado** como una fuerza de tareas temporal, funcional y focalizada. Su conducción operativa corresponde a la Policía, mientras las Fuerzas Armadas aportan inteligencia, soporte logístico, transporte, tecnología y despliegue territorial dentro del marco legal señalado.
+**El decreto de noviembre no publica un solo resultado.** Cita dos informes policiales, ambos clasificados como reservados. Lo que sí ordena es un informe final: el comando a cargo debe entregarlo al ministro del Interior en los cinco días hábiles posteriores al término de la prórroga, y de ahí pasa a la Presidencia con recomendaciones.
 
-El texto explica que la finalidad es continuar las acciones frente a la criminalidad y otras situaciones de violencia. Los considerandos citan dos informes policiales clasificados como reservados para sustentar la solicitud de prórroga. Esa referencia no permite conocer, a partir del decreto publicado, todos los datos que contienen dichos informes.
+![Artículo 1 sobre los 60 días de prórroga y el control policial](/img/uploads/emergencia-libertad-22nov-vigencia.jpg "Artículo 1 del DS 154-2026-PCM. El Peruano, 21 de noviembre de 2026, página 23. Texto oficial.")
 
-## Qué resultados deben entregar
+Hay números, pero en otra parte. El Observatorio del Ministerio del Interior cuenta, hasta setiembre de 2026, **72 homicidios en Trujillo, 25 en Pataz, 23 en Chepén y 14 en Virú**, según [PerúCheck](https://elbuho.pe/?p=441691). En toda la región hubo 122 en el primer semestre, contra 144 en el mismo periodo de 2025, dijo un funcionario del gobierno regional a [Correo](https://diariocorreo.pe/edicion/la-libertad/hubo-122-asesinatos-durante-el-primer-semestre-en-la-libertad-noticia/). Esa baja abarca meses con y sin emergencia, y el decreto no la usa como argumento.
 
-El artículo 4 obliga al **Comando de Coordinación Operativa Unificada** a presentar al titular del Ministerio del Interior, por medio de la Comandancia General de la PNP, un informe final que consolide los resultados obtenidos. El plazo es de **cinco días hábiles después del término de la prórroga**. El documento debe elevarse luego a la Presidencia de la República con recomendaciones.
+## Pataz: militares al mando y toque de queda
 
-![Continuación del artículo 2 y artículos sobre intervención, informe y financiamiento](/img/uploads/emergencia-libertad-22nov-derechos.jpg "DS 154-2026-PCM, página 23: continuación del artículo 2 y artículos 3, 4 y 5. Fuente: El Peruano. Recorte documental de texto legal de dominio público.")
+En Pataz mandan las Fuerzas Armadas, con apoyo policial. El [DS 157-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2579916-2) mantiene la inmovilización obligatoria **de 10 de la noche a 5 de la mañana en el distrito de Pataz**, no en toda la provincia. Se exceptúan salud, farmacias, servicios básicos y emergencias médicas, entre otros. Es la sexta prórroga de una declaratoria de diciembre de 2025.
 
- Evaluar su eficacia requiere contrastar resultados, el efecto sobre la seguridad cotidiana de la población y el respeto de los derechos durante las intervenciones. La obligación de entregar ese informe constituye un punto concreto para exigir rendición de cuentas al Ejecutivo.
+El decreto de Loreto no fija toque de queda. En ambos casos, el informe final también va al Congreso.
 
-El decreto fue suscrito el 20 de noviembre por **Luis Galarreta, encargado del despacho presidencial**, y los ministros que lo refrendan. Señala que cuenta con aprobación del Senado y del Consejo de Ministros. Las acciones se financiarán con los presupuestos institucionales de los pliegos involucrados.
+## Qué derechos se pueden restringir
 
-**Fuentes:** [Decreto Supremo 154-2026-PCM, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2577205-3) · [PDF oficial, páginas 22 a 24](https://busquedas.elperuano.pe/api/archivo/file/EEBp_YttK-0Aa8pANMEfFm/*/2577205-3.pdf) · [Macronorte, 21 de noviembre](https://macronorte.pe/2026/11/21/gobierno-amplia-por-60-dias-el-estado-de-emergencia-en-tres-provincias-de-la-libertad/).
+En las zonas de la tabla con decreto territorial pueden limitarse la inviolabilidad del domicilio, el libre tránsito, la reunión y la libertad y seguridad personales. Policías y militares siguen obligados a cumplir las normas sobre uso de la fuerza y el protocolo para mujeres y personas vulnerables.
+
+![Artículos sobre derechos, intervención, informe y financiamiento](/img/uploads/emergencia-libertad-22nov-derechos.jpg "Artículos 2 a 5 del DS 154-2026-PCM. El Peruano, página 23. Texto oficial.")
+
+## Cómo vota el Senado
+
+La prórroga necesita permiso del Senado, y hasta ahora no ubicamos ninguna rechazada. Los votos en contra suben y bajan:
+
+| Sesión | Zonas | Votos en contra |
+|---|---|---|
+| [16 de setiembre](https://comunicaciones.congreso.gob.pe/?p=472021) | Vraem, Tumbes y La Libertad | 15, 12 y ninguno |
+| [17 de noviembre](https://comunicaciones.congreso.gob.pe/?p=479714) | Vraem, Tumbes y La Libertad | 2, 1 y ninguno |
+| 27 de noviembre | Pataz y Loreto | 1 y ninguno |
+| 12 de diciembre | Lima y Callao, Madre de Dios, Cajamarca, Vraem y Piura | 13 en cada una |
+
+El 27 de noviembre, la de Pataz salió con 46 votos a favor y uno en contra, y la de Loreto, con 45 a favor y una abstención, según el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autoriza-al-ejecutivo-prorroga-del-estado-de-emergencia-en-pataz-y-en-provincias-fronterizas-de-loreto/). Ese día Ruth Luque, de Ahora Nación, cuestionó la cadena de prórrogas y pidió convocar al jefe del Gabinete. Hugo Ccahuana, de Juntos por el Perú, reclamó datos y avisó que su bancada las apoyaba por última vez. Martha Moyano, de Fuerza Popular, respondió que los pedidos llegan con informes que pueden leerse y cuestionarse.
+
+Dos semanas después, el 12 de diciembre, **las cinco prórrogas en debate recibieron 13 votos en contra cada una**, según el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/). Todas se aprobaron.
+
+**Fuentes:** decretos supremos de El Peruano enlazados en la tabla · Congreso: votaciones [del 16 de setiembre](https://comunicaciones.congreso.gob.pe/?p=472021), [del 17 de noviembre](https://comunicaciones.congreso.gob.pe/?p=479714), [votación del 27 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/senado-autoriza-al-ejecutivo-prorroga-del-estado-de-emergencia-en-pataz-y-en-provincias-fronterizas-de-loreto/) y [del 12 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/) · [El Peruano: Pataz](https://elperuano.pe/noticia/310070-normas-legales-ejecutivo-prorroga-por-60-dias-el-estado-de-emergencia-en-pataz) · [PerúCheck en El Búho: homicidios por provincia](https://elbuho.pe/?p=441691) · [Correo: primer semestre en La Libertad](https://diariocorreo.pe/edicion/la-libertad/hubo-122-asesinatos-durante-el-primer-semestre-en-la-libertad-noticia/).

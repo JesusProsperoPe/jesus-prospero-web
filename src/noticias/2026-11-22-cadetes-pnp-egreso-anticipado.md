@@ -1,12 +1,13 @@
 ---
-title: "Gobierno adelanta egreso de 341 cadetes PNP con estudios aún pendientes"
-titulo_seo: "PNP: Decreto Supremo 010-2026-IN adelanta egreso de 341 cadetes de la promoción Precursores"
+title: "La PNP graduó como oficiales a 339 cadetes que tenían dos semestres de estudios pendientes"
+titulo_seo: "PNP: 339 cadetes de la promoción Precursores egresaron con los semestres IX y X pendientes (DS 010-2026-IN)"
 temas: ["Policía Nacional", "Seguridad ciudadana", "Gobierno", "Formación policial"]
 date: 2026-11-22T17:56:22.000-05:00
-resumen: "La promoción Precursores 2023-2027 podrá egresar al concluir el octavo semestre el 28 de noviembre. La norma invoca el interés nacional y reconoce formación pendiente de los semestres IX y X."
+resumen: "El Gobierno dijo en la ceremonia que «culminaron su formación académica». El decreto que adelantó su egreso reconoce cursos pendientes de los semestres IX y X. A qué especialidad van y qué falta saber."
 imagen: /img/uploads/cadetes-22nov-portada-4k.jpg
 imagen_texto: "Encabezado del Decreto Supremo 010-2026-IN sobre el egreso excepcional de 341 cadetes de la PNP."
-imagen_fuente: "Fuente: El Peruano, 22 de noviembre de 2026, página 21. Recorte de texto legal oficial de dominio público; renderizado desde PDF y exportado a 3840 × 2160. No es una fotografía."
+imagen_fuente: "Fuente: El Peruano, 22 de noviembre de 2026, página 21."
+actualizado: 2026-12-25T12:42:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "cadetes-pnp-egreso-anticipado"
@@ -48,9 +49,9 @@ carrusel:
     foto: /img/uploads/cadetes-22nov-objeto.jpg
     foto_texto: "Artículo 1: autorización administrativa de egreso."
 ---
-El Gobierno autorizó el **egreso y graduación excepcional de 341 cadetes** de la Escuela de Oficiales de la Policía Nacional, integrantes de la promoción **Precursores 2023-2027**, al culminar el **octavo semestre académico el 28 de noviembre de 2026**. La medida se publicó este domingo 22 mediante el [Decreto Supremo 010-2026-IN](https://busquedas.elperuano.pe/dispositivo/NL/2577222-1).
+La Policía **graduó el 18 de diciembre a 339 nuevos alféreces** que, según el diario oficial, [«culminaron su formación académica»](https://www.elperuano.pe/noticia/311392-gobierno-incorpora-339-nuevos-oficiales-a-la-pnp-para-fortalecer-la-lucha-contra-el-crimen-en-vivo). El decreto que permitió esa graduación dice otra cosa: la promoción **Precursores 2023-2027** egresó al terminar el octavo semestre, con los semestres **IX y X pendientes**.
 
-El adelanto se sustenta en razones de interés nacional asociadas a la seguridad ciudadana. Sin embargo, el propio decreto reconoce que la evaluación académica de la promoción incluyó **créditos pendientes y unidades didácticas correspondientes a los semestres IX y X**, además de mecanismos para continuar y culminar la formación profesional.
+El Gobierno autorizó el adelanto para 341 cadetes con el [Decreto Supremo 010-2026-IN](https://busquedas.elperuano.pe/dispositivo/NL/2577222-1): lo firmó el 20 de noviembre y lo publicó el 22. Egresaron 339 peruanos y [dos becarios de Panamá](https://www.elperuano.pe/noticia/311392-gobierno-incorpora-339-nuevos-oficiales-a-la-pnp-para-fortalecer-la-lucha-contra-el-crimen-en-vivo). La norma invoca el interés nacional por la seguridad ciudadana, pero reconoce que la evaluación académica de la promoción incluyó **créditos pendientes y unidades didácticas correspondientes a los semestres IX y X**, además de mecanismos para continuar y culminar la formación profesional.
 
 ## Qué permite la excepción
 
@@ -58,24 +59,34 @@ El Ejecutivo se ampara en el artículo 96 del reglamento de formación policial.
 
 Es decir, egresan sin haber completado todos los estudios. La norma cita una opinión técnica viable de la División Académica de la Dirección de Educación y Doctrina, pero **no reproduce el detalle de los créditos aprobados y pendientes ni el calendario para completar los cursos restantes**.
 
-![Marco reglamentario sobre graduación excepcional antes del grado académico](/img/uploads/cadetes-22nov-excepcion.jpg "Artículo 96 del reglamento de formación policial, reproducido en los considerandos del DS 010-2026-IN. El Peruano, 22 de noviembre de 2026, página 22. Recorte documental de texto legal de dominio público, sin edición generativa.")
+![Marco reglamentario sobre graduación excepcional antes del grado académico](/img/uploads/cadetes-22nov-excepcion.jpg "Artículo 96 del reglamento de formación policial, reproducido en los considerandos del DS 010-2026-IN. El Peruano, 22 de noviembre de 2026, página 22.")
 
-La [Agencia Andina](https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-domingo-22-noviembre-2026-1100992.aspx) incluyó la medida en su relación matutina de normas publicadas y confirmó tanto el número de cadetes como la fecha y el semestre previstos para el egreso.
+## A qué irán los nuevos oficiales
+
+| Especialidad | Varones | Mujeres | Total |
+| --- | --- | --- | --- |
+| Orden público | 193 | 39 | **232** |
+| Investigación criminal | 97 | 10 | **107** |
+| **Total** | **290** | **49** | **339** |
+
+Dos de cada tres van a orden público y **uno de cada tres, a investigación criminal**. Se incorporan a partir de 2027, según [El Peruano](https://www.elperuano.pe/noticia/311392-gobierno-incorpora-339-nuevos-oficiales-a-la-pnp-para-fortalecer-la-lucha-contra-el-crimen-en-vivo).
+
+En la ceremonia, en Puente Piedra, Keiko Fujimori habló de derrotar al «terrorismo urbano» y respaldó el Comando Unificado de militares y policías, según [la crónica oficial](https://elperuano.pe/noticia/311429-nueva-generacion-de-policias-se-integra-a-la-lucha-contra-el-crimen-organizado). La nota no menciona los cursos que quedaron pendientes.
 
 ## La justificación del Gobierno
 
 Según los considerandos del decreto, el informe de la Dirección de Educación y Doctrina plantea incorporar nuevos oficiales de armas a unidades operativas encargadas directamente de combatir la criminalidad. El objetivo declarado es fortalecer los servicios de **prevención, intervención e investigación criminal** para proteger la vida, integridad, libertad y patrimonio de la población.
 
-Otro informe, de Recursos Humanos de la PNP, identifica necesidades institucionales y una brecha proyectada de personal en el grado de alférez. Esos son los fundamentos que presenta el Ejecutivo.
+Otro informe, de Recursos Humanos de la PNP, identifica necesidades institucionales y una brecha proyectada de personal en el grado de alférez.
 
-Los artículos del decreto tampoco detallan un reparto de los 341 futuros egresados por región, comisaría o unidad especializada. Conocer su destino y cómo completarán la formación permitirá evaluar el alcance efectivo de la medida para las comunidades que necesitan servicios policiales.
+El decreto no reparte a los egresados por región ni comisaría. Tampoco encontramos un calendario público para que completen los dos semestres.
 
-![Artículos sobre el egreso al culminar el octavo semestre y su financiamiento](/img/uploads/cadetes-22nov-objeto.jpg "Artículos 1 y 2 del DS 010-2026-IN. El Peruano, página 23. Texto legal oficial de dominio público; recorte renderizado desde el PDF original.")
+![Artículos sobre el egreso al culminar el octavo semestre y su financiamiento](/img/uploads/cadetes-22nov-objeto.jpg "Artículos 1 y 2 del DS 010-2026-IN. El Peruano, página 23.")
 
-## Financiamiento y seguimiento
+## Quién paga y quién firmó
 
 El artículo 2 establece que la implementación se financiará con el **presupuesto institucional del Ministerio del Interior**, sin demandar recursos adicionales al Tesoro Público. Los considerandos citan previsiones presupuestarias de 2027 para remuneraciones, prestaciones sociales y alimentación.
 
-El decreto fue firmado el 20 de noviembre por **Luis Galarreta, encargado del despacho presidencial**, y por el ministro del Interior, **César Astudillo**. Su publicación autoriza una decisión administrativa: los resultados contra la delincuencia deberán evaluarse con evidencia sobre el despliegue, la preparación y el trabajo efectivo de los nuevos oficiales.
+El decreto fue firmado el 20 de noviembre por **Luis Galarreta, encargado del despacho presidencial**, y por el ministro del Interior, **César Astudillo**.
 
-**Fuentes:** [Decreto Supremo 010-2026-IN, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2577222-1) · [PDF oficial, páginas 21 a 23](https://busquedas.elperuano.pe/api/archivo/file/7vApOeCzKH8BN0vkPmBjEw/*/2577222-1.PDF) · [Agencia Andina, normas del 22 de noviembre](https://andina.pe/agencia/noticia-estas-son-las-normas-legales-mas-importantes-del-domingo-22-noviembre-2026-1100992.aspx).
+**Fuentes:** [Decreto Supremo 010-2026-IN, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2577222-1) · [PDF oficial, páginas 21 a 23](https://busquedas.elperuano.pe/api/archivo/file/7vApOeCzKH8BN0vkPmBjEw/*/2577222-1.PDF) · El Peruano: [graduación y especialidades](https://www.elperuano.pe/noticia/311392-gobierno-incorpora-339-nuevos-oficiales-a-la-pnp-para-fortalecer-la-lucha-contra-el-crimen-en-vivo) y [ceremonia](https://elperuano.pe/noticia/311429-nueva-generacion-de-policias-se-integra-a-la-lucha-contra-el-crimen-organizado).

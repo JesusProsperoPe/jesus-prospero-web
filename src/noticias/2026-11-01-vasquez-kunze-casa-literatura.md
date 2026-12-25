@@ -6,7 +6,7 @@ date: 2026-11-01T19:24:29-05:00
 resumen: "Ricardo Vásquez Kunze dijo en 2011 que no votaría por Keiko. Después fue dos veces candidato de Fuerza Popular. Ahora dirige la Casa de la Literatura. En el Perú, la mejor novela sigue siendo la biografía de sus funcionarios."
 imagen: "/img/uploads/casa-literatura-peruana-fachada-4k.jpg"
 imagen_texto: "Fachada de la Casa de la Literatura Peruana, en la antigua estación Desamparados (Lima)."
-imagen_fuente: "Foto: BrunoLocatelli / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: BrunoLocatelli / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Columna
 exclusivo: false
 corto: "kunze-literatura"

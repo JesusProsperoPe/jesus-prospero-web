@@ -3,10 +3,11 @@ title: "Emergencia por El Niño: el Gobierno ordena actuar sin recursos adiciona
 titulo_seo: "El Niño 2026-2027: emergencia de 60 días y financiamiento con presupuestos institucionales"
 temas: ["Fenómeno El Niño", "Presupuesto público", "Gobierno"]
 date: 2026-11-05T12:30:00-05:00
+vencida: true
 resumen: "El DS 149-2026-PCM alcanza a distritos de 24 departamentos y del Callao. La norma admite que la respuesta regional está sobrepasada y exige intervenciones con los presupuestos de las entidades involucradas."
 imagen: "/img/uploads/piura-calles-inundadas-2017-4k.jpg"
 imagen_texto: "Vista aérea de calles inundadas en Piura durante El Niño costero, en marzo de 2017. Foto de archivo; no muestra las lluvias de 2026."
-imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "emergencia-el-nino"

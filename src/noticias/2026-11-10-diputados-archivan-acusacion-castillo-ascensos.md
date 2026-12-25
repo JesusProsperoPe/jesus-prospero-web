@@ -7,6 +7,7 @@ resumen: "La denuncia presentada en 2023 por la entonces fiscal de la Nación Pa
 imagen: "/img/uploads/pedro-castillo-video-oficina.jpg"
 imagen_texto: "El expresidente Pedro Castillo, con camisa blanca, hablando a cámara desde una oficina."
 imagen_fuente: "Imagen de Pedro Castillo enviada a este medio."
+actualizado: 2026-12-25T12:36:43-05:00
 tipo: Noticia
 exclusivo: false
 corto: "castillo-ascensos"
@@ -17,7 +18,7 @@ carrusel:
     foto: /img/uploads/pedro-castillo-video-oficina.jpg
     foto_texto: "El expresidente Pedro Castillo."
   - titular: "**54 a favor, 43 en contra**"
-    texto: "Y 11 abstenciones. No alcanzó el respaldo requerido."
+    texto: "Y 11 abstenciones. Se necesitaban 66 votos."
     foto: /img/uploads/palacio-legislativo-lima-2020.jpg
     foto_texto: "Palacio Legislativo, Lima. Herwarth Morales / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "Walter Ayala, **también archivado**"
@@ -41,7 +42,7 @@ carrusel:
     foto: /img/uploads/walter-ayala-comision-defensa-2021-4k.jpg
     foto_texto: "Walter Ayala en la Comisión de Defensa del Congreso, 2021. Ministerio de Defensa / Wikimedia Commons, CC BY 2.0."
   - titular: "Sigue en **Barbadillo**"
-    texto: "Por el intento de golpe del 7 de diciembre de 2022."
+    texto: "Condenado en primera instancia por conspiración para la rebelión. Su defensa apeló."
     foto: /img/uploads/pedro-castillo-video-oficina.jpg
     foto_texto: "El expresidente Pedro Castillo."
   - titular: "Un **revés** para Fuerza Popular y Renovación Popular"
@@ -49,9 +50,15 @@ carrusel:
     foto: /img/uploads/palacio-legislativo-lima-2020.jpg
     foto_texto: "Palacio Legislativo, Lima. Herwarth Morales / Wikimedia Commons, CC BY-SA 4.0."
 ---
-La Cámara de Diputados **rechazó este martes 10 de noviembre la acusación constitucional contra el expresidente Pedro Castillo** por el caso de los presuntos sobornos en los ascensos de las Fuerzas Armadas. **Con 54 votos a favor, 43 en contra y 11 abstenciones**, la propuesta no alcanzó el respaldo requerido y el informe final será archivado.
+La Cámara de Diputados **rechazó este martes 10 de noviembre la acusación constitucional contra el expresidente Pedro Castillo** por el caso de los presuntos sobornos en los ascensos de las Fuerzas Armadas. **Con 54 votos a favor, 43 en contra y 11 abstenciones**, la propuesta no alcanzó [los 66 votos que exige el reglamento](https://larepublica.pe/politica/2026/11/10/diputados-rechazan-acusacion-constitucional-contra-pedro-castillo-por-presuntos-sobornos-en-ascensos-irregulares-de-las-ffaa-hnews-250840) y el informe final será archivado.
 
-La misma suerte corrió la acusación contra el exministro de Defensa Walter Ayala, que obtuvo **52 votos a favor, 45 en contra y 9 abstenciones**.
+La misma suerte corrió la acusación contra el exministro de Defensa Walter Ayala. En su caso hubo una segunda votación: **92 diputados votaron por archivar el cargo de organización criminal**. El motivo, según [el Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-archiva-denuncia-contra-pedro-castillo-terrones/), fue que no se acreditó una estructura criminal paralela a la del Estado.
+
+| Votación | A favor | En contra | Abstenciones |
+|---|---|---|---|
+| Acusar a Castillo por patrocinio ilegal, abuso de autoridad y cohecho pasivo propio | 54 | 43 | 11 |
+| Acusar a Ayala por abuso de autoridad, cohecho activo genérico y tráfico de influencias agravado | 52 | 45 | 9 |
+| Archivar el cargo de organización criminal contra Ayala | 92 | 11 | 5 |
 
 ![Walter Ayala en el Congreso](/img/uploads/walter-ayala-congreso-2021-4k.jpg "Walter Ayala, entonces ministro de Defensa, en el Congreso en agosto de 2021. Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0).")
 
@@ -67,14 +74,14 @@ El caso permaneció durante **casi tres años en el Congreso** unicameral, que t
 
 El debate estaba programado para el 29 de octubre, pero fue postergado luego de que la defensa de Castillo, a cargo del abogado Hugo Yataco, y el propio Ayala pidieran más tiempo para revisar el expediente.
 
-## Lo que viene
+## Qué significa el archivo
 
 Con el archivo, **la Fiscalía no podrá llevar a juicio a Castillo por este caso** mientras se mantenga su prerrogativa de antejuicio, que la Constitución extiende hasta cinco años después de que un alto funcionario deja el cargo. Castillo fue destituido en diciembre de 2022.
 
 ![Palacio Legislativo](/img/uploads/palacio-legislativo-lima-2020.jpg "Palacio Legislativo, sede del Congreso, en Lima. Foto: Herwarth Morales / Wikimedia Commons (CC BY-SA 4.0).")
 
-La decisión no cambia su situación actual. El expresidente permanece recluido en el penal de Barbadillo por el intento de golpe de Estado del 7 de diciembre de 2022 y enfrenta además un juicio por presunta organización criminal.
+La decisión no cambia su situación actual. El expresidente permanece recluido en el penal de Barbadillo. En primera instancia fue condenado a 11 años, 5 meses y 15 días por conspiración para la rebelión, por los hechos del 7 de diciembre de 2022; [su defensa apeló y pide la absolución](https://rpp.pe/politica/judiciales/pj-admitio-a-tramite-apelaciones-de-pedro-castillo-betssy-chavez-y-otros-para-revocar-condenas-por-intento-de-golpe-noticia-1670252). El 22 de octubre, la Corte Suprema dio por bien concedidas las apelaciones; no encontramos fecha para la audiencia, [según Correo](https://diariocorreo.pe/politica/pj-demora-audiencia-de-apelacion-en-caso-golpe-de-estado-noticia). Enfrenta además un juicio por presunta organización criminal. La [propuesta de amnistía](/noticias/2026-12-08-amnistia-castillo-cuarto-intermedio/) que lo beneficiaría quedó en cuarto intermedio en diciembre.
 
-El resultado es un revés para Fuerza Popular y Renovación Popular, que en el nuevo Congreso no lograron reunir los votos para avanzar contra el expresidente. También deja en evidencia el peso de bancadas como Ahora Nación, cuya abstención fue suficiente para inclinar la balanza. Para los defensores de Castillo, el archivo confirma que la denuncia impulsada por Benavides, hoy una de las figuras más cuestionadas del sistema de justicia, carecía de sustento. Para sus críticos, es una nueva muestra de que los casos de corrupción pueden quedar en nada cuando se enfrían durante años en el Congreso.
+El resultado fue un revés para Fuerza Popular y Renovación Popular, que en el nuevo Congreso no reunieron los votos para avanzar contra el expresidente.
 
 **Fuentes:** [Congreso de la República](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-archiva-denuncia-contra-pedro-castillo-terrones/) · [La República](https://larepublica.pe/politica/2026/11/10/diputados-rechazan-acusacion-constitucional-contra-pedro-castillo-por-presuntos-sobornos-en-ascensos-irregulares-de-las-ffaa-hnews-250840) · [Caretas](https://caretas.pe/politica/pedro-castillo-camara-de-diputados-rechaza-acusacion-por-presuntos-sobornos-en-ascensos-de-las-ff-aa) · [RPP: la denuncia de 2023](https://rpp.pe/politica/judiciales/pedro-castillo-fiscalia-presento-denuncia-constitucional-contra-expresidente-y-walter-ayala-por-caso-de-ascensos-en-ffaa-noticia-1500014)

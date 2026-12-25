@@ -10,6 +10,7 @@ imagen_fuente: "Foto: Omar Vega Ramos (Ovruni) / Wikimedia Commons (CC BY-SA 4.0
 tipo: Noticia
 exclusivo: false
 corto: "lima-credenciales-apelacion"
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 carrusel:
   - titular: "Lima: credenciales **en suspenso**"
     texto: "El JEE concedió con efecto suspensivo la apelación de Renovación Popular."

@@ -35,4 +35,4 @@ El final es de telenovela. **La plata sale de un Congreso presidido por Fuerza P
 No, Miki. No ordenaste la casa. **Te comiste media torta, devolviste las migajas en un táper y ahora quieres que te aplaudan por compartir.**
 
 
-**Procedencia de la portada:** [Fotografía original de la ceremonia](https://commons.wikimedia.org/wiki/File:Ceremonia_por_el_205.%C2%B0_Aniversario_de_creaci%C3%B3n_del_Ministerio_de_Relaciones_Exteriores_y_D%C3%ADa_del_Diplom%C3%A1tico_(55442360186).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La imagen es de archivo; no corresponde al anuncio presupuestal.
+**Imagen de portada:** [Fotografía original de la ceremonia](https://commons.wikimedia.org/wiki/File:Ceremonia_por_el_205.%C2%B0_Aniversario_de_creaci%C3%B3n_del_Ministerio_de_Relaciones_Exteriores_y_D%C3%ADa_del_Diplom%C3%A1tico_(55442360186).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). La imagen es de archivo; no corresponde al anuncio presupuestal.

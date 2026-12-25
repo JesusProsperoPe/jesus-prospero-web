@@ -3,10 +3,11 @@ title: "Corte Suprema confirma condenas contra militares que violaron a mujeres 
 titulo_seo: "Manta y Vilca: Corte Suprema confirma condenas a siete exmilitares por violación sexual"
 temas: ["Manta y Vilca", "Corte Suprema", "Derechos humanos", "Ley de amnistía"]
 date: 2026-11-01T14:04:03-05:00
+actualizado: 2026-12-25T12:27:00-05:00
 resumen: "Más de cuarenta años después de los crímenes, la justicia ratificó su carácter de lesa humanidad. Según el abogado Carlos Rivera, solo dos de los condenados habían sido detenidos al conocerse el fallo."
 imagen: "/img/uploads/palacio-justicia-lima-noche-4k.jpg"
 imagen_texto: "El Palacio de Justicia de Lima, sede de la Corte Suprema, de noche."
-imagen_fuente: "Foto: Victor Colina / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Victor Colina / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "manta-vilca"
@@ -79,7 +80,7 @@ El 21 de marzo de 1984, el Ejército instaló bases en Manta y Vilca para enfren
 
 Entre las víctimas hubo adolescentes que fueron engañadas u obligadas a ingresar a la base militar. Las agresiones no se limitaron a esas instalaciones: la resolución también examina ataques cometidos en viviendas y otros espacios bajo el control de los efectivos.
 
-La violencia dejó embarazos y maternidades forzadas. En su cobertura de la sentencia de primera instancia, [América Noticias informó del registro de 32 hijos e hijas de militares que no fueron reconocidos](https://www.americatv.com.pe/noticias/actualidad/poder-judicial-condeno-militares-caso-manta-y-vilca-n493356). Se trata de una cifra histórica del caso, no de un registro actualizado de población.
+La violencia dejó embarazos y maternidades forzadas. En su cobertura de la sentencia de primera instancia, [América Noticias informó del registro de 32 hijos e hijas de militares que no fueron reconocidos](https://www.americatv.com.pe/noticias/actualidad/poder-judicial-condeno-militares-caso-manta-y-vilca-n493356).
 
 La Corte descartó que las agresiones pudieran justificarse como relaciones consentidas. Además, explicó que **no corresponde exigir testigos presenciales de violaciones cometidas dentro de una base militar o bajo un contexto de coerción**. La evaluación incluyó declaraciones de las agraviadas, pericias psicológicas y otros elementos de corroboración.
 
@@ -97,9 +98,9 @@ La Fiscalía Suprema había solicitado elevar varias penas a 18 años y la de Va
 
 El fallo dispone que las penas se computen cuando los condenados sean capturados y puestos a disposición judicial. Carlos Rivera, coordinador del Área de Defensa Legal del Instituto de Defensa Legal (IDL), señaló que las dos detenciones que conocía ocurrieron pocas semanas después de la sentencia de primera instancia, según el reporte de La República del 31 de octubre.
 
-Esa declaración permite dimensionar la distancia entre la condena judicial y su cumplimiento efectivo.
+Hasta el 25 de diciembre no encontramos reportes de nuevas capturas.
 
-![Extracto de la página 133 del fallo que rechaza la prescripción solicitada por Valentín Rutti](/img/uploads/manta-fallo-prescripcion.png "La Suprema declara infundada la excepción de prescripción de Valentín Rutti. Extracto de la página 133 del Recurso de Nulidad 1243-2024. Fuente: Corte Suprema, copia difundida por LP Derecho. Documento judicial público; reproducción sin alterar el texto.")
+![Extracto de la página 133 del fallo que rechaza la prescripción solicitada por Valentín Rutti](/img/uploads/manta-fallo-prescripcion.png "La Suprema declara infundada la excepción de prescripción de Valentín Rutti. Extracto de la página 133 del Recurso de Nulidad 1243-2024. Fuente: Corte Suprema, copia difundida por LP Derecho.")
 
 ## La sombra de la amnistía
 
@@ -107,19 +108,15 @@ Para confirmar las condenas, la mayoría de la Sala examinó e inaplicó en este
 
 Los jueces calificaron esta última como una **ley de autoamnistía**: una disposición mediante la cual el Estado pretende dejar de perseguir graves violaciones de derechos humanos cometidas por sus agentes. En los fundamentos 94 a 98, la mayoría explicó su incompatibilidad con la jurisprudencia de la Corte Interamericana de Derechos Humanos.
 
-![Extracto de la página 71 de la resolución que analiza la ley de amnistía](/img/uploads/manta-fallo-amnistia.png "Fundamento 94 sobre el control de la Ley 32419 y los límites de las amnistías frente a graves violaciones de derechos humanos. Extracto de la página 71 del Recurso de Nulidad 1243-2024. Fuente: Corte Suprema, copia difundida por LP Derecho. Documento judicial público; reproducción sin alterar el texto.")
+![Extracto de la página 71 de la resolución que analiza la ley de amnistía](/img/uploads/manta-fallo-amnistia.png "Fundamento 94 sobre el control de la Ley 32419 y los límites de las amnistías frente a graves violaciones de derechos humanos. Extracto de la página 71 del Recurso de Nulidad 1243-2024. Fuente: Corte Suprema, copia difundida por LP Derecho.")
 
 No hubo unanimidad. El juez supremo **Juan Carlos Checkley Soria** discrepó de la mayoría y sostuvo que debía aplicarse la Ley 32107 para declarar prescrita la acción penal y archivar los extremos comprendidos en su voto.
 
-El riesgo de nuevos pedidos no ha desaparecido. Rivera advirtió, en la declaración recogida por La República, que los condenados podrían solicitar la aplicación de la ley de amnistía y señaló que seguía pendiente el pronunciamiento anunciado por el Tribunal Constitucional sobre esa norma.
+Rivera advirtió, en la declaración recogida por La República, que los condenados podrían pedir que se les aplique la amnistía.
+
+Ese riesgo creció. El 22 de diciembre se conoció la [sentencia del Tribunal Constitucional](https://www.tc.gob.pe/jurisprudencia/2026/00032-2025-AI.pdf) que dejó vigente la Ley 32419: cuatro de los siete magistrados la consideraron inconstitucional, pero hacían falta cinco votos. Su artículo 2 alcanza a mayores de 70 años con sentencia firme o en ejecución. Los propios magistrados discrepan sobre si los jueces todavía pueden apartarse de esa ley, como hizo la Suprema en este caso. [Aquí explicamos los votos](/n/tc-ley-amnistia).
 
 Según el mismo medio, **Demus calificó la decisión como un logro histórico para las sobrevivientes** y advirtió que llega en un contexto de avance de la impunidad y de amenazas de represalias contra jueces y juezas.
-
-## Las preguntas que quedan
-
-Las mujeres de Manta y Vilca esperaron más de cuarenta años para que la justicia ratificara que lo que vivieron fue un crimen contra la humanidad. Hoy tienen una sentencia confirmada, pero la información disponible sobre las capturas muestra que hacerla cumplir continúa siendo una tarea pendiente.
-
-¿Cuándo serán capturados los condenados que siguen prófugos? ¿Qué decidirá el Tribunal Constitucional sobre una ley de amnistía que puede afectar procesos por graves violaciones de derechos humanos? ¿Con qué criterio se defienden o rechazan las amnistías cuando están en juego los derechos de las víctimas?
 
 **Documentación:** [Leer el fallo completo de la Corte Suprema (PDF, 145 páginas)](https://img.lpderecho.pe/wp-content/uploads/2026/10/Recurso-nulidad-1243-2024-Nacional-LP-Derecho.pdf) · [Informe de la Clínica Jurídica y el IDEHPUCP, abril de 2015 (PDF)](https://cdn01.pucp.education/idehpucp/wp-content/uploads/2017/06/28155731/pub066informecasomantayvilca.pdf).
 

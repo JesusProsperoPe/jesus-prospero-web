@@ -3,13 +3,14 @@ title: "Keiko promete adelantar bonos en Piura, sin precisar monto ni fecha de p
 titulo_seo: "Keiko Fujimori anuncia adelanto de bonos en Piura sin monto ni fecha de pago"
 temas: ["Keiko Fujimori", "Piura", "El Niño", "Lluvias", "Bonos", "MEF"]
 date: 2026-11-28T19:05:00-05:00
-resumen: "La presidenta dijo que coordina con Elmer Cuba y dejó los detalles para los próximos días. También anunció un decreto para centralizar el manejo del drenaje. Sigue vigente un aviso de lluvias intensas."
+resumen: "Fujimori dijo que coordina con Elmer Cuba y dejó los detalles para los próximos días. También anunció un decreto para centralizar el manejo del drenaje. Sigue vigente un aviso de lluvias intensas."
 imagen: /img/uploads/piura-28nov-portada-real.jpg
 imagen_texto: "Río Piura a su paso por la ciudad de Piura. Foto de archivo de 2006."
 imagen_fuente: "Foto atribuida a Alfredobi / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "piura-bonos-anuncio"
+nota_actual: "/noticias/2026-12-07-bono-fen-200-requisitos/"
 carrusel:
   - titular: "Bonos en Piura: **anuncio sin monto ni fecha de pago**"
     texto: "Keiko Fujimori dijo que coordina adelantar la entrega con el ministro de Economía."
@@ -48,17 +49,17 @@ carrusel:
     foto: /img/uploads/piura-28nov-aviso.jpg
     foto_texto: "COEN-Indeci. El boletín acredita el pronóstico, no la entrega de bonos."
 ---
-**Keiko Fujimori anunció en Piura que coordina con el ministro de Economía y Finanzas, Elmer Cuba, adelantar los bonos para las familias afectadas por las lluvias.** Sin embargo, las declaraciones difundidas este sábado 28 de noviembre no precisan un monto por hogar ni una fecha de pago. La presidenta dejó el desarrollo del anuncio para los próximos días, según [Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) y [El Comercio](https://elcomercio.pe/peru/piura/keiko-fujimori-llama-a-la-unidad-en-piura-no-es-momento-de-senalar-a-los-responsables-ultimas-noticia/?outputType=amp).
+**Keiko Fujimori anunció en Piura que coordina con el ministro de Economía y Finanzas, Elmer Cuba, adelantar los bonos para las familias afectadas por las lluvias.** Sin embargo, las declaraciones difundidas este sábado 28 de noviembre no precisan un monto por hogar ni una fecha de pago. Dejó el desarrollo del anuncio para los próximos días, según [Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) y [El Comercio](https://elcomercio.pe/peru/piura/keiko-fujimori-llama-a-la-unidad-en-piura-no-es-momento-de-senalar-a-los-responsables-ultimas-noticia/?outputType=amp).
 
  La coordinación comunicada por la mandataria todavía no permite a una familia determinar cuánto recibirá o qué día podrá cobrar.
 
 ## Qué se anunció sobre los bonos
 
-[Gestión](https://gestion.pe/peru/politica/keiko-fujimori-anuncia-bono-para-damnificados-por-lluvias-en-piura-noticia/) reportó que Fujimori anunció la entrega de bonos tras llegar a Piura la noche del viernes 27. En su segundo día en la región, la presidenta informó que había hablado con Cuba para acelerar esa ayuda.
+[Gestión](https://gestion.pe/peru/politica/keiko-fujimori-anuncia-bono-para-damnificados-por-lluvias-en-piura-noticia/) reportó que Fujimori anunció la entrega de bonos tras llegar a Piura la noche del viernes 27. En su segundo día en la región, Fujimori informó que había hablado con Cuba para acelerar esa ayuda.
 
 La [crónica de Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) mantiene el anuncio en términos de una coordinación cuyo detalle será comunicado después. El Comercio recoge que la explicación conjunta con el ministro se daría al día siguiente o al subsiguiente. **Ese plazo se refiere al anuncio de los detalles, no a una fecha confirmada de depósito.**
 
-![Keiko Fujimori en su investidura presidencial, en una fotografía de archivo de julio de 2026](/img/uploads/piura-28nov-keiko.jpg "Keiko Fujimori, 28 de julio de 2026. Foto: Presidencia de la República del Ecuador / Wikimedia Commons, dominio público. Original de 1190 × 1587 píxeles. No corresponde a la visita a Piura ni al anuncio de bonos.")
+![Keiko Fujimori en su investidura presidencial, en una fotografía de archivo de julio de 2026](/img/uploads/piura-28nov-keiko.jpg "Keiko Fujimori, 28 de julio de 2026. Foto: Presidencia de la República del Ecuador / Wikimedia Commons, dominio público. Foto de archivo.")
 
 ## Un decreto de drenaje todavía anunciado
 
@@ -75,8 +76,6 @@ El [Boletín 331-2026-INDECI/COEN](https://portal.indeci.gob.pe/wp-content/uploa
 Su vigencia va desde las **13:00 del sábado 28 hasta las 13:00 del domingo 29 de noviembre**. Es un pronóstico para sectores expuestos, no una afirmación de que todas las localidades registrarán la misma intensidad ni un balance de daños ya ocurridos.
 
 ![Boletín de COEN-Indeci con el pronóstico de lluvias intensas y su periodo de vigencia](/img/uploads/piura-28nov-aviso.jpg "Boletín informativo 331-2026-INDECI/COEN, emitido el 28 de noviembre de 2026, fuente Senamhi. Vigencia: 28 de noviembre, 13:00, a 29 de noviembre, 13:00. Reproducción de documento oficial público.")
-
-El aviso confirma que la respuesta a los aniegos se desarrolla mientras persiste el riesgo de nuevas precipitaciones. La promesa económica, por su parte, necesitará traducirse en reglas, beneficiarios, montos y plazos verificables. **Anunciar el adelanto y acreditar que la ayuda llegó a las familias son etapas distintas.**
 
 **Fuentes:** [Andina: declaraciones del sábado](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) · [El Comercio: bonos, drenaje y llamado a la unidad](https://elcomercio.pe/peru/piura/keiko-fujimori-llama-a-la-unidad-en-piura-no-es-momento-de-senalar-a-los-responsables-ultimas-noticia/?outputType=amp) · [Gestión: anuncio tras la llegada a Piura](https://gestion.pe/peru/politica/keiko-fujimori-anuncia-bono-para-damnificados-por-lluvias-en-piura-noticia/) · [COEN-Indeci: Boletín 331 y periodo de vigencia](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-DE-CORTO-PLAZO-ANTE-LLUVIAS-INTENSAS-N%C2%B0331-2026-DEL-28-11-2026.pdf).
 

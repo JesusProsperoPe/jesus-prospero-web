@@ -1,12 +1,13 @@
 ---
 title: "El hijo de 22 años de un ministro de Keiko recorre ministerios a nombre del Despacho Presidencial"
-titulo_seo: "Allan Dyer, hijo del ministro de Salud Luis Dyer, se reúne con ministros a nombre de Palacio sin cargo público"
+titulo_seo: "Allan Dyer, hijo del ministro Luis Dyer: qué hace en Palacio y qué explicó el Gobierno sobre la CAF"
 temas: ["Keiko Fujimori", "Luis Dyer", "Ministerio de Economía y Finanzas"]
 date: 2026-11-12T12:00:00-05:00
-resumen: "Allan Dyer, hijo del ministro de Salud Luis Dyer, se reunió con ministros y viceministros como parte de un \"Equipo de Cumplimiento\" de Palacio. Su nombre no figura en ningún portal de Transparencia y no existe norma pública que respalde el cargo."
+resumen: "Allan Dyer se reunió con ministros y viceministros como parte de un equipo de Palacio. Días después de la revelación, la Presidencia lo presentó como consultor de la CAF. Su padre dice que fue seleccionado y que no toma decisiones."
 imagen: /img/uploads/dyer-hijo-portada-produce.jpg
 imagen_texto: "Luis Dyer Fernández, ministro de Salud y padre de Allan Dyer (a la izquierda), en una reunión con el Ministerio de la Producción, el 30 de septiembre de 2026."
 imagen_fuente: "Foto: Ministerio de la Producción / Flickr (dominio público), recortada."
+actualizado: 2026-12-25T12:36:43-05:00
 tipo: Noticia
 exclusivo: false
 corto: "hijo-dyer"
@@ -43,14 +44,24 @@ carrusel:
     texto: "Penas de 4 a 7 años de prisión, según el penalista Jimmy Sotomayor."
     foto: /img/uploads/declaracion-jurada-luis-dyer-hijo.jpg
     foto_texto: "Declaración jurada del ministro Luis Dyer. Captura de Karla de Miércoles."
-  - titular: "Las lealtades **valen más que las reglas**"
-    texto: "Ni el ministro, ni la Presidencia, ni la PCM se han pronunciado."
+  - titular: "La Presidencia lo llamó **«consultor de CAF»**"
+    texto: "Lo hizo el 14 de noviembre, después de la revelación. No encontramos publicado el contrato."
     foto: /img/uploads/dyer-hijo-portada-produce.jpg
     foto_texto: "Luis Dyer Fernández, ministro de Salud y padre de Allan Dyer (a la izquierda), en una reunión con el Ministerio de la Producción, el 30 de septiembre de 2026. Foto: Ministerio de la Producción / Flickr (dominio público), recortada."
 ---
-**Tiene 22 años, no figura en la planilla de ninguna entidad pública** y, sin embargo, se sienta frente a ministros y viceministros para pedirles cuentas en nombre de la Presidencia. Se llama Allan Dyer Quiñones y es **hijo de Luis Dyer Fernández, ministro de Salud** del gobierno de Keiko Fujimori.
+**Tiene 22 años, no figura en la planilla de ninguna entidad pública** y, sin embargo, se sentó frente a ministros y viceministros para pedirles cuentas en nombre de la Presidencia. Se llama Allan Dyer Quiñones y es **hijo de Luis Dyer Fernández, ministro de Salud** del gobierno de Keiko Fujimori.
 
 La revelación la hizo la periodista Karla Ramírez en su programa *Karla de Miércoles*, a partir de los registros oficiales de visitas de varios ministerios y de un documento interno del Ministerio de Economía y Finanzas.
+
+## La explicación llegó después: «consultor de CAF»
+
+El 14 de noviembre, días después de la revelación, la Presidencia informó de una sesión con Keiko Fujimori y presentó a Allan Dyer como **«el consultor de CAF»**, el Banco de Desarrollo de América Latina y el Caribe, [recogió Gestión](https://gestion.pe/peru/politica/luis-dyer-diputado-de-obras-piden-informacion-sobre-vinculo-del-hijo-del-ministro-de-salud-en-supuestas-reuniones-del-gobierno-noticia/). El ministro Luis Dyer también figuraba en esa reunión.
+
+El padre respondió después en Panamericana. «Él no es funcionario público», [afirmó](https://m.panamericana.pe/EstaNoche/locales/477928-luis-dyer-responde-hijo-palacio-gobierno-funcionario-publico). Dijo que su hijo tiene un contrato remunerado, que «la CAF lo reclutó» tras un proceso de selección, que no toma decisiones y que él no usó su cargo para favorecerlo.
+
+El premier Luis Galarreta lo había defendido el 19 de noviembre. Dijo que lo convocó la CAF, que el Estado no le paga y que su tarea era «ir a los ministerios a levantar información para armar nuestra base de datos». [No precisó](https://larepublica.pe/politica/2026/11/19/luis-galarreta-defiende-participacion-de-allan-dyer-en-el-ejecutivo-fue-el-arma-secreta-de-la-campana-hnews-1366157) quién lo supervisa ni qué documento formaliza esa convocatoria. Tampoco encontramos un pronunciamiento de la CAF.
+
+Esas versiones no explican por qué, semanas antes, los registros lo anotaban a nombre del Despacho Presidencial, de la PCM o «a título personal». El diputado Víctor Piñán, de Obras, pidió a la PCM y a los ministerios los documentos que sustenten su participación. No encontramos publicados el contrato, el monto ni las respuestas.
 
 ## Diez visitas en quince días
 
@@ -68,7 +79,7 @@ La pieza clave es una convocatoria interna del MEF. "Por encargo del Viceministr
 
 En otras palabras, **funcionarios de carrera del MEF tuvieron que rendir cuentas ante un equipo codirigido por el hijo de un ministro**.
 
-En agosto, Keiko Fujimori había anunciado que su gobierno crearía "una oficina de unidad de cumplimiento para ver que todas las obras se hagan". Hasta hoy no se conoce la norma que la formaliza, ni sus cargos ni su presupuesto. El nombre de Allan Dyer tampoco aparece en los portales de Transparencia de ninguna entidad, según [Infobae](https://www.infobae.com/peru/2026/11/12/revelan-que-hijo-del-ministro-luis-dyer-trabaja-en-palacio-no-registra-titulos-pero-se-reune-con-ministros/).
+En agosto, Keiko Fujimori había anunciado que su gobierno crearía "una oficina de unidad de cumplimiento para ver que todas las obras se hagan". Cuando se publicó esta nota no se conocía la norma que la formalizara, ni sus cargos ni su presupuesto. El nombre de Allan Dyer tampoco aparece en los portales de Transparencia de ninguna entidad, según [Infobae](https://www.infobae.com/peru/2026/11/12/revelan-que-hijo-del-ministro-luis-dyer-trabaja-en-palacio-no-registra-titulos-pero-se-reune-con-ministros/).
 
 ## El "arma secreta" de la campaña
 
@@ -76,7 +87,7 @@ Allan Dyer no llegó a Palacio por casualidad. En junio, su padre contó a Perú
 
 Luis Dyer, empresario del sector acero, fue jefe de personeros de Fuerza Popular en las elecciones de 2026. Según los reportes del partido ante la ONPE revisados por El Comercio, también figura como aportante con **cerca de S/ 200 mil en especie**, entre vasos de plástico y servicios de organización de personeros. En julio, Keiko lo nombró ministro de Salud pese a no tener experiencia en el sector, una designación que fue cuestionada por el Colegio Médico.
 
-Hay otra contradicción. En su declaración jurada, el ministro consignó que su hijo trabaja en Formamos Acero S.A.C., la empresa familiar que él mismo gerenciaba. Allan Dyer **tampoco tiene grados ni títulos inscritos en la Sunedu**, aunque su padre ha dicho que estudió en Babson College, en Estados Unidos.
+Hay otra contradicción. En su declaración jurada, el ministro consignó que su hijo trabaja en Formamos Acero S.A.C., la empresa familiar que él mismo gerenciaba. Allan Dyer **tampoco tiene grados ni títulos inscritos en la Sunedu**, aunque su padre afirma que se graduó en Babson College, en Estados Unidos.
 
 ![Declaración jurada del ministro Luis Dyer](/img/uploads/declaracion-jurada-luis-dyer-hijo.jpg "Fragmento de la declaración jurada del ministro Luis Dyer: su hijo Allan figura como empleado de Formamos Acero S.A.C. Se omitieron las filas de otros familiares. Captura del programa Karla de Miércoles.")
 
@@ -84,16 +95,14 @@ Hay otra contradicción. En su declaración jurada, el ministro consignó que su
 
 ## ¿Un delito?
 
-Para el abogado penalista Jimmy Sotomayor, consultado por el programa, existen méritos para que la Fiscalía abra una investigación por **usurpación de función pública**, delito que contempla penas de **entre cuatro y siete años de prisión**. "¿Qué hace una persona que no tiene un cargo, que no tiene un nombramiento oficial, asistiendo a reuniones del Estado, en nombre además del Estado?", se preguntó. El especialista no descartó una investigación por tráfico de influencias si en esas reuniones se trataron contrataciones u operaciones del Estado, y advirtió que los funcionarios que lo recibieron también deberían rendir cuentas.
-
-Hasta el cierre de esta nota, ni el ministro Dyer, ni la Presidencia, ni la PCM se habían pronunciado.
+Para el abogado penalista Jimmy Sotomayor, consultado por el programa, existen méritos para que la Fiscalía abra una investigación por **usurpación de función pública**, delito que contempla penas de **entre cuatro y siete años de prisión**. "¿Qué hace una persona que no tiene un cargo, que no tiene un nombramiento oficial, asistiendo a reuniones del Estado, en nombre además del Estado?", se preguntó. La opinión es anterior a que se conociera el contrato con la CAF. El especialista no descartó una investigación por tráfico de influencias si en esas reuniones se trataron contrataciones u operaciones del Estado, y advirtió que los funcionarios que lo recibieron también deberían rendir cuentas.
 
 ## La misma historia, otra vara
 
 El caso tiene un antecedente que el país conoce bien. En 2022, durante el gobierno de Pedro Castillo, la prensa y los partidos de derecha denunciaron la existencia de un "gabinete en la sombra" de personas sin cargo que pedían información a los ministerios. Aquellas revelaciones se convirtieron en argumento para exigir su vacancia.
 
-Hoy, el hijo de un ministro despacha en nombre de Palacio sin nombramiento conocido, y las voces que entonces pedían la cabeza del presidente guardan silencio. El mismo gobierno ha incorporado además a José Chlimper, exministro de Alberto Fujimori, a un comité consultivo ad honorem que funciona sin registro público de visitas.
+Hoy, el hijo de un ministro ha acudido a ministerios en nombre de Palacio sin nombramiento conocido. El mismo gobierno ha incorporado además a José Chlimper, exministro de Alberto Fujimori, a un comité consultivo ad honorem que funciona sin registro público de visitas.
 
-Lo que revela el caso Dyer va más allá de un joven con buenos contactos. Muestra un gobierno que ha empezado a construir estructuras de poder paralelas, sin normas, sin transparencia y ocupadas por quienes ayudaron a ganar la elección. Un Estado que exige a sus funcionarios años de carrera, títulos y concursos públicos no puede permitir que el hijo de un ministro les tome examen solo porque fue útil en campaña. Si el Congreso y la Contraloría no piden explicaciones, el mensaje será que **en el gobierno de Keiko las lealtades valen más que las reglas**.
+Un Estado que exige a sus funcionarios concursos y títulos los convocó a exponer su trabajo ante el hijo de un ministro. La explicación pública de quién lo contrataba llegó después, cuando el caso ya se había difundido.
 
-**Fuentes:** Karla de Miércoles (Karla Ramírez) · [La República](https://larepublica.pe/politica/2026/11/12/hijo-del-ministro-de-salud-alan-dyer-visito-mef-vivienda-y-educacion-a-nombre-del-despacho-presidencial-hnews-752532) · [Infobae](https://www.infobae.com/peru/2026/11/12/revelan-que-hijo-del-ministro-luis-dyer-trabaja-en-palacio-no-registra-titulos-pero-se-reune-con-ministros/) · Perú21 · El Comercio · [Caretas: el Colegio Médico cuestiona la designación de Dyer](https://caretas.pe/?p=824030)
+**Fuentes:** Karla de Miércoles (Karla Ramírez) · [Gestión: la Presidencia y los oficios de Piñán](https://gestion.pe/peru/politica/luis-dyer-diputado-de-obras-piden-informacion-sobre-vinculo-del-hijo-del-ministro-de-salud-en-supuestas-reuniones-del-gobierno-noticia/) · [Panamericana: la respuesta de Luis Dyer](https://m.panamericana.pe/EstaNoche/locales/477928-luis-dyer-responde-hijo-palacio-gobierno-funcionario-publico) · [La República](https://larepublica.pe/politica/2026/11/12/hijo-del-ministro-de-salud-alan-dyer-visito-mef-vivienda-y-educacion-a-nombre-del-despacho-presidencial-hnews-752532) · [Infobae](https://www.infobae.com/peru/2026/11/12/revelan-que-hijo-del-ministro-luis-dyer-trabaja-en-palacio-no-registra-titulos-pero-se-reune-con-ministros/) · Perú21 · El Comercio · [Caretas: el Colegio Médico cuestiona la designación de Dyer](https://caretas.pe/?p=824030)

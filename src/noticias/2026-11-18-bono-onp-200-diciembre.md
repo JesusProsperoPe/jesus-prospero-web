@@ -6,7 +6,7 @@ date: 2026-11-18T19:10:00-05:00
 resumen: "Se pagó junto con la pensión de diciembre, sin trámite, entre el 7 y el 14 según el apellido. Es para el régimen 19990 con pensión definitiva, no se repite en 2027 y no se puede cobrar junto con el Bono FEN de S/200."
 imagen: /img/uploads/bono-onp-2026-portada.jpg
 imagen_texto: "Agencia del Banco de la Nación en una fotografía de archivo de abril de 2022. Imagen institucional referencial; no muestra el pago del bono."
-imagen_fuente: "Foto: Amelia Grisshell Coarita Platero / Wikimedia Commons (CC BY-SA 4.0). Recorte a 16:9."
+imagen_fuente: "Foto: Amelia Grisshell Coarita Platero / Wikimedia Commons (CC BY-SA 4.0), recortada."
 actualizado: 2026-12-25T11:43:00-05:00
 tipo: Noticia
 exclusivo: false
@@ -107,4 +107,4 @@ Del presupuesto de la propia ONP, según el decreto. El Ejecutivo justificó el 
 
 **Fuentes:** [Andina: cronograma](https://andina.pe/agencia/noticia-pago-onp-diciembre-2026-mira-cronograma-apellido-para-pension-bono-y-grati-1102127.aspx) · [DU 018-2026, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2575821-2) · [PDF oficial completo](https://busquedas.elperuano.pe/api/archivo/file/2RTqmL074lA8ClHr5agg43/*/2575821-2.PDF) · [El Peruano: condiciones](https://www.elperuano.pe/noticia/309177-gobierno-autoriza-bono-de-200-soles-para-pensionistas-del-decreto-ley-19990-conoce-las-condiciones) · [RPP](https://rpp.pe/politica/gobierno/pensionistas-del-decreto-ley-19990-recibiran-en-diciembre-una-bonificacion-extraordinaria-de-200-soles-noticia-1718329) · [RPP: pago completado](https://rpp.pe/economia/economia/los-cinco-bonos-por-el-nino-subsidio-de-s-500-se-pagaria-desde-enero-como-avanzan-los-otros-cuatro-y-quienes-reciben-noticia-1723953) · [Andina: cronograma 2027](https://andina.pe/agencia/noticia-onp-publica-cronograma-pago-pensiones-para-2027-1104736.aspx) · [Infobae](https://www.infobae.com/peru/2026/12/22/atencion-pensionistas-onp-gobierno-oficializa-nuevo-calendario-de-pagos-2027-incluye-aumento/) · [Pensión 65: requisitos del Bono FEN](https://www.gob.pe/institucion/pension65/noticias/1492098-midis-habilita-plataforma-para-que-residentes-de-344-distritos-priorizados-consulten-si-recibiran-el-bono-extraordinario-fen-de-s-200).
 
-**Portada:** [Amelia Grisshell Coarita Platero / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Banco_de_la_naci%C3%B3n.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotografía de archivo de abril de 2022, recortada a 16:9. No muestra el desembolso de esta bonificación.
+**Portada:** [Amelia Grisshell Coarita Platero / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Banco_de_la_naci%C3%B3n.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotografía de archivo de abril de 2022, recortada. No muestra el desembolso de esta bonificación.

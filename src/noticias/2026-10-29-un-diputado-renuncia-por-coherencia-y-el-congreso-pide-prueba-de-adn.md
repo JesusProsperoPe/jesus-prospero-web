@@ -6,7 +6,7 @@ date: 2026-10-29T07:45:00.000-05:00
 resumen: "César Holguín dejó la vocería de Ahora Nación por no estar de acuerdo con darle facultades al gobierno ni con salvar al ministro del Interior. En un Parlamento donde todo se negocia, alguien acaba de pagar su cuenta sin preguntar."
 imagen: "/img/uploads/hemiciclo-congreso-2026-4k.jpg"
 imagen_texto: "El hemiciclo del Congreso de la República, en abril de 2026."
-imagen_fuente: "Foto: KnomoSeikei / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: KnomoSeikei / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Columna
 ---
 

@@ -7,7 +7,7 @@ actualizado: 2026-12-25T11:43:00-05:00
 resumen: "A los cien días, 47 % calificó la gestión como regular y 38 % como mala; 68 % no veía avances contra la delincuencia. En diciembre, la desaprobación llegó a 57 % en Datum."
 imagen: "/img/uploads/plaza-mayor-lima-palacio-2024-4k.jpg"
 imagen_texto: "Palacio de Gobierno visto desde la Plaza Mayor de Lima, en junio de 2024."
-imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "datum-100-dias"

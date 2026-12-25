@@ -10,6 +10,7 @@ imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY
 tipo: Noticia
 exclusivo: false
 corto: "pataz-loreto-prorroga-senado"
+nota_actual: "/noticias/2026-11-22-emergencia-libertad-60-dias/"
 carrusel:
   - titular: "**Otra prórroga** para Pataz y Loreto"
     texto: "El Senado autorizó al Ejecutivo a extender la emergencia por 60 días."

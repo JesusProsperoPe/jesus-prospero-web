@@ -6,7 +6,7 @@ date: 2026-10-31T13:00:00.000-05:00
 resumen: "En tres meses el gobierno ya tiene su primera cifra exacta. Prometió dos mil colegios nuevos y por ahora lleva cuatro destruidos. Al menos en algo va adelantado."
 imagen: "/img/uploads/colegio-santa-lucia-mal-estado-4k.jpg"
 imagen_texto: "Local escolar de la comunidad nativa de Santa Lucía, en mal estado, en noviembre de 2024. Foto de archivo."
-imagen_fuente: "Foto: Abnerinuma / Wikimedia Commons (CC BY-SA 4.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Abnerinuma / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Columna
 corto: "cero-colegios"
 ---

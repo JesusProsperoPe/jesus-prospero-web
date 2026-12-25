@@ -6,7 +6,7 @@ date: 2026-10-30T12:00:00.000-05:00
 resumen: "En una columna publicada en La República, Bernie Navarro revela que se reunió con rectores de la PUCP y de la Universidad Católica de Santa María. Además, advierte que Washington no colabora con casas de estudio que mantengan Institutos Confucio."
 imagen: "/img/uploads/bernie-navarro-donovan-octubre-2026-4k.jpg"
 imagen_texto: "Reunión del general Francis Donovan, jefe del Comando Sur de EE. UU., con autoridades de Defensa del Perú, en la que participó el embajador Bernie Navarro, el 14 de octubre de 2026."
-imagen_fuente: "Foto: Gobierno de EE. UU. / Wikimedia Commons (dominio público). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Gobierno de EE. UU. / Wikimedia Commons (dominio público). Foto de archivo."
 tipo: Noticia
 corto: "navarro-confucio"
 ---
@@ -21,11 +21,11 @@ Según Navarro, el Perú alberga cuatro de estos institutos. Funcionan en la Pon
 
 La parte más delicada del texto llega cuando Navarro explica la política de su gobierno. «Y para proteger nuestras colaboraciones en el Perú, hacemos lo mismo: **no podemos trabajar con las universidades que tienen estos institutos**», escribe.
 
-La frase convierte una recomendación en un condicionamiento. Las universidades que mantengan sus institutos chinos quedarían fuera de la cooperación estadounidense.
+La frase convierte una recomendación en una condición: las universidades que mantengan sus institutos chinos quedarían fuera de la cooperación estadounidense.
 
 El diplomático basó su argumento en su experiencia como expresidente de la junta directiva del Miami Dade College, que en 2019 votó por cerrar el instituto que funcionaba en su campus. Acusó a estos centros de operar «de la mano» con el Partido Comunista Chino. También citó al secretario de Guerra de EE. UU., Pete Hegseth, quien los calificó como una amenaza para la seguridad nacional de su país. Cerró con un pedido: «Ahora le toca al Perú. Manténganse alerta».
 
-Paradójicamente, en la misma columna Navarro sostuvo que «los valores, la gobernanza y la independencia del Perú deben permanecer en manos de los propios peruanos, no del Partido Comunista Chino y, sí, tampoco del gobierno de los Estados Unidos».
+En la misma columna Navarro sostuvo que «los valores, la gobernanza y la independencia del Perú deben permanecer en manos de los propios peruanos, no del Partido Comunista Chino y, sí, tampoco del gobierno de los Estados Unidos».
 
 ![Fachada de sillar con balcón de madera y una placa del Instituto Confucio junto a la puerta](/img/uploads/instituto-confucio-arequipa.jpg "Fachada del Instituto Confucio de la Universidad Católica de Santa María, en Arequipa. Foto: Pitxiquin / Wikimedia Commons (CC BY-SA 4.0).")
 
@@ -46,15 +46,9 @@ El episodio se suma a una serie de intervenciones de Navarro desde que presentó
 
 Ya en febrero, el columnista Mirko Lauer [advertía en La República](https://larepublica.pe/opinion/2026/02/18/el-embajador-del-miedo-por-mirko-lauer-hnews-491292) que para Navarro «no vale eso de que un embajador no debe inmiscuirse en la política interna del país que lo acoge».
 
-El nuevo mensaje llega en un momento de acercamiento entre el gobierno de Keiko Fujimori y Washington. En julio, Navarro [saludó a la entonces presidenta electa](https://gestion.pe/peru/politica/embajador-bernie-navarro-de-estados-unidos-saluda-a-keiko-fujimori-y-nombre-de-donald-trump-dice-que-trabajaran-unidos-en-seguridad-regional-y-comercio-noticia/) y expresó la expectativa de su país de mantener la colaboración.
+El nuevo mensaje llega en un momento de acercamiento entre el gobierno de Keiko Fujimori y Washington. En julio, Navarro [saludó a Fujimori tras su victoria](https://gestion.pe/peru/politica/embajador-bernie-navarro-de-estados-unidos-saluda-a-keiko-fujimori-y-nombre-de-donald-trump-dice-que-trabajaran-unidos-en-seguridad-regional-y-comercio-noticia/) y expresó la expectativa de su país de mantener la colaboración.
 
 ![Keiko Fujimori, el secretario de Estado Marco Rubio y el embajador Bernie Navarro saludan en la puerta de Palacio de Gobierno](/img/uploads/bernie-navarro-rubio-keiko-palacio.jpg "Keiko Fujimori y el secretario de Estado de EE. UU., Marco Rubio, en Palacio de Gobierno el 10 de setiembre. A la derecha, el embajador Bernie Navarro; a la izquierda, el canciller Carlos Espá. Foto: Freddie Everett / Departamento de Estado de EE. UU. (dominio público).")
-
-## Las preguntas que quedan
-
-China es el principal socio comercial del Perú y Estados Unidos uno de sus aliados históricos. En medio de esa disputa, las universidades peruanas parecen convertidas en un nuevo frente.
-
-¿Corresponde a un embajador extranjero decidir con quién pueden firmar convenios las universidades peruanas? ¿Cerrarán las universidades sus institutos ante la presión o defenderán su autonomía? ¿Y qué dirá la Cancillería, que hasta ahora guarda silencio?
 
 ---
 

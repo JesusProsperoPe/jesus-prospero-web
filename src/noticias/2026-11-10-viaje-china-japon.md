@@ -6,7 +6,8 @@ temas: ["Keiko Fujimori","Congreso","APEC"]
 resumen: "El debate está previsto para el miércoles a las 11:30 a. m. El pedido abarca del 15 al 21 de noviembre e incluye la cumbre de APEC en Shenzhen y una reunión en Tokio."
 imagen: "/img/uploads/viaje-china-japon-4k.jpg"
 imagen_texto: "Keiko Fujimori sostiene el recetario Mar de Oportunidades en una actividad del 16 de octubre de 2026."
-imagen_fuente: "Foto de archivo: Ministerio de la Producción / Wikimedia Commons (dominio público). Recorte y reducción a 3840 × 2160."
+imagen_fuente: "Foto de archivo: Ministerio de la Producción / Wikimedia Commons (dominio público), recortada."
+nota_actual: "/noticias/2026-11-17-xi-jinping-keiko-donacion-china/"
 tipo: "Noticia"
 exclusivo: false
 corto: "viaje-china-japon"
@@ -14,7 +15,7 @@ carrusel:
   - titular: "El viaje de Keiko pasa al Senado"
     texto: "El pleno debatirá el permiso para viajar a China y Japón."
     foto: /img/uploads/viaje-china-japon-4k.jpg
-    foto_texto: "Foto de archivo: Ministerio de la Producción / Wikimedia Commons (dominio público). Recorte y reducción a 3840 × 2160."
+    foto_texto: "Foto de archivo: Ministerio de la Producción / Wikimedia Commons (dominio público), recortada."
   - titular: "Miércoles a las 11:30 a. m."
     texto: "El Senado anunció esa hora para el debate del 11 de noviembre."
     foto: /img/uploads/viaje-china-japon-sesion.png

@@ -3,20 +3,21 @@ title: "Keiko posterga viaje a Colombia por lluvias en Piura y pide frenar debat
 titulo_seo: "Keiko Fujimori posterga viaje a Colombia del 3 de diciembre por lluvias en Piura: PCM pide no debatir autorización"
 temas: ["Keiko Fujimori", "Piura", "Colombia", "Senado", "Lluvias"]
 date: 2026-11-27T12:32:00.000-05:00
-resumen: "La presidenta anunció la postergación del encuentro en Barranquilla. La PCM pidió que el Senado no debata ni vote la autorización y señaló que después formalizará el retiro con el acuerdo del Consejo de Ministros."
+resumen: "Fujimori anunció la postergación del encuentro en Barranquilla. La PCM pidió que el Senado no debata ni vote la autorización y señaló que después formalizará el retiro con el acuerdo del Consejo de Ministros."
 imagen: /img/uploads/colombia-suspende-27nov-portada-real.jpg
 imagen_texto: "Plaza de Armas de Piura. Foto de archivo de 2019."
 imagen_fuente: "Foto: Edward Josué Quevedo Macalupú / Wikimedia Commons (CC BY-SA 4.0)."
 tipo: Noticia
 exclusivo: false
 corto: "keiko-posterga-colombia-piura"
+vencida: true
 carrusel:
   - titular: "Keiko **posterga viaje a Colombia**"
     texto: "El encuentro estaba previsto para el 3 de diciembre en Barranquilla."
     foto: /img/uploads/colombia-suspende-27nov-piura.jpg
     foto_texto: "Piura, archivo de 2019. Edward Josué Quevedo Macalupú, CC BY-SA 4.0."
   - titular: "La razón anunciada: **emergencia en Piura**"
-    texto: "La presidenta atribuyó la decisión a las intensas lluvias e inundaciones."
+    texto: "Fujimori atribuyó la decisión a las intensas lluvias e inundaciones."
     foto: /img/uploads/colombia-suspende-27nov-piura.jpg
     foto_texto: "Plaza de Armas. No muestra las inundaciones actuales."
   - titular: "La PCM pide **no debatir ni votar**"
@@ -50,7 +51,7 @@ carrusel:
 ---
 **Keiko Fujimori anunció este viernes 27 de noviembre que postergó su viaje a Barranquilla, Colombia, previsto para el 3 de diciembre, debido a las intensas lluvias e inundaciones en Piura.** El Ejecutivo pidió que el Senado no someta a debate ni votación la autorización de salida del país que tenía programado evaluar hoy.
 
-En su [pronunciamiento en X](https://x.com/KeikoFujimori/status/2126337338632806629), la presidenta indicó que conversó con su homólogo colombiano, Abelardo de la Espriella, y acordaron postergar el Encuentro Presidencial y el Gabinete Binacional Perú-Colombia. [RPP](https://rpp.pe/politica/gobierno/keiko-fujimori-suspende-su-pedido-para-viajar-a-colombia-tras-emergencia-por-lluvias-noticia-1720123) y [Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-posterga-viaje-a-colombia-ante-emergencia-lluvias-piura-1101677.aspx) confirmaron el anuncio. La comunicación no establece una nueva fecha para la reunión.
+En su [pronunciamiento en X](https://x.com/KeikoFujimori/status/2126337338632806629), Fujimori indicó que conversó con su homólogo colombiano, Abelardo de la Espriella, y acordaron postergar el Encuentro Presidencial y el Gabinete Binacional Perú-Colombia. [RPP](https://rpp.pe/politica/gobierno/keiko-fujimori-suspende-su-pedido-para-viajar-a-colombia-tras-emergencia-por-lluvias-noticia-1720123) y [Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-posterga-viaje-a-colombia-ante-emergencia-lluvias-piura-1101677.aspx) confirmaron el anuncio. La comunicación no establece una nueva fecha para la reunión.
 
 ## Qué pidió la PCM al Senado
 
@@ -58,23 +59,17 @@ Según [Gestión](https://gestion.pe/peru/el-nino-ejecutivo-pide-al-senado-no-de
 
 El documento solicita que la autorización no sea debatida ni votada en la sesión de hoy. También precisa que **el retiro de la solicitud se formalizará posteriormente**, mediante la comunicación correspondiente y el acuerdo del Consejo de Ministros.
 
- Tampoco corresponde presentar la postergación como una denegatoria del Senado.
-
 ## El cambio frente al pedido anterior
 
 El permiso originalmente solicitado era para participar en el encuentro presidencial y el gabinete binacional en Barranquilla. La [solicitud había sido incorporada a la agenda parlamentaria](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-viernes-27-solicitud-de-viaje-presidencial-a-barranquilla-colombia/) para el viernes 27 a las 10 a. m.
 
-La novedad de hoy cambia ese escenario: la presidenta atribuye la postergación a la necesidad de atender a las familias afectadas por la emergencia.
+La novedad de hoy cambia ese escenario: Fujimori atribuye la postergación a la necesidad de atender a las familias afectadas por la emergencia.
 
 ## Qué registra el reporte de esta mañana en Piura
 
 El [Boletín Informativo de Aviso Hidrológico 1719-2026 de Indeci/COEN](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-HIDROL%C3%93GICO-N%C2%B01719-2026-Del-27-11-2026.pdf) informó que el río Chira registró **766,88 metros cúbicos por segundo en la estación La Ardilla, en Lancones, a las 2 a. m. del 27 de noviembre**, dentro del umbral amarillo. El documento identifica áreas potencialmente expuestas en la provincia de Sullana y señala vigencia hasta las 2 p. m. de hoy.
 
 ![Boletín de Indeci sobre el río Chira emitido el 27 de noviembre](/img/uploads/colombia-suspende-27nov-boletin.jpg "Boletín Informativo de Aviso Hidrológico 1719-2026-INDECI/COEN, basado en información de Senamhi. Lectura de las 02:00 del 27 de noviembre; vigencia indicada hasta las 14:00. Fuente: Indeci/COEN.")
-
-Ese registro puntual no debe confundirse con el caudal de otros ríos ni con una estimación de todas las personas afectadas en Piura. El boletín tampoco acredita que cada localidad mencionada esté inundada: diferencia la medición de las zonas potencialmente expuestas.
-
-La rendición de cuentas sobre la emergencia requerirá información sobre los lugares atendidos, las familias que reciban apoyo y las acciones ejecutadas. La suspensión de una actividad internacional es una decisión de agenda; sus efectos sobre la respuesta a la población tendrán que verificarse por separado.
 
 **Fuentes:** [Anuncio presidencial](https://x.com/KeikoFujimori/status/2126337338632806629) · [Gestión: pedido de la PCM y retiro posterior](https://gestion.pe/peru/el-nino-ejecutivo-pide-al-senado-no-debatir-viaje-de-keiko-fujimori-a-colombia-por-lluvias-en-piura-noticia/) · [RPP: postergación](https://rpp.pe/politica/gobierno/keiko-fujimori-suspende-su-pedido-para-viajar-a-colombia-tras-emergencia-por-lluvias-noticia-1720123) · [Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-posterga-viaje-a-colombia-ante-emergencia-lluvias-piura-1101677.aspx) · [Congreso: programación original](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-viernes-27-solicitud-de-viaje-presidencial-a-barranquilla-colombia/) · [Indeci/COEN: boletín 1719](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-HIDROL%C3%93GICO-N%C2%B01719-2026-Del-27-11-2026.pdf).
 

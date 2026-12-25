@@ -7,7 +7,7 @@ actualizado: 2026-12-25T11:43:00-05:00
 resumen: "El pacto arranca en 19 distritos y prioriza a menores de tres años y gestantes. La ENDES 2025 registró anemia en el 34,9 % de los niños de 6 a 35 meses; en Puno llega a 56,1 %."
 imagen: /img/uploads/keiko-fujimori-retrato-septiembre-2026.jpg
 imagen_texto: "Retrato oficial de Keiko Fujimori, de septiembre de 2026. Foto de archivo: no corresponde a la firma del pacto."
-imagen_fuente: "Foto: Ministerio de la Producción / Wikimedia Commons (dominio público). Bordes laterales completados con un fondo difuminado de la misma foto."
+imagen_fuente: "Foto: Ministerio de la Producción / Wikimedia Commons (dominio público)."
 tipo: Noticia
 exclusivo: false
 corto: "pacto-anemia"

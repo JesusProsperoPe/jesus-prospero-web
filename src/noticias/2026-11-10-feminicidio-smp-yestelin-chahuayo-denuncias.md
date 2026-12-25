@@ -7,6 +7,7 @@ resumen: "Documentos obtenidos por este medio revelan que Daniel Sebastián Chah
 imagen: /img/uploads/chahuayo-portada-documento.jpg
 imagen_texto: "Copia certificada de la denuncia policial contra Daniel Chahuayo Yauri, del 24 de octubre de 2023, con datos personales ocultos."
 imagen_fuente: "Documento de la Policía Nacional obtenido por este medio."
+actualizado: 2026-12-25T12:28:52-05:00
 tipo: Noticia
 exclusivo: false
 corto: "yestelin"
@@ -67,7 +68,7 @@ Cerca de las 4 de la madrugada, mientras el resto dormía, Chahuayo se ofreció 
 
 Le escribieron a Chahuayo. "**Ya la dejé en su casa**", respondió. No le creyeron y salieron a buscarla.
 
-La encontraron sin vida. Según el reporte policial, el cuerpo estaba desnudo y presentaba signos de violencia sexual. Las amigas intentaron reanimarla. El detenido, de acuerdo con el parte de la Depincri Los Olivos, se alejó rápidamente hacia su moto al verlas llegar.
+La encontraron sin vida. El reporte policial señala indicios de violencia sexual. Las amigas intentaron reanimarla. El detenido, de acuerdo con el parte de la Depincri Los Olivos, se alejó rápidamente hacia su moto al verlas llegar.
 
 "Si no fuera porque yo revisé el grupo de WhatsApp en la madrugada", dijo la amiga que dio la alerta.
 
@@ -99,10 +100,12 @@ El mismo registro muestra un caso anterior. En 2022, la Fiscalía Especializada 
 
 En 2025 fue sentenciado por conducir en estado de ebriedad.
 
-## Lo que viene
+## Nueve meses de prisión preventiva
 
-La Fiscalía mantiene la investigación preliminar por feminicidio y violación sexual, y el detenido debe pasar por exámenes biológicos y psicológicos. Por la gravedad de los delitos, **podría enfrentar cadena perpetua**. La familia de Yestelin exige justicia y ha contado que no tiene recursos para pagar un abogado.
+El Poder Judicial dictó **nueve meses de prisión preventiva** contra Chahuayo mientras sigue la investigación por feminicidio, [informó Trome el 17 de noviembre](https://trome.com/actualidad/policiales/caso-yestelin-torres-dictan-nueve-meses-de-prision-preventiva-contra-daniel-chahuayo-por-feminicidio-en-chuquitanta-video-policiales-noticia/). La medida asegura su presencia en el proceso; no hay condena. Él rechaza la acusación y sostiene que tanto él como Yestelin fueron víctimas de un robo.
 
-El caso vuelve a exponer las fallas del sistema frente a la violencia contra las mujeres. Dos denuncias por delitos sexuales, una de ellas con un video de vigilancia que identificaba al agresor, se quedaron detenidas durante años en fiscalías especializadas creadas justamente para proteger a las víctimas. Mientras los expedientes esperaban, Chahuayo seguía libre, seguía cerca de Yestelin y seguía siendo invitado a las reuniones de sus amigas. Hoy la Fiscalía tiene un tercer caso en sus manos, y **esta vez la víctima ya no puede declarar**.
+Según ese diario, la Fiscalía considera que el delito tiene una pena mínima de 30 años, y una abogada penalista señaló que podría corresponder cadena perpetua si se prueba la agresión sexual. La familia de Yestelin exige justicia y ha contado que no tiene recursos para pagar un abogado.
 
-**Fuentes:** Copia certificada digital de la denuncia policial N.° 27759140, obtenida por este medio · Registro de casos fiscales del Ministerio Público, consultado por este medio · Willax · Trome · Infobae
+El caso vuelve a exponer las fallas del sistema frente a la violencia contra las mujeres. Dos denuncias por delitos sexuales, una de ellas con un video de vigilancia que identificaba al denunciado, se quedaron detenidas durante años en fiscalías especializadas creadas justamente para proteger a las víctimas. Mientras los expedientes esperaban, Chahuayo seguía libre, seguía cerca de Yestelin y seguía siendo invitado a las reuniones de sus amigas. Hoy la Fiscalía tiene un tercer caso en sus manos, y **esta vez la víctima ya no puede declarar**.
+
+**Fuentes:** Copia certificada digital de la denuncia policial N.° 27759140, obtenida por este medio · Registro de casos fiscales del Ministerio Público, consultado por este medio · Willax · [Trome: prisión preventiva](https://trome.com/actualidad/policiales/caso-yestelin-torres-dictan-nueve-meses-de-prision-preventiva-contra-daniel-chahuayo-por-feminicidio-en-chuquitanta-video-policiales-noticia/) · Infobae

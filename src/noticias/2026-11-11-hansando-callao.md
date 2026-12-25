@@ -6,7 +6,7 @@ temas: ["Congreso","Callao","Corea del Sur"]
 resumen: "El permiso obtuvo 39 votos a favor y 11 en contra. La escala del ROKS Hansando se autorizó del 24 al 27 de noviembre, con 412 personas y armas a bordo. El ministro de Defensa debe informar al Senado."
 imagen: "/img/uploads/hansando-callao-4k.jpg"
 imagen_texto: "El ROKS Hansando navega en el Pacífico en septiembre de 2023. Foto de archivo."
-imagen_fuente: "Chris Williamson / Marina de Estados Unidos, dominio público."
+imagen_fuente: "Chris Williamson / Marina de Estados Unidos, dominio público, recortada."
 actualizado: 2026-12-25T11:29:00-05:00
 tipo: "Noticia"
 exclusivo: false
@@ -15,11 +15,11 @@ carrusel:
   - titular: "Senado aprueba escala del Hansando"
     texto: "El buque surcoreano tiene previsto recalar en el Callao."
     foto: /img/uploads/hansando-callao-4k.jpg
-    foto_texto: "Chris Williamson / Marina de Estados Unidos, dominio público. Recorte y ampliación convencional de 3600 × 2255 a una portada de 3840 × 2160."
+    foto_texto: "Chris Williamson / Marina de Estados Unidos, dominio público, recortada."
   - titular: "La votación"
     texto: "39 senadores votaron a favor y 11 en contra."
     foto: /img/uploads/hansando-callao-4k.jpg
-    foto_texto: "Chris Williamson / Marina de Estados Unidos, dominio público. Recorte y ampliación convencional de 3600 × 2255 a una portada de 3840 × 2160."
+    foto_texto: "Chris Williamson / Marina de Estados Unidos, dominio público, recortada."
   - titular: "Una visita de entrenamiento"
     texto: "La solicitud del Ejecutivo forma parte del crucero de instrucción de la Marina surcoreana."
     foto: /img/uploads/hansando-callao-sesion.png
@@ -39,7 +39,7 @@ carrusel:
   - titular: "412 personas en el anexo"
     texto: "El proyecto incluye 144 cadetes en la dotación prevista."
     foto: /img/uploads/hansando-callao-4k.jpg
-    foto_texto: "Chris Williamson / Marina de Estados Unidos, dominio público. Recorte y ampliación convencional de 3600 × 2255 a una portada de 3840 × 2160."
+    foto_texto: "Chris Williamson / Marina de Estados Unidos, dominio público, recortada."
   - titular: "Cambios ante imprevistos"
     texto: "El proyecto prevé ajustar la fecha de inicio bajo condiciones."
     foto: /img/uploads/hansando-callao-temas.png

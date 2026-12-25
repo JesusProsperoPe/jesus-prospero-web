@@ -6,7 +6,7 @@ date: 2026-10-29T19:25:00.000-05:00
 resumen: "Arturo Alegría, diputado de Fuerza Popular, llamó \"romanticismo\" a la crisis climática y dijo que las políticas ambientales no sirvieron para nada. Su historial ayuda a entender por qué."
 imagen: "/img/uploads/alegria-homenaje-chavin-congreso-2024-4k.jpg"
 imagen_texto: "El congresista Arturo Alegría (cuarto desde la izquierda, con banda) en un homenaje a los comandos Chavín de Huántar en el Congreso, el 19 de abril de 2024."
-imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte 16:9 a 3840 × 2160."
+imagen_fuente: "Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0), recortada."
 tipo: Columna
 ---
 

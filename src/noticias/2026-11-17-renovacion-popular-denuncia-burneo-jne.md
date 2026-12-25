@@ -7,6 +7,7 @@ resumen: "Doce diputados de la bancada denunciaron constitucionalmente a Roberto
 imagen: /img/uploads/denuncia-burneo-portada-real.jpg
 imagen_texto: "Rafael López Aliaga, a la derecha, recibe al presidente de Ecuador, Daniel Noboa, en julio de 2024. Foto de archivo."
 imagen_fuente: "Foto: Presidencia del Ecuador (dominio público)."
+actualizado: 2026-12-25T12:42:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "denuncia-burneo"
@@ -45,7 +46,7 @@ carrusel:
     foto: /img/uploads/denuncia-burneo-petitorio.jpg
     foto_texto: "Petitorio de la denuncia constitucional."
   - titular: "¿Persecución a los **jueces electorales**?"
-    texto: "La Comisión de Acusaciones Constitucionales decidirá. **¿Tú qué opinas?**"
+    texto: "La denuncia está en manos de la **Cámara de Diputados**."
     foto: /img/uploads/jne-fachada-letras-portada-4k.jpg
     foto_texto: "Sede del JNE. Foto: Brenda1611 / Wikimedia Commons (CC BY-SA 4.0)."
 ---
@@ -64,15 +65,27 @@ Lo que Renovación Popular presenta como una conducta criminal es, en realidad, 
 
 El Jurado llamó a esa maniobra por su nombre, una **reelección encubierta**. El artículo 194 de la Constitución prohíbe la reelección inmediata de alcaldes, y lo que intentaban varios exburgomaestres era volver al mismo cargo por la puerta de atrás, inscribiéndose en el segundo lugar de la lista.
 
-El caso más visible es el de Rafael López Aliaga. Dejó la Alcaldía de Lima en 2024 para postular a la presidencia y, tras perder, reapareció como primer regidor de la lista de Renovación Popular para las elecciones municipales del 4 de octubre. Con la resolución del JNE, quien asumiría la alcaldía de Lima sería la segunda regidora, **Jeanette Alonzo**.
+El caso más visible es el de Rafael López Aliaga. Dejó la Alcaldía de Lima [en octubre de 2025](https://larepublica.pe/politica/2025/10/12/rafael-lopez-aliaga-renuncia-a-la-alcaldia-de-lima-en-el-valor-de-la-verdad-para-postular-a-la-presidencia-hnews-449796) para postular a la presidencia y, tras perder, reapareció como primer regidor de la lista de Renovación Popular para las elecciones municipales del 4 de octubre. Con la resolución del JNE, quien asumiría la alcaldía de Lima sería la segunda regidora, **Jeanette Alonzo**.
 
 La bancada sostiene que el artículo 24 de la Ley Orgánica de Municipalidades permite que el primer regidor reemplace al alcalde y que el JNE habría "legislado" al crear una restricción que la ley no contempla, según explicó su vocera, Roxana Rocha, a [Infobae](https://www.infobae.com/peru/2026/11/17/renovacion-popular-presenta-denuncia-constitucional-contra-el-jne-por-frenar-reeleccion-encubierta-de-lopez-aliaga/). Es un argumento discutible que podía debatirse por la vía jurídica, pero la bancada prefirió convertirlo en una acusación penal contra el magistrado que votó en su contra.
 
 ## Un solo blanco
 
-La resolución la aprobaron tres miembros del pleno, Roberto Burneo, Gunther Gonzales y Rubén Torres, según [RPP](https://rpp.pe/politica/elecciones/reeleccion-encubierta-como-voto-cada-magistrado-del-pleno-del-jne-noticia-1716458). La denuncia apunta solo contra uno de ellos. No es casualidad. Burneo es el mismo magistrado al que López Aliaga increpó públicamente días antes con una advertencia directa, "**usted va a terminar en la cárcel**", y al que acusó de ser "**cómplice de una mafia corrupta**", según [Infobae](https://www.infobae.com/peru/2026/11/08/rafael-lopez-aliaga-amenaza-al-jefe-del-jne-usted-va-a-terminar-en-la-carcel-me-voy-a-encargar-de-perseguirlo/).
+La resolución la aprobaron tres miembros del pleno, Roberto Burneo, Gunther Gonzales y Rubén Torres, según [RPP](https://rpp.pe/politica/elecciones/reeleccion-encubierta-como-voto-cada-magistrado-del-pleno-del-jne-noticia-1716458). La denuncia apunta solo contra uno de ellos: Burneo, el mismo magistrado al que López Aliaga increpó públicamente días antes con una advertencia directa, "**usted va a terminar en la cárcel**", y al que acusó de ser "**cómplice de una mafia corrupta**", según [Infobae](https://www.infobae.com/peru/2026/11/08/rafael-lopez-aliaga-amenaza-al-jefe-del-jne-usted-va-a-terminar-en-la-carcel-me-voy-a-encargar-de-perseguirlo/).
 
-La denuncia llega, además, mientras el partido mantiene abiertas otras dos vías. Ya presentó un **recurso de reconsideración** ante el propio JNE y anunció que, si no prospera, acudirá a una **acción de amparo**. La acusación constitucional aparece así como una herramienta de presión política sobre el árbitro electoral, en paralelo a los caminos legales que el partido ya está recorriendo.
+La acusación constitucional corrió en paralelo a los caminos legales del partido, y ninguno le ha devuelto la alcaldía a López Aliaga:
+
+| Vía | Resultado |
+| --- | --- |
+| Reconsideración ante el JNE | Improcedente, difundida el 19 de noviembre, [por unanimidad](https://gestion.pe/peru/politica/jurado-nacional-de-elecciones-desestima-recurso-de-reconsideracion-presentado-por-renovacion-popular-noticia/) |
+| Primer amparo, a título personal | [Improcedente](https://panamericana.pe/politica/478522-alcaldia-lima-admiten-demanda-renovacion-popular-jurado-nacional-elecciones), 18 de noviembre |
+| Apelación contra la proclamación de Alonzo | [Rechazada por el JNE](https://www.americatv.com.pe/noticias/actualidad/jee-lima-centro-credenciales-alcaldesa-jeanette-alonzo-n525021), 1 de diciembre |
+| Medida cautelar para asumir en 48 horas | [Improcedente](https://panamericana.pe/politica/478906-pj-rechaza-medida-cautelar-rafael-lopez-aliaga-asumir-alcaldia-lima), 16 de diciembre |
+| Amparo de Renovación Popular | En trámite, con [audiencia el 8 de abril de 2027](https://panamericana.pe/politica/478522-alcaldia-lima-admiten-demanda-renovacion-popular-jurado-nacional-elecciones) |
+| Demanda de la Municipalidad ante el Tribunal Constitucional | [En trámite](/n/alonzo-alcaldesa-electa) |
+| Denuncia constitucional contra Burneo | No encontramos una decisión de la Cámara de Diputados al 25 de diciembre |
+
+En la reconsideración, el partido pidió como alternativa que el criterio valiera solo para elecciones futuras. El JNE respondió que sus fallos electorales [no se revisan por esa vía](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613).
 
 El artículo 181 de la Constitución es claro en que las resoluciones del JNE en materia electoral se dictan en **instancia final y definitiva**, y no son revisables. Abrir un proceso penal contra un juez por el contenido de uno de esos fallos sienta un precedente peligroso, porque cualquier partido con votos suficientes en el Congreso podría castigar a los magistrados que decidan en su contra.
 
@@ -87,7 +100,7 @@ La decisión del JNE no fue hecha a la medida de nadie. Alcanza a todos los exal
 
 Renovación Popular solo reaccionó con esta fuerza cuando el afectado fue su líder. La presión, además, no viene solo del Congreso. Desde el Ejecutivo, el ministro de Justicia salió a decir que el JNE "**debe ser íntegramente reformado**" tras conocerse el fallo, según [La República](https://larepublica.pe/politica/2026/11/11/ministro-de-justicia-cuestiona-al-jne-por-decision-que-impide-a-lopez-aliaga-asumir-como-alcalde-debe-ser-integramente-reformado-384472).
 
-La denuncia deberá ser evaluada por la Comisión de Acusaciones Constitucionales de la Cámara de Diputados. Lo que está en juego va más allá de quién se sienta en el sillón municipal de Lima. Se trata de si un partido puede usar su bancada para perseguir a los jueces electorales que no le dan la razón.
+Mientras tanto, el JEE Lima Centro [proclamó alcaldesa electa a Jeanette Alonzo](/n/alonzo-alcaldesa-electa) y dejó a López Aliaga como primer regidor.
 
 <figure style="margin:1.5em auto;max-width:520px">
 <img src="/img/uploads/denuncia-burneo-primera-pagina.jpg" alt="Primera página de la denuncia constitucional contra Roberto Burneo" style="width:100%;height:auto;border:1px solid #ddd">
@@ -96,4 +109,4 @@ La denuncia deberá ser evaluada por la Comisión de Acusaciones Constitucionale
 
 Lee también: [López Aliaga amenaza con cárcel al presidente del JNE tras quedarse sin la alcaldía de Lima](/n/rla-burneo).
 
-**Fuentes:** Denuncia constitucional de la bancada de Renovación Popular · [Infobae](https://www.infobae.com/peru/2026/11/17/renovacion-popular-presenta-denuncia-constitucional-contra-el-jne-por-frenar-reeleccion-encubierta-de-lopez-aliaga/) · [El Comercio](https://elcomercio.pe/politica/congreso/renovacion-popular-presenta-denuncia-constitucional-contra-roberto-burneo-y-pide-10-anos-de-inhabilitacion-ultimas-apuesplan-noticia/) · [Caretas](https://caretas.pe/politica/renovacion-popular-denuncia-presidente-jne-plantea-destitucion) · [RPP](https://rpp.pe/politica/elecciones/reeleccion-encubierta-como-voto-cada-magistrado-del-pleno-del-jne-noticia-1716458) · [La República](https://larepublica.pe/politica/2026/11/11/ministro-de-justicia-cuestiona-al-jne-por-decision-que-impide-a-lopez-aliaga-asumir-como-alcalde-debe-ser-integramente-reformado-384472) · [Infobae: amenaza de López Aliaga](https://www.infobae.com/peru/2026/11/08/rafael-lopez-aliaga-amenaza-al-jefe-del-jne-usted-va-a-terminar-en-la-carcel-me-voy-a-encargar-de-perseguirlo/).
+**Fuentes:** Denuncia constitucional de la bancada de Renovación Popular · [Gestión: reconsideración](https://gestion.pe/peru/politica/jurado-nacional-de-elecciones-desestima-recurso-de-reconsideracion-presentado-por-renovacion-popular-noticia/) · [RPP: argumentos](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613) · Panamericana: [amparos](https://panamericana.pe/politica/478522-alcaldia-lima-admiten-demanda-renovacion-popular-jurado-nacional-elecciones) y [medida cautelar](https://panamericana.pe/politica/478906-pj-rechaza-medida-cautelar-rafael-lopez-aliaga-asumir-alcaldia-lima) · [Infobae](https://www.infobae.com/peru/2026/11/17/renovacion-popular-presenta-denuncia-constitucional-contra-el-jne-por-frenar-reeleccion-encubierta-de-lopez-aliaga/) · [El Comercio](https://elcomercio.pe/politica/congreso/renovacion-popular-presenta-denuncia-constitucional-contra-roberto-burneo-y-pide-10-anos-de-inhabilitacion-ultimas-apuesplan-noticia/) · [Caretas](https://caretas.pe/politica/renovacion-popular-denuncia-presidente-jne-plantea-destitucion) · [RPP](https://rpp.pe/politica/elecciones/reeleccion-encubierta-como-voto-cada-magistrado-del-pleno-del-jne-noticia-1716458) · [La República](https://larepublica.pe/politica/2026/11/11/ministro-de-justicia-cuestiona-al-jne-por-decision-que-impide-a-lopez-aliaga-asumir-como-alcalde-debe-ser-integramente-reformado-384472) · [Infobae: amenaza de López Aliaga](https://www.infobae.com/peru/2026/11/08/rafael-lopez-aliaga-amenaza-al-jefe-del-jne-usted-va-a-terminar-en-la-carcel-me-voy-a-encargar-de-perseguirlo/).

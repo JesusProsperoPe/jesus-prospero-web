@@ -3,7 +3,8 @@ title: "Santiago Peña, el aliado de Keiko, termina destituido y detenido por la
 titulo_seo: "Santiago Peña destituido y detenido por el caso Ueno Bank: el aliado de Keiko Fujimori"
 temas: ["Keiko Fujimori", "Ultraderecha", "Paraguay"]
 date: 2026-11-06T20:30:00-05:00
-resumen: "El presidente de Paraguay tenía acciones del banco que dejó sin dinero a 3 millones de personas. Cien días antes de su caída estuvo en Lima aplaudiendo la juramentación de Keiko Fujimori."
+nota_actual: "/noticias/2026-11-06-ueno-bank-gala-mar-a-lago-keiko/"
+resumen: "El presidente de Paraguay tenía acciones del banco que congeló las cuentas de 3 millones de clientes. Cien días antes de su caída estuvo en Lima aplaudiendo la juramentación de Keiko Fujimori."
 imagen: /img/uploads/keiko-pena-investidura-julio-2026.jpg
 imagen_texto: "Keiko Fujimori, a la izquierda, durante su juramentación en el Congreso el 28 de julio de 2026. A la derecha, entre los mandatarios extranjeros, está Santiago Peña, junto al rey Felipe VI."
 imagen_fuente: "Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público)."

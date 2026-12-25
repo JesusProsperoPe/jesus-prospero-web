@@ -3,6 +3,7 @@ title: "JEE de Ica frena la reelección encubierta de un alcalde de Renovación 
 titulo_seo: "Reelección encubierta: JEE de Ica frena a alcalde de Renovación Popular y pone en duda a López Aliaga"
 temas: ["Rafael López Aliaga", "Renovación Popular", "JNE", "Elecciones"]
 date: 2026-11-04T17:25:00-05:00
+nota_actual: "/noticias/2026-11-25-alonzo-alcaldesa-electa/"
 resumen: "Un jurado electoral se negó a proclamar alcalde a un burgomaestre que postuló como primer regidor y le dio el cargo a la segunda regidora de su lista. El caso es casi idéntico al de Lima, donde el JNE todavía no decide si López Aliaga recibirá la credencial de alcalde."
 imagen: /img/uploads/lopez-aliaga-alcalde-lima.jpg
 imagen_texto: "Rafael López Aliaga, líder de Renovación Popular, cuando era alcalde de Lima."

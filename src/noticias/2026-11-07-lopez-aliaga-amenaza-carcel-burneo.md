@@ -7,6 +7,7 @@ resumen: "El líder de Renovación Popular acusó a Roberto Burneo de violar la 
 imagen: /img/uploads/lopez-aliaga-carabayllo-gorra-portada-real.jpg
 imagen_texto: "Rafael López Aliaga durante su pronunciamiento en Carabayllo, el 7 de noviembre de 2026."
 imagen_fuente: "Captura del video publicado por Erik Rivera (@ErikRivera__) en X."
+actualizado: 2026-12-25T12:28:52-05:00
 tipo: Noticia
 exclusivo: false
 corto: "rla-burneo"
@@ -44,8 +45,8 @@ carrusel:
     texto: "Menos de un punto por encima de Avanza País."
     foto: /img/uploads/jne-fachada-noche-2022.jpg
     foto_texto: "Sede del Jurado Nacional de Elecciones. Carlos.casas1 / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "**¿Resistirá el JNE** la presión?"
-    texto: "La decisión final está en manos del pleno."
+  - titular: "El JNE **mantuvo su criterio**"
+    texto: "El 25 de noviembre, Jeanette Alonzo fue proclamada alcaldesa electa."
     foto: /img/uploads/lopez-aliaga-municipalidad-lima-ceremonia-4k.jpg
     foto_texto: "Rafael López Aliaga, octubre de 2023. Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0."
 ---
@@ -76,8 +77,10 @@ Ahora el blanco vuelve a ser Burneo, y el motivo es la alcaldía de Lima.
 
 López Aliaga renunció a ese cargo en octubre de 2025 para postular a la presidencia. Al perder, buscó regresar inscribiéndose como primer regidor, porque la Constitución prohíbe la reelección inmediata de alcaldes. La lista la encabezaba Luis Rubio, que renunció a su candidatura un día antes del plazo legal y dejó a López Aliaga al frente. Renovación Popular ganó Lima con 27,69% de los votos, menos de un punto por encima de Avanza País.
 
-El JNE ya aplicó el mismo criterio en seis distritos, incluido uno donde perdió la alcaldía un militante de Renovación Popular. Lima es el caso que todos esperan.
+El JNE ya aplicó el mismo criterio en seis distritos, incluido uno donde perdió la alcaldía un militante de Renovación Popular. Lima era el caso pendiente.
 
-Las amenazas de López Aliaga se han vuelto su forma de responder a cada derrota en las urnas o ante los organismos electorales. Primero fue Corvetto, después el Jurado y ahora Burneo con nombre propio. Atacar a la autoridad que debe resolver su caso puede movilizar a sus seguidores, pero también deja una señal preocupante sobre cómo trata a las instituciones un político que aspira a gobernar la capital. La decisión final está en manos del pleno del JNE, que tendrá que mostrar si resiste la presión del hombre más poderoso de la derecha limeña.
+## Qué pasó después
+
+La amenaza no cambió el criterio del Jurado. El 17 de noviembre, Renovación Popular [denunció constitucionalmente a Burneo](/noticias/2026-11-17-renovacion-popular-denuncia-burneo-jne/). El 25, el Jurado Electoral Especial Lima Centro [proclamó alcaldesa a Jeanette Alonzo](/noticias/2026-11-25-alonzo-alcaldesa-electa/), de la misma lista, y a López Aliaga como primer regidor. Ahí están los recursos que siguen abiertos.
 
 **Fuentes:** [La República](https://larepublica.pe/politica/2026/11/07/lopez-aliaga-amenaza-a-roberto-burneo-tras-fallo-del-jne-contra-la-reeleccion-encubierta-de-la-cara-sea-mas-hombrecito-hnews-450296) · [Nota anterior: el JNE no dará credenciales a los reelectos](/n/jne-credenciales)
