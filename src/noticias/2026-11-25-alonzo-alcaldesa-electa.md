@@ -3,10 +3,11 @@ title: "Jeanette Alonzo es proclamada alcaldesa electa de Lima; López Aliaga qu
 titulo_seo: "Jeanette Alonzo es proclamada alcaldesa de Lima 2027-2030: López Aliaga será primer regidor y no podrá sucederla"
 temas: ["Jeanette Alonzo", "Rafael López Aliaga", "Renovación Popular", "Municipalidad de Lima", "JNE"]
 date: 2026-11-25T20:00:00.000-05:00
-resumen: "El JEE Lima Centro proclamó a la segunda regidora de la lista ganadora para el periodo 2027-2030. La condición de regidor de López Aliaga no lo habilita para volver a la alcaldía por sucesión."
+resumen: "El JEE Lima Centro la proclamó el 25 de noviembre y el JNE rechazó la apelación. Un juez negó el pedido de López Aliaga para asumir la alcaldía, pero el amparo y la demanda ante el Tribunal Constitucional siguen en trámite."
 imagen: /img/uploads/alonzo-25nov-portada-real.jpg
 imagen_texto: "Fachada nocturna del Palacio Municipal de Lima. Foto de archivo de 2015."
 imagen_fuente: "Foto: Miguel Francisco Rueda Ñañez / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T11:41:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "alonzo-alcaldesa-electa"
@@ -28,7 +29,7 @@ carrusel:
     foto: /img/uploads/alonzo-25nov-palacio-archivo.jpg
     foto_texto: "Fachada municipal de archivo. Miguel Francisco Rueda Ñañez, CC BY-SA 4.0."
   - titular: "La diferencia entre **hoy y 2027**"
-    texto: "La proclamación corresponde a la próxima gestión municipal; no inicia el mandato esta noche."
+    texto: "La proclamación corresponde a la próxima gestión municipal; el mandato empieza el 1 de enero de 2027."
     foto: /img/uploads/alonzo-25nov-palacio-archivo.jpg
     foto_texto: "Palacio Municipal, archivo de 2015."
   - titular: "RP tendrá **21 regidores**"
@@ -48,26 +49,45 @@ carrusel:
     foto: /img/uploads/alonzo-25nov-palacio-archivo.jpg
     foto_texto: "Palacio Municipal, imagen institucional de archivo. Miguel Francisco Rueda Ñañez, CC BY-SA 4.0."
 ---
-**Jeanette Evangelina Alonzo Contreras fue proclamada este miércoles 25 de noviembre alcaldesa electa de Lima para el periodo 2027-2030.** El Jurado Electoral Especial (JEE) Lima Centro también proclamó a Rafael López Aliaga como primer regidor, según el [reporte del acto difundido por RPP](https://rpp.pe/politica/elecciones/jee-proclama-a-jeanette-alonzo-como-alcaldesa-de-lima-y-a-otras-autoridades-de-la-municipalidad-noticia-1719722). [Andina](https://andina.pe/agencia/noticia-proclaman-a-jeanette-alonzo-alcaldesa-lima-20272030-1101376.aspx) y [El Comercio](https://elcomercio.pe/politica/perfil-quien-es-jeanette-alonzo-la-proxima-alcaldesa-de-lima-para-el-periodo-2027-2030-rafael-lopez-aliaga-renovacion-popular-apuesplan-noticia/?outputType=amp) también informaron la proclamación.
+**Jeanette Alonzo Contreras fue proclamada el 25 de noviembre alcaldesa electa de Lima para 2027-2030, y Rafael López Aliaga, primer regidor.** Lo decidió el Jurado Electoral Especial (JEE) Lima Centro, [informó RPP](https://rpp.pe/politica/elecciones/jee-proclama-a-jeanette-alonzo-como-alcaldesa-de-lima-y-a-otras-autoridades-de-la-municipalidad-noticia-1719722). Alonzo era la número dos en la lista de regidores de Renovación Popular y asumirá el 1 de enero.
 
-La decisión concreta quién encabezará la próxima gestión de la capital: **Alonzo, que ocupaba la segunda posición en la lista de regidores de Renovación Popular**, y no el líder del partido. La proclamación corresponde al siguiente periodo municipal; no significa que el mandato comience esta noche.
+La proclamación quedó firme en diciembre, aunque la pelea legal sigue.
 
-## López Aliaga será primer regidor, no alcalde
+## Por qué no López Aliaga
 
-El punto decisivo es el impedimento constitucional de reelección inmediata. La [Resolución 4557-2026-JNE](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) establece que la condición de primer regidor no habilita para acceder a la misma alcaldía a quien está comprendido en esa prohibición, tanto en la proclamación como mediante sucesión o reemplazo durante el periodo.
+La Constitución prohíbe la reelección inmediata de alcaldes. López Aliaga ganó en 2022, renunció en octubre de 2025 y volvió a postular como primer regidor. El Jurado Nacional de Elecciones (JNE) estableció en la [Resolución 4557-2026-JNE](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) que **ese puesto no sirve de atajo para regresar al mismo sillón**, ni por proclamación ni por reemplazo durante el periodo.
 
-Eso no elimina su condición de regidor. Son dos asuntos diferentes: integrar el Concejo y estar habilitado para conducir la municipalidad. El criterio obliga a seguir el orden de la lista hasta identificar a una persona sin impedimento. Según el [reporte de RPP sobre Alonzo](https://rpp.pe/politica/elecciones/quien-es-jeanette-alonzo-la-nueva-alcaldesa-de-lima-por-renovacion-popular-noticia-1719761), el JEE la identificó como la siguiente integrante hábil.
+El impedimento es para la alcaldía. Puede integrar el Concejo como regidor.
 
 ![Página de la resolución del JNE que desarrolla el marco constitucional y los antecedentes de la reelección municipal](/img/uploads/alonzo-25nov-jne-fundamento.jpg "Resolución 4557-2026-JNE, página 4, copia documental publicada por LP. Expone antecedentes del criterio; no es el acta de proclamación de Lima del 25 de noviembre. Se conserva su contenido y la atribución.")
 
-## La objeción del partido y la mayoría municipal
+## Qué pasó después
 
-Renovación Popular había cuestionado el criterio por considerar que fue introducido después de la votación y afectaba la seguridad jurídica y las expectativas de sus candidatos. Según la [información de RPP sobre el recurso](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613), el JNE lo declaró improcedente al sostener que sus resoluciones electorales no admiten reconsideración.
+| Fecha | Hecho |
+| --- | --- |
+| 27 de noviembre | La Municipalidad de Lima [demanda al JNE ante el Tribunal Constitucional](/noticias/2026-11-28-lima-demanda-jne-tc/) |
+| 1 de diciembre | El JNE [rechaza la apelación de Renovación Popular](https://www.americatv.com.pe/noticias/actualidad/jee-lima-centro-credenciales-alcaldesa-jeanette-alonzo-n525021) |
+| 4 de diciembre | Alonzo, López Aliaga y los regidores del partido [no asisten a la entrega de credenciales](https://exitosanoticias.pe/actualidad/jeanette-alonzo-asistio-ceremonia-jee-recibir-credencial-como-alcaldesa-lima-n189682), que ya se enviaban por casilla electrónica |
+| 16 de diciembre | El Noveno Juzgado Constitucional [declara improcedente la medida cautelar](https://panamericana.pe/politica/478906-pj-rechaza-medida-cautelar-rafael-lopez-aliaga-asumir-alcaldia-lima) con la que López Aliaga pedía ser proclamado en 48 horas |
 
-El resultado anunciado este miércoles tampoco deja a Renovación Popular sin poder municipal. RPP reportó que tendrá **21 regidores**, frente a nueve de Avanza País, cinco de Somos Perú, dos de Podemos Perú y uno de Alianza para el Progreso y Ahora Nación, respectivamente.
+Quedan abiertos el amparo y la demanda ante el TC. La audiencia del amparo es el 8 de abril de 2027. Y la magistrada Luz Pacheco [dijo el 15 de diciembre](https://rpp.pe/politica/estado/luz-pacheco-aclara-rol-de-la-pnp-y-fiscalia-en-investigacion-preliminar-noticia-1722993) que la demanda de la Municipalidad ante el TC no estaba programada y pasaría a las primeras semanas del próximo año. La Municipalidad también [pidió al TC una medida cautelar](https://gestion.pe/peru/politica/municipalidad-de-lima-pide-al-tribunal-constitucional-suspender-decision-del-jne-que-impide-a-rafael-lopez-aliaga-ocupar-la-alcaldia-noticia/) para suspender el criterio del JNE, y la Defensoría [respaldó su demanda](https://larepublica.pe/politica/2026/12/19/defensoria-pide-al-tc-declarar-fundada-la-demanda-de-la-mml-que-busca-avalar-la-reeleccion-encubierta-de-lopez-aliaga-hnews-956422).
 
- Para la ciudadanía, el control no se agota en el nombre que ocupará el sillón municipal: también importa fiscalizar las decisiones, los recursos y los resultados de la mayoría que acompañará a Alonzo.
+No ubicamos una decisión sobre ese pedido. Salvo que el TC lo acepte antes, Alonzo empezará a gobernar el 1 de enero con esos procesos abiertos. Ella misma apoyó la demanda en el Pleno del Concejo y dijo que la credencial «le corresponde a nuestro líder Rafael López Aliaga», según La República.
 
-**Fuentes:** [RPP: proclamación y composición del Concejo](https://rpp.pe/politica/elecciones/jee-proclama-a-jeanette-alonzo-como-alcaldesa-de-lima-y-a-otras-autoridades-de-la-municipalidad-noticia-1719722) · [RPP: perfil y orden de la lista](https://rpp.pe/politica/elecciones/quien-es-jeanette-alonzo-la-nueva-alcaldesa-de-lima-por-renovacion-popular-noticia-1719761) · [Andina](https://andina.pe/agencia/noticia-proclaman-a-jeanette-alonzo-alcaldesa-lima-20272030-1101376.aspx) · [El Comercio](https://elcomercio.pe/politica/perfil-quien-es-jeanette-alonzo-la-proxima-alcaldesa-de-lima-para-el-periodo-2027-2030-rafael-lopez-aliaga-renovacion-popular-apuesplan-noticia/?outputType=amp) · [Resolución 4557-2026-JNE, copia en LP](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) · [RPP: argumentos de Renovación Popular y respuesta del JNE](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613).
+## Qué alega Renovación Popular
+
+El partido sostiene que el JNE [cambió las reglas después de la votación](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613) del 4 de octubre y afectó la seguridad jurídica. El juez Alexis Anicama consideró, de manera preliminar, que el JNE sí explicó su decisión y que ser primer regidor no habilita por sí solo para la alcaldía.
+
+## Mayoría con menos de un tercio de los votos
+
+Renovación Popular tendrá **21 de los 39 regidores** con menos del 28 % de los votos válidos. No es un error de cálculo: la Ley de Elecciones Municipales le asegura al ganador la mitad más uno. Los otros 18 son nueve de Avanza País, cinco de Somos Perú, dos de Podemos y uno de APP y de Ahora Nación.
+
+Con esa mayoría, Alonzo podrá aprobar ordenanzas sin negociar con otras bancadas, siempre que la suya vote unida.
+
+## Su primer reclamo al Gobierno
+
+El 21 de diciembre, Alonzo dijo que Lima no ha recibido «ni un sol» del fondo para desastres frente a El Niño y [pidió declarar al país en catástrofe nacional](https://rpp.pe/peru/actualidad/jeanette-alonzo-alcaldesa-electa-de-lima-pide-declarar-al-peru-en-estado-de-catastrofe-nacional-por-el-fenomeno-el-nino-noticia-1723803), como planteaba López Aliaga. El ministro Marco Vinelli [respondió](https://canaln.pe/actualidad/vinelli-responde-denuncia-alonzo-sobre-falta-apoyo-n497010) que se limpiaron ríos y se instalaron doce barreras dinámicas.
+
+**Fuentes:** RPP: [proclamación y regidores](https://rpp.pe/politica/elecciones/jee-proclama-a-jeanette-alonzo-como-alcaldesa-de-lima-y-a-otras-autoridades-de-la-municipalidad-noticia-1719722), [argumentos del partido](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613), [Luz Pacheco](https://rpp.pe/politica/estado/luz-pacheco-aclara-rol-de-la-pnp-y-fiscalia-en-investigacion-preliminar-noticia-1722993) y [El Niño](https://rpp.pe/peru/actualidad/jeanette-alonzo-alcaldesa-electa-de-lima-pide-declarar-al-peru-en-estado-de-catastrofe-nacional-por-el-fenomeno-el-nino-noticia-1723803) · [Resolución 4557-2026-JNE, copia en LP](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) · [América Noticias](https://www.americatv.com.pe/noticias/actualidad/jee-lima-centro-credenciales-alcaldesa-jeanette-alonzo-n525021) · [Exitosa](https://exitosanoticias.pe/actualidad/jeanette-alonzo-asistio-ceremonia-jee-recibir-credencial-como-alcaldesa-lima-n189682) · [Gestión](https://gestion.pe/peru/politica/municipalidad-de-lima-pide-al-tribunal-constitucional-suspender-decision-del-jne-que-impide-a-rafael-lopez-aliaga-ocupar-la-alcaldia-noticia/) · [La República](https://larepublica.pe/politica/2026/12/19/defensoria-pide-al-tc-declarar-fundada-la-demanda-de-la-mml-que-busca-avalar-la-reeleccion-encubierta-de-lopez-aliaga-hnews-956422) · [Panamericana](https://panamericana.pe/politica/478906-pj-rechaza-medida-cautelar-rafael-lopez-aliaga-asumir-alcaldia-lima) · [Expreso: resolución del juez](https://www.expreso.com.pe/judicial/rafael-lopez-aliaga-sufre-reves-en-pj-el-argumento-con-el-que-un-juez-freno-su-regreso-al-sillon-municipal-renovacion-popular-reeleccion-encubierta-lima-noticia/1340497/) · [Canal N](https://canaln.pe/actualidad/vinelli-responde-denuncia-alonzo-sobre-falta-apoyo-n497010).
 
 **Imágenes:** portada, [Municipalidad de Lima, Peru](https://commons.wikimedia.org/wiki/File:Municipalidad_de_Lima,_Peru.jpg), Miguel Francisco Rueda Ñañez / Wikimedia Commons (CC BY-SA 4.0), recortada.
