@@ -67,7 +67,7 @@ El decreto encarga a Sunafil articular las acciones inspectivas. Exige respetar 
 
 Si El Niño impide acudir o prestar servicios, el artículo 5 establece tolerancia sin imputar una falta disciplinaria; el tiempo se compensa después. [El Peruano](https://www.elperuano.pe/noticia/310157-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-de-hoy-miercoles-2-de-diciembre-de-2026) confirma esa protección.
 
-![Extracto del literal e del artículo 6 sobre suspensión perfecta.](/img/uploads/laboral-4dic-norma.jpg "Extracto del DS 025-2026-TR, página 34 de Normas Legales de El Peruano, 2 de diciembre de 2026. Documento oficial; recorte sin alteración del texto.")
+![Extracto del literal e del artículo 6 sobre suspensión perfecta.](/img/uploads/laboral-4dic-norma.jpg "Extracto del DS 025-2026-TR, página 34 de Normas Legales de El Peruano, 2 de diciembre de 2026.")
 
 ## El costo para los trabajadores
 
@@ -75,7 +75,7 @@ El objetivo declarado del Ejecutivo es sostener el empleo formal y la continuida
 
 La preocupación sindical precede al decreto. Según [El Comercio, el 23 de octubre](https://elcomercio.pe/economia/peru/gobierno-evalua-aplicar-la-suspension-perfecta-de-labores-ante-los-efectos-de-el-nino-que-dice-la-cgtp-al-respecto-apuesplan-noticia/), la CGTP había reclamado controles y asistencia económica ante el riesgo de trasladar pérdidas empresariales a los trabajadores. Es un antecedente, no un pronunciamiento verificado sobre la norma de diciembre.
 
-**La publicación del decreto no acredita que una suspensión concreta cumpla sus condiciones.** Ese cumplimiento queda sujeto a control.
+ Ese cumplimiento queda sujeto a control.
 
 **Fuentes:** [DS 025-2026-TR](https://busquedas.elperuano.pe/dispositivo/NL/2580520-2) · [El Peruano](https://www.elperuano.pe/noticia/310157-el-peruano-te-informa-consulta-aqui-las-principales-normas-legales-de-hoy-miercoles-2-de-diciembre-de-2026) · [RPP](https://cdn.rpp.pe/economia/economia/gobierno-habilita-a-empresas-aplicar-suspension-perfecta-de-labores-sin-autorizacion-previa-ante-el-nino-que-otras-medidas-establece-noticia-1720860) · [El Comercio, antecedente del 23 de octubre](https://elcomercio.pe/economia/peru/gobierno-evalua-aplicar-la-suspension-perfecta-de-labores-ante-los-efectos-de-el-nino-que-dice-la-cgtp-al-respecto-apuesplan-noticia/).
 

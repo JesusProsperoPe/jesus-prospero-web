@@ -58,7 +58,7 @@ La norma incorpora **Ucayali, Junín, Huancavelica, Ayacucho, Apurímac, Cusco y
 
 El [texto oficial](https://busquedas.elperuano.pe/api/archivo/file/1jPD4dTlaS2A7fmolwT4_D/*/2577998-1.PDF) distingue dos cifras: el compromiso inicial de conectar a **201.411 consumidores residenciales** y una infraestructura prevista para atender a **300.613 consumidores potenciales**. También consigna un mínimo de 3.738,9 kilómetros de redes de distribución.
 
-![Fragmento de la resolución con regiones, conexiones, plazos y extensión de la concesión](/img/uploads/calidda-26nov-metas.jpg "RM 497-2026-MINEM/DM, fragmento de la página 34 de la edición de El Peruano del 25 de noviembre. Fuente: Ministerio de Energía y Minas / El Peruano. Reproducción documental.")
+![Fragmento de la resolución con regiones, conexiones, plazos y extensión de la concesión](/img/uploads/calidda-26nov-metas.jpg "RM 497-2026-MINEM/DM, fragmento de la página 34 de la edición de El Peruano del 25 de noviembre. Fuente: Ministerio de Energía y Minas / El Peruano.")
 
 Esas categorías no son equivalentes: **los consumidores potenciales no son conexiones ya ejecutadas**, ni la firma demuestra que las familias hayan comenzado a recibir el servicio. La ampliación del contrato pasa de 2033 a 2043; el plazo de hasta 114 meses corresponde al compromiso inicial de conexiones descrito en la resolución.
 

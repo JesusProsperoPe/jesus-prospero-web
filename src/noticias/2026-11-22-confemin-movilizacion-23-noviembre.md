@@ -7,6 +7,7 @@ resumen: "El gremio confirmó la convocatoria ante el vencimiento del proceso de
 imagen: /img/uploads/confemin-22nov-portada-real.jpg
 imagen_texto: "Extracción artesanal de oro en la orilla del río Marañón, en Condorcanqui, Amazonas. Foto de archivo de 2007; no muestra a los convocantes."
 imagen_fuente: "Foto: JYB Devot / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "confemin-movilizacion-23-noviembre"
@@ -60,7 +61,7 @@ La [Ley 32537, publicada el 26 de diciembre de 2025](https://busquedas.elperuano
 
 La misma disposición encarga al Ministerio de Energía y Minas, en coordinación con los gobiernos regionales y otras instituciones, implementar medidas para culminar el proceso. Incluye la simplificación de procedimientos, el acompañamiento técnico, el fortalecimiento de capacidades y la supervisión del cumplimiento ambiental y social.
 
-![Plazo del proceso de formalización minera integral](/img/uploads/confemin-22nov-plazo.jpg "Artículo 6 del Decreto Legislativo 1293, modificado por Ley 32537. El Peruano, 26 de diciembre de 2025, página 4. Recorte de texto legal oficial de dominio público; sin alteración generativa.")
+![Plazo del proceso de formalización minera integral](/img/uploads/confemin-22nov-plazo.jpg "Artículo 6 del Decreto Legislativo 1293, modificado por Ley 32537. El Peruano, 26 de diciembre de 2025, página 4. Recorte de texto legal oficial de dominio público.")
 
 ## La posición del Ejecutivo
 

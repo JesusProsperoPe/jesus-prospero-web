@@ -70,10 +70,10 @@ Estos datos describen lo informado por esas fuentes. **Esta publicación no ha a
 
 ### Explicaciones pendientes
 
-La prioridad de la fiscalización es esclarecer qué establecimientos recibieron los lotes observados, cuándo se conocieron las alertas y qué medidas se aplicaron para proteger a los pacientes. **La invitación parlamentaria no equivale a una determinación de culpabilidad.**
+La prioridad de la fiscalización es esclarecer qué establecimientos recibieron los lotes observados, cuándo se conocieron las alertas y qué medidas se aplicaron para proteger a los pacientes.
 
 La nota oficial consultada no precisa una fecha para la comparecencia ni incorpora los descargos de todas las autoridades y de la empresa mencionada. Las explicaciones que presenten deberán contrastarse con los documentos técnicos y las decisiones de compra y control sanitario.
 
 **Fuentes:** [Congreso, acuerdo del 17 de noviembre](https://comunicaciones.congreso.gob.pe/noticias/acuerdan-citar-a-titulares-del-minsa-digemid-cenares-e-ins-por-caso-de-suero-fisiologico-defectuoso/) · [Gestión, cobertura del caso](https://gestion.pe/peru/suero-defectuoso-citan-al-ministro-de-salud-luis-dyer-y-titulares-del-ins-y-digemid-a-comision-de-salud-de-diputados-noticia/).
 
-**Fotografías:** [Minsa, Lenin Domínguez E](https://commons.wikimedia.org/wiki/File:Ministerio_de_salud.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recorte; [INS, El Surquillano](https://commons.wikimedia.org/wiki/File:Instituto_Nacional_de_Salud_-_20261008_162454.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/); [hemiciclo, Congreso del Perú](https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_del_Hemiciclo_de_sesiones_del_Congreso_del_Peru.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Fotografías de archivo, sin alteración generativa.
+**Fotografías:** [Minsa, Lenin Domínguez E](https://commons.wikimedia.org/wiki/File:Ministerio_de_salud.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recorte; [INS, El Surquillano](https://commons.wikimedia.org/wiki/File:Instituto_Nacional_de_Salud_-_20261008_162454.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/); [hemiciclo, Congreso del Perú](https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_del_Hemiciclo_de_sesiones_del_Congreso_del_Peru.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Fotografías de archivo.

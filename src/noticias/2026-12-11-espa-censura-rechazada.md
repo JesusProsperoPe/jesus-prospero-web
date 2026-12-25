@@ -50,7 +50,7 @@ carrusel:
 ---
 La **Cámara de Diputados rechazó este viernes 11 de diciembre la moción de censura contra el canciller Carlos Espá**, que continuará al frente del Ministerio de Relaciones Exteriores. La iniciativa obtuvo **50 votos a favor, 55 en contra y dos abstenciones**, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-la-camara-de-diputados-rechaza-mocion-de-censura-contra-canciller-carlos-espa/).
 
-La Moción de Orden del Día **1259** necesitaba **66 votos** para ser aprobada. Al quedar por debajo de ese umbral, fue enviada al archivo. El resultado supone el rechazo de este pedido de responsabilidad política; no constituye una sentencia sobre los hechos debatidos.
+La Moción de Orden del Día **1259** necesitaba **66 votos** para ser aprobada. Al quedar por debajo de ese umbral, fue enviada al archivo.
 
 ## Los cuestionamientos que llegaron al Pleno
 

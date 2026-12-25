@@ -57,7 +57,7 @@ Las cifras corresponden a un pronóstico vigente del 8 al 9 de noviembre. No des
 
 La inclusión de un departamento no significa que todo su territorio tenga el mismo nivel de peligro. El boletín contiene mapas separados para el domingo y el lunes, con las áreas previstas de afectación y sus niveles de alerta.
 
-![Cabecera y mapas del aviso por incremento de viento](/img/uploads/friaje-aviso-461.png "Fragmento auténtico del boletín 461-2026 de Indeci/COEN, con información del Senamhi. Vigencia: 8 y 9 de noviembre de 2026. Los márgenes blancos permiten su presentación horizontal.")
+![Cabecera y mapas del aviso por incremento de viento](/img/uploads/friaje-aviso-461.png "Fragmento del boletín 461-2026 de Indeci/COEN, con información del Senamhi. Vigencia: 8 y 9 de noviembre de 2026. Los márgenes blancos permiten su presentación horizontal.")
 
 ## Descenso de temperaturas
 

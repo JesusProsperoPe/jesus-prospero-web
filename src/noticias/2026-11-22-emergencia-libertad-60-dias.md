@@ -58,7 +58,7 @@ El artículo 2 mantiene el régimen de restricción o suspensión del ejercicio 
 
 La intervención policial y militar debe sujetarse a las normas sobre uso de la fuerza citadas en el artículo 3. Este también remite al protocolo estatal para intervenciones, detenciones y retenciones de mujeres y personas en condición de vulnerabilidad.
 
-![Artículo 1 sobre los 60 días de prórroga y el control policial](/img/uploads/emergencia-libertad-22nov-vigencia.jpg "Artículo 1 del DS 154-2026-PCM. El Peruano, 21 de noviembre de 2026, página 23. Recorte del texto legal oficial de dominio público, sin alteración de su contenido.")
+![Artículo 1 sobre los 60 días de prórroga y el control policial](/img/uploads/emergencia-libertad-22nov-vigencia.jpg "Artículo 1 del DS 154-2026-PCM. El Peruano, 21 de noviembre de 2026, página 23. Recorte del texto legal oficial de dominio público.")
 
 El medio regional [Macronorte](https://macronorte.pe/2026/11/21/gobierno-amplia-por-60-dias-el-estado-de-emergencia-en-tres-provincias-de-la-libertad/) también informó sobre la extensión y la continuidad del mando policial. La norma dispone que la PNP determine las zonas de intervención con información de inteligencia, estadísticas, indicadores y mapas del delito, entre otras herramientas.
 
@@ -76,7 +76,7 @@ El artículo 4 obliga al **Comando de Coordinación Operativa Unificada** a pres
 
 ![Continuación del artículo 2 y artículos sobre intervención, informe y financiamiento](/img/uploads/emergencia-libertad-22nov-derechos.jpg "DS 154-2026-PCM, página 23: continuación del artículo 2 y artículos 3, 4 y 5. Fuente: El Peruano. Recorte documental de texto legal de dominio público.")
 
-La publicación de una nueva prórroga **no demuestra por sí sola una reducción de la delincuencia**. Evaluar su eficacia requiere contrastar resultados, el efecto sobre la seguridad cotidiana de la población y el respeto de los derechos durante las intervenciones. La obligación de entregar ese informe constituye un punto concreto para exigir rendición de cuentas al Ejecutivo.
+ Evaluar su eficacia requiere contrastar resultados, el efecto sobre la seguridad cotidiana de la población y el respeto de los derechos durante las intervenciones. La obligación de entregar ese informe constituye un punto concreto para exigir rendición de cuentas al Ejecutivo.
 
 El decreto fue suscrito el 20 de noviembre por **Luis Galarreta, encargado del despacho presidencial**, y los ministros que lo refrendan. Señala que cuenta con aprobación del Senado y del Consejo de Ministros. Las acciones se financiarán con los presupuestos institucionales de los pliegos involucrados.
 

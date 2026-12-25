@@ -3,7 +3,7 @@ title: "JNJ abre investigaciones preliminares a Janet Tello y Tomás Gálvez"
 titulo_seo: "JNJ investiga preliminarmente a Janet Tello y Tomás Gálvez por presuntas faltas disciplinarias"
 temas: ["Junta Nacional de Justicia", "Janet Tello", "Tomás Gálvez", "Poder Judicial", "Ministerio Público"]
 date: 2026-12-05T22:46:00-05:00
-resumen: "La JNJ informó dos indagaciones por hechos distintos: una resolución sobre la Corte Superior Nacional y el presunto uso particular de recursos de Imagen Institucional de la Fiscalía. La apertura no constituye una sanción."
+resumen: "La JNJ informó dos indagaciones por hechos distintos: una resolución sobre la Corte Superior Nacional y el presunto uso particular de recursos de Imagen Institucional de la Fiscalía. No hay sanción todavía."
 imagen: /img/uploads/jnj-5dic-portada-real.jpg
 imagen_texto: "Palacio de Justicia de Lima, el 28 de octubre de 2021. Foto de archivo; no muestra una diligencia de la JNJ."
 imagen_fuente: "Foto: Gatodemichi / Wikimedia Commons (CC BY-SA 4.0)."
@@ -51,7 +51,7 @@ carrusel:
 
 **La Junta Nacional de Justicia acordó abrir investigaciones preliminares a la presidenta del Poder Judicial, Janet Tello Gilardi, y al fiscal de la Nación, Tomás Gálvez Villegas**, por la presunta comisión de faltas disciplinarias en el ejercicio de sus funciones.
 
-La decisión fue comunicada por la propia [JNJ el 4 de diciembre](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-aprobo-abrir-investigacion-preliminar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion) y corroborada por [RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257). **Son dos indagaciones por hechos distintos; su apertura no constituye una sanción ni acredita culpabilidad.**
+La decisión fue comunicada por la propia [JNJ el 4 de diciembre](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-aprobo-abrir-investigacion-preliminar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion) y corroborada por [RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257). **Son dos casos distintos y todavía no hay sanción en ninguno.**
 
 Ambas actuaciones se originaron a propuesta de la presidenta de la Junta, María Teresa Cabrera Vega. El Pleno dispuso designar a los miembros instructores, según el comunicado institucional.
 
@@ -67,15 +67,9 @@ De acuerdo con la [JNJ](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-
 
 En el caso del titular del Ministerio Público, la Junta informó que investigará el **presunto uso irregular de recursos de la Oficina de Imagen Institucional para fines particulares**.
 
-[RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257) y [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx) coinciden en esa descripción. El comunicado no detalla un monto ni individualiza gastos concretos; no corresponde añadirlos como hechos probados.
+[RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257) y [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx) coinciden en esa descripción. El comunicado no detalla un monto ni individualiza gastos concretos.
 
-![Sede del Ministerio Público en Lima, en una imagen de archivo.](/img/uploads/jnj-5dic-fiscalia.jpg "Archivo del 28 de julio de 2015. Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0. Sin edición generativa; la imagen no documenta el uso de recursos que se investiga.")
-
-## Qué acredita el anuncio
-
-Lo confirmado es la apertura de las investigaciones y la disposición de designar instructores. La Junta presenta esas actuaciones como parte de su función de control sobre las altas autoridades de justicia y el uso de bienes públicos.
-
-La evaluación de cada caso deberá contrastar los hechos y las pruebas, con respeto al derecho de defensa. **El resultado de las indagaciones permanece pendiente**; el anuncio no permite anticipar una sanción o una exoneración.
+![Sede del Ministerio Público en Lima, en una imagen de archivo.](/img/uploads/jnj-5dic-fiscalia.jpg "Archivo del 28 de julio de 2015. Foto: Diego Delso / Wikimedia Commons, CC BY-SA 4.0. La imagen no documenta el uso de recursos que se investiga.")
 
 **Fuentes:** [JNJ: comunicado oficial](https://www.gob.pe/institucion/jnj/noticias/1484589-jnj-aprobo-abrir-investigacion-preliminar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion) · [RPP](https://rpp.pe/politica/judiciales/jnj-aprobo-investigar-a-la-presidenta-del-poder-judicial-y-al-fiscal-de-la-nacion-noticia-1721257) · [Andina](https://andina.pe/agencia/noticia-jnj-aprobo-abrir-investigacion-preliminar-a-presidenta-del-pj-y-al-fiscal-de-nacion-1102598.aspx).
 

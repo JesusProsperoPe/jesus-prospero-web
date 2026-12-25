@@ -57,7 +57,7 @@ El Pleno admitió el 4 de diciembre la Moción de Orden del Día 1246, promovida
 
 La admisión no depende de una mayoría simple. El artículo 154 del Reglamento exige **por lo menos un tercio de los diputados hábiles**, según la [explicación oficial del procedimiento](https://comunicaciones.congreso.gob.pe/noticias/pleno-de-diputados-dio-cuenta-de-la-mocion-1246-que-propone-interpelar-al-ministro-guillermo-shinno/). Ese umbral permitió que prosperara la citación.
 
-La interpelación obliga al ministro a contestar preguntas. **No constituye una censura ni demuestra por sí misma una responsabilidad penal o administrativa**.
+La interpelación obliga al ministro a contestar preguntas. **No es una censura.**
 
 ## Gas para las regiones y protección de las fuentes de agua
 

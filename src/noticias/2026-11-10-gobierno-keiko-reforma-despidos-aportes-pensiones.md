@@ -4,9 +4,9 @@ titulo_seo: "Elmer Cuba: reforma laboral para facilitar despidos y bajar aportes
 temas: ["Keiko Fujimori", "Elmer Cuba", "Trabajo"]
 date: 2026-11-10T10:00:00-05:00
 resumen: "El ministro de Economía, Elmer Cuba, anunció que los proyectos llegarán al Congreso en el verano de 2027. Él mismo admite que una de las medidas \"posiblemente no pase\", pero dijo que la presentará igual."
-imagen: "/img/uploads/elmer-cuba-mef-montaje.jpg"
-imagen_texto: "El ministro de Economía y Finanzas, Elmer Cuba, frente a la sede del MEF. Montaje."
-imagen_fuente: "Montaje con fotos del ministro Elmer Cuba y de la sede del Ministerio de Economía y Finanzas."
+imagen: /img/uploads/onp-reforma-portada-real.jpg
+imagen_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
+imagen_fuente: "Foto: Amelia Grisshell Coarita Platero / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "cuba-despidos"
@@ -14,20 +14,20 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante con la foto del ministro Elmer Cuba frente al MEF"
     titular: "Gobierno de Keiko alista reforma para **facilitar despidos**"
     texto: "Y recortar aportes a pensiones."
-    foto: /img/uploads/elmer-cuba-mef-montaje.jpg
-    foto_texto: "El ministro Elmer Cuba frente a la sede del MEF. Montaje."
+    foto: /img/uploads/onp-reforma-portada-real.jpg
+    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
   - titular: "Llega en el **verano de 2027**"
     texto: "Lo anunció el ministro de Economía, Elmer Cuba, en Cuarto Poder."
-    foto: /img/uploads/elmer-cuba-mef-montaje.jpg
-    foto_texto: "El ministro Elmer Cuba frente a la sede del MEF. Montaje."
+    foto: /img/uploads/onp-reforma-portada-real.jpg
+    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
   - titular: "Despidos más fáciles para **\"los formales arriba\"**"
     texto: "No dijo desde qué sueldo ni cuánto recibirían los despedidos."
     foto: /img/uploads/essalud-rebagliati-corredor-2017-4k.jpg
     foto_texto: "Corredor del Hospital Rebagliati de EsSalud, Lima. Felipe Restrepo Acosta / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "\"Posiblemente **no pase**\""
     texto: "\"Pero no vamos a dudar en presentarla\", dijo Cuba."
-    foto: /img/uploads/elmer-cuba-mef-montaje.jpg
-    foto_texto: "El ministro Elmer Cuba frente a la sede del MEF. Montaje."
+    foto: /img/uploads/onp-reforma-portada-real.jpg
+    foto_texto: "Centro de atención de la Oficina de Normalización Previsional (ONP), en 2022. Foto de archivo."
   - titular: "Aporte a pensiones: **del 10% al 5%**"
     texto: "Para los que menos ganan en las microempresas."
     foto: /img/uploads/comercio-informal-centro-lima-2022-4k.jpg
@@ -64,8 +64,6 @@ El aporte a EsSalud equivale al 9% de la remuneración y lo paga el empleador. C
 ![Hospital Rebagliati de EsSalud](/img/uploads/essalud-hospital-rebagliati-2017-4k.jpg "Hospital Nacional Edgardo Rebagliati Martins de EsSalud, en Lima. Foto: Felipe Restrepo Acosta / Wikimedia Commons (CC BY-SA 4.0).")
 
 Los especialistas consultados por el diario Gestión advirtieron sobre los riesgos. Carlos Gallardo, del Instituto Peruano de Economía, reconoció que **menores aportes implicarían menores pensiones en el futuro**. El laboralista Jorge Toyama alertó que una reducción sin estudios de sostenibilidad podría agravar la crisis del sistema previsional y la atención en EsSalud. César Puntriano recordó que el aporte de 13% a la ONP ya no alcanza para cubrir las pensiones actuales y que el Estado debe completar la diferencia con recursos públicos.
-
-![Centro de atención de la ONP](/img/uploads/onp-centro-atencion-2022-4k.jpg "Centro de atención de la Oficina de Normalización Previsional (ONP). Foto: Amelia Grisshell Coarita Platero / Wikimedia Commons (CC BY-SA 4.0).")
 
 La postura actual de Cuba contrasta con la que defendía como economista privado. En 2024, durante el debate del séptimo retiro de fondos de las AFP, calificó esa medida como "**un dictamen que destruye pensiones**". Hoy propone que los trabajadores que menos ganan aporten la mitad para su jubilación.
 

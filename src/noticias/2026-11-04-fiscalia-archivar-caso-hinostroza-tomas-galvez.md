@@ -4,9 +4,9 @@ titulo_seo: "César Hinostroza: Fiscalía pide archivar caso en el que aparecía
 temas: ["César Hinostroza", "Tomás Gálvez", "Los Cuellos Blancos del Puerto", "Ministerio Público"]
 date: 2026-11-04T06:15:00-05:00
 resumen: "La solicitud fue presentada por una fiscal promovida en junio por el propio Tomás Gálvez. El juez del caso se mostró sorprendido por el pedido."
-imagen: /img/uploads/hinostroza-galvez-portada.jpg
-imagen_texto: "La fiscal suprema Teresa Wong, a la izquierda; el exjuez supremo César Hinostroza, al centro, y el fiscal de la Nación Tomás Gálvez, a la derecha."
-imagen_fuente: "Montaje con fotos de archivo."
+imagen: /img/uploads/hinostroza-portada-real.jpg
+imagen_texto: "César Hinostroza cuando era juez supremo. Foto de archivo de 2017."
+imagen_fuente: "Foto: archivo personal, subida por Elserch89 a Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "hinostroza-archivo"

@@ -58,7 +58,7 @@ La **Procuraduría General del Estado (PGE) modificó la competencia de la procu
 
 La resolución, firmada por la procuradora general **María Aurora Caruajulca**, excluye expresamente del encargo anterior las carpetas fiscales **30-2017, 448-2017 y 31-2017**, con sus respectivos expedientes judiciales y los procesos derivados. Designa a Rojas Silva para representar y defender los intereses del Estado en ellos.
 
-El artículo 3 establece un plazo máximo de **diez días hábiles desde la publicación** para transferir los expedientes y el acervo físico o digital. Durante ese periodo, el procurador ad hoc adjunto que tenía el encargo debe **garantizar la defensa jurídica hasta concluir la transferencia**. El acto administrativo no acredita que ese traslado ya haya terminado.
+El artículo 3 establece un plazo máximo de **diez días hábiles desde la publicación** para transferir los expedientes y el acervo físico o digital. Durante ese periodo, el procurador ad hoc adjunto que tenía el encargo debe **garantizar la defensa jurídica hasta concluir la transferencia**.
 
 ## Quién debe financiar la defensa
 

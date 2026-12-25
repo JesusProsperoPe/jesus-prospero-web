@@ -57,7 +57,7 @@ López aceptaba el delito de conducción en estado de ebriedad. A cambio, recib�
 
 El juez consideró que un acuerdo no lo exime de revisar si los hechos están bien calificados. Observó que la Fiscalía mencionaba la presunta fuga, la persecución y el choque con un vehículo policial, pero no los imputaba como delito. La defensa apeló y resolverá la Sala Penal Permanente de la Corte Suprema, según El Comercio.
 
-Ese diario informa, además, que sigue pendiente la imputación por **resistencia a la autoridad**, un delito con penas de cinco a ocho años de cárcel según el artículo 368 del Código Penal. López admitió que manejó ebrio, pero [niega haberse fugado](https://caretas.pe/politica/heber-lopez-admite-conduccion-ebrio-niega-fuga-accidente).
+Ese diario informa, además, que falta resolver un requerimiento fiscal por presunta **resistencia a la autoridad**, aparte del acuerdo. Es un delito con penas de cinco a ocho años de cárcel según el artículo 368 del Código Penal. López admitió que manejó ebrio, pero [niega haberse fugado](https://caretas.pe/politica/heber-lopez-admite-conduccion-ebrio-niega-fuga-accidente).
 
 ## La suspensión en el Congreso
 
@@ -88,11 +88,11 @@ El Congreso amplió la primera legislatura ordinaria **del 16 al 21 de diciembre
 
 La disposición exige dos condiciones: que los informes hayan sido **aprobados por Ética** y que se incorporen a la agenda del Pleno por acuerdo de la **Junta de Portavoces**. La convocatoria adicional tiene agenda fija; no habilita el tratamiento general de otros asuntos. [Andina](https://andina.pe/agencia/noticia-congreso-amplia-legislatura-ordinaria-del-16-al-21-del-presente-mes-1103943.aspx) y [RPP](https://rpp.pe/politica/congreso/congreso-amplia-primera-legislatura-ordinaria-hasta-el-21-de-diciembre-noticia-1722988) confirmaron el alcance de la ampliación.
 
-![Primera parte del decreto que amplía la legislatura.](/img/uploads/legislatura-16dic-decreto-inicio.jpg "Decreto de Presidencia 001-2026-2027-P/CR, del 15 de diciembre de 2026. Fuente: Congreso de la República; reproducción documental publicada por El Comercio.")
+![Primera parte del decreto que amplía la legislatura.](/img/uploads/legislatura-16dic-decreto-inicio.jpg "Decreto de Presidencia 001-2026-2027-P/CR, del 15 de diciembre de 2026. Fuente: Congreso de la República; publicado por El Comercio.")
 
 El plazo se abrió mientras avanzaba el caso López. Albañil anunció en [RPP](https://rpp.pe/politica/congreso/comision-de-etica-acelera-sancion-contra-diputado-heber-lopez-noticia-1722982), la noche del 15, la audiencia para el jueves 17 y la votación del informe para el viernes 18.
 
-![Cierre del decreto con la agenda restringida y la firma de Miguel Torres.](/img/uploads/legislatura-16dic-decreto-cierre.jpg "Artículo único, agenda fija y firma del decreto de ampliación. Fuente: Congreso de la República; reproducción documental publicada por RPP.")
+![Cierre del decreto con la agenda restringida y la firma de Miguel Torres.](/img/uploads/legislatura-16dic-decreto-cierre.jpg "Artículo único, agenda fija y firma del decreto de ampliación. Fuente: Congreso de la República; publicado por RPP.")
 
 La legislatura terminaba el 15 de diciembre. La ampliación permitió votar el caso el 21.
 

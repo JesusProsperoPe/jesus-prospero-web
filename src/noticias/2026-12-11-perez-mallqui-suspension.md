@@ -50,11 +50,11 @@ carrusel:
 ---
 El **Pleno de la Cámara de Diputados aprobó suspender a Julián Luis Pérez Mallqui, de Juntos por el Perú, por 120 días de legislatura, con descuento de haberes**, tras respaldar el informe de Ética sobre la denuncia de violencia contra su expareja. La votación del jueves 10 de diciembre terminó con **73 votos a favor, 29 en contra y 13 abstenciones**, informó el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-aprueba-suspender-por-120-dias-al-diputado-julian-perez-mallqui-por-denuncia-de-violencia/), resultado confirmado por [La República](https://larepublica.pe/politica/2026/12/10/congreso-camara-de-diputados-suspende-por-120-dias-a-julian-perez-mallqui-por-presunta-agresion-a-su-expareja-hnews-229750).
 
-La bancada de JP presentó después un pedido para **reconsiderar la votación**, invocando el archivo de la investigación fiscal como un hecho nuevo, según [Exitosa, que recoge el contenido del oficio](https://www.exitosanoticias.pe/politica/juntos-peru-solicita-reconsiderar-suspension-120-dias-impuesta-diputado-julian-perez-mallqui-n190053/amp). La solicitud, por sí sola, no acredita que la decisión haya sido revertida.
+La bancada de JP presentó después un pedido para **reconsiderar la votación**, invocando el archivo de la investigación fiscal como un hecho nuevo, según [Exitosa, que recoge el contenido del oficio](https://www.exitosanoticias.pe/politica/juntos-peru-solicita-reconsiderar-suspension-120-dias-impuesta-diputado-julian-perez-mallqui-n190053/amp).
 
 ## Qué evaluó la Comisión de Ética
 
-El presidente de la comisión, **Henry Albañil, del Partido Cívico Obras**, sustentó el informe del Expediente 001-2026-2027/CEP-CD y distinguió la evaluación ética de un juicio sobre responsabilidad penal.
+El presidente de la comisión, **Henry Albañil, del Partido Cívico Obras**, sustentó el informe del Expediente 001-2026-2027/CEP-CD.
 
 Según la reseña oficial, la comisión se basó en actas policiales, testimonios, certificados médico legales y actuaciones del procedimiento. Dio por acreditada una agresión física en una dependencia policial y concluyó que se vulneraron los principios de respeto, responsabilidad, integridad y justicia. Esas son las conclusiones del órgano parlamentario, no una sentencia penal.
 
@@ -62,9 +62,9 @@ Según la reseña oficial, la comisión se basó en actas policiales, testimonio
 
 Pérez Mallqui **negó haber agredido a su expareja**. Dijo que acudió a la vivienda para recoger prendas y sostuvo que la Fiscalía archivó lo que se le imputaba. Su abogado cuestionó las conclusiones de Ética, según los reportes del Congreso y La República.
 
-El oficio de JP, descrito por Exitosa, invoca la Disposición 05 de la carpeta fiscal 502010104-2026-70: señala que se dispuso no formalizar ni continuar la investigación preparatoria y remitir los actuados al Juzgado de Paz Letrado para su evaluación como faltas. Ese argumento debe atribuirse al recurso de la bancada; no equivale a una absolución judicial.
+El oficio de JP, descrito por Exitosa, invoca la Disposición 05 de la carpeta fiscal 502010104-2026-70: señala que se dispuso no formalizar ni continuar la investigación preparatoria y remitir los actuados al Juzgado de Paz Letrado para su evaluación como faltas.
 
-La medida aprobada se expresa en **días de legislatura, no días calendario**. Tampoco debe confundirse la sanción parlamentaria con la determinación de responsabilidad penal.
+La medida aprobada se expresa en **días de legislatura, no días calendario**.
 
 ![Encabezado del reporte nominal de la votación sobre la sanción al diputado Pérez Mallqui.](/img/uploads/mallqui-11dic-registro.jpg "Encabezado del registro de votación del 10 de diciembre de 2026, 4:50 p. m., página 4. Cámara de Diputados, información provisional sin votos orales. Documento. El resultado final de 73 votos procede de la reseña oficial del Congreso.")
 

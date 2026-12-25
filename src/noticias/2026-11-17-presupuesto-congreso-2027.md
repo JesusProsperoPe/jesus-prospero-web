@@ -58,7 +58,7 @@ En la ratificación, los diputados registraron **103 votos a favor, uno en contr
 
 El presidente del Congreso, Miguel Torres, presentó la reducción frente a la propuesta inicial del Ministerio de Economía y Finanzas como un ahorro cercano a S/450 millones. La [comunicación oficial](https://comunicaciones.congreso.gob.pe/noticias/congreso-ratifica-su-presupuesto-de-s-1405-4-millones-para-el-2027-con-amplio-respaldo-bicameral/) señala que el monto ratificado será puesto a consideración de la Comisión Bicameral de Presupuesto y de la Cuenta General de la República.
 
-**La comparación anunciada es con una propuesta presupuestal.** No demuestra, por sí sola, una reducción del gasto efectivamente ejecutado respecto del año anterior. Un presupuesto autoriza recursos; la ejecución muestra cuánto se termina utilizando. Esa diferencia es necesaria para evaluar el anuncio de austeridad.
+**La comparación anunciada es con una propuesta presupuestal.** Un presupuesto autoriza recursos; la ejecución muestra cuánto se termina utilizando. Esa diferencia es necesaria para evaluar el anuncio de austeridad.
 
 ### Qué financiará el presupuesto
 
@@ -68,7 +68,7 @@ En el [Senado](https://comunicaciones.congreso.gob.pe/noticias/presupuesto-del-c
 
 ![Otra vista de la fachada del Palacio Legislativo desde la avenida Abancay.](/img/uploads/presupuesto-congreso-2027-2.jpg "Fotografía de archivo de enero de 2017. Foto: Pitxiquin / Wikimedia Commons (CC BY-SA 4.0).")
 
-La rendición de cuentas sobre estos recursos deberá permitir distinguir entre lo anunciado, lo autorizado y lo ejecutado. Para la ciudadanía, el control del gasto parlamentario requiere conocer su destino y sus resultados, además del monto global.
+ Para la ciudadanía, el control del gasto parlamentario requiere conocer su destino y sus resultados, además del monto global.
 
 **Fuentes:** [Congreso: ratificación](https://comunicaciones.congreso.gob.pe/noticias/congreso-ratifica-su-presupuesto-de-s-1405-4-millones-para-el-2027-con-amplio-respaldo-bicameral/) · [Andina](https://andina.pe/agencia/noticia-pleno-del-congreso-ratifico-presupuesto-institucional-del-2027-s-1405-millones-1100404.aspx) · [Cámara de Diputados](https://comunicaciones.congreso.gob.pe/noticias/camara-de-diputados-aprueba-presupuesto-del-congreso-para-el-ano-fiscal-2027/) · [Senado](https://comunicaciones.congreso.gob.pe/noticias/presupuesto-del-congreso-para-el-2027-fue-elaborado-en-base-a-los-principios-de-austeridad-eficiencia-y-transparencia/).
 

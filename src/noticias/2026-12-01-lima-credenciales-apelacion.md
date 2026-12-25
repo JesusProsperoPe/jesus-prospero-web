@@ -3,7 +3,7 @@ title: "Lima: entrega de credenciales queda en suspenso tras apelación de Renov
 titulo_seo: "Jeanette Alonzo: apelación de Renovación Popular suspende credenciales y caso pasa al JNE"
 temas: ["Jeanette Alonzo", "Rafael López Aliaga", "Renovación Popular", "JNE", "Municipalidad de Lima"]
 date: 2026-12-01T19:00:00-05:00
-resumen: "El JEE concedió el recurso con efecto suspensivo y dispuso elevarlo al JNE. La medida no revoca por sí sola la proclamación de Alonzo ni reconoce a López Aliaga como alcalde."
+resumen: "El JEE concedió el recurso con efecto suspensivo y dispuso elevarlo al JNE. La proclamación de Alonzo sigue en pie mientras se resuelve."
 imagen: /img/uploads/alonzo-1dic-portada-real.jpg
 imagen_texto: "Fachada del Jurado Nacional de Elecciones en Lima. Foto de archivo de 2024."
 imagen_fuente: "Foto: Omar Vega Ramos (Ovruni) / Wikimedia Commons (CC BY-SA 4.0)."
@@ -63,7 +63,7 @@ El recurso fue interpuesto por Fernando Sandoval Ruiz, personero legal titular d
 
 Según la cobertura contrastada de [El Comercio](https://elcomercio.pe/politica/elecciones/jee-lima-centro-concede-apelacion-de-renovacion-popular-y-eleva-caso-al-jne-para-su-evaluacion-ultimas-noticia/) y [RPP](https://rpp.pe/politica/elecciones/entrega-de-credenciales-a-nuevas-autoridades-queda-en-suspenso-tras-apelacion-de-renovacion-popular-noticia-1720679), el JEE verificó que la apelación se presentó el 28 de noviembre, dentro del plazo de tres días calendario contado desde el día siguiente de la publicación de la decisión cuestionada.
 
-La resolución concede el recurso, ordena elevar los actuados al JNE, notificar al personero y publicar el documento. **El cumplimiento de los requisitos para apelar no demuestra que los argumentos del partido sean correctos.**
+La resolución concede el recurso, ordena elevar los actuados al JNE, notificar al personero y publicar el documento.
 
 ## Por qué se detiene la entrega de credenciales
 

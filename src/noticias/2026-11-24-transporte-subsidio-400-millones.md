@@ -52,25 +52,23 @@ El ministro de Transportes y Comunicaciones, **José Angello Tangherlini, anunci
 
 El titular del MTC indicó que se mantendrá el apoyo de **S/4 por galón de diésel**, dirigido a transportistas formales de pasajeros y mercancías. [Gestión](https://gestion.pe/economia/mtc-ampliara-subsidio-al-transporte-terrestre-a-mas-de-s400-millones-por-alza-de-combustibles-noticia/) también recoge la ampliación anunciada del monto y del plazo.
 
-**El anuncio no equivale a un pago ya ejecutado.** Las coberturas consultadas no precisan una nueva fecha de término ni identifican el dispositivo que formalizaría la ampliación. Por ello, no corresponde presentar el monto anunciado como dinero que todos los operadores ya puedan cobrar.
+**Todavía es un anuncio.** Ni el ministro ni los medios precisaron hasta cuándo rige o qué norma lo formalizará.
 
 ## Dos fechas que no deben confundirse
 
-El antecedente es el **Decreto de Urgencia 007-2026**, publicado el 15 de agosto. Su [texto oficial](https://busquedas.elperuano.pe/api/archivo/file/2gZkgP8Qq3f9pHhCr87CW2/*/EX20260815_19461.pdf) permite distinguir entre el periodo de adquisición de combustible y el plazo para pedir el subsidio META-Nacional.
+El antecedente es el **Decreto de Urgencia 007-2026**, publicado el 15 de agosto. Su [texto oficial](https://busquedas.elperuano.pe/api/archivo/file/2gZkgP8Qq3f9pHhCr87CW2/*/EX20260815_19461.pdf) fijó un periodo para comprar combustible y otro para pedir el subsidio META-Nacional.
 
 El artículo 4.1 estableció tres periodos de compras: del 16 de agosto al 15 de septiembre, del 16 de septiembre al 15 de octubre y del **16 de octubre al 15 de noviembre**. El artículo 5.1 fijó otro calendario para presentar las solicitudes: en el tercer periodo, **del 16 de noviembre al 15 de diciembre de 2026**.
 
-En consecuencia, que el calendario de compras de agosto termine el 15 de noviembre **no significa que ese mismo día se cerraran todas las solicitudes o pagos pendientes**. Esos plazos pertenecen al esquema original y no prueban por sí mismos las condiciones de la ampliación ahora anunciada.
+Las compras de agosto a noviembre terminaron el 15 de ese mes, pero **las solicitudes siguieron abiertas**.
 
-![Página del decreto de agosto que contiene los cronogramas de compras y solicitudes](/img/uploads/subsidio-transporte-24nov-decreto.jpg "DU 007-2026, página 3 de la edición extraordinaria de El Peruano del 15 de agosto de 2026. Los artículos 4 y 5 distinguen las compras cubiertas de la presentación de solicitudes. Reproducción de texto legal oficial de dominio público.")
+![Página del decreto de agosto que contiene los cronogramas de compras y solicitudes](/img/uploads/subsidio-transporte-24nov-decreto.jpg "DU 007-2026, página 3 de la edición extraordinaria de El Peruano del 15 de agosto de 2026. Los artículos 4 y 5 distinguen las compras cubiertas de la presentación de solicitudes.")
 
 ## Qué financiaba el esquema anterior
 
 El decreto autorizó hasta **S/60 millones para META-Nacional** y **S/45 millones para META-Lima y Callao**, con cargo a la Reserva de Contingencia del MEF. La [explicación del Diario Oficial El Peruano](https://elperuano.pe/noticia/302630-s-105-millones-para-garantizar-transporte-por-alza-de-combustibles) confirma ese reparto.
 
 Los mecanismos eran diferentes: el nacional vinculaba el apoyo a las compras acreditadas de diésel B5 o B20; el de Lima y Callao lo calculaba por kilometraje efectivo del servicio, conforme al decreto. **No debe trasladarse automáticamente una regla de un mecanismo al otro.**
-
-Para transportistas y usuarios, el seguimiento de la ampliación debe concentrarse en sus reglas, cobertura y ejecución. El anuncio ministerial expresa una decisión del Gobierno, pero todavía debe distinguirse de la acreditación de beneficiarios, los desembolsos y cualquier efecto comprobable sobre pasajes o fletes.
 
 **Fuentes:** [RPP, anuncio del MTC](https://rpp.pe/politica/gobierno/el-mtc-anuncio-que-se-ampliara-a-mas-de-s-400-millones-el-subsidio-al-transporte-terrestre-ante-el-alza-de-los-combustibles-noticia-1719398) · [Gestión, cobertura del 24 de noviembre](https://gestion.pe/economia/mtc-ampliara-subsidio-al-transporte-terrestre-a-mas-de-s400-millones-por-alza-de-combustibles-noticia/) · [DU 007-2026, PDF oficial](https://busquedas.elperuano.pe/api/archivo/file/2gZkgP8Qq3f9pHhCr87CW2/*/EX20260815_19461.pdf) · [El Peruano, esquema de agosto](https://elperuano.pe/noticia/302630-s-105-millones-para-garantizar-transporte-por-alza-de-combustibles).
 

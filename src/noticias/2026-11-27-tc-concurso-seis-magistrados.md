@@ -3,7 +3,7 @@ title: "Comisión del Senado aprueba concurso para seis magistrados del TC: insc
 titulo_seo: "Elección del TC: Senado aprueba convocatoria para seis magistrados, inscripciones y cronograma 2026-2027"
 temas: ["Tribunal Constitucional", "Senado", "Hugo Ccahuana", "Elección de magistrados"]
 date: 2026-11-27T09:10:00.000-05:00
-resumen: "La comisión aprobó por unanimidad el calendario: postulaciones del 1 al 25 de diciembre y tachas del 15 al 28 de enero. El listado final se prevé para el 4 de mayo de 2027; esa fecha no equivale a la elección de los magistrados."
+resumen: "La comisión aprobó por unanimidad el calendario: postulaciones del 1 al 25 de diciembre y tachas del 15 al 28 de enero. El listado final se prevé para el 4 de mayo de 2027. La elección será después."
 imagen: /img/uploads/tc-27nov-portada-real.jpg
 imagen_texto: "Sede del Tribunal Constitucional en Lima, la noche del 10 de abril de 2022. Foto de archivo; no corresponde a la sesión del Senado."
 imagen_fuente: "Foto: Milagros Delgadillo / Wikimedia Commons (dominio público)."
@@ -30,7 +30,7 @@ carrusel:
   - titular: "Currículo: **hasta 70 puntos**"
     texto: "Se necesitan al menos 50 para superar esa etapa."
     foto: /img/uploads/tc-27nov-reglamento.jpg
-    foto_texto: "Reglamento especial 003-2026-2027-S. Reproducción documental."
+    foto_texto: "Reglamento especial 003-2026-2027-S."
   - titular: "Entrevista: **hasta 30 puntos**"
     texto: "Será pública y presencial. El mínimo en esa etapa es 10."
     foto: /img/uploads/tc-27nov-archivo.jpg
@@ -75,7 +75,7 @@ La convocatoria se publicará en el portal institucional del Senado, en un diari
 
 Las postulaciones podrán ser individuales o presentadas por colegios profesionales nacionales y facultades de Derecho de universidades licenciadas por la Sunedu, con acuerdo institucional y aceptación del candidato, como informa [Andina](https://andina.pe/agencia/noticia-comision-del-senado-aprueba-convocatoria-y-cronograma-para-elegir-a-6-magistrados-del-tc-1101621.aspx).
 
-Entre los requisitos anunciados están ser peruano de nacimiento, ciudadano en ejercicio y mayor de 45 años, además de acreditar la trayectoria jurídica exigida. La comunicación también señala impedimentos por investigación preparatoria, condena por delito doloso o afiliación política vigente. La revisión de cada candidatura deberá comprobar esas condiciones; la inscripción por sí sola no acredita idoneidad.
+Entre los requisitos anunciados están ser peruano de nacimiento, ciudadano en ejercicio y mayor de 45 años, además de acreditar la trayectoria jurídica exigida. La comunicación también señala impedimentos por investigación preparatoria, condena por delito doloso o afiliación política vigente.
 
 El [Reglamento Especial, aprobado mediante la Resolución Legislativa del Senado 003-2026-2027-S](https://busquedas.elperuano.pe/dispositivo/NL/2571029-1), establece una evaluación curricular de hasta **70 puntos**, con un mínimo de 50, y una entrevista personal de hasta **30 puntos**, con un mínimo de 10. Para quedar apto se requiere alcanzar al menos **60 puntos en total** y superar los mínimos de ambas etapas.
 
@@ -87,7 +87,7 @@ Cualquier persona podrá presentar tachas por el portal del Senado dentro del pl
 
 El [reglamento distingue dos fases](https://busquedas.elperuano.pe/api/archivo/file/979fh49D4ofBK0Fu_ccqLh/*/2571029-1.PDF): la comisión conduce la selección y elabora el cuadro de méritos; el **Pleno del Senado vota y elige entre los candidatos aptos**. Por tanto, el 4 de mayo es la fecha prevista para el informe y el listado final, no una fecha que garantice la elección de los seis magistrados.
 
-La publicidad de los expedientes, la resolución de las tachas y la justificación de los puntajes serán elementos concretos para vigilar el proceso. El calendario abre esa posibilidad de control; su aprobación no demuestra todavía que la evaluación haya sido realizada ni que las futuras candidaturas cumplan todos los requisitos.
+La publicidad de los expedientes, la resolución de las tachas y la justificación de los puntajes serán elementos concretos para vigilar el proceso.
 
 **Fuentes:** [Congreso: convocatoria y cronograma](https://comunicaciones.congreso.gob.pe/noticias/comision-de-procedimientos-especiales-aprueba-convocatoria-y-cronograma-para-seleccion-de-6-magistrados-del-tc/) · [El Comercio: calendario y evaluación](https://elcomercio.pe/politica/congreso/senado-comision-de-procedimientos-especiales-aprueba-cronograma-para-seleccion-de-6-magistrados-del-tribunal-constitucional-ultimas-noticia/) · [Andina: modalidades de postulación](https://andina.pe/agencia/noticia-comision-del-senado-aprueba-convocatoria-y-cronograma-para-elegir-a-6-magistrados-del-tc-1101621.aspx) · [Reglamento oficial](https://busquedas.elperuano.pe/dispositivo/NL/2571029-1) · [PDF del reglamento](https://busquedas.elperuano.pe/api/archivo/file/979fh49D4ofBK0Fu_ccqLh/*/2571029-1.PDF).
 

@@ -7,6 +7,7 @@ resumen: 'El ministro respaldó la nueva Ley MAPE durante una entrevista en RPP.
 imagen: /img/uploads/huaroc-reinfo-2026-portada.jpg
 imagen_texto: 'Actividad minera en Madre de Dios, fotografía de archivo de octubre de 2020. No muestra la situación actual de un inscrito en el Reinfo.'
 imagen_fuente: 'Foto: Ministerio de Defensa del Perú / Wikimedia Commons (CC BY 2.0). Recorte a 16:9.'
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "huaroc-reinfo-diciembre"
@@ -74,4 +75,4 @@ Esta nota no equipara a todos los inscritos en un proceso de formalización con 
 
 **Fuentes:** [RPP: entrevista a Huaroc del 18 de noviembre](https://rpp.pe/politica/gobierno/ministro-del-ambiente-senala-que-el-reinfo-ha-fracasado-y-ratifica-que-no-ira-mas-alla-del-31-de-diciembre-noticia-1718358) · [Rumbo Minero](https://www.rumbominero.com/actualidad/ministro-del-ambiente-afirma-que-el-reinfo-ha-fracasado-y-ratifica-que-no-se-ampliara-mas-alla-del-31-de-diciembre/).
 
-**Fotografías:** [portada, Ministerio de Defensa](https://commons.wikimedia.org/wiki/File:Ministros_de_Defensa_y_del_Interior_destacan_acci%C3%B3n_conjunta_entre_las_Fuerzas_Armadas,_Polic%C3%ADa_Nacional_y_Ministerio_P%C3%BAblico_(50525276073).jpg) · [interior, Ministerio de Defensa](https://commons.wikimedia.org/wiki/File:Ministros_de_Defensa_y_del_Interior_destacan_acci%C3%B3n_conjunta_entre_las_Fuerzas_Armadas,_Polic%C3%ADa_Nacional_y_Ministerio_P%C3%BAblico_(50526009301).jpg), ambas [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); [INPE](https://commons.wikimedia.org/wiki/File:Large_scale_illegal_gold_mining_at_Southern_Peruvian_Amazon,_at_Madre_de_Dios.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Recorte y compresión para web, sin alteración generativa.
+**Fotografías:** [portada, Ministerio de Defensa](https://commons.wikimedia.org/wiki/File:Ministros_de_Defensa_y_del_Interior_destacan_acci%C3%B3n_conjunta_entre_las_Fuerzas_Armadas,_Polic%C3%ADa_Nacional_y_Ministerio_P%C3%BAblico_(50525276073).jpg) · [interior, Ministerio de Defensa](https://commons.wikimedia.org/wiki/File:Ministros_de_Defensa_y_del_Interior_destacan_acci%C3%B3n_conjunta_entre_las_Fuerzas_Armadas,_Polic%C3%ADa_Nacional_y_Ministerio_P%C3%BAblico_(50526009301).jpg), ambas [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); [INPE](https://commons.wikimedia.org/wiki/File:Large_scale_illegal_gold_mining_at_Southern_Peruvian_Amazon,_at_Madre_de_Dios.jpg), [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). 

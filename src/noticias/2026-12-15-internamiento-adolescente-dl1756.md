@@ -18,7 +18,7 @@ carrusel:
   - titular: "Para 16 y 17 años, **de diez a doce años**"
     texto: "La norma toma en cuenta la edad al cometer la infracción."
     foto: /img/uploads/juvenil-15dic-decreto.jpg
-    foto_texto: "Decreto Legislativo 1756, El Peruano, 15 de diciembre de 2026, página 7. Reproducción documental."
+    foto_texto: "Decreto Legislativo 1756, El Peruano, 15 de diciembre de 2026, página 7."
   - titular: "Para 14 y 15 años, **de ocho a diez años**"
     texto: "Esa es la escala prevista para sicariato en este grupo de edad."
     foto: /img/uploads/juvenil-15dic-decreto.jpg
@@ -54,11 +54,11 @@ Para sicariato, el artículo 163.4 dispone **de ocho a diez años para quienes t
 
 Para secuestro, determinados supuestos de extorsión y otros delitos enumerados en ese artículo, los rangos son de seis a ocho y de ocho a diez años, respectivamente. La norma mantiene una diferenciación por tipo de infracción y grupo de edad.
 
-**Cumplir 18 años no produce por sí solo el traslado al programa reforzado.** En los supuestos previstos, un equipo interdisciplinario debe evaluar los hechos, la peligrosidad y la necesidad de tratamiento; después, un juez decide mediante resolución motivada, que puede apelarse.
+**Cumplir 18 años no basta para pasar al programa reforzado.** En los supuestos previstos, un equipo interdisciplinario debe evaluar los hechos, la peligrosidad y la necesidad de tratamiento; después, un juez decide mediante resolución motivada, que puede apelarse.
 
 El programa se ejecutará en anexos de centros juveniles ubicados en establecimientos penitenciarios especialmente acondicionados. Deben garantizarse la integridad, la dignidad y la **separación de la población adulta**. La quinta disposición final difiere la aplicación de los traslados hasta el día siguiente de la publicación de la resolución que declare operativo el respectivo anexo.
 
-![Página del decreto que contiene las escalas de internamiento y las restricciones de beneficios.](/img/uploads/juvenil-15dic-decreto.jpg "Decreto Legislativo 1756, página 7 de Normas Legales de El Peruano, 15 de diciembre de 2026. Reproducción fiel. Fuente: Diario Oficial El Peruano; PDF original enlazado en la nota.")
+![Página del decreto que contiene las escalas de internamiento y las restricciones de beneficios.](/img/uploads/juvenil-15dic-decreto.jpg "Decreto Legislativo 1756, página 7 de Normas Legales de El Peruano, 15 de diciembre de 2026. Fuente: Diario Oficial El Peruano; PDF original enlazado en la nota.")
 
 El decreto restringe la semilibertad y la variación de la internación durante la permanencia en los programas intensivo y reforzado. A la vez, obliga a brindar seguimiento y asistencia durante al menos doce meses después del egreso, con atención a necesidades educativas, laborales, sociales y de salud.
 

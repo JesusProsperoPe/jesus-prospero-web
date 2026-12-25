@@ -51,7 +51,7 @@ carrusel:
 ---
 El Ministerio Público y la Policía allanaron este **viernes 20 de noviembre** inmuebles vinculados a la Superintendencia de Banca, Seguros y AFP (SBS) y la Sucamec, en una investigación por **presunto favorecimiento de funcionarios a las empresas de transporte de valores Hermes y Prosegur**. La Fiscalía [informó en su cuenta oficial](https://x.com/FiscaliaPeru/status/2123753882367263063) que participaron 24 fiscales, se intervinieron 15 inmuebles y las pesquisas comprenden a ocho personas por presunta negociación incompatible.
 
-La diligencia alcanzó la sede de la SBS en San Isidro y la de la Sucamec en Magdalena del Mar. [RPP reportó esta tarde](https://rpp.pe/lima/judiciales/culmina-allanamiento-en-la-sede-de-la-sucamec-y-la-sbs-en-magdalena-y-san-isidro-noticia-1718827) que el allanamiento en ambas sedes concluyó después de unas ocho horas. **La investigación y el registro de los locales no equivalen a una declaración de culpabilidad.**
+La diligencia alcanzó la sede de la SBS en San Isidro y la de la Sucamec en Magdalena del Mar. [RPP reportó esta tarde](https://rpp.pe/lima/judiciales/culmina-allanamiento-en-la-sede-de-la-sucamec-y-la-sbs-en-magdalena-y-san-isidro-noticia-1718827) que el allanamiento en ambas sedes concluyó después de unas ocho horas.
 
 ## Qué se investiga
 
@@ -65,15 +65,15 @@ En su [comunicado del 20 de noviembre](https://x.com/SBSPERU/status/212384113398
 
 La institución calificó la orden judicial de **«desproporcionada»**, pues, según su versión, no tenía información pendiente de remitir. Añadió que colaboró durante la diligencia y rechazó las filtraciones de información reservada. Es la posición institucional de la SBS; no sustituye las conclusiones que deban adoptar las autoridades.
 
-![Comunicado íntegro de la SBS sobre el allanamiento y la inclusión de dos funcionarios en la investigación](/img/uploads/sbs-allanamiento-comunicado.jpg "Comunicado de la SBS, fechado el 20 de noviembre de 2026. Fuente: SBS, texto oficial; reproducción documental íntegra.")
+![Comunicado íntegro de la SBS sobre el allanamiento y la inclusión de dos funcionarios en la investigación](/img/uploads/sbs-allanamiento-comunicado.jpg "Comunicado de la SBS, fechado el 20 de noviembre de 2026. Fuente: SBS, texto oficial.")
 
 ## Sucamec anuncia colaboración
 
 Por su parte, la Sucamec [señaló en su comunicación oficial](https://x.com/SucamecPeru/status/2123805021854920825) que las diligencias de allanamiento e incautación se relacionan con presuntos delitos contra la administración pública por hechos que habrían ocurrido **entre 2014 y 2024**.
 
-La entidad indicó que su actual gestión asumió funciones en agosto de 2026 y que facilita a la Fiscalía y la Policía el acceso a información, documentación y equipos. Ese anuncio de colaboración tampoco determina, por sí solo, el resultado de las pesquisas.
+La entidad indicó que su actual gestión asumió funciones en agosto de 2026 y que facilita a la Fiscalía y la Policía el acceso a información, documentación y equipos.
 
-![Comunicado íntegro de la Sucamec sobre el periodo investigado y su colaboración con la Fiscalía](/img/uploads/sucamec-allanamiento-comunicado.jpg "Comunicado de la Sucamec, fechado el 20 de noviembre de 2026. Fuente: Sucamec, texto oficial; reproducción documental íntegra.")
+![Comunicado íntegro de la Sucamec sobre el periodo investigado y su colaboración con la Fiscalía](/img/uploads/sucamec-allanamiento-comunicado.jpg "Comunicado de la Sucamec, fechado el 20 de noviembre de 2026. Fuente: Sucamec, texto oficial.")
 
 El punto de interés público es esclarecer si decisiones de entidades reguladoras favorecieron a empresas concretas. Para establecerlo deben contrastarse las actuaciones investigadas, la documentación obtenida y las respuestas de quienes están comprendidos en el caso. Esta nota recoge la comunicación fiscal y las posiciones institucionales disponibles; no atribuye responsabilidad penal a personas ni empresas.
 

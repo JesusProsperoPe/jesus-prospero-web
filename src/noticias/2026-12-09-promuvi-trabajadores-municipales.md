@@ -50,7 +50,7 @@ carrusel:
 ---
 El **Pleno de la Cámara de Diputados aprobó por unanimidad, con 120 votos**, una propuesta para permitir que servidores, empleados y obreros municipales de bajos ingresos postulen a los **Programas Municipales de Vivienda (Promuvi) de la comuna donde trabajan**. El acuerdo fue adoptado este miércoles 9 de diciembre y será enviado al Senado, informó el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-que-trabajadores-municipales-de-bajos-ingresos-puedan-postular-a-programas-de-vivienda/).
 
-El dictamen de la proposición legislativa **00030-2026-2031-CD** modifica la Ley Orgánica de Municipalidades para establecer una excepción a la prohibición de adquirir bienes de la propia entidad. **La aprobación de Diputados no constituye todavía una ley promulgada.**
+El dictamen de la proposición legislativa **00030-2026-2031-CD** modifica la Ley Orgánica de Municipalidades para establecer una excepción a la prohibición de adquirir bienes de la propia entidad. **Todavía no es ley: Diputados la aprobó y falta el resto del trámite.**
 
 ## Requisitos y límites
 

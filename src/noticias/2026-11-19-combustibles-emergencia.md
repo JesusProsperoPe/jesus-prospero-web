@@ -57,7 +57,7 @@ La decisión figura en la [Resolución Ministerial 490-2026-MINEM/DM](https://bu
 
 El alcance es nacional y cubre la cadena que va desde el procesamiento, la refinación y el almacenamiento hasta la comercialización. La norma sustenta esa amplitud en que las instalaciones y los inventarios de una región también abastecen a otras: una interrupción puede trasladar sus efectos más allá del lugar donde ocurre.
 
-El objeto es anticiparse a dificultades de suministro. La [explicación difundida por Andina](https://andina.pe/agencia/noticia-minem-adopta-medidas-para-garantizar-abastecimiento-combustibles-ante-fenomeno-nino-1100595.aspx) presenta la decisión como una acción preventiva para preservar la continuidad del abastecimiento. **La declaratoria, por sí sola, no demuestra que ya exista escasez de combustible en todo el Perú.**
+El objeto es anticiparse a dificultades de suministro. La [explicación difundida por Andina](https://andina.pe/agencia/noticia-minem-adopta-medidas-para-garantizar-abastecimiento-combustibles-ante-fenomeno-nino-1100595.aspx) presenta la decisión como una acción preventiva para preservar la continuidad del abastecimiento. **Declarar la emergencia no significa que ya falte combustible en todo el país.**
 
 ![Artículos de la resolución que establecen la emergencia y las facultades de Osinergmin.](/img/uploads/combustibles-19nov-articulos.jpg "Artículos 1 y 2 de la RM 490-2026-MINEM/DM. Recorte de la página 14 de Normas Legales del 18 de noviembre. Fuente: El Peruano. Texto oficial de dominio público, artículo 9 del Decreto Legislativo 822.")
 

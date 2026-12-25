@@ -50,7 +50,7 @@ carrusel:
     foto_texto: "Archivo del puente Lechemayo, 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
 ---
 
-**El huaico que sepultó un tramo de la carretera Interoceánica Sur en San Gabán, Puno, dejó 70 fallecidos, informó el alcalde del distrito, Antonio Escobar Leonardo, la noche del 24 de diciembre.** Unas 50 personas siguen siendo buscadas por sus familias, dijo a [La República](https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856). El balance es preliminar.
+**El huaico que sepultó un tramo de la carretera Interoceánica Sur en San Gabán, Puno, dejó 70 fallecidos, informó el alcalde del distrito, Antonio Escobar Leonardo, el 24 de diciembre.** Unas 50 personas siguen siendo buscadas por sus familias, dijo a [La República](https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856). El balance es preliminar.
 
 De los 70 cuerpos, 51 fueron identificados y entregados a sus familiares. Otros 19 estaban en la morgue de Macusani, pendientes de identificación. La Fiscalía había confirmado antes [al menos 64 fallecidos, entre ellos seis menores de edad](https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/).
 
@@ -67,8 +67,9 @@ La vía quedó cortada a lo largo de unos 2,4 kilómetros, de acuerdo con la [Pr
 | Martes 22 | 23 | Ministro Marco Vinelli |
 | Miércoles 23, mañana | 54 | COER Puno |
 | Miércoles 23, noche | 56 | Ministerio Público |
-| Jueves 24 | 61 y luego 64 | Alcalde de San Gabán |
-| Jueves 24, noche | 70 | Alcalde de San Gabán |
+| Jueves 24 | 61 | [Alcalde de San Gabán](https://pachamamaradio.org/san-gaban-huaico-deja-al-menos-61-fallecidos-y-cerca-de-60-desaparecidos-segun-alcalde/) |
+| Jueves 24 | 64 | Alcalde y Fiscalía |
+| Jueves 24, último reporte | 70 | Alcalde de San Gabán |
 
 ## Por qué no se sabe cuántos faltan
 
@@ -79,7 +80,7 @@ No hay una lista completa de pasajeros. Las empresas de transporte no la entrega
 ## Lo que reclaman en la zona
 
 - **Helicópteros.** El alcalde criticó que llegaran dos de los tres ofrecidos, de acuerdo con [El Búho](https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-64-y-familias-claman-por-puente-aereo-y-abastecimiento/). El [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno) había informado del despliegue de tres, un avión y unos 115 militares.
-- **Traslado de los cuerpos.** El fiscal Emil Mamani Paredes dijo que se dieron «falsas expectativas», porque los helicópteros llegaron «básicamente para traslado de heridos, no para traslado de cadáveres», recogió El Comercio.
+- **Traslado de los cuerpos.** El fiscal Emil Mamani Paredes dijo que se dieron «falsas expectativas», porque los helicópteros llegaron para llevar heridos y no cuerpos, recogió El Comercio.
 - **Heridos cargados a pie.** Brigadas llevaron a tres personas caminando por un tramo de la carretera, bajo la lluvia, hasta el hospital de Macusani.
 - **Agua, comida y combustible.** El regidor Mauro Sucapuca pidió abastecimiento para las ollas comunes. Los servicios de agua, luz y telefonía seguían cortados el jueves.
 

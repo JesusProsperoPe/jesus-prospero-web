@@ -7,6 +7,7 @@ resumen: "La senadora reclama que intervenga la comisión especializada en miner
 imagen: /img/uploads/mape-9dic-portada-real.jpg
 imagen_texto: "Mirtha Vásquez jura como jefa del Gabinete ante Pedro Castillo, en octubre de 2021. Foto de archivo."
 imagen_fuente: "Foto: Presidencia de la República del Perú / Wikimedia Commons (CC BY 3.0)."
+nota_actual: "/noticias/2026-12-19-ley-mape-reinfo/"
 tipo: Noticia
 exclusivo: false
 corto: "mape-defensa-vasquez-chacon"

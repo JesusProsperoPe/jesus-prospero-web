@@ -4,18 +4,17 @@ titulo_seo: "Fernando Cerimedo: Juntos por el Perú presenta moción para crear 
 temas: ["Fernando Cerimedo", "Keiko Fujimori", "Congreso"]
 date: 2026-11-10T22:30:00-05:00
 resumen: "Juntos por el Perú presentó una moción para crear una comisión investigadora sobre la \"presunta organización criminal\" del operador argentino. Llega cuatro días después del audio donde Cerimedo asegura que le prestó un sistema de conteo de votos al equipo de Keiko."
-imagen: "/img/uploads/paredes-zunini-cerimedo-keiko-montaje.jpg"
-imagen_texto: "Los diputados Yenifer Paredes y Ernesto Zunini en el Congreso; en el recuadro, Fernando Cerimedo y Keiko Fujimori. Montaje."
-imagen_fuente: "Montaje con fotos de Yenifer Paredes, Ernesto Zunini, Fernando Cerimedo y Keiko Fujimori."
+imagen: /img/uploads/mocion-cerimedo-portada-documento.jpg
+imagen_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
+imagen_fuente: "Documento del Congreso de la República."
 tipo: Noticia
 exclusivo: false
 corto: "comision-cerimedo"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con el montaje de Paredes, Zunini, Cerimedo y Keiko"
-    titular: "Piden investigar a la **red de Cerimedo** en el Congreso"
+  - titular: "Piden investigar a la **red de Cerimedo** en el Congreso"
     texto: "Por su presunta intervención en la elección de Keiko Fujimori."
-    foto: /img/uploads/paredes-zunini-cerimedo-keiko-montaje.jpg
-    foto_texto: "Yenifer Paredes, Ernesto Zunini, Fernando Cerimedo y Keiko Fujimori. Montaje."
+    foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
   - titular: "Moción N.° **00981-2026-2031-CD**"
     texto: "Registrada este martes 10 de noviembre a las 2:39 p. m."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-1.jpg
@@ -30,12 +29,12 @@ carrusel:
     foto_texto: "Segunda página de la moción, con las firmas digitales."
   - titular: "\"Le presté un **sistema de conteo** de votos\""
     texto: "Dice la voz atribuida a Cerimedo en el audio con Rodrigo Paz."
-    foto: /img/uploads/paredes-zunini-cerimedo-keiko-montaje.jpg
-    foto_texto: "Fernando Cerimedo y Keiko Fujimori, en el recuadro. Montaje."
+    foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
   - titular: "Keiko dijo que **no participó** en su campaña"
     texto: "\"Ni en primera ni en segunda vuelta\", aseguró en septiembre."
-    foto: /img/uploads/paredes-zunini-cerimedo-keiko-montaje.jpg
-    foto_texto: "Fernando Cerimedo y Keiko Fujimori, en el recuadro. Montaje."
+    foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
   - titular: "**Cuatro ingresos** al Perú"
     texto: "El último coincidió con la juramentación de Keiko el 28 de julio."
     foto: /img/uploads/mocion-comision-cerimedo-pagina-1.jpg
@@ -46,14 +45,12 @@ carrusel:
     foto_texto: "Segunda página de la moción, con las firmas digitales."
   - titular: "Quien no tiene nada que ocultar **no debería tener miedo**"
     texto: "Ese es el verdadero examen para el Congreso."
-    foto: /img/uploads/paredes-zunini-cerimedo-keiko-montaje.jpg
-    foto_texto: "Yenifer Paredes, Ernesto Zunini, Fernando Cerimedo y Keiko Fujimori. Montaje."
+    foto: /img/uploads/mocion-cerimedo-portada-documento.jpg
+    foto_texto: "Primera página de la moción que pide investigar la red de Fernando Cerimedo, recibida por la Cámara de Diputados el 10 de noviembre de 2026."
 ---
 El caso Cerimedo llegó formalmente a la Cámara de Diputados. Este martes 10 de noviembre, a las 2:39 de la tarde, el área de Trámite Documentario registró la **Moción de Orden del Día N.° 00981-2026-2031-CD**, que propone crear una Comisión Investigadora Multipartidaria para investigar "la intervención de la **presunta organización criminal dirigida por Fernando Cerimedo** en las elecciones presidenciales 2026 de la República del Perú".
 
 La moción lleva la firma de la diputada **Yenifer Paredes Navarro**, de Juntos por el Perú, y del vocero de esa bancada, **Ernesto Zunini**. De aprobarse, la comisión tendría **180 días para investigar**, según el artículo 97 de la Constitución.
-
-![Primera página de la moción contra la red de Cerimedo](/img/uploads/mocion-comision-cerimedo-pagina-1.jpg "Primera página de la Moción de Orden del Día N.° 00981-2026-2031-CD, con el sello de recepción de la Cámara de Diputados del 10 de noviembre de 2026. Documento del Congreso de la República (copia con marca de agua de Epicentro).")
 
 El documento describe a Cerimedo como "uno de los principales operadores de campañas de la derecha sudamericana" y lo acusa de haberse vinculado a gobiernos de distintos países "interviniendo con métodos delictivos para obtener su elección y luego participar en el gobierno". Recuerda además que su empresa, Numen, ha trabajado en estrategias digitales para candidatos de Argentina, Colombia, Brasil y Perú. Para los firmantes, su accionar "pone en peligro el sistema democrático representativo consagrado en la Constitución".
 

@@ -66,7 +66,7 @@ El siguiente cuadro resume las respuestas sobre cuatro áreas de gestión:
 
 La evaluación general tampoco favorece a Palacio: **10 % considera buena la gestión, 47 % la juzga regular y 38 % mala**, de acuerdo con [El Comercio](https://elcomercio.pe/politica/gobierno/primeros-100-dias-de-keiko-fujimori-47-califica-su-gestion-como-regular-noticia/), que recoge la misma encuesta.
 
-El estudio registra, además, un 51 % que considera que Fujimori no demuestra capacidad, frente a 44 % que opina lo contrario. Aun así, 41 % espera una mejora futura. Esa expectativa no equivale a una aprobación de los resultados actuales.
+El estudio registra, además, un 51 % que considera que Fujimori no demuestra capacidad, frente a 44 % que opina lo contrario. Aun así, 41 % espera una mejora futura.
 
 ![Fachada de Palacio de Gobierno en una fotografía de archivo](/img/uploads/datum-palacio-gobierno-archivo.jpg "Palacio de Gobierno, 28 de julio de 2015. Foto: Diego Delso, delso.photo / Wikimedia Commons, CC BY-SA 4.0. Recorte horizontal; fotografía de archivo, no corresponde a una actividad actual.")
 

@@ -58,13 +58,13 @@ El decreto modifica el numeral 3 del artículo 20 del Código Penal. La racional
 
 El texto excluye el criterio de proporcionalidad de medios para ese requisito y dispone considerar, entre otros factores, la intensidad y peligrosidad de la agresión, la forma de proceder del agresor, los medios disponibles y los bienes jurídicos protegidos. **Eso no elimina la evaluación de los hechos**: la agresión debe ser actual, ilegítima y real. [Artículo 3 del decreto](https://busquedas.elperuano.pe/dispositivo/EX/2572858-1).
 
-![Reglas sobre la presunción de racionalidad y su valoración](/img/uploads/dl1743-presuncion.png "Fragmento auténtico del artículo 20 modificado por el DL 1743, página 2. Fuente: El Peruano, edición extraordinaria del 8 de noviembre de 2026. Recorte documental sin reescritura.")
+![Reglas sobre la presunción de racionalidad y su valoración](/img/uploads/dl1743-presuncion.png "Fragmento del artículo 20 modificado por el DL 1743, página 2. Fuente: El Peruano, edición extraordinaria del 8 de noviembre de 2026. Recorte documental sin reescritura.")
 
 ## Cuándo corresponde archivar
 
 La modificación del artículo 334 del Código Procesal Penal ordena al fiscal pronunciarse de forma definitiva sobre la posible legítima defensa. Si advierte que concurren conjuntamente los supuestos legales, debe declarar que no procede formalizar y continuar la investigación preparatoria y ordenar el archivo.
 
-Por tanto, **invocar defensa propia no equivale por sí solo a obtener el archivo**. La propia disposición exige comprobar la concurrencia de los requisitos, y la presunción puede ser desvirtuada por el Ministerio Público.
+Decir que fue en defensa propia **no basta para que el caso se archive**. La propia disposición exige comprobar la concurrencia de los requisitos, y la presunción puede ser desvirtuada por el Ministerio Público.
 
 ![Disposición sobre el archivo fiscal de los casos de legítima defensa](/img/uploads/dl1743-archivo.png "Continuación auténtica del artículo 334 modificado, página 3. Fuente: El Peruano, edición extraordinaria del 8 de noviembre de 2026. El recorte conserva el párrafo incorporado y su cierre.")
 
@@ -74,8 +74,8 @@ Toda resolución judicial que descarte la presunción debe contar con una motiva
 
 En una información de **El Comercio publicada este martes y reproducida por GDA**, el penalista Vladimir Padilla consideró que la modificación podría tener un efecto práctico limitado, porque la evaluación de la racionalidad seguirá dependiendo del criterio fiscal. [Información de Martín Calderón](https://gda.com/detalle-de-la-noticia/?article=6227103).
 
-El Gobierno presenta la reforma como una protección para la ciudadanía. La rendición de cuentas exige observar cómo se aplica: qué investigaciones se archivan, cómo se fundamentan las decisiones y si se respetan las garantías. **El decreto, por sí mismo, no acredita una reducción de la delincuencia**.
+El Gobierno presenta la reforma como una protección para la ciudadanía. La rendición de cuentas exige observar cómo se aplica: qué investigaciones se archivan, cómo se fundamentan las decisiones y si se respetan las garantías.
 
 **Fuentes:** [Decreto Legislativo 1743 — El Peruano](https://busquedas.elperuano.pe/dispositivo/EX/2572858-1) · [El Comercio, vía GDA](https://gda.com/detalle-de-la-noticia/?article=6227103).
 
-**Portada:** [fotografía original de Dana Terrazas](https://commons.wikimedia.org/wiki/File:El_palacio_de_Justicia.jpg), CC BY-SA 4.0. Archivo de 2018; recortado y reducido, sin generación ni mejora con IA.
+**Portada:** [fotografía original de Dana Terrazas](https://commons.wikimedia.org/wiki/File:El_palacio_de_Justicia.jpg), CC BY-SA 4.0. Archivo de 2018; recortado y reducido.

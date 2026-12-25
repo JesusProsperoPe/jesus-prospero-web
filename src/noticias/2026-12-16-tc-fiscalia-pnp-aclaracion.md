@@ -34,7 +34,7 @@ carrusel:
   - titular: "Los informes policiales **no condicionan al fiscal**"
     texto: "El auto reproduce ese criterio rector de la sentencia."
     foto: /img/uploads/tc-16dic-auto.jpg
-    foto_texto: "Página 5 del auto de aclaración del TC. Reproducción fiel."
+    foto_texto: "Página 5 del auto de aclaración del TC."
   - titular: "Ambas instituciones deben **coordinar protocolos**"
     texto: "El TC reitera su elaboración y aprobación para articular la investigación."
     foto: /img/uploads/tc-16dic-auto.jpg
@@ -58,7 +58,7 @@ El Ministerio Público puede participar directamente, orientar y vigilar las act
 
 La aclaración contempla que, por razones operativas, la Fiscalía participe activamente desde el inicio en algunas investigaciones y que, en otras, la Policía actúe inmediatamente bajo vigilancia y supervigilancia fiscal. La forma de esa coordinación debe desarrollarse mediante **protocolos interinstitucionales**, cuya elaboración y aprobación reitera el auto.
 
-![Página 5 del auto con los criterios sobre conducción fiscal y funciones policiales.](/img/uploads/tc-16dic-auto.jpg "Auto de aclaración del TC, expedientes acumulados 00006 y 00014-2024-PI/TC, página 5. Fuente: Tribunal Constitucional. Reproducción fiel; documento completo enlazado en la nota.")
+![Página 5 del auto con los criterios sobre conducción fiscal y funciones policiales.](/img/uploads/tc-16dic-auto.jpg "Auto de aclaración del TC, expedientes acumulados 00006 y 00014-2024-PI/TC, página 5. Fuente: Tribunal Constitucional. documento completo enlazado en la nota.")
 
 En [Prueba de fuego de RPP, el 15 de diciembre](https://rpp.pe/politica/estado/luz-pacheco-aclara-rol-de-la-pnp-y-fiscalia-en-investigacion-preliminar-noticia-1722993), la magistrada Luz Pacheco ratificó que el fallo sobre la Ley 32130 mantiene ese rol conductor. Según explicó, una interpretación equivocada había entrampado denuncias entre dependencias policiales y fiscales y dificultado los protocolos de cooperación.
 

@@ -3,7 +3,7 @@ title: "Municipalidad de Lima demanda al JNE ante el TC para levantar impediment
 titulo_seo: "Lima demanda al JNE ante el TC por impedimento a Rafael López Aliaga"
 temas: ["Rafael López Aliaga", "Renzo Reggiardo", "Renovación Popular", "Municipalidad de Lima", "JNE", "Tribunal Constitucional"]
 date: 2026-11-28T12:35:00-05:00
-resumen: "La comuna pide anular el criterio contra la reelección inmediata por sucesión y la resolución que proclamó a Jeanette Alonzo. Presentar la demanda no equivale a obtener un fallo favorable."
+resumen: "La comuna pide anular el criterio contra la reelección inmediata por sucesión y la resolución que proclamó a Jeanette Alonzo. El TC todavía no resuelve."
 imagen: /img/uploads/lima-tc-28nov-portada-real.jpg
 imagen_texto: "Renzo Reggiardo interviene en el Congreso. Foto de archivo de 2010."
 imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0)."
@@ -56,7 +56,7 @@ La acción, firmada por **Renzo Reggiardo**, también pide dejar sin efecto la r
 
 [Gestión](https://gestion.pe/peru/politica/municipalidad-de-lima-demando-al-jne-ante-el-tc-por-prohibir-reeleccion-encubierta-noticia/) identifica cuatro pretensiones: anular el punto tercero de la Resolución 4557-2026-JNE, cuestionar la facultad del JNE para revisar de oficio las actas de proclamación, reconocer las atribuciones municipales sobre vacancias y sucesión, y dejar sin efecto la Resolución 09164-2026-JEE-LICN/JNE.
 
-Son pedidos de la parte demandante. **Las fuentes revisadas hasta el mediodía del sábado acreditan la presentación del recurso; no acreditan una decisión del TC que levante el impedimento.**
+**Hasta el mediodía del sábado, el TC no había resuelto nada.**
 
 ## La autorización del Concejo y la defensa de Reggiardo
 
@@ -76,7 +76,7 @@ El documento precisa que López Aliaga ejerció la alcaldía entre enero de 2023
 
 El JEE identifica a Alonzo como la siguiente integrante hábil de la lista de Renovación Popular. Por tanto, la controversia no enfrenta al partido ganador con una alcaldía otorgada a otra agrupación: discute quién, dentro de esa lista, está habilitado para ejercerla.
 
-La demanda traslada esa disputa a una actuación de la municipalidad. Para la ciudadanía, corresponde distinguir las atribuciones institucionales que invoca la comuna del beneficio político que obtendría López Aliaga si prospera su pretensión. El recurso presentado, por sí solo, no convierte al primer regidor en alcalde.
+La demanda traslada esa disputa a una actuación de la municipalidad. Si prospera, el beneficiado será López Aliaga.
 
 **Fuentes:** [RPP: presentación y argumentos](https://rpp.pe/lima/judiciales/municipalidad-de-lima-presenta-demanda-competencial-contra-el-jne-para-anular-resolucion-que-impide-a-exburgomaestres-asumir-alcaldia-noticia-1720225) · [Gestión: pretensiones](https://gestion.pe/peru/politica/municipalidad-de-lima-demando-al-jne-ante-el-tc-por-prohibir-reeleccion-encubierta-noticia/) · [El Comercio: autorización municipal](https://elcomercio.pe/politica/actualidad/municipalidad-de-lima-aprueba-demanda-competencial-contra-el-jne-para-permitir-que-primeros-regidores-asuman-la-alcaldia-ultimas-noticia/) · [América Noticias: posición de Reggiardo](https://www.americatv.com.pe/noticias/actualidad/renzo-reggiardo-yo-tengo-que-cumplir-mandato-concejo-n524869) · [JNE: expediente y resolución electoral, páginas 112-119](https://portal.jne.gob.pe/portal_documentos/files/proclamaciones%2Feabe7149-059c-46e5-834b-324143b4c9dd.pdf#page=112).
 

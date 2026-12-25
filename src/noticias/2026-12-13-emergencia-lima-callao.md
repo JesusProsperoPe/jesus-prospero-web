@@ -1,12 +1,13 @@
 ---
-title: "Senado aprueba prórroga del estado de emergencia en Lima y Callao"
-titulo_seo: "Estado de emergencia en Lima y Callao: Senado aprueba prórroga con 39 votos a favor"
+title: "Lima y Callao seguirán en emergencia hasta febrero: qué se restringe y qué no explica el decreto"
+titulo_seo: "Estado de emergencia en Lima y Callao hasta febrero de 2027: qué derechos se restringen"
 temas: ["Senado", "Estado de emergencia", "Lima", "Callao", "Seguridad ciudadana"]
 date: 2026-12-13T19:05:00-05:00
-resumen: "La solicitud del Ejecutivo obtuvo 39 votos a favor, 13 en contra y tres abstenciones. La Policía mantendrá el control del orden interno con apoyo de las Fuerzas Armadas, según el Congreso."
+resumen: "El Decreto Supremo 163-2026-PCM añade 60 días desde el 27 de diciembre. Es la segunda prórroga. El texto no trae una sola cifra de resultados y el respaldo en el Senado cayó de 54 a 39 votos."
 imagen: /img/uploads/emergencia-13dic-portada-real.jpg
 imagen_texto: "Edificio y palmeras en la plaza Grau del Callao. Foto de archivo de 2015."
 imagen_fuente: "Foto: BrunoLocatelli / Wikimedia Commons (CC BY-SA 4.0)."
+actualizado: 2026-12-25T11:00:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "emergencia-lima-callao-senado"
@@ -23,8 +24,8 @@ carrusel:
     texto: "El Senado atendió el pedido de la Presidencia de la República para prolongar el régimen de excepción."
     foto: /img/uploads/emergencia-13dic-lima.jpg
     foto_texto: "Lima, plaza San Martín, archivo de 2010. David Berkowitz / Wikimedia Commons, CC BY 2.0."
-  - titular: "El 26 de diciembre es **el vencimiento actual**"
-    texto: "Esa fecha corresponde al régimen establecido mediante el Decreto Supremo 142-2026-PCM, cuya prórroga fue solicitada."
+  - titular: "Rige **desde el 27 de diciembre**"
+    texto: "El Decreto Supremo 163-2026-PCM la extiende por 60 días."
     foto: /img/uploads/emergencia-13dic-callao.jpg
     foto_texto: "Callao, plaza Grau, archivo de 2015. BrunoLocatelli / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "La PNP mantiene **el control interno**"
@@ -43,27 +44,45 @@ carrusel:
     texto: "El Senado atendió pedidos para distritos de Madre de Dios, Cajamarca, Junín, Cusco, Ayacucho y Piura."
     foto: /img/uploads/emergencia-13dic-callao.jpg
     foto_texto: "Plaza Grau del Callao, archivo de 2015. BrunoLocatelli / Wikimedia Commons, CC BY-SA 4.0. La imagen ilustra únicamente el Callao."
-  - titular: "Aprobar la prórroga no prueba **su eficacia**"
-    texto: "El objetivo declarado es enfrentar la criminalidad. El acuerdo parlamentario no acredita por sí mismo una reducción de delitos."
+  - titular: "El decreto **no trae cifras**"
+    texto: "No dice cuántos detenidos hubo ni si bajaron los delitos."
     foto: /img/uploads/emergencia-13dic-lima.jpg
-    foto_texto: "Lima, plaza San Martín, julio de 2010. David Berkowitz / Wikimedia Commons, CC BY 2.0., no representa la inseguridad actual."
+    foto_texto: "Lima, plaza San Martín, julio de 2010. David Berkowitz / Wikimedia Commons, CC BY 2.0. No representa la inseguridad actual."
 ---
-El pleno del Senado aprobó el sábado 12 de diciembre la solicitud del Ejecutivo para **prorrogar el estado de emergencia en Lima Metropolitana y la Provincia Constitucional del Callao**. El pedido recibió **39 votos a favor, 13 en contra y tres abstenciones**, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/).
+**Lima Metropolitana y el Callao seguirán en estado de emergencia durante 60 días más desde el 27 de diciembre.** Lo dispone el [Decreto Supremo 163-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2585817-2), publicado el 22 de diciembre. El plazo se cumple a fines de febrero de 2027.
 
-La [Agencia Andina](https://andina.pe/agencia/noticia-congreso-senado-autoriza-prorroga-estados-emergencia-lima-y-cinco-regiones-1103540.aspx) corroboró la votación y precisó que la Presidencia de la República solicitó prolongar el régimen establecido mediante el Decreto Supremo 142-2026-PCM. Su plazo actual vence el **26 de diciembre de 2026**: esa es la fecha de término del régimen cuya extensión fue pedida, no una nueva fecha de vencimiento fijada por el reporte de la votación.
+Es la segunda prórroga. El régimen empezó con un decreto del 28 de agosto y se amplió por primera vez el 28 de octubre.
 
-El objetivo declarado es enfrentar la criminalidad y otras situaciones de violencia. La **Policía Nacional mantendrá el control del orden interno**, con acciones de apoyo de las Fuerzas Armadas, informó el Congreso.
+## Qué derechos se pueden restringir
+
+- La inviolabilidad del domicilio.
+- La libertad de tránsito.
+- La libertad de reunión.
+- La libertad y la seguridad personales.
+
+Las actividades religiosas, culturales o deportivas **masivas necesitan permiso**. Las que no son masivas pueden hacerse sin autorización previa.
+
+## Quién manda en la calle
+
+La Policía conserva el control del orden interno y elige las zonas de intervención. Las Fuerzas Armadas apoyan. Policías y militares deben cumplir las normas sobre el uso de la fuerza y el protocolo para atender a mujeres y personas vulnerables.
 
 ![Plaza San Martín en una fotografía de archivo de Lima.](/img/uploads/emergencia-13dic-lima.jpg "Plaza San Martín, Lima, 28 de julio de 2010. Foto: David Berkowitz / Wikimedia Commons, CC BY 2.0. Archivo; no muestra operativos ni el estado actual de la ciudad.")
 
-La selección de las zonas de intervención corresponderá a la Policía y se sustentará en información de inteligencia, indicadores, estadísticas y mapas del delito, entre otros instrumentos, de acuerdo con [Andina](https://andina.pe/agencia/noticia-congreso-senado-autoriza-prorroga-estados-emergencia-lima-y-cinco-regiones-1103540.aspx). El esquema informado mantiene diferenciados el control policial y el apoyo militar.
+## El apoyo en el Senado bajó
 
-En la misma sesión, el Senado atendió otros pedidos de prórroga para zonas de Madre de Dios, Cajamarca, Junín, Cusco, Ayacucho y Piura. Son acuerdos relativos a ámbitos y decretos distintos; no corresponden a una ampliación uniforme para todo el territorio nacional.
+| Prórroga | A favor | En contra | Abstenciones |
+|---|---|---|---|
+| Octubre | 54 | Ninguno reportado | 1 |
+| Diciembre | 39 | 13 | 3 |
 
-Miguel Ángel Torres Morales, presidente del Senado, anunció que los acuerdos serían publicados y comunicados al Poder Ejecutivo, según el [comunicado parlamentario](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/).
+La votación de octubre la publicó [Correo](https://diariocorreo.pe/edicion/lima/gobierno-prorroga-estado-de-emergencia-en-lima-y-callao-por-60-dias-que-restricciones-habra-noticia/); la del 12 de diciembre, el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/). Ese mismo día el Senado autorizó prórrogas en zonas de Madre de Dios, Cajamarca, Junín, Cusco, Ayacucho y Piura.
 
-**La aprobación parlamentaria confirma el respaldo al pedido de prórroga.** Por sí sola no acredita una reducción de delitos ni permite presentar como resultados de seguridad los objetivos anunciados por las autoridades.
+## Lo que el decreto no explica
 
-**Fuentes:** [Congreso: acuerdo, votación y alcance](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/) · [Andina: pedidos del Ejecutivo y esquema de intervención](https://andina.pe/agencia/noticia-congreso-senado-autoriza-prorroga-estados-emergencia-lima-y-cinco-regiones-1103540.aspx).
+El Gobierno sostiene que persisten el homicidio, el sicariato y la extorsión. Para probarlo cita un oficio, tres informes policiales y un dictamen, pero **no publica una sola cifra**: ni cuántos detenidos hubo, ni si bajaron los delitos después de casi cuatro meses de emergencia. Los tres informes figuran como reservados.
+
+El balance llegará después. El comando a cargo tiene cinco días hábiles, contados desde que termine la emergencia, para informar los resultados al Ministerio del Interior, y el informe final va a la Presidencia. El decreto no ordena publicarlo.
+
+**Fuentes:** [Decreto Supremo 163-2026-PCM, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2585817-2) · [Congreso: votación del 12 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/senado-autorizo-prorroga-de-estados-de-emergencia-en-lima-y-en-cinco-regiones/) · [Correo: prórroga de octubre](https://diariocorreo.pe/edicion/lima/gobierno-prorroga-estado-de-emergencia-en-lima-y-callao-por-60-dias-que-restricciones-habra-noticia/) · [Andina](https://andina.pe/agencia/noticia-prorrogan-estado-emergencia-lima-y-callao-60-dias-para-luchar-contra-crimen-1104629.aspx).
 
 **Imágenes:** portada, [Plaza Grau, Callao, Peru](https://commons.wikimedia.org/wiki/File:Plaza_Grau,_Callao,_Peru.jpg), BrunoLocatelli / Wikimedia Commons (CC BY-SA 4.0), recortada; interior, [San Martin Plaza, Lima-1](https://commons.wikimedia.org/wiki/File:San_Martin_Plaza,_Lima-1.jpg), David Berkowitz (CC BY 2.0).

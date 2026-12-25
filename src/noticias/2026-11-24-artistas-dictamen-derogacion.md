@@ -3,7 +3,7 @@ title: "Comisión del Senado avala derogar la ley del Colegio Profesional de Art
 titulo_seo: "Senado: comisión aprueba dictamen para derogar la Ley 32645 del Colegio Profesional de Artistas del Perú"
 temas: ["Senado", "Artistas", "Cultura", "Derechos laborales"]
 date: 2026-11-24T08:56:14.000-05:00
-resumen: "El dictamen fue aprobado por unanimidad el 23 de noviembre. Sus promotores cuestionan barreras para artistas autodidactas y populares; la votación en comisión no equivale a una derogación vigente."
+resumen: "El dictamen fue aprobado por unanimidad el 23 de noviembre. Sus promotores cuestionan barreras para artistas autodidactas y populares. Falta el voto del Pleno."
 imagen: /img/uploads/artistas-24nov-portada-real.jpg
 imagen_texto: "Fachada del Teatro Municipal de Lima. Foto de archivo de 2018."
 imagen_fuente: "Foto: Gatodemichi / Wikimedia Commons (CC BY-SA 4.0)."
@@ -50,7 +50,7 @@ carrusel:
 ---
 Una comisión del Senado **aprobó por unanimidad el dictamen que propone derogar la Ley 32645**, creadora del Colegio Profesional de Artistas del Perú (CPAP). La decisión fue comunicada por el Congreso el lunes 23 de noviembre y abre otra etapa del debate sobre las barreras que la norma podría generar para artistas sin formación académica formal.
 
-**El acuerdo de comisión no significa que la ley ya haya sido derogada.** La noticia es el avance de una propuesta legislativa, no la publicación de una norma que haya eliminado el colegio.
+**La ley sigue vigente: falta que vote el Pleno.** La noticia es el avance de una propuesta legislativa, no la publicación de una norma que haya eliminado el colegio.
 
 ## El cuestionamiento sobre los artistas autodidactas
 
@@ -70,7 +70,7 @@ El [acta oficial de la Cámara de Diputados del 22 de octubre](https://diputados
 
 Ese texto planteaba eliminar la Ley 32645 y dejar sin efecto la conformación y acciones de la comisión organizadora encargada del estatuto y de las primeras elecciones del colegio, además de los actos administrativos ejecutados bajo esa norma. Es el antecedente aprobado por Diputados; debe distinguirse del nuevo acuerdo de comisión en el Senado.
 
-![Página64 del acta de Diputados con la votación y el texto de derogación propuesto](/img/uploads/artistas-24nov-acta.jpg "Acta oficial del Pleno de Diputados del 22 de octubre de 2026, página 64. Reproducción documental de dominio público. El texto corresponde a una propuesta aprobada en esa cámara, no a una ley de derogación publicada.")
+![Página64 del acta de Diputados con la votación y el texto de derogación propuesto](/img/uploads/artistas-24nov-acta.jpg "Acta oficial del Pleno de Diputados del 22 de octubre de 2026, página 64. El texto corresponde a una propuesta aprobada en esa cámara, no a una ley de derogación publicada.")
 
 La discusión afecta al reconocimiento de trayectorias artísticas que se desarrollan dentro y fuera de las instituciones educativas. El seguimiento debe diferenciar **la protección de derechos y la libertad de organización** de los requisitos de acceso a un colegio profesional.
 

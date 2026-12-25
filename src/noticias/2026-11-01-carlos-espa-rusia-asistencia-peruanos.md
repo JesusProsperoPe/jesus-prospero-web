@@ -7,10 +7,10 @@ resumen: "El Gobierno amplió la gira del canciller hasta el 11 de noviembre. La
 imagen: "/img/uploads/espa-foto-real-portada-exportacion-4k.jpg"
 imagen_texto: "Carlos Espá durante una intervención pública el 31 de julio de 2026. Fotografía de archivo."
 imagen_fuente: "Foto: Ministerio de Relaciones Exteriores / Wikimedia Commons, CC BY-SA 4.0."
+nota_actual: "/noticias/2026-11-09-rusia-repatriacion-restos-peruanos/"
 tipo: Noticia
 exclusivo: false
 corto: "espa-rusia"
-# Nota corta: no se manda a Google hasta ampliarla
 noindex: true
 ---
 El canciller **Carlos Espá viajará a Moscú para gestionar asistencia a ciudadanos peruanos que estarían prestando servicios en fuerzas armadas extranjeras**. El Gobierno incorporó esa etapa a su gira mediante la [Resolución Suprema 309-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2570407-1), publicada este domingo 1 de noviembre en El Peruano.
@@ -31,7 +31,7 @@ La resolución consigna **US$7.241,94 en pasajes y US$3.780 en viáticos**, un t
 
 El Ministerio de Relaciones Exteriores financiará los gastos. El canciller deberá presentar la rendición documentada dentro de los quince días calendario posteriores al término del viaje.
 
-![Extracto de los considerandos oficiales sobre asistencia a peruanos y reuniones en Moscú](/img/uploads/espa-resolucion-fundamentos.png "Extracto auténtico de los fundamentos de la Resolución Suprema 309-2026-PCM: asistencia a peruanos, información a familiares y reuniones en Moscú. Fuente: El Peruano, publicación del 1 de noviembre de 2026. Captura sin alteración del contenido.")
+![Extracto de los considerandos oficiales sobre asistencia a peruanos y reuniones en Moscú](/img/uploads/espa-resolucion-fundamentos.png "Extracto de los fundamentos de la Resolución Suprema 309-2026-PCM: asistencia a peruanos, información a familiares y reuniones en Moscú. Fuente: El Peruano, publicación del 1 de noviembre de 2026. Captura.")
 
 Durante su ausencia, **Guillermo Shinno**, ministro de Energía y Minas, estará a cargo de Relaciones Exteriores hasta el 6 de noviembre. Desde el día 7, el encargo recaerá en el presidente del Consejo de Ministros, **Luis Galarreta**, hasta el retorno del titular.
 

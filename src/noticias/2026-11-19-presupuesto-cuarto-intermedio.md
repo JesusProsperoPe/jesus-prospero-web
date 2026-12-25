@@ -7,6 +7,7 @@ resumen: "El Pleno retomará la sesión el viernes a las 4 p. m. Los pedidos de 
 imagen: /img/uploads/presupuesto-19nov-portada.jpg
 imagen_texto: "Palacio Legislativo del Perú. Fotografía de archivo; no corresponde a la sesión de este jueves."
 imagen_fuente: "Foto: Protontorniyo / Wikimedia Commons (CC BY-SA 3.0)."
+nota_actual: "/noticias/2026-11-21-presupuesto-2027-aprobado/"
 tipo: Noticia
 exclusivo: false
 corto: "presupuesto-cuarto-intermedio"

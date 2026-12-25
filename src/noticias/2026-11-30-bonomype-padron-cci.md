@@ -76,7 +76,7 @@ Si la empresa no consigue informar un CCI dentro del plazo o este es rechazado, 
 
 ## El pago todavía no ha empezado
 
-El inicio comunicado es **el 23 de diciembre**. Aprobar el padrón y habilitar la consulta son pasos administrativos; no prueban que las empresas ya hayan recibido el dinero ni que se hayan preservado puestos de trabajo.
+El inicio comunicado es **el 23 de diciembre**.
 
 El objetivo declarado es sostener el empleo formal. Evaluar su cumplimiento requerirá conocer los pagos efectivamente realizados y la continuidad de las relaciones laborales.
 

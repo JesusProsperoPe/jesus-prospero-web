@@ -50,7 +50,7 @@ carrusel:
 ---
 El gobierno de **Keiko Fujimori** publicó este domingo 8 de noviembre el **Decreto Legislativo 1742**, que regula la participación excepcional y temporal de las Fuerzas Armadas en la seguridad externa de establecimientos penitenciarios declarados en emergencia. La norma contempla inhibidores de señales, control de drones no autorizados, patrullajes y anillos de seguridad, dentro de las competencias y autorizaciones legales correspondientes. [Texto oficial](https://busquedas.elperuano.pe/dispositivo/NL/2572852-1).
 
-La disposición, firmada el 7 de noviembre, utiliza las facultades legislativas delegadas por el Congreso. Su publicación introduce un marco legal para estas actuaciones; **no acredita que los equipos ya estén instalados ni que se hayan reducido las comunicaciones delictivas desde las cárceles**.
+La disposición, firmada el 7 de noviembre, utiliza las facultades legislativas delegadas por el Congreso. Su publicación introduce un marco legal para estas actuaciones. **Falta que los equipos se instalen y que se mida el resultado.**
 
 ## Seguridad externa y límites al uso de la fuerza
 

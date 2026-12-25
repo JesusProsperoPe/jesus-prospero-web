@@ -68,7 +68,7 @@ El equipo legal de las familias maneja números más altos. En mayo aseguró que
 
 ## La posición rusa y los contratos
 
-DW también recogió la posición de Lavrov: sostuvo que los peruanos habían firmado contratos voluntariamente y pidió solicitudes de información lo más concretas posibles. **Esa es la versión de la autoridad rusa; no resuelve por sí misma las circunstancias de cada reclutamiento**.
+DW también recogió la posición de Lavrov: sostuvo que los peruanos habían firmado contratos voluntariamente y pidió solicitudes de información lo más concretas posibles. **Esa es la versión rusa.**
 
 El comunicado peruano añade que ambos cancilleres coincidieron en cuestionar la renovación automática de los contratos de alistamiento. No informa una modificación contractual ya aplicada ni una liberación general de los connacionales. [Fuente oficial](https://www.gob.pe/institucion/rree/noticias/1471356-canciller-espa-abordo-situacion-de-peruanos-en-rusia-con-su-homologo-serguei-lavrov).
 

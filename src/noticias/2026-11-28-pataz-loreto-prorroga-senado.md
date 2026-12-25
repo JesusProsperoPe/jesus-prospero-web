@@ -72,7 +72,7 @@ Durante el debate, **Ruth Luque, de Ahora Nación**, pidió convocar al presiden
 
 La agenda reproduce el artículo 137 de la Constitución y el artículo 179 del Reglamento del Senado: **la prórroga del estado de emergencia requiere aprobación de la cámara alta**. Ese trámite permite el control parlamentario del régimen excepcional.
 
-La votación favorable resuelve el pedido del Ejecutivo, pero no demuestra por sí misma una reducción de la violencia. Para la población de Pataz y de la frontera amazónica, la evaluación debe contrastar acciones ejecutadas, avances verificables y condiciones de seguridad.
+ Para la población de Pataz y de la frontera amazónica, la evaluación debe contrastar acciones ejecutadas, avances verificables y condiciones de seguridad.
 
 El seguimiento tampoco debe diluir el alcance territorial de la medida: se trata de una provincia de La Libertad y de zonas específicas de Loreto. La continuidad de la excepcionalidad exige explicar sus resultados, además de renovar su autorización.
 

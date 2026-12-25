@@ -50,7 +50,7 @@ carrusel:
 ---
 **Keiko Fujimori anunció en Piura que coordina con el ministro de Economía y Finanzas, Elmer Cuba, adelantar los bonos para las familias afectadas por las lluvias.** Sin embargo, las declaraciones difundidas este sábado 28 de noviembre no precisan un monto por hogar ni una fecha de pago. La presidenta dejó el desarrollo del anuncio para los próximos días, según [Andina](https://andina.pe/agencia/noticia-presidenta-fujimori-desde-piura-vamos-a-seguir-apoyando-a-poblacion-1101816.aspx) y [El Comercio](https://elcomercio.pe/peru/piura/keiko-fujimori-llama-a-la-unidad-en-piura-no-es-momento-de-senalar-a-los-responsables-ultimas-noticia/?outputType=amp).
 
-La emergencia plantea dos asuntos que deben distinguirse: la atención inmediata a la población y la concreción de la ayuda económica anunciada. La coordinación comunicada por la mandataria todavía no permite a una familia determinar cuánto recibirá o qué día podrá cobrar.
+ La coordinación comunicada por la mandataria todavía no permite a una familia determinar cuánto recibirá o qué día podrá cobrar.
 
 ## Qué se anunció sobre los bonos
 

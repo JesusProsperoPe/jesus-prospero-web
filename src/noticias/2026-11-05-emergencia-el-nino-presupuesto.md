@@ -50,7 +50,7 @@ carrusel:
 ---
 **El Gobierno declaró 60 días de emergencia ante El Niño, pero este decreto no incorpora recursos adicionales del Tesoro Público.** El artículo 3 del [DS 149-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4), publicado el 3 de noviembre, dispone utilizar los presupuestos institucionales de las entidades involucradas.
 
-La precisión importa: declarar una emergencia habilita actuaciones excepcionales, pero no demuestra que una intervención esté financiada con dinero nuevo ni que ya se haya ejecutado. Tampoco permite concluir que no existan recursos aprobados por otros instrumentos.
+Declarar la emergencia permite actuar más rápido, pero no pone dinero nuevo. Tampoco permite concluir que no existan recursos aprobados por otros instrumentos.
 
 ## Qué lugares comprende
 

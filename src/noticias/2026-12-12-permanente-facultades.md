@@ -1,12 +1,13 @@
 ---
 title: "Congreso delega facultades a la Comisión Permanente hasta febrero de 2027"
-titulo_seo: "Comisión Permanente podrá legislar durante el receso hasta el 28 de febrero de 2027: límites y votación"
+titulo_seo: "Comisión Permanente: qué leyes puede aprobar en el receso y qué aprobó ya hasta diciembre de 2026"
 temas: ["Congreso", "Comisión Permanente", "Senado", "Cámara de Diputados"]
 date: 2026-12-12T12:40:00-05:00
-resumen: "La delegación comprende proyectos en el orden del día del Senado al 15 de diciembre. Quedan excluidas reformas constitucionales, leyes orgánicas y presupuesto, entre otras materias."
+resumen: "Hasta el 28 de febrero, un grupo reducido de senadores y diputados puede aprobar leyes. No puede tocar la Constitución ni el presupuesto. El 22 de diciembre ya votó la cuota del FMI, las reglas fiscales y la entrega de armas."
 imagen: /img/uploads/permanente-12dic-portada-real.jpg
 imagen_texto: "Ornamentación de la fachada del Congreso, en Lima. Foto de archivo de 2008."
 imagen_fuente: "Foto: AgainErick / Wikimedia Commons (CC BY-SA 3.0)."
+actualizado: 2026-12-25T11:00:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "permanente-facultades-febrero-2027"
@@ -43,25 +44,46 @@ carrusel:
     texto: "Las exclusiones también abarcan la Cuenta General y leyes que autoricen delegar facultades al Ejecutivo."
     foto: /img/uploads/permanente-12dic-detalle.jpg
     foto_texto: "Detalle arquitectónico del Congreso, 2008. AgainErick / Wikimedia Commons, CC BY-SA 3.0."
-  - titular: "El receso no implica **aprobar toda la agenda**"
-    texto: "Cada proyecto deberá ser debatido y votado dentro del alcance y los límites de la delegación."
+  - titular: "El 22 de diciembre **ya la usó**"
+    texto: "Aprobó la cuota del FMI y nuevas reglas fiscales, según Gestión."
     foto: /img/uploads/permanente-12dic-fachada.jpg
     foto_texto: "Congreso, fotografía de archivo de 2008. AgainErick / Wikimedia Commons, CC BY-SA 3.0. No muestra una reunión actual."
 ---
-El Congreso aprobó delegar facultades legislativas a la **Comisión Permanente durante el receso parlamentario, hasta el 28 de febrero de 2027**. La decisión permite que ese órgano tramite parte de la agenda legislativa mientras las cámaras se encuentran en receso, con restricciones sobre las materias que puede abordar.
+Mientras el Congreso está de receso, las leyes no se detienen. **La Comisión Permanente puede aprobarlas hasta el 28 de febrero de 2027**, porque ambas cámaras le delegaron esa facultad el 11 de diciembre. El 22 de diciembre la usó.
 
-La votación del Proyecto de Resolución Legislativa 7-2026-2031-CR se realizó por separado en ambas cámaras: **101 votos favorables en Diputados y 45 a favor, uno en contra y ninguna abstención en el Senado**, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-delega-facultades-legislativas-a-la-comision-permanente-durante-el-receso-parlamentario/). [El Peruano](https://elperuano.pe/noticia/310849-pleno-del-congreso-delego-facultades-legislativas-a-la-comision-permanente) informó los mismos resultados la noche del viernes 11 de diciembre.
+## Qué es la Comisión Permanente
 
-La delegación comprende las proposiciones legislativas que estén en el **orden del día del Senado al 15 de diciembre de 2026**. Su plazo comienza el día siguiente de la culminación de la primera legislatura ordinaria del periodo anual 2026-2027, conforme a la sustentación de Oscar Reto Otero, presidente de la Cámara de Diputados.
+Es el grupo que sigue trabajando cuando los plenos no sesionan. Tiene el mismo número de senadores que de diputados y la dirige el presidente del Congreso, Miguel Ángel Torres Morales, de Fuerza Popular.
+
+La delegación se votó por separado: **101 a favor en Diputados; 45 a favor y uno en contra en el Senado**, según el [Congreso](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-delega-facultades-legislativas-a-la-comision-permanente-durante-el-receso-parlamentario/). El reporte no dice quién votó en contra.
+
+## Qué puede aprobar
+
+Solo los proyectos que estaban en el **orden del día del Senado al 15 de diciembre de 2026**. Para convertirlos en ley necesita los votos de **tres quintos de su número legal de integrantes**, no de los que asistan ese día.
+
+## Qué tiene prohibido
+
+- Reformas de la Constitución.
+- Tratados internacionales.
+- Leyes orgánicas.
+- Leyes que deleguen facultades al Ejecutivo.
+- El presupuesto y la Cuenta General de la República.
+- Convocar o ampliar la legislatura.
 
 ![Fachada del Palacio Legislativo y monumento a Simón Bolívar en una fotografía de archivo.](/img/uploads/permanente-12dic-fachada.jpg "Palacio Legislativo, 20 de mayo de 2008. Foto: AgainErick / Wikimedia Commons, CC BY-SA 3.0. Archivo; no representa la sesión ni el estado actual del edificio.")
 
-**La autorización tiene límites.** Quedan fuera las reformas constitucionales, los tratados internacionales, las leyes orgánicas, las leyes que autorizan delegar facultades al Ejecutivo, el presupuesto y la Cuenta General de la República. El comunicado del Parlamento también excluye las convocatorias o ampliaciones de legislatura.
+## Qué hizo en su sesión del 22 de diciembre
 
-Para aprobar los proyectos comprendidos en la delegación, la Permanente necesitará el respaldo de **tres quintos de su número legal de integrantes**, informó el Congreso. La habilitación no aprueba automáticamente los proyectos pendientes: cada iniciativa conserva la necesidad de una decisión legislativa.
+Estos son los principales asuntos que vio ese día, según [Gestión](https://gestion.pe/peru/politica/comision-permanente-del-congreso-sesiona-este-martes-los-temas-previstos-noticia/):
 
-Miguel Ángel Torres Morales, quien condujo la sesión, anunció que la resolución se publicaría en el portal institucional y en El Peruano para su entrada en vigencia. Ese anuncio distingue el acuerdo parlamentario de su publicación oficial.
+- **Reglas fiscales:** permite al Gobierno gastar por encima del límite para atender El Niño. El tope del déficit sube a 2,4 % del PBI en 2027 y debe volver a 1 % en 2031.
+- **FMI:** autoriza [elevar 50 % la cuota del Perú](/n/cuota-peru-fmi).
+- **Armas:** programa de un año para entregarlas de forma voluntaria, con reserva de identidad. Quien entregue el arma no responderá penalmente por tenerla sin permiso, aunque se podrá investigar si se usó en un delito.
+- **Cabotaje marítimo:** permisos extraordinarios durante emergencias.
+- **Cambio a la Ley Soto:** no lo votó. Por 18 votos contra 14, [devolvió la reforma a la Comisión de Constitución del Senado](/n/ley-soto-votacion). La Ley Soto sigue vigente.
 
-**Fuentes:** [Congreso: aprobación, votación y alcance](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-delega-facultades-legislativas-a-la-comision-permanente-durante-el-receso-parlamentario/) · [El Peruano: reporte del 11 de diciembre](https://elperuano.pe/noticia/310849-pleno-del-congreso-delego-facultades-legislativas-a-la-comision-permanente).
+Aprobar un proyecto en la Permanente no cierra el trámite: la autógrafa va al Ejecutivo, que puede promulgarla u observarla.
+
+**Fuentes:** [Congreso: votación y alcance](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-delega-facultades-legislativas-a-la-comision-permanente-durante-el-receso-parlamentario/) · [El Peruano](https://elperuano.pe/noticia/310849-pleno-del-congreso-delego-facultades-legislativas-a-la-comision-permanente) · [Gestión: sesión del 22 de diciembre](https://gestion.pe/peru/politica/comision-permanente-del-congreso-sesiona-este-martes-los-temas-previstos-noticia/).
 
 **Imágenes:** portada, [Peru Lima Congreso Ornament](https://commons.wikimedia.org/wiki/File:Peru_Lima_Congreso_Ornament.jpg), AgainErick / Wikimedia Commons (CC BY-SA 3.0), recortada; interior, [Peru Lima Congreso Detail centre](https://commons.wikimedia.org/wiki/File:Peru_Lima_Congreso_Detail_centre.jpg), AgainErick (CC BY-SA 3.0).

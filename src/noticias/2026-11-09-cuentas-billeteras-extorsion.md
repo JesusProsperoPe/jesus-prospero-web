@@ -72,7 +72,7 @@ Para ese supuesto, el texto establece **entre tres y seis años de prisión** y 
 
 ## La aplicación queda bajo fiscalización
 
-El decreto reúne otras modificaciones penales y procesales además de estos dos cambios. Su publicación acredita una decisión normativa del Ejecutivo; **no demuestra por sí sola una reducción de la extorsión ni de los delitos informáticos**. La investigación de las redes que canalizan el dinero y la aplicación de las condiciones legales serán parte de la evaluación de sus resultados.
+El decreto reúne otras modificaciones penales y procesales además de estos dos cambios. La investigación de las redes que canalizan el dinero y la aplicación de las condiciones legales serán parte de la evaluación de sus resultados.
 
 **Fuentes:** [Decreto Legislativo 1744, texto oficial](https://busquedas.elperuano.pe/dispositivo/EX/2572858-2) · [El Peruano](https://www.elperuano.pe/noticia/308625-prestar-tu-cuenta-bancaria-para-recibir-dinero-de-extorsiones-puede-llevarte-a-prision-conoce-el-d-leg-1744) · [Gestión](https://gestion.pe/peru/gobierno-de-keiko-fujimori-establece-sanciones-por-facilitar-billeteras-digitales-para-extorsiones-noticia/).
 

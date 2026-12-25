@@ -3,7 +3,7 @@ title: "Gobierno habilita S/1.128 millones: más de la mitad va a personal y obl
 titulo_seo: "DS 268-2026-EF: Gobierno autoriza S/1.128 millones para vivienda, seguridad y otros servicios"
 temas: ["MEF", "El Niño", "Presupuesto público", "Vivienda", "Seguridad ciudadana"]
 date: 2026-11-29T12:35:00-05:00
-resumen: "El decreto beneficia a siete entidades y contempla bonos habitacionales, subvenciones pesqueras y gastos de seguridad. S/623 millones corresponden a personal y obligaciones sociales. La autorización no acredita que el dinero ya se haya ejecutado."
+resumen: "El decreto beneficia a siete entidades y contempla bonos habitacionales, subvenciones pesqueras y gastos de seguridad. S/623 millones corresponden a personal y obligaciones sociales."
 imagen: /img/uploads/mef-29nov-portada-real.jpg
 imagen_texto: "Edificio del Ministerio de Economía y Finanzas, en el Centro de Lima. Foto de archivo de 2025."
 imagen_fuente: "Foto: AlejandroFC / Wikimedia Commons (CC BY-SA 4.0)."
@@ -75,7 +75,7 @@ El cuadro del [decreto](https://busquedas.elperuano.pe/dispositivo/EX/2579443-1)
 | Adquisición de activos no financieros | S/140.669.522 |
 | **Total** | **S/1.128.172.153** |
 
-El porcentaje de 55,2% es un cálculo sobre esos importes. La clasificación presupuestal no equivale a afirmar que todo ese monto corresponde a una sola bonificación o a un único grupo de trabajadores.
+El porcentaje de 55,2% es un cálculo sobre esos importes.
 
 ## Vivienda y pesca: apoyos con destinos específicos
 
@@ -91,7 +91,7 @@ Esos destinos no convierten el decreto en un bono general de libre acceso para t
 
 Los titulares de las entidades deben aprobar la desagregación de los recursos dentro de los cinco días calendario de vigencia del dispositivo. El artículo tercero prohíbe, bajo responsabilidad, destinarlos a fines distintos de los autorizados.
 
-La publicación habilita presupuesto; no acredita por sí misma pagos realizados, viviendas atendidas o servicios prestados. Para evaluar la respuesta del Gobierno de Keiko Fujimori será necesario comprobar cuánto se ejecuta, a quién llega y con qué resultados.
+ Para evaluar la respuesta del Gobierno de Keiko Fujimori será necesario comprobar cuánto se ejecuta, a quién llega y con qué resultados.
 
 **Fuentes:** [DS 268-2026-EF: texto y fecha oficial](https://busquedas.elperuano.pe/dispositivo/EX/2579443-1) · [PDF oficial, páginas 7-9](https://busquedas.elperuano.pe/api/archivo/file/1BAsnT5WKFuBn6Hkw4DhGa/*/2579443-1.PDF) · [Gestión: cobertura del crédito y otras medidas](https://gestion.pe/economia/gobierno-autoriza-credito-suplementario-de-s1154-millones-para-atender-efectos-de-el-nino-noticia/) · [Andina: entidades y finalidades](https://andina.pe/agencia/noticia-mef-autoriza-creditos-suplementarios-y-transferencias-mas-s-1154-millones-1101830.aspx).
 

@@ -50,7 +50,7 @@ carrusel:
 ---
 La **Comisión de Justicia y Derechos Humanos de la Cámara de Diputados dejó en cuarto intermedio, sin votación, la propuesta de amnistía que beneficiaría a Pedro Castillo** y a otras personas vinculadas con la crisis política y social de 2022 y 2023. La pausa fue acordada durante la sesión del lunes 7 de diciembre para recabar opiniones de las instituciones involucradas, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-optimizar-eficacia-de-la-detencion-preliminar-judicial-en-delitos-graves-de-sicariato-y-extorsion/).
 
-La presidenta del grupo, **Catherin Palomino, de Juntos por el Perú**, sustentó y defendió la iniciativa. [El Comercio confirmó que la sesión terminó sin someter el predictamen a votación](https://elcomercio.pe/politica/congreso/amnistia-para-golpista-pedro-castillo-se-queda-sin-respaldo-que-bancadas-rechazan-predictamen-y-que-argumentan-noticia/). El cuarto intermedio mantiene pendiente la decisión: no equivale a una aprobación ni a un archivo definitivo.
+La presidenta del grupo, **Catherin Palomino, de Juntos por el Perú**, sustentó y defendió la iniciativa. [El Comercio confirmó que la sesión terminó sin someter el predictamen a votación](https://elcomercio.pe/politica/congreso/amnistia-para-golpista-pedro-castillo-se-queda-sin-respaldo-que-bancadas-rechazan-predictamen-y-que-argumentan-noticia/). Con el cuarto intermedio, la decisión queda pendiente.
 
 ![Pedro Castillo con sombrero blanco y chaqueta gris sobre un jersey azul.](/img/uploads/amnistia-8dic-castillo.jpg "Pedro Castillo, 13 de agosto de 2021. Fotografía de archivo, ajena a la sesión parlamentaria actual. Presidencia de la República del Perú / Wikimedia Commons, CC BY 3.0.")
 

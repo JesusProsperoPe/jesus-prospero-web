@@ -3,7 +3,7 @@ title: "Sismo de 6,7 en Junín: COEN reporta 15 heridos, 127 viviendas afectadas
 titulo_seo: "Sismo en Junín de magnitud 6,7: 15 heridos y 127 viviendas afectadas, según COEN"
 temas: ["Junín", "Sismos", "Indeci", "Vivienda"]
 date: 2026-11-21T12:37:22.000-05:00
-resumen: "El balance oficial de las 8:20 a. m. registra la mayor parte de los daños en Junín. La evaluación continúa y las cifras no constituyen un balance definitivo."
+resumen: "El balance oficial de las 8:20 a. m. registra la mayor parte de los daños en Junín. La evaluación continúa y las cifras son provisionales."
 imagen: /img/uploads/sismo-junin-21nov-portada-4k.jpg
 imagen_texto: "Plaza Libertad de la ciudad de Junín. Fotografía de archivo; no muestra el sismo ni los daños reportados."
 imagen_fuente: "Foto: CRICOBA7 / Wikimedia Commons (CC BY 3.0)."
@@ -31,7 +31,7 @@ carrusel:
   - titular: "Daños en otras regiones"
     texto: "El cuadro registra 18 viviendas afectadas en Pasco, tres en Lima Metropolitana y dos en Huánuco."
     foto: /img/uploads/sismo-junin-21nov-balance.jpg
-    foto_texto: "COEN-Indeci, reporte 16249. Reproducción documental."
+    foto_texto: "COEN-Indeci, reporte 16249."
   - titular: "Ocurrió el **viernes a las 7:09 p. m.**"
     texto: "La referencia del epicentro fue 30 km al noroeste de Junín; la profundidad, 129 km."
     foto: /img/uploads/sismo-junin-21nov-parametros.jpg
@@ -51,13 +51,13 @@ carrusel:
 ---
 El sismo de **magnitud 6,7** registrado la noche del viernes 20 de noviembre, con epicentro de referencia a 30 kilómetros al noroeste de Junín, dejó un balance preliminar de **15 personas heridas, 127 viviendas afectadas y otras cuatro inhabitables**. Así consta en el [reporte complementario 16249 del COEN-Indeci](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.%C2%BA-16249-21NOV2026-SISMO-DE-M-6.7-CON-EPICENTRO-EN-JUN%C3%8DN-JUNIN-3.pdf), emitido este sábado 21 a las **8:20 de la mañana**.
 
-El documento advierte que la emergencia continúa en evaluación por los gobiernos locales. Ese corte de información es importante: las cifras describen lo consolidado hasta esa hora y **no constituyen un balance definitivo**.
+El documento advierte que la emergencia continúa en evaluación por los gobiernos locales. **El balance es provisional**: las cifras llegan hasta esa hora.
 
 ## Junín concentra la mayor afectación
 
 El cuadro oficial registra en la región Junín **once personas heridas, 104 viviendas afectadas y las cuatro viviendas inhabitables**. En el resto de las jurisdicciones, las lesiones se distribuyen entre Huánuco, Lima Metropolitana, Lima Provincias y Pasco, con una persona registrada en cada caso.
 
-Las otras viviendas afectadas se ubican en **Pasco, con 18; Lima Metropolitana, con tres; y Huánuco, con dos**. El reporte distingue viviendas afectadas de inhabitables: no corresponde sumar ambas categorías y presentarlas como casas destruidas.
+Las otras viviendas afectadas se ubican en **Pasco, con 18; Lima Metropolitana, con tres; y Huánuco, con dos**. El reporte cuenta aparte las viviendas afectadas y las inhabitables.
 
 El jefe del Indeci, Luis Vásquez, también comunicó las cifras de 15 lesionados, 127 viviendas afectadas y cuatro inhabitables en una [entrevista recogida este sábado por Exitosa](https://www.exitosanoticias.pe/actualidad/sismo-67-junin-deja-15-heridos-mas-120-viviendas-afectadas-nuevo-balance-indeci-n188694). La emisora subrayó que la información fue cambiando conforme llegaron las evaluaciones territoriales.
 

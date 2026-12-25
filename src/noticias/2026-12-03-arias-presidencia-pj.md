@@ -67,11 +67,9 @@ El [plan de gobierno publicado en el portal del Poder Judicial](https://www.pj.g
 
 Entre los compromisos figuran un plan nacional para ejecutar sentencias, el despliegue del Expediente Judicial Electrónico en sedes con conectividad y acciones para reducir la provisionalidad de los jueces.
 
-Para quienes litigan, el cumplimiento de una sentencia y los tiempos de respuesta son parte concreta del servicio de justicia. El documento propone mejorar esos ámbitos, pero **su publicación no acredita que las medidas ya estén ejecutadas ni que sus resultados estén garantizados**.
+Para quienes litigan, el cumplimiento de una sentencia y los tiempos de respuesta son parte concreta del servicio de justicia. El documento propone mejorar esos ámbitos.
 
 ![Extracto de los cuatro ejes del plan de gobierno de Carlos Arias Lazarte.](/img/uploads/arias-3dic-plan.jpg "Extracto del Plan de Gobierno 2027-2028, página impresa 3, quinta página del PDF publicado por el Poder Judicial. Documento del candidato; describe propuestas de gestión, no resultados alcanzados. Reproducción.")
-
-El seguimiento del próximo bienio deberá distinguir entre los anuncios del nuevo titular y los cambios verificables para las personas que acuden a los juzgados.
 
 **Fuentes:** [El Comercio: elección y resultados](https://elcomercio.pe/politica/poder-judicial-en-vivo-nuevo-presidente-2027-2028-sala-plena-de-la-corte-suprema-carlos-arias-lazarte-ramiro-bustamante-zegarra-ulises-yaya-zumaeta-noticia/) · [La República: relevo y declaraciones](https://larepublica.pe/politica/2026/12/03/carlos-arias-lazarte-es-elegido-como-nuevo-presidente-del-poder-judicial-para-el-periodo-20272028-hnews-127104) · [Poder Judicial: planes originales](https://www.pj.gob.pe/wps/wcm/connect/CorteSuprema/s_cortes_suprema_home/as_poder_judicial/as_corte_suprema/as_presidencia/as_plan_de_trabajo_candidatos_pj_2027_2028/).
 

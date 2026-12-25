@@ -58,7 +58,7 @@ El artículo 3.4 establece que el subsidio recibido por la empresa no es remuner
 
 Es una distinción importante para los trabajadores: el apoyo estatal a la empresa **no convierte parte de su salario en un pago a cargo del Estado**, ni reduce los derechos que ya tienen.
 
-![Página 4 de Normas Legales con los artículos sobre el subsidio extraordinario.](/img/uploads/subsidio-microempresas-2026-p4.jpg "Reproducción documental de la página 4 de Normas Legales de El Peruano, 18 de noviembre de 2026. DU 017-2026, artículos 1 a 4. Fuente: edición oficial, copia digital alojada por LP. Texto legal oficial; sin alteración del contenido.")
+![Página 4 de Normas Legales con los artículos sobre el subsidio extraordinario.](/img/uploads/subsidio-microempresas-2026-p4.jpg "Copia de la página 4 de Normas Legales de El Peruano, 18 de noviembre de 2026. DU 017-2026, artículos 1 a 4. Fuente: edición oficial, copia digital alojada por LP.")
 
 ### Qué microempresas pueden acceder
 
@@ -66,7 +66,7 @@ El decreto exige ventas anuales de hasta **150 UIT**, entre dos y diez trabajado
 
 Para calcular el monto, se consideran trabajadores cuya remuneración básica mensual declarada en agosto era **exactamente S/1130**, en la planilla presentada hasta el 30 de septiembre. Además, deben mantener vínculo laboral con la empresa a la fecha de publicación del decreto. La cifra de agosto es un criterio de selección; **no debe confundirse con una autorización para mantener un salario inferior al mínimo vigente**.
 
-Tener de dos a diez empleados, por sí solo, no garantiza recibir el subsidio: deben cumplirse las demás condiciones y la verificación prevista en la norma.
+Tener de dos a diez empleados no basta: hay que cumplir los demás requisitos.
 
 ### Cómo se determinará el pago
 
@@ -74,7 +74,7 @@ Sunat remitirá información al MTPE, que procesará los registros y aprobará m
 
 El Banco de la Nación validará las cuentas y realizará los abonos. El decreto también contempla la apertura de cuentas de oficio en los supuestos establecidos. **No fija un único día de depósito para todas las empresas**: prevé etapas y plazos administrativos. La vigencia de la medida llega al 31 de diciembre de 2026.
 
-![Página 5 de Normas Legales con requisitos y procedimiento de identificación y pago.](/img/uploads/subsidio-microempresas-2026-p5.jpg "Reproducción documental de la página 5 de Normas Legales de El Peruano, 18 de noviembre de 2026. DU 017-2026, artículos 4 a 6. Fuente: edición oficial, copia digital alojada por LP. Texto legal oficial; sin alteración del contenido.")
+![Página 5 de Normas Legales con requisitos y procedimiento de identificación y pago.](/img/uploads/subsidio-microempresas-2026-p5.jpg "Copia de la página 5 de Normas Legales de El Peruano, 18 de noviembre de 2026. DU 017-2026, artículos 4 a 6. Fuente: edición oficial, copia digital alojada por LP.")
 
 ### El objetivo anunciado
 
@@ -84,4 +84,4 @@ La ejecución deberá permitir comprobar si los recursos llegan oportunamente a 
 
 **Fuentes:** [DU 017-2026, texto oficial en PDF alojado por LP](https://img.lpderecho.pe/wp-content/uploads/2026/11/Decreto-de-Urgencia-017-2026-LPDerecho.pdf) · [El Peruano: requisitos](https://www.elperuano.pe/noticia/309229-tienes-una-microempresa-conoce-los-requisitos-para-acceder-al-subsidio-de-s-100-por-trabajador) · [RPP](https://rpp.pe/economia/economia/gobierno-otorga-subsidio-extraordinario-de-100-soles-por-trabajador-de-las-microempresas-noticia-1718326).
 
-**Portada:** [Carlos Conislla / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ministerio_de_Econom%C3%ADa_y_Finanzas_(MEF).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotografía de archivo de 2022, recortada a 16:9, sin alteración generativa.
+**Portada:** [Carlos Conislla / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ministerio_de_Econom%C3%ADa_y_Finanzas_(MEF).jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Fotografía de archivo de 2022, recortada a 16:9.

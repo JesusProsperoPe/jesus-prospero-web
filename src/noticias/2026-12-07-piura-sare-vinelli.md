@@ -50,23 +50,21 @@ carrusel:
 ---
 El ministro de Desarrollo Agrario y Riego, **Marco Vinelli**, reconoció este lunes 7 de diciembre que los **Sistemas Alternativos de Recolección y Evacuación de Aguas de Lluvia (SARE) de Piura resultaron insuficientes** ante las precipitaciones extraordinarias. En una [entrevista con RPP](https://rpp.pe/politica/actualidad/vinelli-dice-que-los-sare-en-piura-fueron-disenados-para-lluvias-promedio-y-resultaron-insuficientes-noticia-1721655), explicó que fueron diseñados para lluvias de nivel promedio y que el volumen recibido superó su capacidad de desagüe.
 
-Esa es la explicación del ministro sobre el desempeño de la infraestructura. No constituye, por sí sola, una evaluación técnica independiente de su diseño, mantenimiento o funcionamiento.
-
 Vinelli informó que el Ejecutivo reforzó la evacuación del agua con maquinaria y motobombas móviles. La intervención responde, según sostuvo en RPP, al límite operativo de los sistemas durante las lluvias.
 
 ## El cambio de gestión anunciado
 
 El titular del Midagri indicó que se prepara un decreto de urgencia para que los SARE pasen a la conducción del **Ministerio de Vivienda, Construcción y Saneamiento**, con apoyo de las Fuerzas Armadas. Según [Andina, que recogió la misma entrevista](https://andina.pe/agencia/noticia-ministro-vinelli-gobierno-asumiria-gestion-sare-decreto-urgencia-esta-semana-1102863.aspx), la finalidad es asegurar equipos, combustible, personal especializado y atención permanente.
 
-**Al declarar esta mañana, el ministro dijo que el decreto estaba en revisión** y estimó que podría aprobarse esta semana en el Consejo de Ministros. La previsión debe distinguirse de una norma aprobada y de su ejecución efectiva.
+**Al declarar esta mañana, el ministro dijo que el decreto estaba en revisión** y estimó que podría aprobarse esta semana en el Consejo de Ministros.
 
 ## Una autorización distinta para 2027
 
 La [Ley 32750 de Presupuesto para 2027, publicada el 2 de diciembre](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MDQw/pdf), ya contiene una disposición sobre los SARE. Su sexagésima tercera disposición autoriza a Vivienda, durante el año fiscal 2027, a realizar reparaciones, mantenimiento, resguardo y acciones complementarias para garantizar la operatividad de estos servicios temporales en zonas urbanas.
 
-Ese marco presupuestario para el próximo año no debe confundirse con el decreto anunciado por Vinelli para la gestión inmediata de los sistemas. La publicación de una autorización y el funcionamiento del drenaje son hechos diferentes, cuyo cumplimiento requiere seguimiento.
+Ese marco presupuestario para el próximo año no debe confundirse con el decreto anunciado por Vinelli para la gestión inmediata de los sistemas.
 
-![Extracto de la disposición presupuestaria sobre los SARE para 2027.](/img/uploads/sare-7dic-norma.jpg "Ley 32750, sexagésima tercera disposición, numeral 1. Extracto de la página 54 de Normas Legales de El Peruano, 2 de diciembre de 2026. Texto oficial; reproducción.")
+![Extracto de la disposición presupuestaria sobre los SARE para 2027.](/img/uploads/sare-7dic-norma.jpg "Ley 32750, sexagésima tercera disposición, numeral 1. Extracto de la página 54 de Normas Legales de El Peruano, 2 de diciembre de 2026.")
 
 **Fuentes:** [RPP: entrevista a Marco Vinelli, 7 de diciembre](https://rpp.pe/politica/actualidad/vinelli-dice-que-los-sare-en-piura-fueron-disenados-para-lluvias-promedio-y-resultaron-insuficientes-noticia-1721655) · [Andina: decreto anunciado, 7 de diciembre](https://andina.pe/agencia/noticia-ministro-vinelli-gobierno-asumiria-gestion-sare-decreto-urgencia-esta-semana-1102863.aspx) · [Ley 32750, texto oficial, página 54](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE3MDQw/pdf).
 

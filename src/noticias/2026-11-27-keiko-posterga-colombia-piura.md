@@ -58,19 +58,19 @@ Según [Gestión](https://gestion.pe/peru/el-nino-ejecutivo-pide-al-senado-no-de
 
 El documento solicita que la autorización no sea debatida ni votada en la sesión de hoy. También precisa que **el retiro de la solicitud se formalizará posteriormente**, mediante la comunicación correspondiente y el acuerdo del Consejo de Ministros.
 
-La distinción es relevante: pedir que no se tramite el permiso no equivale a acreditar que todos los pasos del retiro formal ya concluyeron. Tampoco corresponde presentar la postergación como una denegatoria del Senado.
+ Tampoco corresponde presentar la postergación como una denegatoria del Senado.
 
 ## El cambio frente al pedido anterior
 
 El permiso originalmente solicitado era para participar en el encuentro presidencial y el gabinete binacional en Barranquilla. La [solicitud había sido incorporada a la agenda parlamentaria](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-senado-vera-este-viernes-27-solicitud-de-viaje-presidencial-a-barranquilla-colombia/) para el viernes 27 a las 10 a. m.
 
-La novedad de hoy cambia ese escenario: la presidenta atribuye la postergación a la necesidad de atender a las familias afectadas por la emergencia. El anuncio expresa una prioridad gubernamental; **no constituye, por sí mismo, un balance de asistencia entregada o de daños atendidos**.
+La novedad de hoy cambia ese escenario: la presidenta atribuye la postergación a la necesidad de atender a las familias afectadas por la emergencia.
 
 ## Qué registra el reporte de esta mañana en Piura
 
 El [Boletín Informativo de Aviso Hidrológico 1719-2026 de Indeci/COEN](https://portal.indeci.gob.pe/wp-content/uploads/2026/11/BOLET%C3%8DN-INFORMATIVO-DE-AVISO-HIDROL%C3%93GICO-N%C2%B01719-2026-Del-27-11-2026.pdf) informó que el río Chira registró **766,88 metros cúbicos por segundo en la estación La Ardilla, en Lancones, a las 2 a. m. del 27 de noviembre**, dentro del umbral amarillo. El documento identifica áreas potencialmente expuestas en la provincia de Sullana y señala vigencia hasta las 2 p. m. de hoy.
 
-![Boletín de Indeci sobre el río Chira emitido el 27 de noviembre](/img/uploads/colombia-suspende-27nov-boletin.jpg "Boletín Informativo de Aviso Hidrológico 1719-2026-INDECI/COEN, basado en información de Senamhi. Lectura de las 02:00 del 27 de noviembre; vigencia indicada hasta las 14:00. Fuente: Indeci/COEN. Reproducción documental.")
+![Boletín de Indeci sobre el río Chira emitido el 27 de noviembre](/img/uploads/colombia-suspende-27nov-boletin.jpg "Boletín Informativo de Aviso Hidrológico 1719-2026-INDECI/COEN, basado en información de Senamhi. Lectura de las 02:00 del 27 de noviembre; vigencia indicada hasta las 14:00. Fuente: Indeci/COEN.")
 
 Ese registro puntual no debe confundirse con el caudal de otros ríos ni con una estimación de todas las personas afectadas en Piura. El boletín tampoco acredita que cada localidad mencionada esté inundada: diferencia la medición de las zonas potencialmente expuestas.
 

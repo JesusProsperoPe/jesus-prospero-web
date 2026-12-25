@@ -69,7 +69,7 @@ Según la [crónica parlamentaria](https://comunicaciones.congreso.gob.pe/notici
 
 Javier Castro, de Fuerza Popular, objetó derogar sin precisar los artículos cuestionados. Roxana Rocha, de Renovación Popular, sostuvo que el dictamen tenía falencias graves. Harvey Colchado, de Ahora Nación, defendió una revisión artículo por artículo.
 
-Las objeciones al texto y la propuesta de derogación deberán continuar su trámite en Justicia. El acuerdo del martes no modifica por sí mismo las competencias de fiscales o policías.
+Las objeciones al texto y la propuesta de derogación deberán continuar su trámite en Justicia.
 
 **Fuentes:** [Congreso: resultado y debate del 1 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/pleno-debatio-dictamen-que-deroga-ley-32130-y-aprobo-su-retorno-a-comision-para-mayor-estudio/) · [El Comercio: votación y respaldo de bancadas](https://elcomercio.pe/politica/congreso/congreso-camara-de-diputados-aprueba-retornar-a-la-comision-de-justicia-dictamen-que-otorgo-a-la-policia-conduccion-de-la-investigacion-preliminar-ultimas-noticia/?outputType=amp) · [Dictamen oficial de la Proposición Legislativa 22](https://api.congreso.gob.pe/spley-portal-service/archivo/NDE1NTgy/pdf).
 

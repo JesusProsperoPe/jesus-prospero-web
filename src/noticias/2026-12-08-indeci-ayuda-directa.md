@@ -64,7 +64,7 @@ El decreto **no libera a los gobiernos regionales y locales de sus funciones**, 
 
 La norma dispone que la implementación se financie con el presupuesto institucional del Indeci, **sin recursos adicionales del Tesoro Público**. Por separado, encarga a la PCM, en coordinación con Defensa y/o el Indeci, adecuar los documentos normativos necesarios en un máximo de **45 días calendario desde el día siguiente de la publicación**.
 
-Ese plazo de adecuación y los 15 días de intervención tienen finalidades distintas: el primero corresponde al ajuste normativo; el segundo, al periodo inicial de cada emergencia. La autorización legal no acredita por sí sola que una familia haya recibido bienes: la atención efectiva requiere comprobarse en cada caso.
+Ese plazo de adecuación y los 15 días de intervención tienen finalidades distintas: el primero corresponde al ajuste normativo; el segundo, al periodo inicial de cada emergencia.
 
 ![Artículo 3 del Decreto Legislativo 1753 sobre entrega directa de ayuda y responsabilidades regionales y locales.](/img/uploads/indeci-8dic-decreto.jpg "Decreto Legislativo 1753, artículo 3. Extracto de la página 10 de Normas Legales de El Peruano, 8 de diciembre de 2026. Texto oficial.")
 

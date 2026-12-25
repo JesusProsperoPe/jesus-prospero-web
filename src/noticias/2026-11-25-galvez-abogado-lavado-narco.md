@@ -4,9 +4,9 @@ titulo_seo: "Tomás Gálvez, fiscal de la Nación, fue abogado de Víctor Gálve
 temas: ["Tomás Gálvez", "Ministerio Público", "Extinción de dominio"]
 date: 2026-11-25T12:00:00-05:00
 resumen: "Documentos judiciales revelan que el hoy fiscal de la Nación peleó para que el Estado no se quedara con el dinero de un empresario sentenciado a 26 años de cárcel. Ahora, desde la Fiscalía, impulsa una reforma que debilita esa misma herramienta."
-imagen: /img/uploads/galvez-abogado-montaje-portada-4k.jpg
-imagen_texto: "Tomás Gálvez, su excliente Víctor Gálvez Gálvez tras su detención y la mochila con un millón de dólares hallada en Aguas Verdes."
-imagen_fuente: "Fotomontaje elaborado a partir de fotos reales (referencial). Fotos de Víctor Gálvez y la mochila: Policía Nacional (difusión)."
+imagen: /img/uploads/galvez-abogado-senado.jpg
+imagen_texto: "Tomás Gálvez expone ante la Comisión de Justicia del Senado su propuesta para cambiar la extinción de dominio."
+imagen_fuente: "Foto: Congreso de la República (difusión)."
 tipo: Noticia
 exclusivo: false
 corto: "galvez-abogado-lavado"
@@ -54,8 +54,6 @@ Dos meses después de que la Corte de Piura confirmara la condena de su cliente,
 ## De defensor a reformador de la ley
 
 En agosto de este año, Gálvez creó una comisión para elaborar una reforma integral de la extinción de dominio, según [El Comercio](https://elcomercio.pe/politica/fiscalia-de-la-nacion-crean-comision-para-elaborar-propuesta-de-reforma-sobre-procesos-de-extincion-de-dominio-noticia/). Esta semana, ante la Comisión de Justicia del Senado, presidida por la senadora **Katherine Ampuero**, de Renovación Popular, expuso su postura, según [La República](https://larepublica.pe/politica/2026/11/24/tomas-galvez-plantea-cambiar-la-ley-de-extincion-de-dominio-se-dejo-de-lado-el-decomiso-hnews-1999560).
-
-![Tomás Gálvez en la Comisión de Justicia del Senado](/img/uploads/galvez-abogado-senado.jpg "Gálvez expone ante la Comisión de Justicia del Senado su propuesta para cambiar la extinción de dominio. Foto: Congreso de la República (difusión).")
 
 "En todos los procesos tiene que ejercitarse la acción de decomiso e incautarse los bienes, efectos, ganancias e instrumentos del delito", dijo. "Complementariamente, obviamente, la extinción de dominio para los casos en que no puede haber proceso o se dilata". Planteó además que la extinción no proceda cuando un bien ya fue incautado o decomisado en un proceso penal.
 

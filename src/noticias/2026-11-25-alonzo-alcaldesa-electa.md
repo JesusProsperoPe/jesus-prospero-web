@@ -52,7 +52,7 @@ carrusel:
 
 La decisión concreta quién encabezará la próxima gestión de la capital: **Alonzo, que ocupaba la segunda posición en la lista de regidores de Renovación Popular**, y no el líder del partido. La proclamación corresponde al siguiente periodo municipal; no significa que el mandato comience esta noche.
 
-## Primer regidor no equivale a alcalde
+## López Aliaga será primer regidor, no alcalde
 
 El punto decisivo es el impedimento constitucional de reelección inmediata. La [Resolución 4557-2026-JNE](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) establece que la condición de primer regidor no habilita para acceder a la misma alcaldía a quien está comprendido en esa prohibición, tanto en la proclamación como mediante sucesión o reemplazo durante el periodo.
 
@@ -66,7 +66,7 @@ Renovación Popular había cuestionado el criterio por considerar que fue introd
 
 El resultado anunciado este miércoles tampoco deja a Renovación Popular sin poder municipal. RPP reportó que tendrá **21 regidores**, frente a nueve de Avanza País, cinco de Somos Perú, dos de Podemos Perú y uno de Alianza para el Progreso y Ahora Nación, respectivamente.
 
-La proclamación permite distinguir las responsabilidades de la próxima alcaldesa y de quienes integrarán el Concejo. Para la ciudadanía, el control no se agota en el nombre que ocupará el sillón municipal: también importa fiscalizar las decisiones, los recursos y los resultados de la mayoría que acompañará a Alonzo.
+ Para la ciudadanía, el control no se agota en el nombre que ocupará el sillón municipal: también importa fiscalizar las decisiones, los recursos y los resultados de la mayoría que acompañará a Alonzo.
 
 **Fuentes:** [RPP: proclamación y composición del Concejo](https://rpp.pe/politica/elecciones/jee-proclama-a-jeanette-alonzo-como-alcaldesa-de-lima-y-a-otras-autoridades-de-la-municipalidad-noticia-1719722) · [RPP: perfil y orden de la lista](https://rpp.pe/politica/elecciones/quien-es-jeanette-alonzo-la-nueva-alcaldesa-de-lima-por-renovacion-popular-noticia-1719761) · [Andina](https://andina.pe/agencia/noticia-proclaman-a-jeanette-alonzo-alcaldesa-lima-20272030-1101376.aspx) · [El Comercio](https://elcomercio.pe/politica/perfil-quien-es-jeanette-alonzo-la-proxima-alcaldesa-de-lima-para-el-periodo-2027-2030-rafael-lopez-aliaga-renovacion-popular-apuesplan-noticia/?outputType=amp) · [Resolución 4557-2026-JNE, copia en LP](https://img.lpderecho.pe/wp-content/uploads/2026/11/Resolucion-4557-2026-JNE-LPDrecho.pdf) · [RPP: argumentos de Renovación Popular y respuesta del JNE](https://rpp.pe/politica/elecciones/jne-confirma-criterio-contra-reeleccion-encubierta-de-alcaldes-y-desestima-recurso-de-renovacion-popular-peru-noticia-1718613).
 

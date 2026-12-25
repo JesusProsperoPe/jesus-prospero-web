@@ -4,18 +4,17 @@ titulo_seo: "Allan Dyer, hijo del ministro de Salud Luis Dyer, se reúne con min
 temas: ["Keiko Fujimori", "Luis Dyer", "Ministerio de Economía y Finanzas"]
 date: 2026-11-12T12:00:00-05:00
 resumen: "Allan Dyer, hijo del ministro de Salud Luis Dyer, se reunió con ministros y viceministros como parte de un \"Equipo de Cumplimiento\" de Palacio. Su nombre no figura en ningún portal de Transparencia y no existe norma pública que respalde el cargo."
-imagen: "/img/uploads/allan-luis-dyer-montaje.jpg"
-imagen_texto: "A la izquierda, Allan Dyer Quiñonez frente a una laptop; a la derecha, su padre, el ministro de Salud Luis Dyer Fernández. Montaje."
-imagen_fuente: "Montaje con fotos de Allan Dyer y del ministro de Salud Luis Dyer."
+imagen: /img/uploads/dyer-hijo-portada-real.jpg
+imagen_texto: "Keiko Fujimori y Luis Dyer Fernández, padre de Allan Dyer, tras su juramentación como ministro de Salud, en julio de 2026."
+imagen_fuente: "Foto: Presidencia del Perú, recortada."
 tipo: Noticia
 exclusivo: false
 corto: "hijo-dyer"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con el montaje de Allan Dyer y su padre, el ministro Luis Dyer"
-    titular: "El hijo de 22 años de un ministro **recorre ministerios** a nombre de Palacio"
+  - titular: "El hijo de 22 años de un ministro **recorre ministerios** a nombre de Palacio"
     texto: "Sin cargo, sin planilla y sin norma que lo respalde."
-    foto: /img/uploads/allan-luis-dyer-montaje.jpg
-    foto_texto: "Allan Dyer y su padre, el ministro de Salud Luis Dyer. Montaje."
+    foto: /img/uploads/dyer-hijo-portada-real.jpg
+    foto_texto: "Keiko Fujimori y Luis Dyer Fernández, padre de Allan Dyer, tras su juramentación como ministro de Salud, en julio de 2026."
   - titular: "**Diez visitas** en quince días"
     texto: "Del 19 de octubre al 3 de noviembre, en MEF, Vivienda, Minem, Minedu y PCM."
     foto: /img/uploads/registro-visitas-allan-dyer-ministerios.jpg
@@ -74,8 +73,6 @@ En agosto, Keiko Fujimori había anunciado que su gobierno crearía "una oficina
 ## El "arma secreta" de la campaña
 
 Allan Dyer no llegó a Palacio por casualidad. En junio, su padre contó a Perú21 que su hijo había **trabajado en datos y proyecciones electorales para Fuerza Popular**. El periodista Carlos Cabanillas lo describió entonces como el "arma secreta" de la campaña.
-
-![Keiko Fujimori y Luis Dyer en la juramentación](/img/uploads/keiko-luis-dyer-juramentacion-minsa.jpg "La presidenta Keiko Fujimori y Luis Dyer Fernández tras su juramentación como ministro de Salud, en julio de 2026. Foto: Presidencia del Perú.")
 
 Luis Dyer, empresario del sector acero, fue jefe de personeros de Fuerza Popular en las elecciones de 2026. Según los reportes del partido ante la ONPE revisados por El Comercio, también figura como aportante con **cerca de S/ 200 mil en especie**, entre vasos de plástico y servicios de organización de personeros. En julio, Keiko lo nombró ministro de Salud pese a no tener experiencia en el sector, una designación que fue cuestionada por el Colegio Médico.
 

@@ -66,7 +66,7 @@ La **Secretaría de Seguridad y Defensa Nacional (Sedena)** ejecutará el acuerd
 
 La tercera disposición modificatoria agrega al Renocte al listado de supuestos de la Ley 27693 que habilitan a la UIF a disponer el **congelamiento inmediato de fondos o activos de personas naturales o jurídicas**. La segunda disposición final ordena a Sedena remitir a Migraciones información de las personas naturales inscritas para generar alertas preventivas.
 
-Estas disposiciones describen facultades legales. La publicación del decreto, por sí sola, no demuestra que una persona concreta haya sido inscrita, que sus fondos hayan sido congelados o que se le haya impedido viajar.
+Estas disposiciones describen facultades legales.
 
 ![Modificación de las facultades de la UIF para incluir al Renocte en el congelamiento de fondos](/img/uploads/renocte-21nov-fondos.jpg "Tercera disposición modificatoria del DL 1746, El Peruano, página 9. Texto legal oficial de dominio público, reproducido sin alterar su contenido.")
 
@@ -76,7 +76,7 @@ El artículo 39 encarga a Cosedena evaluar periódicamente si subsisten las circ
 
 El decreto dispone, además, un reglamento a cargo de la Presidencia del Consejo de Ministros, en un plazo de **30 días hábiles contado desde el día siguiente de su entrada en vigencia**. Incorpora una forma agravada de organización criminal con prácticas terroristas, con penas de **15 a 35 años**.
 
-El Ejecutivo presenta estas medidas como una respuesta a organizaciones que usan violencia extrema para obtener beneficios económicos. Así lo recogen [El Comercio](https://elcomercio.pe/politica/actualidad/gobierno-promulga-ley-que-crea-el-registro-nacional-de-organizaciones-criminales-con-practicas-terroristas-ultimas-noticia/) y [El Peruano](https://www.elperuano.pe/noticia/309433-gobierno-oficializa-creacion-del-registro-de-organizaciones-criminales-con-practicas-terroristas). El control de su aplicación deberá permitir distinguir las medidas preventivas de las sanciones penales y verificar cómo se sustentan y revisan las inscripciones.
+El Ejecutivo presenta estas medidas como una respuesta a organizaciones que usan violencia extrema para obtener beneficios económicos. Así lo recogen [El Comercio](https://elcomercio.pe/politica/actualidad/gobierno-promulga-ley-que-crea-el-registro-nacional-de-organizaciones-criminales-con-practicas-terroristas-ultimas-noticia/) y [El Peruano](https://www.elperuano.pe/noticia/309433-gobierno-oficializa-creacion-del-registro-de-organizaciones-criminales-con-practicas-terroristas).
 
 **Documentos:** las tres imágenes son extractos del [DL 1746 publicado en El Peruano, páginas 7 y 9](https://img.lpderecho.pe/wp-content/uploads/2026/11/Decreto-Legislativo-1746-LPDerecho.pdf). Texto legal de dominio público conforme al artículo 9.b del Decreto Legislativo 822. Se conservaron el PDF y los recortes; no son reconstrucciones con IA ni representan personas investigadas.
 

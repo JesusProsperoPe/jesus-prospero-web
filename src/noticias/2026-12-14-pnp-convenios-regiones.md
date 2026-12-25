@@ -1,18 +1,19 @@
 ---
-title: "Congreso firma autógrafa para agilizar convenios de regiones y municipios con la PNP"
-titulo_seo: "PNP: firman autógrafa para facilitar inversiones de gobiernos regionales y municipios"
+title: "Ley 32758: cambian las reglas para que regiones y municipios paguen obras y equipos de la Policía"
+titulo_seo: "Ley 32758: qué pueden comprar municipios y regiones para la Policía y qué está prohibido"
 temas: ["Congreso", "Policía Nacional del Perú", "Seguridad ciudadana", "Gobiernos regionales", "Municipalidades"]
 date: 2026-12-14T19:07:00-05:00
-resumen: "Miguel Torres suscribió el texto aprobado por ambas cámaras. La propuesta precisa el apoyo en infraestructura, equipamiento y servicios, y permite delegar la firma de convenios dentro del sector Interior."
+resumen: "La norma se publicó el 24 de diciembre. Extiende el apoyo a cualquier unidad de la PNP y da al Ministerio del Interior 15 días hábiles para evaluar cada convenio. Excluye armas de fuego y municiones."
 imagen: /img/uploads/pnp-14dic-portada-real.jpg
 imagen_texto: "Fachada de la comisaría de Desaguadero y vehículos estacionados. Foto de archivo de 2023."
 imagen_fuente: "Foto: Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons (CC BY 4.0)."
+actualizado: 2026-12-25T11:00:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "pnp-convenios-regiones-municipios"
 carrusel:
-  - titular: "Una autógrafa busca **agilizar el apoyo a la PNP**"
-    texto: "Miguel Torres firmó el texto este 14 de diciembre."
+  - titular: "Ley 32758: **más apoyo a la PNP**"
+    texto: "Se publicó el 24 de diciembre en El Peruano."
     foto: /img/uploads/pnp-14dic-desaguadero.jpg
     foto_texto: "Comisaría de Desaguadero, agosto de 2023. Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons, CC BY 4.0. Archivo; no muestra nuevas inversiones."
   - titular: "Diputados la aprobó con **110 votos**"
@@ -24,7 +25,7 @@ carrusel:
     foto: /img/uploads/pnp-14dic-desaguadero.jpg
     foto_texto: "Comisaría de Desaguadero, 2023. Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons, CC BY 4.0. Archivo ilustrativo."
   - titular: "Apoyo para **infraestructura y equipamiento**"
-    texto: "La propuesta precisa los gastos de inversión y gasto corriente destinados a la capacidad operativa policial."
+    texto: "La ley precisa los gastos de inversión y gasto corriente destinados a la capacidad operativa policial."
     foto: /img/uploads/pnp-14dic-patrullero.jpg
     foto_texto: "Patrullero en Cusco, 2013. AgainErick / Wikimedia Commons, CC BY-SA 4.0. No representa una compra de 2026."
   - titular: "También contempla **servicios**"
@@ -36,32 +37,57 @@ carrusel:
     foto: /img/uploads/pnp-14dic-patrullero.jpg
     foto_texto: "Cusco, archivo de 2013. AgainErick / Wikimedia Commons, CC BY-SA 4.0. Imagen ilustrativa."
   - titular: "Ventura afirma que **no se transfiere el mando**"
-    texto: "El senador sostuvo que la propuesta tampoco autoriza comprar armas ni elimina controles gubernamentales."
+    texto: "El senador sostuvo que la norma tampoco autoriza comprar armas ni elimina controles gubernamentales."
     foto: /img/uploads/pnp-14dic-desaguadero.jpg
     foto_texto: "Comisaría de Desaguadero, 2023. Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons, CC BY 4.0. Archivo ilustrativo."
-  - titular: "La reforma busca **continuidad de inversiones**"
-    texto: "El Congreso también destaca las inversiones en trámite entre los objetivos de la propuesta."
+  - titular: "La ley busca **continuidad de inversiones**"
+    texto: "El Congreso también destaca las inversiones en trámite entre sus objetivos."
     foto: /img/uploads/pnp-14dic-patrullero.jpg
     foto_texto: "Vehículo policial en Cusco, 2013. AgainErick / Wikimedia Commons, CC BY-SA 4.0. No acredita inversiones nuevas."
-  - titular: "La firma de la autógrafa **no acredita su vigencia**"
-    texto: "Los reportes revisados informan sobre la firma del texto aprobado, no sobre su promulgación y publicación."
+  - titular: "Falta **el reglamento**"
+    texto: "El Ejecutivo tiene 15 días hábiles para aprobarlo."
     foto: /img/uploads/pnp-14dic-desaguadero.jpg
     foto_texto: "Comisaría de Desaguadero, 2023. Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons, CC BY 4.0. Archivo."
 ---
-El presidente del Congreso, **Miguel Ángel Torres Morales**, firmó este lunes 14 de diciembre la autógrafa que busca facilitar la colaboración de gobiernos regionales y municipalidades con la Policía Nacional del Perú. El texto precisa el apoyo en infraestructura, bienes y servicios y procura dar continuidad a inversiones en trámite, según el [reporte oficial del Parlamento](https://comunicaciones.congreso.gob.pe/noticias/firman-autografa-de-ley-para-el-fortalecimiento-de-la-colaboracion-de-los-gobiernos-regionales-y-locales-con-la-pnp/).
+**Las regiones y los municipios podrán apoyar con obras, bienes y servicios a cualquier unidad de la Policía, sin importar su especialidad.** Lo precisa la Ley 32758, [publicada el 24 de diciembre](https://elperuano.pe/noticia/311810-municipios-y-regiones-podran-financiar-obras-y-bienes-para-fortalecer-a-la-policia-nacional-del-peru).
 
-La iniciativa, identificada como Proposición Legislativa 41-2026-2031-S, modifica la Ley 32712 y el Decreto Legislativo 1267, Ley de la PNP. Recibió **110 votos favorables en Diputados el 3 de diciembre** y fue aprobada por unanimidad en el Senado el día 12. [Andina registró 54 votos en esta última cámara](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
+Financiar a la Policía ya era posible desde julio, con la [Ley 32712](https://www.elperuano.pe/noticia/299570-gobiernos-regionales-y-municipios-podran-financiar-infraestructura-y-servicios-para-la-pnp). La norma nueva modifica esa ley y la de la PNP.
 
-El cambio apunta a precisar los gastos de inversión y gasto corriente para infraestructura policial, equipamiento y contratación de servicios. El Congreso señala que comprende el fortalecimiento de unidades vinculadas al orden interno, la seguridad ciudadana, la prevención, la inteligencia y la investigación criminal. Se trata de los fines de la reforma: la firma no demuestra por sí misma que se hayan ejecutado nuevas obras o adquirido equipos.
+Diputados la aprobó con 110 votos el 3 de diciembre y el Senado, con 54, el día 12. En ninguna de las dos cámaras hubo votos en contra.
 
-Según la descripción del texto publicada por Andina, los convenios se suscriben con el **Ministerio del Interior**, que puede delegar esa facultad en la Comandancia General de la PNP o en jefes de órganos desconcentrados de la jurisdicción correspondiente.
+## Qué pueden pagar
 
-Durante el debate, el senador Héctor Ventura, de Fuerza Popular, sostuvo que la propuesta no autoriza compras de armas o municiones, no entrega el mando policial a regiones o municipios y mantiene los controles gubernamentales, de acuerdo con la misma agencia.
+- Infraestructura policial, como comisarías.
+- Bienes y servicios que mejoren la capacidad de trabajo de las unidades, también las de investigación criminal y criminalística.
+- Gasto de inversión o gasto corriente, de casi cualquier fuente de financiamiento.
 
-![Camioneta de la Policía Nacional estacionada en la plaza de Cusco.](/img/uploads/pnp-14dic-patrullero.jpg "Vehículo de la PNP en Cusco, 2 de diciembre de 2013. Foto: AgainErick / Wikimedia Commons, CC BY-SA 4.0. Archivo; no corresponde a una adquisición bajo la propuesta.")
+## Qué está prohibido
 
-[Andina confirmó la firma esta tarde](https://andina.pe/agencia/noticia-miguel-torres-firma-autografa-fortalece-colaboracion-autoridades-con-pnp-1103754.aspx). Los reportes revisados dan cuenta de una **autógrafa aprobada por el Congreso**; no acreditan su promulgación y publicación como ley vigente.
+- Comprar armas de fuego, municiones y armas químicas o eléctricas.
+- Usar dinero de operaciones de crédito.
+- Usar donaciones o transferencias que no tengan un destino específico.
 
-**Fuentes:** [Congreso, firma del 14 de diciembre](https://comunicaciones.congreso.gob.pe/noticias/firman-autografa-de-ley-para-el-fortalecimiento-de-la-colaboracion-de-los-gobiernos-regionales-y-locales-con-la-pnp/) · [Andina, firma](https://andina.pe/agencia/noticia-miguel-torres-firma-autografa-fortalece-colaboracion-autoridades-con-pnp-1103754.aspx) · [Andina, aprobación en el Senado y convenios](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
+Durante el debate, el senador Héctor Ventura, de Fuerza Popular, sostuvo que la ley no entrega el mando policial a regiones ni municipios, [recogió Andina](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
+
+![Camioneta de la Policía Nacional estacionada en la plaza de Cusco.](/img/uploads/pnp-14dic-patrullero.jpg "Vehículo de la PNP en Cusco, 2 de diciembre de 2013. Foto: AgainErick / Wikimedia Commons, CC BY-SA 4.0. Archivo; no corresponde a una adquisición con esta ley.")
+
+## Cómo funcionan los convenios
+
+La región o el municipio firma con el Ministerio del Interior, que puede delegar la firma en la Comandancia General de la PNP o en jefes policiales de la zona. El convenio debe decir qué se entrega, a qué unidad, para qué y quién paga el mantenimiento.
+
+**El ministerio tiene 15 días hábiles para firmarlo u observarlo.** Si se pasa del plazo, el convenio no queda aprobado de forma automática, pero el retraso injustificado genera responsabilidad, según el [texto de la ley](https://www.estudio-castillo.com/2026/12/24/ley-n-32758/).
+
+## Qué pasa con las obras que ya estaban en trámite
+
+- Los convenios firmados siguen siendo válidos, salvo que tengan vicios de nulidad.
+- Los que están en trámite se adaptan a las reglas nuevas.
+- Las inversiones con código registrado o viabilidad pueden continuar si cumplen los requisitos.
+- Los convenios observados porque la obra no encajaba en la ley anterior pueden volver a evaluarse. Eso no los aprueba de forma automática.
+
+## Lo que falta
+
+El Ejecutivo debe aprobar el reglamento en 15 días hábiles. Para los convenios en trámite con expediente completo, el plazo del ministerio corre desde el día siguiente a esa publicación. La ley también traslada una pregunta a cada región y municipio: cuánto de su presupuesto irá a cubrir gastos de una Policía que depende del Ministerio del Interior.
+
+**Fuentes:** [El Peruano, 24 de diciembre](https://elperuano.pe/noticia/311810-municipios-y-regiones-podran-financiar-obras-y-bienes-para-fortalecer-a-la-policia-nacional-del-peru) · [Texto de la Ley 32758](https://www.estudio-castillo.com/2026/12/24/ley-n-32758/) · [Congreso](https://comunicaciones.congreso.gob.pe/noticias/firman-autografa-de-ley-para-el-fortalecimiento-de-la-colaboracion-de-los-gobiernos-regionales-y-locales-con-la-pnp/) · [Andina](https://andina.pe/agencia/noticia-senado-aprueba-dictamen-agiliza-colaboracion-gobiernos-regionales-y-locales-pnp-1103545.aspx).
 
 **Imágenes:** portada, [Comisaria de Desaguadero, Perú 25](https://commons.wikimedia.org/wiki/File:Comisaria_de_Desaguadero,_Per%C3%BA_25.jpg), Ordzonhyd Rudyard Tarco Palomino / Wikimedia Commons (CC BY 4.0), recortada; interior, [Police vehicle - PNP - COMISARIA - Cusco - Peru - Toyota HiLux](https://commons.wikimedia.org/wiki/File:Police_vehicle_-_PNP_-_COMISARIA_-_Cusco_-_Peru_-_Toyota_HiLux.jpg), AgainErick (CC BY-SA 4.0).

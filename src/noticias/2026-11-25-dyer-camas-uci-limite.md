@@ -50,13 +50,13 @@ carrusel:
 ---
 El ministro de Salud, **Luis Dyer, advirtió que la capacidad de las unidades de cuidados intensivos se acerca a su límite a nivel nacional** y señaló que su sector trabaja en convenios con EsSalud, las Fuerzas Armadas y establecimientos privados para ampliar la atención. La advertencia fue formulada el martes 24 de noviembre, durante una visita a Ica, y difundida por [RPP en la madrugada de este miércoles 25](https://rpp.pe/politica/gobierno/ministro-de-salud-asegura-que-camas-uci-a-nivel-nacional-estan-por-colapsar-y-anuncia-convenios-noticia-1719630).
 
-Dyer vinculó la presión hospitalaria con el dengue, la neumonía y otras enfermedades. En las declaraciones recogidas por el medio, **no detalló un porcentaje nacional de ocupación ni cuántas camas adicionales aportarían los convenios**. Por ello, su advertencia debe distinguirse de un balance cuantificado de disponibilidad por hospital.
+Dyer vinculó la presión hospitalaria con el dengue, la neumonía y otras enfermedades. En las declaraciones recogidas por el medio, **no detalló un porcentaje nacional de ocupación ni cuántas camas adicionales aportarían los convenios**. El ministro no dio cifras de camas libres por hospital.
 
 ## Gestiones anunciadas, capacidad pendiente de acreditar
 
 El ministro explicó que se buscan acuerdos para atender la demanda de cuidados intensivos. El reporte no identifica convenios ya firmados, fechas de puesta en servicio ni un número de plazas habilitadas mediante esos acuerdos.
 
-La diferencia importa para los pacientes: **anunciar coordinaciones no acredita que una nueva cama esté disponible para una referencia**. El seguimiento exige precisar qué establecimientos participarían y cuándo podrían recibir pacientes.
+ El seguimiento exige precisar qué establecimientos participarían y cuándo podrían recibir pacientes.
 
 ![Luis Dyer en un retrato de archivo](/img/uploads/uci-25nov-dyer-archivo.jpg "Luis Dyer Fernández. Retrato de archivo: Ministerio de la Producción / Wikimedia Commons, dominio público. No corresponde a las declaraciones del 24 de noviembre.")
 

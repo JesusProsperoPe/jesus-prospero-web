@@ -34,11 +34,10 @@ La institución también advirtió sobre la presencia de menores durante la acti
 
 ## Denuncia y responsabilidad penal son etapas distintas
 
-**La presentación de una denuncia no equivale a una acusación fiscal ni a una sentencia.** La comunicación del JNE confirma su acción ante el Ministerio Público, pero no acredita por sí misma la comisión de los delitos denunciados.
+**Por ahora es una denuncia: la Fiscalía decide si investiga.**
 
 [Perú21 informó el 31 de octubre](https://m.peru21.pe/politica/jne-denuncia-rafael-lopez-aliaga-y-carlos-alvarez-por-acoso-burneo/) que López Aliaga y Álvarez no se habían pronunciado sobre la denuncia al momento de su reporte. Ese dato corresponde a la fecha y hora de esa publicación y no permite descartar respuestas posteriores.
 
 **Fuentes:** [Anuncio oficial del JNE](https://x.com/JNE_Peru/status/2116378641739255839) · [El Comercio](https://elcomercio.pe/politica/actualidad/procuraduria-del-jne-denuncia-a-rafael-lopez-aliaga-y-carlos-alvarez-por-expresiones-contra-roberto-burneo-ultimas-noticia/) · [Gestión](https://gestion.pe/peru/politica/jne-denuncio-a-lopez-aliaga-y-carlos-alvarez-ante-la-fiscalia-por-expresiones-contra-su-presidente-noticia/) · [Perú21](https://m.peru21.pe/politica/jne-denuncia-rafael-lopez-aliaga-y-carlos-alvarez-por-acoso-burneo/).
-
 
 **Procedencia de la portada:** Se recupera la captura auténtica que ya ilustraba la cobertura del acto de Lurín. No se sintetizan rostros ni se agrega un edificio del JNE.

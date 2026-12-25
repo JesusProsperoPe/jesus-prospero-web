@@ -4,9 +4,9 @@ titulo_seo: "Feminicidio de Yestelin Torres en SMP: Daniel Chahuayo Yauri ya ten
 temas: ["Feminicidio", "Violencia contra la mujer", "Ministerio Público"]
 date: 2026-11-10T19:00:00-05:00
 resumen: "Documentos obtenidos por este medio revelan que Daniel Sebastián Chahuayo Yauri fue denunciado en 2022 por tocamientos sin consentimiento y en 2023 por grabar a una mujer en un baño. Ninguna de las dos investigaciones avanzó."
-imagen: "/img/uploads/yestelin-torres-lazo-morado-montaje.jpg"
-imagen_texto: "Yestelin Torres Común, de 20 años, junto a un lazo morado contra la violencia hacia las mujeres. Montaje."
-imagen_fuente: "Montaje con una foto de Yestelin Torres Común y un lazo morado."
+imagen: /img/uploads/chahuayo-portada-documento.jpg
+imagen_texto: "Copia certificada de la denuncia policial contra Daniel Chahuayo Yauri, del 24 de octubre de 2023, con datos personales ocultos."
+imagen_fuente: "Documento de la Policía Nacional obtenido por este medio."
 tipo: Noticia
 exclusivo: false
 corto: "yestelin"
@@ -14,12 +14,12 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante con la foto de Yestelin y el lazo morado"
     titular: "El presunto asesino de Yestelin **ya tenía dos denuncias**"
     texto: "Por violencia sexual y acoso. Ninguna avanzó."
-    foto: /img/uploads/yestelin-torres-lazo-morado-montaje.jpg
-    foto_texto: "Yestelin Torres Común. Montaje."
+    foto: /img/uploads/chahuayo-portada-documento.jpg
+    foto_texto: "Copia certificada de la denuncia policial contra Daniel Chahuayo Yauri, del 24 de octubre de 2023, con datos personales ocultos."
   - titular: "Yestelin tenía **20 años**"
     texto: "Estudiaba Comunicación y trabajaba para pagar su carrera."
-    foto: /img/uploads/yestelin-torres-lazo-morado-montaje.jpg
-    foto_texto: "Yestelin Torres Común. Montaje."
+    foto: /img/uploads/chahuayo-portada-documento.jpg
+    foto_texto: "Copia certificada de la denuncia policial contra Daniel Chahuayo Yauri, del 24 de octubre de 2023, con datos personales ocultos."
   - titular: "\"Ya la dejé **en su casa**\""
     texto: "Respondió Chahuayo. Su ubicación marcaba un descampado de Chuquitanta."
     foto: /img/uploads/daniel-chahuayo-yauri-foto.jpg
@@ -46,8 +46,8 @@ carrusel:
     foto_texto: "Copia certificada de la denuncia policial de 2023. Documento obtenido por este medio."
   - titular: "Esta vez la víctima **ya no puede declarar**"
     texto: "Su familia exige justicia y no tiene recursos para un abogado."
-    foto: /img/uploads/yestelin-torres-lazo-morado-montaje.jpg
-    foto_texto: "Yestelin Torres Común. Montaje."
+    foto: /img/uploads/chahuayo-portada-documento.jpg
+    foto_texto: "Copia certificada de la denuncia policial contra Daniel Chahuayo Yauri, del 24 de octubre de 2023, con datos personales ocultos."
 ---
 **Yestelin Torres Común tenía 20 años**, estudiaba Comunicación y trabajaba para pagar su carrera. El domingo 8 de noviembre sus amigas la encontraron sin vida en una chacra junto al muro de Chuquitanta, en San Martín de Porres. A pocos metros estaba Daniel Sebastián Chahuayo Yauri, de 28 años, el hombre que horas antes se había ofrecido a llevarla a su casa.
 

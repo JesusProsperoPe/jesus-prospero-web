@@ -27,7 +27,7 @@ carrusel:
   - titular: "La apertura **no es una suspensión**"
     texto: "El procedimiento permite investigar los hechos y recibir los descargos."
     foto: /img/uploads/heber-15dic-reglamento.jpg
-    foto_texto: "Reglamento del Congreso, artículo 151, página 22. El Peruano, 13 de noviembre de 2025 / Congreso. Reproducción documental."
+    foto_texto: "Reglamento del Congreso, artículo 151, página 22. El Peruano, 13 de noviembre de 2025 / Congreso."
   - titular: "Audiencia en hasta **cinco días hábiles**"
     texto: "Ese es el plazo previsto en el artículo 151 del reglamento."
     foto: /img/uploads/heber-15dic-reglamento.jpg

@@ -7,6 +7,7 @@ resumen: "La presidenta pidió disculpas por los problemas de audio y video, per
 imagen: /img/uploads/keiko-respaldo-23nov-portada-real.jpg
 imagen_texto: "Balcones y fachada del Palacio de Torre Tagle. Foto de archivo de 2023."
 imagen_fuente: "Foto: Ovruni / Wikimedia Commons (CC BY-SA 4.0)."
+nota_actual: "/noticias/2026-12-11-espa-censura-rechazada/"
 tipo: Noticia
 exclusivo: false
 corto: "keiko-respalda-espa"

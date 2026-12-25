@@ -51,7 +51,7 @@ carrusel:
 ---
 El Gobierno declaró el **estado de emergencia por 60 días en distritos de Huánuco, Junín y Pasco** para ejecutar medidas de respuesta y rehabilitación por los daños de los sismos del 20 y 21 de noviembre. Aunque algunas coberturas informan de 21 distritos, **el anexo oficial enumera 22**, incluido San Francisco de Asís de Yarusyacán, en Pasco.
 
-La medida figura en el [Decreto Supremo 155-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2577230-1), publicado la noche del domingo 22 en una edición extraordinaria de El Peruano. Su alcance es territorial y operativo: **la declaratoria no acredita, por sí sola, que la ayuda o las obras ya hayan sido entregadas**.
+La medida figura en el [Decreto Supremo 155-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2577230-1), publicado la noche del domingo 22 en una edición extraordinaria de El Peruano. **Declarar la emergencia no significa que la ayuda ya haya llegado.**
 
 ## La lista completa del anexo
 
@@ -75,7 +75,7 @@ El artículo 2 dispone que los gobiernos regionales y los municipios comprendido
 
 Las intervenciones deben guardar **relación directa con el evento sísmico**. El decreto permite ajustarlas según las necesidades y condiciones de seguridad, con sustento en estudios técnicos de las entidades competentes.
 
-![Artículo que declara la emergencia por daños de los movimientos sísmicos](/img/uploads/sismo-emergencia-23nov-decreto.jpg "Artículo 1 del DS 155-2026-PCM, página 2. Fuente: El Peruano. Recorte documental del texto legal oficial de dominio público, sin alteración de contenido.")
+![Artículo que declara la emergencia por daños de los movimientos sísmicos](/img/uploads/sismo-emergencia-23nov-decreto.jpg "Artículo 1 del DS 155-2026-PCM, página 2. Fuente: El Peruano. Recorte documental del texto legal oficial de dominio público.")
 
 ## Qué dice sobre recursos y donaciones
 

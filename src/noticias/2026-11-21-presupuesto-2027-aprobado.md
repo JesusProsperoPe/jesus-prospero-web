@@ -78,7 +78,7 @@ Frente a la defensa gubernamental de la aprobación anticipada, esas observacion
 
 ## Del acuerdo a los resultados
 
-La [guía ciudadana del MEF sobre el proyecto presupuestal](https://www.mef.gob.pe/pl-guia-presupuesto-publico-2027/index.html) identifica Consulta Amigable, Transparencia Económica y Datos Abiertos como herramientas para vigilar la asignación y ejecución de los recursos. La aprobación del monto no equivale, por sí misma, a obras terminadas ni a servicios mejorados: ese será el resultado que corresponda verificar durante 2027.
+La [guía ciudadana del MEF sobre el proyecto presupuestal](https://www.mef.gob.pe/pl-guia-presupuesto-publico-2027/index.html) identifica Consulta Amigable, Transparencia Económica y Datos Abiertos como herramientas para vigilar la asignación y ejecución de los recursos.
 
 **Fotografías y licencias:** [Portada, Jonathan M. Corredor O.](https://commons.wikimedia.org/wiki/File:Palacio_del_congreso-6.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); [hemiciclo, Congreso del Perú](https://commons.wikimedia.org/wiki/File:Vista_panor%C3%A1mica_del_hemiciclo_de_sesiones_de_la_C%C3%A1mara_de_diputados,_ambiente_donde_se_celebran_las_sesiones_plenarias_del_parlamento.jpg), [CC0](https://creativecommons.org/publicdomain/zero/1.0/); [fachada, Congreso del Perú](https://commons.wikimedia.org/wiki/File:Lima-Peru2.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Imágenes de archivo; recorte de portada y reducción de tamaño para web.
 

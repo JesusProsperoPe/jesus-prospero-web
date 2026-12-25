@@ -18,7 +18,7 @@ carrusel:
   - titular: "El nombramiento ya es oficial"
     texto: "La Resolución Suprema 179-2026-RE fue publicada el domingo 8 de noviembre."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
   - titular: "¿Quién es Rodríguez Mackay?"
     texto: "Fue ministro de Relaciones Exteriores de Pedro Castillo entre agosto y septiembre de 2022."
     foto: "/img/uploads/mackay-canciller-archivo-2022.jpg"
@@ -26,27 +26,27 @@ carrusel:
   - titular: "Dos firmas en la norma"
     texto: "La resolución lleva las firmas de Keiko Fujimori y Guillermo Shinno, encargado de la Cancillería."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
   - titular: "Con aprobación del Gabinete"
     texto: "El texto consigna el voto aprobatorio del Consejo de Ministros."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
   - titular: "La fecha de inicio está pendiente"
     texto: "Se fijará mediante una resolución ministerial posterior."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
   - titular: "Credenciales y plenos poderes"
     texto: "La norma dispone extender ambos instrumentos al nuevo embajador."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
   - titular: "El gasto sale de Cancillería"
     texto: "Se aplicará a las partidas del presupuesto del Ministerio de Relaciones Exteriores."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
   - titular: "Nombramiento y funciones son pasos distintos"
     texto: "La resolución publicada acredita la designación, pero no que ya haya asumido la misión."
     foto: "/img/uploads/mackay-marruecos-resolucion.png"
-    foto_texto: "Fragmento auténtico de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
+    foto_texto: "Fragmento de la RS 179-2026-RE. Fuente: El Peruano, 8/11/2026."
 ---
 El gobierno de **Keiko Fujimori nombró a Miguel Ángel Rodríguez Mackay como embajador extraordinario y plenipotenciario del Perú en Marruecos**. El nuevo representante fue ministro de Relaciones Exteriores durante la presidencia de Pedro Castillo, entre agosto y septiembre de 2022.
 
@@ -56,9 +56,9 @@ El nombramiento se formalizó mediante la [Resolución Suprema 179-2026-RE](http
 
 El artículo 1 dispone el nombramiento y el segundo ordena extender las cartas credenciales y plenos poderes correspondientes. **La resolución no fija el día en que Rodríguez Mackay asumirá funciones**: su artículo 3 establece que esa fecha se determinará mediante una resolución ministerial.
 
-![Artículos y firmas del nombramiento de Rodríguez Mackay](/img/uploads/mackay-marruecos-resolucion.png "Fragmento auténtico de la Resolución Suprema 179-2026-RE, publicado en la página 33 de Normas Legales del 8 de noviembre de 2026. Fuente: El Peruano. Márgenes blancos para presentación horizontal.")
+![Artículos y firmas del nombramiento de Rodríguez Mackay](/img/uploads/mackay-marruecos-resolucion.png "Fragmento de la Resolución Suprema 179-2026-RE, publicado en la página 33 de Normas Legales del 8 de noviembre de 2026. Fuente: El Peruano. Márgenes blancos para presentación horizontal.")
 
-La distinción importa: el documento acredita que el Gobierno ha elegido a su representante, **pero no permite afirmar que ya haya iniciado la misión diplomática**. La designación también fue reportada por [El Comercio](https://elcomercio.pe/politica/internacional/miguel-angel-rodriguez-mackay-excanciller-de-pedro-castillo-es-nombrado-embajador-del-peru-en-marruecos-ultimas-noticia/) y [La República](https://larepublica.pe/politica/2026/11/08/gobierno-de-keiko-fujimori-nombra-a-exministro-de-pedro-castillo-como-embajador-de-peru-en-marruecos-hnews-799768).
+El Gobierno ya eligió a su representante; **todavía debe asumir el cargo en Rabat**. La designación también fue reportada por [El Comercio](https://elcomercio.pe/politica/internacional/miguel-angel-rodriguez-mackay-excanciller-de-pedro-castillo-es-nombrado-embajador-del-peru-en-marruecos-ultimas-noticia/) y [La República](https://larepublica.pe/politica/2026/11/08/gobierno-de-keiko-fujimori-nombra-a-exministro-de-pedro-castillo-como-embajador-de-peru-en-marruecos-hnews-799768).
 
 ## Su paso por el gobierno de Castillo
 

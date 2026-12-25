@@ -54,27 +54,25 @@ El [Decreto de Urgencia 018-2026, publicado este miércoles 18 en El Peruano](ht
 
 ### Quiénes pueden recibirlo
 
-La norma exige que la pensión haya sido otorgada **con carácter definitivo** y esté registrada en la planilla del Sistema Nacional de Pensiones al **30 de noviembre de 2026**. La autorización corresponde específicamente al régimen del Decreto Ley 19990: no debe interpretarse como un bono universal para todas las personas jubiladas del país.
+La norma exige que la pensión haya sido otorgada **con carácter definitivo** y esté registrada en la planilla del Sistema Nacional de Pensiones al **30 de noviembre de 2026**. No es un bono para todos los jubilados del país.
 
 Si un pensionista recibe más de una pensión, le corresponde **una sola bonificación**. Además, el artículo 2.4 declara incompatible este pago con la percepción simultánea de remuneraciones provenientes del sector público.
 
-![Artículos 1 y 2.1 del decreto que autoriza la bonificación extraordinaria de S/200.](/img/uploads/bono-onp-2026-monto.jpg "Recorte documental del DU 018-2026: objeto y monto autorizado. Fuente: El Peruano, Normas Legales, 18 de noviembre de 2026, página 7. Texto legal oficial, sin alteración del contenido.")
+![Artículos 1 y 2.1 del decreto que autoriza la bonificación extraordinaria de S/200.](/img/uploads/bono-onp-2026-monto.jpg "Recorte documental del DU 018-2026: objeto y monto autorizado. Fuente: El Peruano, Normas Legales, 18 de noviembre de 2026, página 7.")
 
 ### Un pago temporal, sin reajuste permanente
 
-El artículo 3.1 precisa que el bono no tiene naturaleza remunerativa ni pensionable. Por ello, **no se incorpora a la pensión ni sirve para calcular reajustes, beneficios o prestaciones posteriores**. La diferencia importa para la economía de los hogares: recibir S/200 una vez no implica contar con ese monto adicional cada mes.
+El artículo 3.1 precisa que el bono no tiene naturaleza remunerativa ni pensionable. Por ello, **no se incorpora a la pensión ni sirve para calcular reajustes, beneficios o prestaciones posteriores**.
 
 La ONP no efectuará retenciones ni descuentos sobre la bonificación, salvo aquellos ordenados por mandato judicial, según el artículo 3.2.
 
-![Condiciones, incompatibilidad y naturaleza del bono en el decreto oficial.](/img/uploads/bono-onp-2026-condiciones.jpg "Recorte documental de los artículos 2.2 a 3.2 del DU 018-2026. Fuente: El Peruano, Normas Legales, 18 de noviembre de 2026, página 7. Texto legal oficial, sin alteración del contenido.")
+![Condiciones, incompatibilidad y naturaleza del bono en el decreto oficial.](/img/uploads/bono-onp-2026-condiciones.jpg "Recorte documental de los artículos 2.2 a 3.2 del DU 018-2026. Fuente: El Peruano, Normas Legales, 18 de noviembre de 2026, página 7.")
 
 ### Cuándo se pagará y de dónde saldrán los recursos
 
-El decreto señala **diciembre de 2026** como mes de pago, pero no detalla por sí solo un día específico de depósito para cada beneficiario. El gasto se financiará con el presupuesto institucional de la ONP. La vigencia de la norma termina el 31 de diciembre de 2026.
+El decreto señala **diciembre de 2026** como mes de pago, sin fijar un día. El gasto se financiará con el presupuesto institucional de la ONP. La vigencia de la norma termina el 31 de diciembre de 2026.
 
-En sus considerandos, el Ejecutivo sustenta la medida en la pérdida de capacidad adquisitiva de los pensionistas por las presiones sobre los precios de alimentos asociadas a El Niño. Se trata de la justificación del Gobierno para un apoyo excepcional, no de una reforma del monto ordinario de las pensiones.
-
-Para los pensionistas, la información decisiva es distinguir **el pago único autorizado, las condiciones de acceso y la pensión que seguirán recibiendo después**. La publicación de la norma no significa que el dinero ya haya sido depositado.
+En sus considerandos, el Ejecutivo sustenta la medida en la pérdida de capacidad adquisitiva de los pensionistas por las presiones sobre los precios de alimentos asociadas a El Niño.
 
 **Fuentes:** [DU 018-2026, El Peruano](https://busquedas.elperuano.pe/dispositivo/NL/2575821-2) · [PDF oficial completo](https://busquedas.elperuano.pe/api/archivo/file/2RTqmL074lA8ClHr5agg43/*/2575821-2.PDF) · [El Peruano: condiciones](https://www.elperuano.pe/noticia/309177-gobierno-autoriza-bono-de-200-soles-para-pensionistas-del-decreto-ley-19990-conoce-las-condiciones) · [RPP](https://rpp.pe/politica/gobierno/pensionistas-del-decreto-ley-19990-recibiran-en-diciembre-una-bonificacion-extraordinaria-de-200-soles-noticia-1718329).
 

@@ -56,7 +56,7 @@ El adelanto se sustenta en razones de interés nacional asociadas a la seguridad
 
 El Ejecutivo se ampara en el artículo 96 del reglamento de formación policial. Según el texto reproducido en los considerandos, la regla general vincula el despacho de alférez con la obtención previa del grado de bachiller. De manera excepcional, un decreto supremo sustentado puede autorizar ese despacho antes de obtener el grado académico, por causas de interés nacional.
 
-Por eso, la autorización de egreso debe distinguirse de la culminación de todos los estudios. La norma cita una opinión técnica viable de la División Académica de la Dirección de Educación y Doctrina, pero **no reproduce el detalle de los créditos aprobados y pendientes ni el calendario para completar los cursos restantes**.
+Es decir, egresan sin haber completado todos los estudios. La norma cita una opinión técnica viable de la División Académica de la Dirección de Educación y Doctrina, pero **no reproduce el detalle de los créditos aprobados y pendientes ni el calendario para completar los cursos restantes**.
 
 ![Marco reglamentario sobre graduación excepcional antes del grado académico](/img/uploads/cadetes-22nov-excepcion.jpg "Artículo 96 del reglamento de formación policial, reproducido en los considerandos del DS 010-2026-IN. El Peruano, 22 de noviembre de 2026, página 22. Recorte documental de texto legal de dominio público, sin edición generativa.")
 
@@ -66,7 +66,7 @@ La [Agencia Andina](https://andina.pe/agencia/noticia-estas-son-las-normas-legal
 
 Según los considerandos del decreto, el informe de la Dirección de Educación y Doctrina plantea incorporar nuevos oficiales de armas a unidades operativas encargadas directamente de combatir la criminalidad. El objetivo declarado es fortalecer los servicios de **prevención, intervención e investigación criminal** para proteger la vida, integridad, libertad y patrimonio de la población.
 
-Otro informe, de Recursos Humanos de la PNP, identifica necesidades institucionales y una brecha proyectada de personal en el grado de alférez. Esos son los fundamentos que presenta el Ejecutivo; la autorización publicada no acredita, por sí sola, que ya se haya cubierto esa brecha o mejorado la seguridad.
+Otro informe, de Recursos Humanos de la PNP, identifica necesidades institucionales y una brecha proyectada de personal en el grado de alférez. Esos son los fundamentos que presenta el Ejecutivo.
 
 Los artículos del decreto tampoco detallan un reparto de los 341 futuros egresados por región, comisaría o unidad especializada. Conocer su destino y cómo completarán la formación permitirá evaluar el alcance efectivo de la medida para las comunidades que necesitan servicios policiales.
 

@@ -66,7 +66,7 @@ En su [comunicado del 9 de diciembre](https://x.com/pcmperu/status/2130713975125
 
 El INEI rechazó que su trabajo esté comprometido con otros fines y ratificó su independencia y transparencia, de acuerdo con el [pronunciamiento reproducido por RPP](https://cdn.rpp.pe/politica/gobierno/remocion-en-el-inei-denuncia-de-gaspar-moran-y-respuesta-de-la-pcm-noticia-1722059).
 
-La resolución explica el **fundamento administrativo del relevo**, pero no resuelve la denuncia sobre las cifras de homicidios. El testimonio del exfuncionario y las respuestas institucionales son versiones que deben distinguirse de una constatación de manipulación estadística.
+La resolución explica el **fundamento administrativo del relevo**, pero no resuelve la denuncia sobre las cifras de homicidios.
 
 **Fuentes:** [RPP: entrevista con Morán](https://rpp.pe/peru/actualidad/gaspar-moran-denuncio-vulneracion-a-la-independencia-del-inei-tras-su-destitucion-noticia-1721759) · [Resolución Suprema 322-2026-PCM](https://busquedas.elperuano.pe/dispositivo/EX/2582044-2) · [El Peruano: respuesta de la PCM](https://elperuano.pe/noticia/310668-pcm-reafirma-respeto-a-la-autonomia-tecnica-e-independencia-del-inei) · [RPP: comunicados y controversia institucional](https://cdn.rpp.pe/politica/gobierno/remocion-en-el-inei-denuncia-de-gaspar-moran-y-respuesta-de-la-pcm-noticia-1722059).
 

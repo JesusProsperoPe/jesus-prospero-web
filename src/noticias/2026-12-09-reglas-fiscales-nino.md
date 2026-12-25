@@ -50,7 +50,7 @@ carrusel:
 ---
 La **Cámara de Diputados aprobó este miércoles 9 de diciembre flexibilizar las reglas fiscales para atender los efectos de El Niño 2026-2027**. El dictamen de la proposición legislativa **791-2026-2031-CD**, presentada por el Ejecutivo, recibió **86 votos a favor, 13 en contra y 19 abstenciones**, según el [reporte oficial del Congreso](https://comunicaciones.congreso.gob.pe/noticias/aprueban-dictamen-que-flexibiliza-reglas-fiscales-para-atender-emergencias-por-el-fenomeno-el-nino-2026-2027/), contrastado con [Gestión](https://gestion.pe/economia/deficit-fiscal-propuesta-del-gobierno-de-keiko-fujimori-para-que-llegue-al-1-del-pbi-en-2031-avanza-en-congreso-de-peru-noticia/).
 
-La propuesta amplía temporalmente el margen de déficit y establece un retorno gradual. **El acuerdo de Diputados no equivale todavía a una ley vigente ni a recursos ya ejecutados**: debe continuar el procedimiento legislativo.
+La propuesta amplía temporalmente el margen de déficit y establece un retorno gradual. La Comisión Permanente la aprobó el 22 de diciembre, [según Gestión](https://gestion.pe/peru/politica/comision-permanente-del-congreso-sesiona-este-martes-los-temas-previstos-noticia/).
 
 ## Los límites de déficit propuestos
 

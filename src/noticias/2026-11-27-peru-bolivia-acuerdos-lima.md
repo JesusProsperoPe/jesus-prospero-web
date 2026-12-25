@@ -56,7 +56,7 @@ La [comunicación de Bolivia TV, atribuida a la Unidad de Comunicación Estraté
 
 [Erbol](https://erbol.com.bo/nacional/bolivia-y-per%C3%BA-suscriben-acuerdos-de-desarrollo-y-proyectan-integraci%C3%B3n-bioce%C3%A1nica) reportó cuatro instrumentos principales: un convenio entre los gremios industriales de ambos países, un acuerdo entre servicios portuarios, el plan de acción suscrito por los cancilleres y la declaración presidencial.
 
-El mismo medio señala que buscan dinamizar el intercambio, las inversiones y la conectividad. La firma de instrumentos establece compromisos de cooperación; **no demuestra que las obras previstas estén construidas ni que sus beneficios ya hayan llegado a trabajadores y comunidades**.
+El mismo medio señala que buscan dinamizar el intercambio, las inversiones y la conectividad. **Son compromisos firmados, no obras terminadas.**
 
 ![Rodrigo Paz en un retrato de enero de 2026](/img/uploads/bolivia-27nov-retrato.jpg "Rodrigo Paz, 28 de enero de 2026, durante una reunión en Panamá. Foto: Ricardo Stuckert / PR, Lula Oficial / Wikimedia Commons, CC BY-SA 4.0. Retrato de archivo, sin edición generativa; no corresponde al encuentro de hoy en Lima.")
 
@@ -74,7 +74,7 @@ El [reporte estatal del encuentro](https://www.boliviatv.bo/principal/nota.php?n
 
 [Fujimori presentó la reanudación como una oportunidad para fortalecer la relación bilateral y Paz defendió la integración económica](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-acceso-puertos/). La coincidencia política de los gobernantes acompaña el relanzamiento, pero no sustituye la evaluación de sus efectos sobre el empleo, el comercio y la población fronteriza.
 
-El seguimiento deberá distinguir la firma, la programación y la ejecución: qué institución asume cada tarea, con qué recursos y en qué plazo. En el Titicaca, el criterio será la mejora verificable de la gestión ambiental; en puertos y fronteras, los cambios efectivos en las condiciones de transporte y tránsito. La ceremonia abre una agenda que todavía debe traducirse en resultados.
+ En el Titicaca, el criterio será la mejora verificable de la gestión ambiental; en puertos y fronteras, los cambios efectivos en las condiciones de transporte y tránsito. La ceremonia abre una agenda que todavía debe traducirse en resultados.
 
 **Fuentes:** [Bolivia TV / Unidad de Comunicación Estratégica: acuerdos y prioridades](https://www.boliviatv.bo/principal/nota.php?noticia=37621d956cc8092e8b8d75250536c001) · [EFE: cierre del Gabinete Binacional y anuncios de infraestructura](https://efe.com/mundo/2026-11-27/peru-bolivia-retoman-cooperacion-acceso-puertos/) · [Erbol: instrumentos suscritos](https://erbol.com.bo/nacional/bolivia-y-per%C3%BA-suscriben-acuerdos-de-desarrollo-y-proyectan-integraci%C3%B3n-bioce%C3%A1nica).
 

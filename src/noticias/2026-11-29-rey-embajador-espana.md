@@ -76,7 +76,7 @@ Ese antecedente permite situar el nuevo nombramiento dentro de una trayectoria p
 
 En la misma edición se publicó la [Resolución Suprema 196-2026-RE](https://busquedas.elperuano.pe/dispositivo/NL/2579446-3), que nombra a **Madeleine Osterling Letts embajadora ante el Reino Unido de Gran Bretaña e Irlanda del Norte**. Su fecha de inicio también queda sujeta a una resolución ministerial.
 
-En ambos casos conviene distinguir la decisión política de nombrar representantes de los actos posteriores para asumir el puesto. El seguimiento de las misiones deberá contrastar sus objetivos, gastos y resultados con la representación del interés público peruano.
+ El seguimiento de las misiones deberá contrastar sus objetivos, gastos y resultados con la representación del interés público peruano.
 
 **Fuentes:** [RS 198-2026-RE: nombramiento de Rey](https://busquedas.elperuano.pe/dispositivo/NL/2579446-5/) · [RS 196-2026-RE: nombramiento de Osterling](https://busquedas.elperuano.pe/dispositivo/NL/2579446-3) · [El Peruano: ambos nombramientos](https://elperuano.pe/noticia/309890-rafael-rey-y-madeleine-osterling-son-los-nuevos-embajadores-en-espana-y-reino-unido-respectivamente) · [Perú21: designación](https://peru21.pe/politica/rafael-rey-es-nombrado-embajador-del-peru-en-espana-por-el-gobierno-de-keiko-fujimori/) · [Perú21: explicación de la renuncia en septiembre](https://m.peru21.pe/politica/rafael-rey-explica-por-que-renuncio-al-mtc-me-voy-para-evitar-estar-mal/) · [RPP: antecedente de la fórmula electoral de 2011](https://rpp.pe/politica/actualidad/rey-y-yoshiyama-integran-plancha-presidencial-de-keiko-fujimori-noticia-316934).
 
