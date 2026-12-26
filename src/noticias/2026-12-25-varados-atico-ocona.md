@@ -3,7 +3,7 @@ title: "Varados en Navidad entre Atico y Ocoña: en agosto Keiko Fujimori habló
 titulo_seo: "Panamericana Sur, Atico–Ocoña: varados en Navidad, la vía alterna y los 43 helicópteros que anunció Belaunde"
 temas: ["Arequipa", "Keiko Fujimori", "Rafael Belaunde", "Fenómeno El Niño", "Huaicos", "Ministerio de Defensa"]
 date: 2026-12-25T18:29:00-05:00
-actualizado: 2026-12-26T09:40:00-05:00
+actualizado: 2026-12-26T09:15:00-05:00
 resumen: "Cientos de personas pasaron la Nochebuena atrapadas en la Panamericana Sur. En agosto, en ese mismo tramo, Keiko Fujimori habló de una segunda vía para que no volviera a suceder. Esto dicen las grabaciones y los decretos."
 imagen: /img/uploads/varados-25dic-panamericana-atico-ocona.jpg
 imagen_texto: "La Panamericana Sur entre Atico y Ocoña, trazada en la ladera, entre el cerro y el mar. Foto de archivo de noviembre de 2011."
@@ -56,7 +56,7 @@ carrusel:
 
 **Cientos de personas pasaron la Nochebuena atrapadas en la Panamericana Sur, entre Atico y Ocoña, en Arequipa. Cuatro meses antes, en ese mismo tramo y con gente varada, Keiko Fujimori dijo que había que habilitar otra vía para «que esto no nos vuelva a suceder». Su ministro de Defensa anunció 43 helicópteros. Volvió a suceder.**
 
-*Noticia en curso. Actualizada el sábado 26 de diciembre a las 9:40 de la mañana.*
+*Noticia en curso. Actualizada el sábado 26 de diciembre a las 9:15 de la mañana.*
 
 ## Lo último: 29 pasajeros salieron por mar y el helicóptero no pudo volar
 
