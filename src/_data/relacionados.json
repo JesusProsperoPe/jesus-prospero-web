@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "y-los-43-helicopteros-keiko-varados-en-navidad": ["2026-12-25-varados-atico-ocona"],
     "sacaron-al-que-defendia-tu-comida": ["2026-12-25-glifosato-senasa-suspension"],
     "su-exempresa-contamino-y-lo-paga-el-estado": ["2026-12-25-plan-metales-pesados-2031"],
     "veneno-minero-a-5-metros-del-rimac": ["2026-12-25-plan-metales-pesados-2031"],
