@@ -3,6 +3,7 @@ title: "Varados en Navidad entre Atico y Ocoña: en agosto Keiko Fujimori habló
 titulo_seo: "Panamericana Sur, Atico–Ocoña: varados en Navidad, la vía alterna y los 43 helicópteros que anunció Belaunde"
 temas: ["Arequipa", "Keiko Fujimori", "Rafael Belaunde", "Fenómeno El Niño", "Huaicos", "Ministerio de Defensa"]
 date: 2026-12-25T18:29:00-05:00
+actualizado: 2026-12-26T09:40:00-05:00
 resumen: "Cientos de personas pasaron la Nochebuena atrapadas en la Panamericana Sur. En agosto, en ese mismo tramo, Keiko Fujimori habló de una segunda vía para que no volviera a suceder. Esto dicen las grabaciones y los decretos."
 imagen: /img/uploads/varados-25dic-panamericana-atico-ocona.jpg
 imagen_texto: "La Panamericana Sur entre Atico y Ocoña, trazada en la ladera, entre el cerro y el mar. Foto de archivo de noviembre de 2011."
@@ -55,7 +56,15 @@ carrusel:
 
 **Cientos de personas pasaron la Nochebuena atrapadas en la Panamericana Sur, entre Atico y Ocoña, en Arequipa. Cuatro meses antes, en ese mismo tramo y con gente varada, Keiko Fujimori dijo que había que habilitar otra vía para «que esto no nos vuelva a suceder». Su ministro de Defensa anunció 43 helicópteros. Volvió a suceder.**
 
-*Noticia en curso. Información revisada hasta las 6:30 de la tarde del viernes 25 de diciembre. A esa hora no encontramos confirmación de que el puente aéreo hubiera trasladado pasajeros.*
+*Noticia en curso. Actualizada el sábado 26 de diciembre a las 9:40 de la mañana.*
+
+## Lo último: 29 pasajeros salieron por mar y el helicóptero no pudo volar
+
+Veintinueve pasajeros salieron en barco la noche de Navidad. El B.A.P. Río Piura, de la Marina, partió de La Planchada a las 8:35 y llegó después de la medianoche cerca de Quilca, en Camaná. La gente bajó a tierra en botes. [Lo informó Andina](https://andina.pe/agencia/noticia-mindef-activan-puente-maritimo-para-trasladar-afectados-derrumbes-arequipa-1105130.aspx), la agencia del Estado, este sábado a las 8:04 de la mañana.
+
+La misma nota habla de un solo helicóptero, un Mi-17 llevado desde Puerto Maldonado. No había podido volar por el mal tiempo. El viernes, el ministro de Defensa había anunciado dos.
+
+En la carretera, Provías habilitó un carril en La Planchada para los vehículos varados que van de Lima a Arequipa. Pero Quebrada Honda seguía cerrada por los huaicos, y el puente Ocoña iba a estar cerrado toda la noche en ese mismo sentido, de norte a sur, según [el último reporte que encontramos](https://elcomercio.pe/lima/sucesos/arequipa-mtc-habilita-un-carril-en-la-planchada-pero-persiste-el-cierre-en-quebrada-honda-y-el-puente-ocona-ultimas-noticia/), publicado el viernes a las 11 de la noche.
 
 ## Qué se vivió en la carretera
 
@@ -119,7 +128,7 @@ El decreto reconoce que la capacidad de respuesta de Arequipa estaba «sobrepasa
 | 1 y 2 de diciembre | [Nuevos derrumbes](https://elquipu.org.pe/la-planchada-suma-otro-derrumbe-mtc-acelera-limpieza-y-promete-ruta-alterna-para-diciembre/). Transportes ofrece la vía alterna para fin de mes |
 | 23 de diciembre | Las lluvias activan las quebradas y se corta el paso |
 | 24 de diciembre | Se abre un carril a las 11:30 de la mañana. Entre la noche y la madrugada hay [hasta 35 derrumbes](https://youtu.be/Fo4RHNL_cBw?t=409) y [media pista colapsa en dos puntos](https://larepublica.pe/sociedad/2026/12/25/panamericana-sur-enorme-forado-deja-varados-a-pasajeros-y-denuncian-cobros-de-hasta-s400-por-trasbordos-1506275), entre La Planchada y Ocoña |
-| 25 de diciembre | Defensa anuncia dos helicópteros, patrulleras y camiones |
+| 25 de diciembre | Defensa anuncia dos helicópteros, patrulleras y camiones. De noche, 29 pasajeros salen por mar; el helicóptero no vuela por el mal tiempo |
 
 ## Qué responde el Gobierno
 
@@ -129,6 +138,6 @@ Pero Benavente, de Provías, admitió que la vía alterna se arregló con «un p
 
 **Lee también:** [Indeci podrá entregar ayuda directa en los primeros 15 días de una emergencia](/n/indeci-ayuda-directa-15-dias).
 
-**Fuentes:** [DS 118-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2546521-1) y [DS 149-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4), El Peruano · entrevistas completas a Rafael Belaunde en [RPP](https://youtu.be/GwLXx3yof90), [Exitosa](https://youtu.be/AUNm5CeFuQY) y [Canal N](https://x.com/canalN_/status/2136535972300931558) · [visita de Keiko Fujimori, TV Perú](https://youtu.be/tkQSNE1Vr4w) · [Ricardo Benavente, Exitosa](https://youtu.be/VFl9gg1KIbQ) · [Angello Tangherlini, Latina](https://youtu.be/Fo4RHNL_cBw) · [Julio Mercado, RPP](https://youtu.be/ra-DX0ZLGMM) · [Correo](https://diariocorreo.pe/edicion/arequipa/panamericana-sur-puente-aereo-no-se-activara-hoy-y-cientos-de-pasajeros-siguen-varados-noticia/) · [La República](https://larepublica.pe/sociedad/2026/12/25/panamericana-sur-enorme-forado-deja-varados-a-pasajeros-y-denuncian-cobros-de-hasta-s400-por-trasbordos-1506275) · [Gestión](https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/).
+**Fuentes:** [DS 118-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2546521-1) y [DS 149-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4), El Peruano · entrevistas completas a Rafael Belaunde en [RPP](https://youtu.be/GwLXx3yof90), [Exitosa](https://youtu.be/AUNm5CeFuQY) y [Canal N](https://x.com/canalN_/status/2136535972300931558) · [visita de Keiko Fujimori, TV Perú](https://youtu.be/tkQSNE1Vr4w) · [Ricardo Benavente, Exitosa](https://youtu.be/VFl9gg1KIbQ) · [Angello Tangherlini, Latina](https://youtu.be/Fo4RHNL_cBw) · [Julio Mercado, RPP](https://youtu.be/ra-DX0ZLGMM) · [Correo](https://diariocorreo.pe/edicion/arequipa/panamericana-sur-puente-aereo-no-se-activara-hoy-y-cientos-de-pasajeros-siguen-varados-noticia/) · [Andina](https://andina.pe/agencia/noticia-mindef-activan-puente-maritimo-para-trasladar-afectados-derrumbes-arequipa-1105130.aspx) · [El Comercio](https://elcomercio.pe/lima/sucesos/arequipa-mtc-habilita-un-carril-en-la-planchada-pero-persiste-el-cierre-en-quebrada-honda-y-el-puente-ocona-ultimas-noticia/) · [La República](https://larepublica.pe/sociedad/2026/12/25/panamericana-sur-enorme-forado-deja-varados-a-pasajeros-y-denuncian-cobros-de-hasta-s400-por-trasbordos-1506275) · [Gestión](https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/).
 
 **Imagen de portada:** [Panamericana Sur entre Atico y Ocoña, 2011](https://commons.wikimedia.org/wiki/File:Oco%C3%B1a,_R%C3%A9gion_d%27Arequipa,_P%C3%A9rou_(6).jpg), de Pierre André Leclercq, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. No muestra los huaicos de este año.

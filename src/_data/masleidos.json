@@ -1,7 +1,11 @@
 {
-  "_nota": "Notas más leídas por lectores del Perú en los últimos 30 días (Cloudflare, sin robots). La actualiza el gerente de monetización en cada revisión.",
-  "actualizado": "2026-12-23",
+  "_nota": "Notas más leídas por lectores del Perú en los últimos 7 días, completadas con las de 30 (Cloudflare, sin robots). La actualiza el gerente de monetización en cada revisión.",
+  "actualizado": "2026-12-26",
   "rutas": [
+    "/noticias/2026-12-26-tesis-moyano-citas-falsas/",
+    "/noticias/2026-12-25-varados-atico-ocona/",
+    "/noticias/2026-12-25-glifosato-senasa-suspension/",
+    "/noticias/2026-12-25-agua-mineras-tarifa-2027/",
     "/noticias/2026-11-12-audios-cerimedo-todas-las-actas-onpe/",
     "/noticias/2026-11-07-acuerdo-agua-israel-jerusalen-ana-mashav/",
     "/noticias/2026-11-25-keiko-xi-flota-china-pota/",

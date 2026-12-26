@@ -113,6 +113,7 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addCollection("portada", (api) =>
     api.getFilteredByTag("noticia").filter(vigente).sort((a, b) => b.date - a.date)
   );
+  const destinoCorto = new Map();
   // Enlaces cortos jesusprospero.pe/n/<código>: dos notas, viñetas o trolletines no pueden compartir código
   eleventyConfig.addCollection("cortos", (api) => {
     const vistos = new Map();
@@ -120,8 +121,18 @@ module.exports = function (eleventyConfig) {
       const c = n.data.enlaceCorto;
       if (vistos.has(c)) throw new Error(`El enlace corto "${c}" se repite en ${vistos.get(c)} y ${n.url}`);
       vistos.set(c, n.url);
+      destinoCorto.set(c, n.url);
     }
     return [...vistos].map(([codigo, url]) => ({ codigo, url }));
+  });
+  // Dentro de la web, los enlaces /n/<código> van directo a la nota: sin redirección para el lector ni para
+  // Google, y sin contarse como aperturas desde redes. Si el código no existe, la compilación falla.
+  eleventyConfig.addTransform("enlaces-directos", function (html) {
+    if (!String(this.page.outputPath || "").endsWith(".html")) return html;
+    return html.replace(/href="(?:https:\/\/jesusprospero\.pe)?\/n\/([a-z0-9-]+)\/?(?:\?de=[a-z]+)?(#[^"]*)?"/g, (todo, codigo, ancla) => {
+      if (!destinoCorto.has(codigo)) throw new Error(`Enlace corto sin nota: /n/${codigo} en ${this.page.inputPath}`);
+      return `href="${destinoCorto.get(codigo)}${ancla || ""}"`;
+    });
   });
   // Páginas por tema (/temas/<tema>/): solo los temas con 5 o más publicaciones vigentes
   // y una introducción escrita en _data/introTemas.json ({ "slug": "texto" }), para no crear páginas casi vacías. Los nombres repetidos de un mismo tema se juntan aquí.

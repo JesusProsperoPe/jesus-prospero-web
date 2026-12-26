@@ -45,7 +45,7 @@ layout: base.njk
         <h2>Esta nota es exclusiva para suscriptores</h2>
         <p>Suscríbete desde {{ (aportes.planes | first).monto | solesCorto }} al mes y lee completas todas las notas exclusivas. Lo cancelas cuando quieras.</p>
         <a class="boton" href="/suscribete/" id="muro-suscribir">Suscribirme</a>
-        <p class="muro-ingreso" id="muro-ingreso">¿Ya eres suscriptor? <a href="/ingresar/?volver={{ page.url | urlencode }}">Inicia sesión</a></p>
+        <p class="muro-ingreso" id="muro-ingreso">¿Ya eres suscriptor? <a rel="nofollow" href="/ingresar/?volver={{ page.url | urlencode }}">Inicia sesión</a></p>
       </div>
       {% else %}
       {{ content | safe }}
@@ -78,7 +78,7 @@ layout: base.njk
       <p class="comentarios-vacio" id="comentarios-vacio" hidden>Todavía no hay comentarios. Sé el primero.</p>
       <div class="comentarios-ingresa" id="comentarios-ingresa">
         <p>Inicia sesión o crea tu cuenta gratis para comentar.</p>
-        <a class="boton boton-secundario" href="/ingresar/?motivo=comentar&amp;volver={{ page.url | urlencode }}">Ingresar para comentar</a>
+        <a class="boton boton-secundario" rel="nofollow" href="/ingresar/?motivo=comentar&amp;volver={{ page.url | urlencode }}">Ingresar para comentar</a>
       </div>
       <form class="comentarios-form" id="comentarios-form" hidden novalidate>
         <label for="comentario-texto">Comenta como <strong id="comentario-nombre"></strong></label>
