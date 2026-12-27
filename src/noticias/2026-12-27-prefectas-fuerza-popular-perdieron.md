@@ -117,7 +117,7 @@ El 28 de julio, en su [primer mensaje al país](https://www.youtube.com/watch?v=
 
 La ley permite designar a personas de confianza, y no tenemos pruebas de que alguno de los cuatro incumpla los requisitos. Lo que falta explicar es otra cosa:
 
-- ¿Qué méritos pesaron para elegir a tres candidatas que acababan de perder?
+- ¿Qué méritos pesaron para elegir a tres candidatas que perdieron este año?
 - ¿Fuerza Popular todavía quiere eliminar a los prefectos, como en 2022? Si es así, ¿por qué Keiko Fujimori nombra a sus candidatas en ese cargo?
 - ¿De qué tema se encargará Esposito en la embajada?
 

@@ -1,6 +1,6 @@
 ## Perdieron en las urnas y entraron a dedo
 
-La gente ya había votado. Violeta Fanzo no llegó al Senado, Mary Vilca no llegó a la Cámara de Diputados y Laly Lazo no llegó a regidora de Coronel Portillo, en Ucayali. Las tres postularon con Fuerza Popular. El 23 de diciembre, Keiko Fujimori firmó sus nombramientos y las convirtió en prefectas.
+La gente ya había votado. Violeta Fanzo no llegó al Senado, Mary Vilca no llegó a la Cámara de Diputados y Laly Lazo no llegó a regidora de Coronel Portillo, en Ucayali. Las tres postularon con Fuerza Popular. El 23 de diciembre, Keiko Fujimori firmó sus nombramientos. Fanzo es ahora prefecta de Lambayeque; Vilca, de La Libertad, y Lazo, de Ucayali.
 
 Un prefecto representa al gobierno en su región, supervisa a los subprefectos e informa sobre los conflictos sociales. Es un cargo de confianza, sin concurso. Las resoluciones de las tres no mencionan que fueron candidatas ni explican por qué las eligieron.
 
@@ -8,13 +8,15 @@ Un prefecto representa al gobierno en su región, supervisa a los subprefectos e
 
 Cuando gobernaba Pedro Castillo, el partido de Keiko quería eliminar a los prefectos. Su proyecto decía que costaban unos 67 millones de soles al año y que «no se ha identificado un logro objetivo» de su trabajo.
 
-La autora, Nilza Chacón, contó en Exitosa cómo se repartían: «Me has hecho la campaña política y ahora tú vas a ir a representarme». Hoy es senadora de Fuerza Popular.
+La autora, Nilza Chacón, criticaba así esos nombramientos en Exitosa: «Me has hecho la campaña política y ahora tú vas a ir a representarme». Hoy es senadora de Fuerza Popular.
 
 Una comisión del Congreso aprobó la propuesta por diez votos contra seis, y uno de los votos a favor fue el de Alejandro Aguinaga. El proyecto nunca llegó a ser ley. Este año, Aguinaga ganó el único escaño del Senado por Lambayeque. Su compañera de lista, Violeta Fanzo, lo perdió y hoy ocupa el cargo que él quería eliminar.
 
-## Tres pasos con la misma fecha
+## Otro que perdió, a la embajada en España
 
-El caso de Sandro Esposito tiene un detalle que no entró en el video. El trámite para designarlo agregado en la embajada en España empezó el 12 de diciembre, con una hoja del despacho del canciller Carlos Espá. El informe de Recursos Humanos, la opinión de presupuesto y la firma de Espá tienen la misma fecha, el 24 de diciembre.
+Sandro Esposito perdió tres elecciones con Fuerza Popular, dos de ellas este año. Ahora será agregado en la embajada del Perú en España, también un cargo de confianza. Según El Comercio, integró el equipo de Keiko Fujimori que recibió el Ministerio de Relaciones Exteriores en el cambio de gobierno.
+
+Hay un detalle que no entró en el video. El trámite empezó el 12 de diciembre, con una hoja del despacho del canciller Carlos Espá. El informe de Recursos Humanos, la opinión de presupuesto y la firma de Espá tienen la misma fecha, el 24 de diciembre.
 
 La resolución no dice de qué tema se encargará. Tampoco cuándo empieza, porque eso se fijará en otra norma.
 
@@ -22,14 +24,14 @@ La resolución no dice de qué tema se encargará. Tampoco cuándo empieza, porq
 
 Hasta el 17 de octubre, el gobierno ya había nombrado prefectos o subprefectos a por lo menos 22 afiliados de Fuerza Popular, según El Comercio. Cuatro de ellos habían sido candidatos al Congreso este año.
 
-El 28 de julio, Keiko Fujimori prometió que la carrera pública volvería «a reconocer el mérito». Todavía no explica qué mérito vio en tres candidatas que acababan de perder.
+El 28 de julio, Keiko Fujimori prometió que la carrera pública volvería «a reconocer el mérito». Las resoluciones que firmó no explican qué mérito vio en tres candidatas que perdieron este año.
 
 ## Precisiones sobre el video
 
 - **Quién firmó cada nombramiento.** Keiko Fujimori y su ministro del Interior, César Astudillo, firmaron los de las tres prefectas. El de Esposito lo firmó el canciller de su gobierno.
-- **Los otros prefectos.** Ese día se firmaron once designaciones. En las listas del partido que revisamos encontramos a tres. Los otros ocho no figuran, aunque una de esas listas tiene puestos sin nombre.
-- **El proyecto de 2022.** Lo presentaron congresistas de Fuerza Popular. Keiko Fujimori no estaba en el Congreso y no lo firmó.
-- **El aporte de Esposito.** Fueron 45 mil soles a Fuerza Popular en 2014, según El Comercio. Ese dato no prueba que el puesto sea una retribución.
+- **Los otros prefectos.** Ese día se firmaron once designaciones. Buscamos los once nombres en dos listas de Fuerza Popular y encontramos a tres. A los otros ocho no los encontramos, pero una de las listas está incompleta. Por eso no podemos descartar que alguno también haya postulado o tenga otro vínculo con el partido.
+- **El proyecto de 2022.** No lleva la firma de Keiko Fujimori, que no era congresista. Lo presentaron los congresistas de su partido.
+- **El aporte de Esposito.** Fueron 45 mil soles a Fuerza Popular en 2014, según El Comercio. No prueba que le hayan dado el puesto a cambio de ese dinero. La resolución que lo designa no menciona el aporte ni que fue candidato del partido.
 
 Los documentos y todos los enlaces están en [la nota de investigación](/noticias/2026-12-27-prefectas-fuerza-popular-perdieron/).
 
