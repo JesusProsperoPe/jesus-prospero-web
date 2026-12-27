@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "carreteras-cerradas-revisa-tu-ruta-antes-de-viajar": ["2026-12-27-carreteras-cerradas-derechos-pasajero"],
     "keiko-prometio-500-mil-pensiones-mas-y-puso-cero": ["2026-12-26-pension-65-cupos-2027"],
     "te-cobraran-mas-por-salir-de-lima-y-a-otros-les-buscan-rebaja": ["2026-12-26-tarifa-aeropuerto-jorge-chavez"],
     "keiko-ascendio-al-jefe-de-las-armas-perdidas": ["2026-12-26-armas-policia-ascenso-jefe"],
