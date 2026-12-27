@@ -3,7 +3,7 @@ title: "Varados en Navidad entre Atico y Ocoña: en agosto Keiko Fujimori habló
 titulo_seo: "Panamericana Sur, Atico–Ocoña: varados en Navidad, la vía alterna y los 43 helicópteros que anunció Belaunde"
 temas: ["Arequipa", "Keiko Fujimori", "Rafael Belaunde", "Fenómeno El Niño", "Huaicos", "Ministerio de Defensa"]
 date: 2026-12-25T18:29:00-05:00
-actualizado: 2026-12-26T09:15:00-05:00
+actualizado: 2026-12-27T09:20:00-05:00
 resumen: "Cientos de personas pasaron la Nochebuena atrapadas en la Panamericana Sur. En agosto, en ese mismo tramo, Keiko Fujimori habló de una segunda vía para que no volviera a suceder. Esto dicen las grabaciones y los decretos."
 imagen: /img/uploads/varados-25dic-panamericana-atico-ocona.jpg
 imagen_texto: "La Panamericana Sur entre Atico y Ocoña, trazada en la ladera, entre el cerro y el mar. Foto de archivo de noviembre de 2011."
@@ -56,15 +56,19 @@ carrusel:
 
 **Cientos de personas pasaron la Nochebuena atrapadas en la Panamericana Sur, entre Atico y Ocoña, en Arequipa. Cuatro meses antes, en ese mismo tramo y con gente varada, Keiko Fujimori dijo que había que habilitar otra vía para «que esto no nos vuelva a suceder». Su ministro de Defensa anunció 43 helicópteros. Volvió a suceder.**
 
-*Noticia en curso. Actualizada el sábado 26 de diciembre a las 9:15 de la mañana.*
+*Noticia en curso. Actualizada el domingo 27 de diciembre a las 9:20 de la mañana.*
 
-## Lo último: 29 pasajeros salieron por mar y el helicóptero no pudo volar
+## Lo último: salieron 163 personas el sábado y la vía sigue cortada
 
-Veintinueve pasajeros salieron en barco la noche de Navidad. El B.A.P. Río Piura, de la Marina, partió de La Planchada a las 8:35 y llegó después de la medianoche cerca de Quilca, en Camaná. La gente bajó a tierra en botes. [Lo informó Andina](https://andina.pe/agencia/noticia-mindef-activan-puente-maritimo-para-trasladar-afectados-derrumbes-arequipa-1105130.aspx), la agencia del Estado, este sábado a las 8:04 de la mañana.
+El sábado 26 salieron 163 personas: 81 en helicóptero y 82 en la patrullera Río Piura, de la Marina, según el Ministerio de Defensa, [citado por la agencia EFE](https://www.elheraldo.co/mundo/2026/12/26/rescatan-a-163-viajeros-atrapados-por-derrumbes-en-la-panamericana-sur-de-peru/). La noche del viernes ya habían salido otras 29 por mar. El mal tiempo volvió a frenar los vuelos y el helicóptero quedó en Ocoña. El Gobierno no da una sola cifra de los que salieron por aire: Defensa informó 81 personas y Transportes, [62](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/).
 
-La misma nota habla de un solo helicóptero, un Mi-17 llevado desde Puerto Maldonado. No había podido volar por el mal tiempo. El viernes, el ministro de Defensa había anunciado dos.
+Todavía queda mucha gente por sacar. El sábado por la mañana, antes de conocerse ese balance, el ministro Rafael Belaunde calculó en [RPP](https://rpp.pe/politica/gobierno/arequipa-gobierno-pone-en-marcha-puente-maritimo-en-tramo-atico-ocona-para-evacuar-a-pasajeros-varados-noticia-1724451) que unas 700 personas esperaban en La Planchada. No encontramos un conteo oficial de cuántas quedan. Otro buque, el B.A.P. Paita, con capacidad para 1.500 pasajeros, debía llegar a Atico este domingo, [según Andina](https://andina.pe/agencia/noticia-bap-paita-se-dirige-a-arequipa-para-ampliar-traslado-personas-varadas-1105192.aspx).
 
-En la carretera, Provías habilitó un carril en La Planchada para los vehículos varados que van de Lima a Arequipa. Pero Quebrada Honda seguía cerrada por los huaicos, y el puente Ocoña iba a estar cerrado toda la noche en ese mismo sentido, de norte a sur, según [el último reporte que encontramos](https://elcomercio.pe/lima/sucesos/arequipa-mtc-habilita-un-carril-en-la-planchada-pero-persiste-el-cierre-en-quebrada-honda-y-el-puente-ocona-ultimas-noticia/), publicado el viernes a las 11 de la noche.
+El lugar más difícil es Quebrada Honda. «Tenemos que llegar hasta ahí y evacuar a esa gente», dijo Belaunde.
+
+Cuatro tramos de la Panamericana Sur seguían bloqueados. Solo entre los kilómetros 722 y 742 había 64 buses detenidos, según datos de la Policía de Carreteras y Provías que [publicó Revelación](https://revelacion.pe/regional/1-arequipa/2026/12/27/mas-de-160-pasajeros-evacuados-mientras-huaicos-mantienen-bloqueada-panamericana-sur-148721) este domingo de madrugada.
+
+El Ministerio de Transportes [anunció](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/) dos medidas: un puente modular, que ya va en camino pero no tiene fecha de instalación, y la apertura de la vía alterna, prevista para este lunes 28, para vehículos livianos, combis y coasters. Los buses interprovinciales no están en esa lista.
 
 ## Qué se vivió en la carretera
 
@@ -88,7 +92,7 @@ En Nochebuena, el ingeniero Ricardo Benavente, de Provías Nacional, [explicó e
 
 Provías conocía el riesgo. El 27 de agosto, su jefe en Arequipa, Saúl Untama, [ya había advertido](https://encuentro.pe/actualidad/panamericana-sur-es-viable-una-ruta-alterna-en-el-tramo-atico-ocona/) que la antigua Panamericana, en este tramo, solo serviría para vehículos ligeros y que las lluvias podían restringir el paso.
 
-El Gobierno ni siquiera cuenta lo mismo sobre la obra. Benavente dijo que estaba «finalizada a nivel de mantenimiento». Al día siguiente, el ministro de Defensa, Rafael Belaunde, dijo en [Canal N](https://x.com/canalN_/status/2136535972300931558) que «el 28 debería haber culminado».
+El Gobierno ni siquiera cuenta lo mismo sobre la obra. Benavente dijo que estaba «finalizada a nivel de mantenimiento». Al día siguiente, el ministro de Defensa, Rafael Belaunde, dijo en [Canal N](https://x.com/canalN_/status/2136535972300931558) que «el 28 debería haber culminado». El sábado, el ministro de Transportes, Angello Tangherlini, también habló del 28: la vía [«debería ser puesta en operación este lunes 28»](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/).
 
 ## De 43 helicópteros a 30
 
@@ -129,15 +133,16 @@ El decreto reconoce que la capacidad de respuesta de Arequipa estaba «sobrepasa
 | 23 de diciembre | Las lluvias activan las quebradas y se corta el paso |
 | 24 de diciembre | Se abre un carril a las 11:30 de la mañana. Entre la noche y la madrugada hay [hasta 35 derrumbes](https://youtu.be/Fo4RHNL_cBw?t=409) y [media pista colapsa en dos puntos](https://larepublica.pe/sociedad/2026/12/25/panamericana-sur-enorme-forado-deja-varados-a-pasajeros-y-denuncian-cobros-de-hasta-s400-por-trasbordos-1506275), entre La Planchada y Ocoña |
 | 25 de diciembre | Defensa anuncia dos helicópteros, patrulleras y camiones. De noche, 29 pasajeros salen por mar; el helicóptero no vuela por el mal tiempo |
+| 26 de diciembre | Por la mañana, Defensa calcula que unas 700 personas esperan en La Planchada. Durante el día salen 163: 81 por aire y 82 por mar |
 
 ## Qué responde el Gobierno
 
-El ministro de Transportes, Angello Tangherlini, dijo que había maquinaria fija en La Planchada desde setiembre y [llamó a lo ocurrido](https://youtu.be/Fo4RHNL_cBw?t=570) un «evento extraordinario», con derrumbes «imprevistos».
+El ministro Tangherlini dijo que había maquinaria fija en La Planchada desde setiembre y [llamó a lo ocurrido](https://youtu.be/Fo4RHNL_cBw?t=570) un «evento extraordinario», con derrumbes «imprevistos».
 
 Pero Benavente, de Provías, admitió que la vía alterna se arregló con «un presupuesto rápido» porque [ya se sabía](https://youtu.be/VFl9gg1KIbQ?t=294) que llegaba El Niño y por el derrumbe de agosto. Y el ministro de Defensa lo había dicho cuatro meses antes: «Ahora viene El Niño y esto va a ser [una situación casi cotidiana](https://youtu.be/GwLXx3yof90?t=390)».
 
-**Lee también:** [Indeci podrá entregar ayuda directa en los primeros 15 días de una emergencia](/n/indeci-ayuda-directa-15-dias).
+**Lee también:** [San Gabán: ya son 74 los fallecidos por el huaico](/n/huaico-san-gaban) y [Indeci podrá entregar ayuda directa en los primeros 15 días de una emergencia](/n/indeci-ayuda-directa-15-dias).
 
-**Fuentes:** [DS 118-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2546521-1) y [DS 149-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4), El Peruano · entrevistas completas a Rafael Belaunde en [RPP](https://youtu.be/GwLXx3yof90), [Exitosa](https://youtu.be/AUNm5CeFuQY) y [Canal N](https://x.com/canalN_/status/2136535972300931558) · [visita de Keiko Fujimori, TV Perú](https://youtu.be/tkQSNE1Vr4w) · [Ricardo Benavente, Exitosa](https://youtu.be/VFl9gg1KIbQ) · [Angello Tangherlini, Latina](https://youtu.be/Fo4RHNL_cBw) · [Julio Mercado, RPP](https://youtu.be/ra-DX0ZLGMM) · [Correo](https://diariocorreo.pe/edicion/arequipa/panamericana-sur-puente-aereo-no-se-activara-hoy-y-cientos-de-pasajeros-siguen-varados-noticia/) · [Andina](https://andina.pe/agencia/noticia-mindef-activan-puente-maritimo-para-trasladar-afectados-derrumbes-arequipa-1105130.aspx) · [El Comercio](https://elcomercio.pe/lima/sucesos/arequipa-mtc-habilita-un-carril-en-la-planchada-pero-persiste-el-cierre-en-quebrada-honda-y-el-puente-ocona-ultimas-noticia/) · [La República](https://larepublica.pe/sociedad/2026/12/25/panamericana-sur-enorme-forado-deja-varados-a-pasajeros-y-denuncian-cobros-de-hasta-s400-por-trasbordos-1506275) · [Gestión](https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/).
+**Fuentes:** [DS 118-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2546521-1) y [DS 149-2026-PCM](https://busquedas.elperuano.pe/dispositivo/NL/2571017-4), El Peruano · entrevistas completas a Rafael Belaunde en [RPP](https://youtu.be/GwLXx3yof90), [Exitosa](https://youtu.be/AUNm5CeFuQY) y [Canal N](https://x.com/canalN_/status/2136535972300931558) · [visita de Keiko Fujimori, TV Perú](https://youtu.be/tkQSNE1Vr4w) · [Ricardo Benavente, Exitosa](https://youtu.be/VFl9gg1KIbQ) · [Angello Tangherlini, Latina](https://youtu.be/Fo4RHNL_cBw) · [Julio Mercado, RPP](https://youtu.be/ra-DX0ZLGMM) · [Correo](https://diariocorreo.pe/edicion/arequipa/panamericana-sur-puente-aereo-no-se-activara-hoy-y-cientos-de-pasajeros-siguen-varados-noticia/) · [Andina](https://andina.pe/agencia/noticia-mindef-activan-puente-maritimo-para-trasladar-afectados-derrumbes-arequipa-1105130.aspx) · [EFE](https://www.elheraldo.co/mundo/2026/12/26/rescatan-a-163-viajeros-atrapados-por-derrumbes-en-la-panamericana-sur-de-peru/) · [Infobae](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/) · [Revelación](https://revelacion.pe/regional/1-arequipa/2026/12/27/mas-de-160-pasajeros-evacuados-mientras-huaicos-mantienen-bloqueada-panamericana-sur-148721) · [La República](https://larepublica.pe/sociedad/2026/12/25/panamericana-sur-enorme-forado-deja-varados-a-pasajeros-y-denuncian-cobros-de-hasta-s400-por-trasbordos-1506275) · [Gestión](https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/).
 
 **Imagen de portada:** [Panamericana Sur entre Atico y Ocoña, 2011](https://commons.wikimedia.org/wiki/File:Oco%C3%B1a,_R%C3%A9gion_d%27Arequipa,_P%C3%A9rou_(6).jpg), de Pierre André Leclercq, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), recortada. No muestra los huaicos de este año.

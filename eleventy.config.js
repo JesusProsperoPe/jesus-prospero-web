@@ -281,6 +281,20 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addFilter("limite", (lista, n) => (lista || []).slice(0, n));
   eleventyConfig.addFilter("desde", (lista, n) => (lista || []).slice(n));
   eleventyConfig.addFilter("otras", (lista, url, n) => (lista || []).filter((x) => x.url !== url).slice(0, n));
+  // "Sigue leyendo": primero las notas que comparten temas con la actual, y pesa más el tema menos común
+  // (compartir "San Gabán" dice más que compartir "Keiko Fujimori"). Si faltan, se completa con las más nuevas.
+  eleventyConfig.addFilter("mismoTema", (lista, temas, url, n) => {
+    const de = (x) => [...new Set((x || []).map((t) => eleventyConfig.getFilter("slugify")(temaDe(t))))];
+    const todas = (lista || []).map((x) => ({ x, t: de(x.data.temas) }));
+    const cuantas = {};
+    for (const { t } of todas) for (const s of t) cuantas[s] = (cuantas[s] || 0) + 1;
+    const mias = new Set(de(temas));
+    const suyas = todas.filter(({ x }) => x.url !== url)
+      .map(({ x, t }) => ({ x, peso: t.filter((s) => mias.has(s)).reduce((p, s) => p + Math.log(todas.length / cuantas[s]), 0) }))
+      .filter((r) => r.peso >= 3)
+      .sort((a, b) => b.peso - a.peso || b.x.date - a.x.date).map((r) => r.x);
+    return [...new Set([...suyas, ...(lista || []).filter((x) => x.url !== url)])].slice(0, n);
+  });
   eleventyConfig.addFilter("soles", (monto) => "S/ " + Number(monto).toFixed(2));
   // "S/1", "S/5", "S/0.50": para textos y botones de aporte
   eleventyConfig.addFilter("solesCorto", (monto) => {

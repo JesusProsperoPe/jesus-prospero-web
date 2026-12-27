@@ -105,11 +105,12 @@ layout: base.njk
 </section>
 {% endif %}
 
-{% set otras = collections.portada | otras(page.url, 3) %}
+{# Primero las del mismo tema; si no llegan a 3, las más nuevas #}
+{% set otras = collections.portada | mismoTema(temas, page.url, 3) %}
 {% if otras.length %}
 <section class="contenedor seccion" aria-labelledby="mas-titulo">
   <div class="seccion-cabeza">
-    <h2 class="seccion-titulo" id="mas-titulo">Más noticias</h2>
+    <h2 class="seccion-titulo" id="mas-titulo">Sigue leyendo</h2>
     <a class="enlace-flecha" href="/noticias/">Ver todas</a>
   </div>
   <div class="rejilla">
