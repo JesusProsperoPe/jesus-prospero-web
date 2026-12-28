@@ -60,6 +60,8 @@ carrusel:
 
 **Fueron dos órdenes, una en agosto y otra en setiembre. Suman S/ 32,096. En setiembre ya había celebrado otra encuesta de Vox Populi sin avisar que ella misma la había pedido. ¿Y la encuesta de diciembre, quién la pagó? La Municipalidad no lo dice.**
 
+[Mira el video de esta investigación](/videos/lima-contrato-a-la-encuestadora-que-le-da-54-a-reggiardo/).
+
 ## Las dos órdenes
 
 Están en el [registro oficial de proveedores del Estado](https://apps.osce.gob.pe/perfilprov-ui/ficha/20515476831/contratos). El medio Sudaca [las dio a conocer el 27 de diciembre](https://sudaca.pe/noticia/informes/cristian-rebosio-vanidad-municipal/) y nosotros las comprobamos ahí.
@@ -119,7 +121,7 @@ No es la primera vez que las encuestas le traen preguntas a Reggiardo. En 2018 p
 
 En [un video de octubre de ese año](https://x.com/somosnativa/status/1047604663166676992), Trejo afirmó: «se me indicó que él iba a financiar», en referencia a Bless, y aseguró que tenía todo documentado. En ese fragmento no precisa qué. No hemos visto esos correos ni encontramos un fallo que confirme la acusación. Tampoco hallamos una respuesta pública de Bless ni de Reggiardo sobre esas encuestas. El tema llegó a la campaña: en octubre de 2018, el candidato Daniel Urresti [preguntó por qué la Fiscalía no investigaba esos cuestionamientos](https://larepublica.pe/politica/1330344-lima-crispan-animos-candidatos/).
 
-Trejo tenía un pleito con Reggiardo: [lo demandó en Texas](https://news-journal.com/2018/07/29/lawsuits-filed-july-15-to-21/) por incumplimiento de contrato. Reggiardo negó la deuda, mostró una carta firmada por Trejo que dejaba sin efecto el acuerdo y habló de «[una guerra sucia asquerosa](https://www.americatv.com.pe/noticias/actualidad/renzo-reggiardo-nego-deuda-servicios-asesoria-politica-n339502)». Años después, el propio Trejo fue [señalado por presuntas deudas y estafas](https://www.eluniversal.com.co/colombia/2025/09/22/german-trejo-el-nuevo-asesor-de-petro-en-escandalos-por-presuntas-estafas/) en otros países.
+Trejo tenía un pleito con Reggiardo: [su empresa, Battleground Solutions, lo demandó en Texas](https://news-journal.com/2018/07/29/lawsuits-filed-july-15-to-21/) por incumplimiento de contrato. Reggiardo negó la deuda, mostró una carta firmada por Trejo que dejaba sin efecto el acuerdo y habló de «[una guerra sucia asquerosa](https://www.americatv.com.pe/noticias/actualidad/renzo-reggiardo-nego-deuda-servicios-asesoria-politica-n339502)». Años después, el propio Trejo fue [señalado por presuntas deudas y estafas](https://www.eluniversal.com.co/colombia/2025/09/22/german-trejo-el-nuevo-asesor-de-petro-en-escandalos-por-presuntas-estafas/) en otros países.
 
 ## Lo que falta responder
 
