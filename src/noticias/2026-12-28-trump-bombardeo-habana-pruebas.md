@@ -57,6 +57,8 @@ carrusel:
 
 *Información revisada hasta las 12:03 del 28 de diciembre, hora de Lima, después de la conferencia de prensa de Trump.*
 
+[Mira el video de esta investigación](/videos/trump-bombardeo-la-habana-por-una-sospecha/).
+
 ## Qué dijo Trump cada día
 
 | Fecha | Qué dijo sobre las armas de Cuba | Dónde |

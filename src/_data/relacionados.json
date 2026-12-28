@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "trump-bombardeo-la-habana-por-una-sospecha": ["2026-12-28-trump-bombardeo-habana-pruebas"],
     "la-luz-falla-keiko-firma-y-tu-pagas": ["2026-12-28-decreto-luz-generadores-recibo"],
     "el-minuto-que-keiko-no-respeto": ["2026-12-28-vacancia-keiko-permanente-incapacidad"],
     "anulo-un-millon-en-uniformes-a-las-11-34-de-la-noche": ["2026-12-27-uniformes-geresa-la-libertad"],
