@@ -4,6 +4,9 @@ eleventyExcludeFromCollections: true
 ---
 {# Direcciones que ya no tienen página propia (Cloudflare lee este archivo).
    Videos sin texto suficiente → YouTube. Temas con pocas notas y páginas de videos que ya no existen → su listado. #}
+{# Videos que cambiaron de dirección #}
+/videos/el-general-de-keiko-cobraba-de-la-mineria-ilegal/ /videos/general-lozada-inspectoria-investigado-por-la-fiscalia/ 301
+/videos/el-general-de-keiko-cobraba-de-la-mineria-ilegal /videos/general-lozada-inspectoria-investigado-por-la-fiscalia/ 301
 {%- for v in videos %}{% if not v.oculto and not (v | videoConTexto) %}
 /videos/{{ v.slug }}/ {{ v.youtube }} 302
 /videos/{{ v.slug }} {{ v.youtube }} 302

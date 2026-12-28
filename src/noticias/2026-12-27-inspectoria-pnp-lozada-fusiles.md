@@ -81,6 +81,8 @@ Lozada admitió que recibió en su despacho a Huber Villavicencio, un mayor en r
 
 No fue la única vez. El 14 de febrero, Villavicencio avisó que iría de nuevo y el contacto respondió: «Acá estaré». El registro anota ese segundo ingreso.
 
+Hay otra conversación, del 25 de febrero de 2025. Según los mensajes, Villavicencio le envió al contacto información del Informe 005-2025, elaborado por personal de la propia Dirección de Medio Ambiente. El contacto respondió que estaba en la sierra de La Libertad y que regresaba el viernes. La Fiscalía busca aclarar [cómo llegó esa información a manos del mayor en retiro](https://diariocorreo.pe/edicion/lima/general-de-la-pnp-investigado-por-presuntos-vinculos-con-la-mineria-ilegal-chats-revelarian-coordinaciones-noticia/).
+
 ## Inspectoría pidió datos del equipo que lo investigaba
 
 Dos días después de formalizado el caso, una comisión de Inspectoría pidió información y el plan de trabajo del equipo policial que investigaba a Los Lobos II y a Lozada. Lo reveló [Punto Final](https://www.infobae.com/peru/2026/12/21/inspector-de-la-pnp-es-investigado-por-presuntos-vinculos-con-organizacion-criminal-mensajes-y-testimonios-lo-involucrarian-segun-fiscalia/).
