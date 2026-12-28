@@ -35,7 +35,7 @@ El último documento que hallamos sobre el coronel lo ubica en la Oficina de Dis
 - **La firma de Keiko Fujimori.** Lo que se ve en El Peruano es su nombre impreso al pie de la resolución, no su firma a mano.
 - **Son dos casos distintos.** No hay ninguna relación conocida entre Lozada y los fusiles.
 - **El pedido de Inspectoría.** No hay prueba de que Lozada lo ordenara.
-- **El pase al retiro de Lozada.** La razón oficial es la renovación de cuadros. El ministro respondió que, «antes de que suceda todo esto», su promoción ya estaba destinada a pasar al retiro. Pero el retiro se conoció el 17 de diciembre, un día después de que la Fiscalía abriera la investigación.
+- **El pase al retiro de Lozada.** La razón oficial es la renovación de cuadros. El ministro respondió que, «antes de que suceda todo esto», su promoción ya estaba destinada a pasar al retiro. El retiro se conoció el 17 de diciembre, un día después de que la Fiscalía abriera la investigación.
 - **El pase del coronel.** Llegó a Inspectoría por una resolución de diciembre de 2025, y su pase a la Oficina de Disciplina empezó en abril de 2026. Las dos fechas son anteriores al gobierno de Keiko Fujimori. Aun así, su ministro Astudillo aprobó el segundo pase con su firma el 13 de agosto. No sabemos cuándo se presentó la denuncia ni si él la conocía cuando firmó.
 - **Las fechas de los fusiles.** Los tres aparecieron antes de que empezara el gobierno de Keiko Fujimori.
 - **El alquiler por 5 mil dólares al mes.** Las fuentes de inteligencia hablaban de policías en general. No le atribuyeron ese cobro al coronel.
