@@ -125,7 +125,7 @@ Si la vacancia prosperara, no habría elecciones inmediatas. Asumiría el primer
 
 ## Nuestra posición
 
-En el video que acompaña esta nota, este medio pide la vacancia. Creemos que celebrar en una cervecera mientras se buscaba a los desaparecidos, y culpar a otros cuando la gente muere, no son tropiezos sueltos. Lo llamamos incapacidad moral. Es nuestra opinión. La decisión le toca al Congreso.
+En [el video que acompaña esta nota](/videos/el-minuto-que-keiko-no-respeto/), este medio pide la vacancia. Creemos que celebrar en una cervecera mientras se buscaba a los desaparecidos, y culpar a otros cuando la gente muere, no son tropiezos sueltos. Lo llamamos incapacidad moral. Es nuestra opinión. La decisión le toca al Congreso.
 
 Ahora les toca responder a los congresistas:
 
