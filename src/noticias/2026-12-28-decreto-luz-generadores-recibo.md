@@ -56,6 +56,8 @@ carrusel:
 
 **El cobro no es nuevo: existe desde 2014. Lo que cambió es quién puede usarlo. Antes la medida se le encargaba a una empresa pública. Ahora también pueden pedirla las distribuidoras privadas, incluso cuando lo que falta es capacidad en sus propias redes.**
 
+[Mira el video de esta investigación](/videos/la-luz-falla-keiko-firma-y-tu-pagas/).
+
 ## Quién paga los generadores
 
 La respuesta está en el artículo 5. Dice que «los costos totales, incluidos los costos financieros» se reconocen mediante el cargo de confiabilidad de la cadena de suministro, «por toda la demanda del sistema».

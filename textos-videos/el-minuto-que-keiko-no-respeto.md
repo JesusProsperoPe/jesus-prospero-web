@@ -35,7 +35,7 @@ El Congreso está en receso hasta marzo. Los propios congresistas pueden pedir q
 
 ## Lo que este medio pide
 
-El video pide que el Congreso vaque a Keiko Fujimori por incapacidad moral. Es nuestra opinión. La Constitución no define qué es esa incapacidad y la decisión le toca al Congreso.
+El video pide que el Congreso saque a Keiko Fujimori del cargo. La vía es la vacancia por incapacidad moral. Es nuestra opinión. La Constitución no define qué es esa incapacidad y la decisión le toca al Congreso.
 
 En 2021, Keiko Fujimori anunció que su bancada firmaría la vacancia de Pedro Castillo por «permanente incapacidad para conducir el país». Esa publicación, los reglamentos y otros hechos de su gobierno están en [la nota de investigación](/noticias/2026-12-28-vacancia-keiko-permanente-incapacidad/).
 
