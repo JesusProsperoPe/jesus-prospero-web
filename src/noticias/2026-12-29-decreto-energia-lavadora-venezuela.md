@@ -56,6 +56,8 @@ carrusel:
 
 **Para los hogares es una recomendación, sin castigo para quien no la siga. Pero el mismo decreto sí les da un alivio concreto a las empresas de luz: en ciertas zonas les suspende la sanción y la compensación por los cortes no programados que cause el calor.**
 
+[Mira el video de esta investigación](/videos/esto-no-era-el-comunismo-keiko-te-pide-no-usar-la-lavadora-de-11-a-5/).
+
 ## Qué te pide el decreto
 
 El [Decreto Supremo 034-2026-EM](https://busquedas.elperuano.pe/dispositivo/EX/2587017-1) declara en emergencia el sistema eléctrico del 1 de enero al 31 de mayo de 2027, por el calor de El Niño. En la última página del PDF trae un anexo con consejos para ahorrar luz:
