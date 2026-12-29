@@ -53,6 +53,8 @@ carrusel:
 
 **No era su primera detención. En 2019 un juez lo mandó a prisión preventiva, acusado de dar seguridad a narcotraficantes en el Cusco. Ese año La República publicó que aceptó haber colaborado con ellos. Pero volvió a la Policía, y en el gobierno de Keiko Fujimori tenía grado de teniente.**
 
+[Mira el video de esta investigación](/videos/acepto-haber-colaborado-con-narcos-y-era-teniente-con-keiko/).
+
 ## La detención en Cajabamba
 
 La nota policial que transcribió [Info Cajabamba](https://www.facebook.com/profile.php?id=100093864939972) el 26 de diciembre cuenta que un puesto policial dio la alerta: un vehículo de la Policía «presuntamente habría descargado cajas cerca de labores mineras».
