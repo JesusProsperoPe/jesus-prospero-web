@@ -18,7 +18,9 @@
 
   document.getElementById("p-plan").textContent = plan.nombre;
   document.getElementById("p-monto").textContent = "S/" + plan.monto + " al mes";
-  document.getElementById("pagar-mp").href = plan.link;
+  var botonMp = document.getElementById("pagar-mp");
+  botonMp.href = plan.link;
+  botonMp.textContent = "Pagar S/" + plan.monto + " al mes en Mercado Pago";
 
   function avisar(t) { aviso.textContent = t || ""; }
 
@@ -27,6 +29,9 @@
     if (d.suscripcion && d.suscripcion.estado === "authorized") {
       avisar("Ya tienes una suscripción activa. Puedes verla en Mi cuenta.");
       document.getElementById("pagar-cargando").hidden = true;
+      // Con una suscripción activa no se ofrece pagar otra vez
+      document.getElementById("pagar-directo").hidden = true;
+      document.querySelector(".pagar-aqui").hidden = true;
       return;
     }
     if (typeof MercadoPago === "undefined") { avisar("No se pudo cargar el formulario de pago. Recarga la página."); return; }
@@ -56,9 +61,8 @@
             });
           }).catch(function (e) {
             avisar(e.message === "Failed to fetch" ? "No hay conexión. Prueba otra vez." : e.message);
-            // Si la tarjeta falla, se resalta la otra vía: pagar en la web de Mercado Pago
-            var otra = document.querySelector(".pagar-otra");
-            if (otra) otra.classList.add("pagar-otra-destacada");
+            // Si la tarjeta falla, se lleva al lector a la otra vía: pagar en la web de Mercado Pago
+            document.getElementById("pagar-directo").scrollIntoView({ block: "center" });
             throw e;   // el formulario de Mercado Pago vuelve a habilitar el botón
           });
         },

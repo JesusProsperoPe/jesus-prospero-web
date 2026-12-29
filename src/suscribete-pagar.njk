@@ -17,13 +17,18 @@ eleventyExcludeFromCollections: true
   </header>
 
   <div class="pagar-tarjeta">
+    <div class="pagar-directo" id="pagar-directo">
+      <h2>Paga en Mercado Pago</h2>
+      <p>Es la vía recomendada. Puedes usar tarjeta de crédito o de débito. Mercado Pago puede cobrarte S/ 2 para validar la tarjeta y te los devuelve enseguida. Al terminar vuelves a esta web y tu suscripción queda guardada en tu cuenta.</p>
+      <a class="boton" id="pagar-mp" href="/suscribete/">Continuar en Mercado Pago</a>
+    </div>
+    <h2 class="pagar-aqui">O pon tu tarjeta aquí</h2>
     <p class="pagar-seguro">
       <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
       Los datos de tu tarjeta van directo a Mercado Pago. Esta web nunca los ve ni los guarda.
     </p>
     <div id="brick-tarjeta"><p class="meta" id="pagar-cargando">Cargando el formulario de pago…</p></div>
     <p class="ingreso-aviso" id="pagar-aviso" role="alert"></p>
-    <p class="pagar-otra">¿Prefieres pagar en la web de Mercado Pago? <a id="pagar-mp" href="/suscribete/">Paga allá</a></p>
   </div>
 </section>
 <script src="https://sdk.mercadopago.com/js/v2"></script>

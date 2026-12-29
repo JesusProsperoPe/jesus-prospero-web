@@ -339,7 +339,7 @@ async function cancelarSuscripcion(request, url, env) {
 function motivoRechazo(s) {
   const t = `${s.message || ""} ${JSON.stringify(s.cause || "")}`.toLowerCase();
   // CC_VAL_433: el banco o Mercado Pago no aceptó la validación de la tarjeta para cobros mensuales
-  if (/cc_val_433|card validation/.test(t)) return "Mercado Pago no pudo validar tu tarjeta para un cobro mensual. Usa el botón «Paga allá» de abajo: en la web de Mercado Pago puedes pagar con débito, crédito o tu saldo.";
+  if (/cc_val_433|card validation/.test(t)) return "Mercado Pago no pudo validar tu tarjeta para un cobro mensual. Usa el botón rojo de arriba: en la web de Mercado Pago puedes pagar con débito o crédito.";
   if (/high_risk|fraud|blacklist/.test(t)) return "Mercado Pago rechazó el pago por seguridad. Prueba con otra tarjeta o paga en la web de Mercado Pago.";
   if (/insufficient/.test(t)) return "La tarjeta no tiene fondos suficientes.";
   if (/security_code|cvv/.test(t)) return "El código de seguridad (CVV) no es correcto.";

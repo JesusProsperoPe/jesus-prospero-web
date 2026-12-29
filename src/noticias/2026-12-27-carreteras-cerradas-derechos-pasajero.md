@@ -1,10 +1,10 @@
 ---
-title: "Lima–Arequipa: la Panamericana Sur cierra al menos 15 días. El desvío por Cusco, los otros cortes y qué reclamar si el bus no sale"
-titulo_seo: "Panamericana Sur cerrada 15 días: ruta alterna Lima–Arequipa por Cusco y qué reclamar por tu pasaje"
+title: "Lima–Arequipa por Cusco: más de 30 horas y pasajes desde S/ 200. Cómo es el desvío y qué reclamar si el bus no sale"
+titulo_seo: "Ruta alterna Lima–Arequipa por Cusco: cuántas horas son y cuánto cuesta el pasaje"
 temas: ["Carreteras", "Fenómeno El Niño", "Huaicos", "Arequipa", "Piura", "Derechos del consumidor", "Angello Tangherlini"]
 date: 2026-12-27T10:36:00-05:00
-actualizado: 2026-12-28T09:26:00-05:00
-resumen: "El tramo Atico–Ocoña no abrirá por lo menos hasta el 11 de enero, si se cumple el plazo del Gobierno. Los buses y camiones van por Nasca, Cusco y Patahuasi. Aquí están el desvío, los 15 cierres que marcaba el mapa oficial el domingo y tus derechos si ya compraste el pasaje."
+actualizado: 2026-12-29T09:24:00-05:00
+resumen: "Los buses entre Lima y Arequipa vuelven a salir, pero dan la vuelta por Cusco: unas 34 horas en vez de 16. El pasaje parte de S/ 200 y podría llegar a S/ 300. La Panamericana Sur no abriría antes del 11 de enero. Aquí están la ruta, los otros cierres y tus derechos."
 imagen: /img/uploads/vias-27dic-buses-carretera-central.jpg
 imagen_texto: "Fila de buses detenidos en el kilómetro 74,5 de la Carretera Central, en Huarochirí. Foto de archivo del 28 de julio de 2022, por un accidente; no muestra los cortes de este año ni tiene relación con las denuncias que se cuentan aquí."
 imagen_fuente: "Foto: RichardMendozaLlanos / Wikimedia Commons (CC BY-SA 4.0), reducida."
@@ -18,8 +18,8 @@ carrusel:
     texto: "Keiko Fujimori anunció el cierre entre Atico y Ocoña el 27 de diciembre."
     foto: /img/uploads/vias-27dic-buses-carretera-central.jpg
     foto_texto: "Carretera Central, 28 de julio de 2022, archivo. RichardMendozaLlanos / Wikimedia Commons, CC BY-SA 4.0."
-  - titular: "Los buses, **por Cusco**"
-    texto: "Nasca, Urcos, Patahuasi y Arequipa. Es el desvío que señaló el Ministerio de Transportes para buses y camiones."
+  - titular: "Los buses, por Cusco: **unas 34 horas**"
+    texto: "Antes eran 16. El pasaje parte de S/ 200 y podría llegar a S/ 300, según el gerente de los terminales de Arequipa."
     foto: /img/uploads/vias-27dic-ficha-puente-caleta.jpg
     foto_texto: "Ficha del puente La Caleta en el mapa de Sutran, 27 de diciembre de 2026."
   - titular: "El desvío corto: **la lluvia también lo cortó**"
@@ -55,13 +55,30 @@ carrusel:
     foto_texto: "Mapa de alertas de Sutran, 27 de diciembre de 2026, 10:20 a. m."
 ---
 
-**La Panamericana Sur estará cerrada entre Atico y Ocoña, en Arequipa, por lo menos 15 días. Keiko Fujimori lo anunció el domingo 27 de diciembre. Si vas de Lima a Arequipa, Moquegua o Tacna, tu bus tendrá que dar la vuelta por Cusco. Pregunta por dónde va a ir y cuánto demora antes de pagar el pasaje.**
+**Los buses entre Lima y Arequipa vuelven a salir, pero por Cusco. El viaje toma unas 34 horas, cuando por la costa eran 16. El pasaje parte de S/ 200. La Panamericana Sur sigue cerrada entre Atico y Ocoña y, con el plazo que dio el Gobierno, no abriría antes del 11 de enero.**
 
-*Actualizada el lunes 28 de diciembre a las 9:26 de la mañana. La lista de los 15 cierres es del domingo 27: el mapa de Sutran no cargaba este lunes por la mañana.*
+*Actualizada el martes 29 de diciembre a las 9:24 de la mañana. La lista de los 15 cierres es del domingo 27: el mapa de Sutran tampoco cargó hoy por la mañana.*
 
-## El desvío para buses y camiones
+## Cuánto demora y cuánto cuesta ir por Cusco
 
-El cierre rige [desde el 27 de diciembre](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia). Contando 15 días, la vía no abriría antes del 11 de enero. Y ese es el plazo mínimo: hay que montar un puente en el kilómetro 763 y, en el 765, [cortar el cerro con explosivos](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia) porque la pista se cayó.
+| | Por la costa | Por Cusco |
+|---|---|---|
+| Tiempo en bus | [16 horas](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/) | [unas 34 horas](https://rpp.pe/peru/actualidad/precio-de-pasajes-a-arequipa-suben-a-s-200-y-trayectos-superan-las-34-horas-noticia-1724724) |
+| Pasaje | [de S/ 80 a S/ 100](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/) | [desde S/ 200](https://rpp.pe/peru/actualidad/precio-de-pasajes-a-arequipa-suben-a-s-200-y-trayectos-superan-las-34-horas-noticia-1724724); podría llegar [hasta S/ 300](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/) |
+
+El tiempo lo calcula Manuel Paz, administrador de la empresa Civa. Los precios los da Carlos Agustí, gerente de la corporación que administra los terminales terrestres de Arequipa: el lunes habló de S/ 200 para arriba y, en una nota publicada hoy, de hasta S/ 300. Dice que se gasta más del doble de combustible y que cada bus necesita tres choferes. El Búho [hizo su propia cuenta](https://elbuho.pe/2026/12/panamericana-sur-cerrada-viaje-arequipa-lima-por-ruta-alterna-ahora-duraria-casi-dia-y-medio/): de 25 a 29 horas de manejo, y más de 30 con las paradas. El camino se alarga entre 565 y 625 kilómetros.
+
+**Antes de comprar, pregunta tres cosas:**
+
+- **Si es un solo bus o hay que cambiar.** Civa vende el viaje [por partes](https://rpp.pe/peru/actualidad/precio-de-pasajes-a-arequipa-suben-a-s-200-y-trayectos-superan-las-34-horas-noticia-1724724): Cusco, Abancay, Nasca y Lima.
+- **Si el precio que te dan es hasta tu destino final.**
+- **Cuántos choferes van.** Según Agustí, cada bus necesita tres.
+
+La ruta pasa por zonas de [más de 4.400 metros](https://elbuho.pe/2026/12/panamericana-sur-cerrada-viaje-arequipa-lima-por-ruta-alterna-ahora-duraria-casi-dia-y-medio/). Si viajas con niños, adultos mayores o alguien enfermo del corazón o los pulmones, consulta antes con un médico. Lleva agua, comida y abrigo.
+
+## Por dónde va el desvío
+
+El cierre rige [desde el 27 de diciembre](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia). Contando 15 días, la vía no abriría antes del 11 de enero. El presidente de la Cámara de Comercio de Arequipa, Carlos Fernández, [duda de ese plazo](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/): cree que limpiar y reparar todo puede tomar hasta 30 días. Falta montar un puente en el kilómetro 763 y, en el 765, [cortar el cerro con explosivos](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia) porque la pista se cayó.
 
 El Ministerio de Transportes señaló [esta ruta](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia) para buses interprovinciales y carga:
 
@@ -70,9 +87,11 @@ El Ministerio de Transportes señaló [esta ruta](https://gestion.pe/peru/gobier
 3. **Urcos–Patahuasi**, por una carretera nacional a cargo de Provías.
 4. **Patahuasi–Arequipa**. De ahí se sigue a Matarani, Moquegua y Tacna.
 
-El ministro Angello Tangherlini dice que está operativa. Es bastante más larga que la ruta de la costa y sube a la sierra en plena temporada de lluvias. No encontramos que el ministerio haya dicho cuántas horas más toma.
+En el camino se pasa por Puquio, Chalhuanca, Abancay, Cusco, Sicuani, Espinar e Imata. El ministro Angello Tangherlini dice que está operativa. No encontramos que el ministerio haya dicho cuántas horas más toma.
 
-**¿Y el desvío corto para autos y combis?** El Gobierno lo había anunciado para este lunes 28. El domingo, el ministro de Vivienda, Mauricio Arnillas, [reconoció que la lluvia también lo cortó](https://diarioelpueblo.com.pe/2026/12/27/3-1-via-panamericana-sur-permanecera-cerrada-15-dias-por-instalacion-de-puente-modular/) y que lo estaban reparando. Hasta la hora de esta actualización no encontramos confirmación de que haya abierto. No salgas contando con él.
+**¿Y el desvío corto para autos y combis?** El Gobierno lo había anunciado para el lunes 28. El domingo, el ministro de Vivienda, Mauricio Arnillas, [reconoció que la lluvia también lo cortó](https://diarioelpueblo.com.pe/2026/12/27/3-1-via-panamericana-sur-permanecera-cerrada-15-dias-por-instalacion-de-puente-modular/) y que lo estaban reparando. Ese mismo día calculó que abriría [«los primeros días de enero»](https://diariocorreo.pe/edicion/arequipa/arequipa-47-huaicos-afectan-62-kilometros-de-la-panamericana-sur-y-ministro-arnillas-piden-no-viajar-noticia/). No salgas contando con él.
+
+**¿Se puede pasar por la costa de alguna forma?** No. El lunes, Tangherlini [ratificó](https://rpp.pe/peru/actualidad/precio-de-pasajes-a-arequipa-suben-a-s-200-y-trayectos-superan-las-34-horas-noticia-1724724) que entre Atico y Ocoña no pasa ningún vehículo. El domingo por la noche cayó otro derrumbe, en el kilómetro 770. Arnillas ya lo había dicho desde la zona: [«No viajen, así les ofrezcan pasajes baratos»](https://diariocorreo.pe/edicion/arequipa/arequipa-47-huaicos-afectan-62-kilometros-de-la-panamericana-sur-y-ministro-arnillas-piden-no-viajar-noticia/). El Senamhi avisó de [más lluvias peligrosas hasta el 31 de diciembre](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/), con nivel rojo para hoy.
 
 **En Chala la vía también se partió.** El domingo, otro huaico [destruyó la pista en el kilómetro 620](https://diariocorreo.pe/edicion/arequipa/otro-huaico-destruye-tramo-de-la-panamericana-sur-en-chala-en-arequipa-y-bloquea-transito-video-noticia/), en la entrada al distrito. Ese corte está entre Nasca y Atico. El desvío por Cusco no pasa por ahí, porque sale de la costa en Nasca.
 
@@ -104,7 +123,7 @@ Abrimos la ficha de cada uno en el [mapa de Sutran](https://alertasviales.sutran
 | San Martín | Vía PE-12A, km 309 (Uchiza) | 14 dic. |
 | Callao | Av. Néstor Gambetta, km 4 (Ventanilla) | 8 dic. |
 
-Ojo con dos casos. En Santa Rosa, la ficha marca el cierre solo de sur a norte, según el horario de trabajo, con obras hasta el 31 de diciembre. En Ollachea, la Interoceánica [volvió a abrir el domingo](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251), después de que hicimos la lista. Solo se puede pasar de 6 de la mañana a 6 de la tarde. Otro medio todavía la daba por bloqueada este lunes: llama al 110 antes de salir.
+Ojo con dos casos. En Santa Rosa, la ficha marca el cierre solo de sur a norte, según el horario de trabajo, con obras hasta el 31 de diciembre. En Ollachea, la Interoceánica [volvió a abrir el domingo](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251), después de que hicimos la lista. Pero solo pasan vehículos livianos y en [cinco horarios al día](https://andina.pe/agencia/noticia-transito-interoceanica-es-restringido-y-continua-busqueda-desaparecidos-san-gaban-1105398.aspx): de 8:00 a 8:30, de 10:00 a 10:30, de 12:00 a 1:00, de 3:00 a 3:30 y de 5:00 a 5:30 de la tarde. Los pesados no pasan. Llama al 110 antes de salir.
 
 ## Los cortes entre Chala y Ocoña, al detalle
 
@@ -114,14 +133,14 @@ Ese puente ya estaba mal. El 24 de noviembre, el Ministerio de Transportes [info
 
 ![Ficha del puente La Caleta, con tránsito interrumpido y actualizada el 27 de diciembre a las 7:02 a. m.](/img/uploads/vias-27dic-ficha-puente-caleta.jpg "Ficha del puente La Caleta, kilómetro 614 de la Panamericana Sur. Captura: Sutran, 27 de diciembre de 2026.")
 
-Más al sur están los otros cinco cortes, entre Atico y Ocoña, donde [cientos de personas pasaron la Navidad varadas](/n/varados-atico-ocona). Ahí el Gobierno prepara la vía alterna para vehículos livianos.
+Más al sur están los otros cinco cortes, entre Atico y Ocoña, donde [cientos de personas pasaron la Navidad varadas](/n/varados-atico-ocona). Ahí el Gobierno repara la vía alterna para vehículos livianos.
 
 Cuando la abran, ten en cuenta dos cosas:
 
 - La anunciaron para [autos livianos, combis y coasters](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/). Los buses grandes no están en esa lista.
 - Empieza después de Chala para quien viene de Lima. No sirve para evitar los cortes de esa zona.
 
-El Gobierno Regional de Arequipa [pidió el 25 de diciembre](https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950) que las empresas dejen de vender pasajes entre Lima y Arequipa, de ida y de vuelta, mientras la vía siga cortada. El 26, varias empresas [ya habían suspendido la venta de Arequipa a Lima](https://losandes.com.pe/arequipa-viajes-a-lima-quedan-suspendidos-por-derrumbes-en-la-panamericana-sur/): algunas hasta el lunes y otras hasta nuevo aviso.
+El Gobierno Regional de Arequipa [pidió el 25 de diciembre](https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950) que las empresas dejen de vender pasajes entre Lima y Arequipa, de ida y de vuelta, mientras la vía siga cortada. El 26, varias empresas [ya habían suspendido la venta de Arequipa a Lima](https://losandes.com.pe/arequipa-viajes-a-lima-quedan-suspendidos-por-derrumbes-en-la-panamericana-sur/): algunas hasta el lunes y otras hasta nuevo aviso. Según El Comercio, [ya retomaron las salidas](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/), por la ruta de Cusco.
 
 ## Carretera Central: hay paso, pero revisa antes de salir
 
@@ -147,7 +166,7 @@ No encontramos una regla publicada para diciembre. Pregunta antes de tomar una d
 
 ## Cómo revisar tu ruta tú mismo
 
-1. Entra a [alertasviales.sutran.gob.pe](https://alertasviales.sutran.gob.pe/). No pide registrarse. Si los contadores salen en 0, no creas que todo está abierto. Nos pasó el domingo a las 10:34 y otra vez este lunes por la mañana: el mapa salió sin puntos, como si las alertas no hubieran cargado. Vuelve a entrar después y, si sigue igual, llama al 0800-12345 o al 110.
+1. Entra a [alertasviales.sutran.gob.pe](https://alertasviales.sutran.gob.pe/). No pide registrarse. Si los contadores salen en 0, no creas que todo está abierto. Nos pasó el domingo a las 10:34 y otra vez el lunes y el martes por la mañana: el mapa salió sin puntos, como si las alertas no hubieran cargado. Vuelve a entrar después y, si sigue igual, llama al 0800-12345 o al 110.
 2. **Mira el color.** Rojo: tránsito interrumpido. Naranja: restringido. Verde: normal.
 3. **Toca el punto y lee la hora**, junto a la palabra «act.». Cuatro de los 15 cierres llevaban más de diez días sin actualizarse. Si el dato es viejo, llama antes de salir al 0800-12345 o al 110.
 4. **No busques solo por distrito.** Lo probamos: el puente La Caleta está en el distrito de Atiquipa, pero al escribir «Atiquipa» la alerta no sale en la lista. Pasa lo mismo con Uchiza, Cholón y Codo del Pozuzo.
@@ -177,10 +196,10 @@ Que no te confundan: las 24 horas son para cuando cambias tú. En lo que revisam
 - **Policía de Carreteras:** 110. **Bomberos:** 116.
 - **Indecopi:** 224 7777 en Lima y Callao; 0800 4 4040 en regiones.
 
-*Lista de cierres revisada el domingo 27 de diciembre de 2026, a las 10:20 a. m. Vuelve a mirarlo el mismo día de tu viaje.*
+*Lista de cierres revisada el domingo 27 de diciembre de 2026, a las 10:20 a. m. Vuelve a mirar el mapa el mismo día de tu viaje.*
 
 **Lee también:** [por qué quedaron varados cientos de pasajeros entre Atico y Ocoña](/n/varados-atico-ocona) y [el huaico de San Gabán, en Puno](/n/huaico-san-gaban).
 
-**Fuentes:** Cierre de 15 días y desvío por Cusco: [Gestión](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia), [RPP](https://rpp.pe/peru/arequipa/panamericana-sur-keiko-fujimori-anuncio-el-cierre-del-tramo-atico-ocona-por-15-dias-para-reparar-danos-en-la-via-noticia-1724609) y [El Pueblo](https://diarioelpueblo.com.pe/2026/12/27/3-1-via-panamericana-sur-permanecera-cerrada-15-dias-por-instalacion-de-puente-modular/) · Corte en Chala: [Correo](https://diariocorreo.pe/edicion/arequipa/otro-huaico-destruye-tramo-de-la-panamericana-sur-en-chala-en-arequipa-y-bloquea-transito-video-noticia/) · [mapa de alertas viales de Sutran](https://alertasviales.sutran.gob.pe/), fichas abiertas el 27 de diciembre de 2026 · Indecopi, [derechos del pasajero ante huaicos](https://elperuano.pe/noticia/308324-indecopi-empresas-de-transporte-no-pueden-cobrar-penalidades-por-reprogramar-viajes-ante-huaicos) · [Código de Protección y Defensa del Consumidor](https://img.lpderecho.pe/wp-content/uploads/2020/07/Codigo-de-proteccion-y-defensa-del-consumidor-LP.pdf) · Ministerio de Transportes: [rutas alternas de Semana Santa 2026](https://elperuano.pe/noticia/292143-semana-santa-2026-mtc-dispone-la-habilitacion-de-cinco-rutas-alternas-a-la-carretera-central) (El Peruano), [puente La Caleta](https://andina.pe/agencia/noticia-sector-transportes-interviene-puente-caleta-panamericana-sur-emergencia-vial-1101311.aspx) y [puente Quiroz](https://andina.pe/agencia/noticia-piura-continua-instalacion-puente-quiroz-carretera-tambogrande-macara-1104164.aspx) (Andina) · Entrevista a Angello Tangherlini: [Latina](https://youtu.be/Fo4RHNL_cBw) · Pasajeros en Ocoña: [Latina, primer testimonio](https://youtu.be/arHBi48mOsQ) y [segundo](https://youtu.be/G22nQyV666U) · Vía alterna: [Infobae](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/) · Cierre en Chala: [Correo](https://diariocorreo.pe/edicion/arequipa/fenomeno-el-nino-restringen-transito-vehicular-en-carretera-de-chala-en-arequipa-noticia/) · Venta de pasajes: [Los Andes](https://losandes.com.pe/arequipa-viajes-a-lima-quedan-suspendidos-por-derrumbes-en-la-panamericana-sur/) y [La República](https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950) · Carretera Central: [RPP](https://rpp.pe/lima/actualidad/mtc-rehabilita-transito-vehicular-en-la-carretera-central-tras-huaico-en-huarochiri-que-bloqueo-tramo-de-la-via-noticia-1724420) y [Exitosa](https://www.exitosanoticias.pe/actualidad/mtc-restablece-transito-restringido-carretera-central-proyecta-culminar-obras-antes-fin-ano-n191218) · Teléfonos de emergencia: [El Peruano](https://elperuano.pe/noticia/310599-a-que-numero-llamar-en-una-emergencia-conoce-las-lineas-gratuitas-del-mininter-para-fin-de-ano).
+**Fuentes:** Horas y precios por Cusco: [RPP](https://rpp.pe/peru/actualidad/precio-de-pasajes-a-arequipa-suben-a-s-200-y-trayectos-superan-las-34-horas-noticia-1724724), [El Comercio](https://elcomercio.pe/peru/arequipa/arequipa-colapso-de-la-panamericana-sur-podria-prolongarse-hasta-30-dias-con-pasajes-de-s300-y-productos-mas-caros-noticia/) y [El Búho](https://elbuho.pe/2026/12/panamericana-sur-cerrada-viaje-arequipa-lima-por-ruta-alterna-ahora-duraria-casi-dia-y-medio/) · Vía para livianos: [Correo](https://diariocorreo.pe/edicion/arequipa/arequipa-47-huaicos-afectan-62-kilometros-de-la-panamericana-sur-y-ministro-arnillas-piden-no-viajar-noticia/) · Horarios en la Interoceánica: [Andina](https://andina.pe/agencia/noticia-transito-interoceanica-es-restringido-y-continua-busqueda-desaparecidos-san-gaban-1105398.aspx) · Cierre de 15 días y desvío por Cusco: [Gestión](https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia), [RPP](https://rpp.pe/peru/arequipa/panamericana-sur-keiko-fujimori-anuncio-el-cierre-del-tramo-atico-ocona-por-15-dias-para-reparar-danos-en-la-via-noticia-1724609) y [El Pueblo](https://diarioelpueblo.com.pe/2026/12/27/3-1-via-panamericana-sur-permanecera-cerrada-15-dias-por-instalacion-de-puente-modular/) · Corte en Chala: [Correo](https://diariocorreo.pe/edicion/arequipa/otro-huaico-destruye-tramo-de-la-panamericana-sur-en-chala-en-arequipa-y-bloquea-transito-video-noticia/) · [mapa de alertas viales de Sutran](https://alertasviales.sutran.gob.pe/), fichas abiertas el 27 de diciembre de 2026 · Indecopi, [derechos del pasajero ante huaicos](https://elperuano.pe/noticia/308324-indecopi-empresas-de-transporte-no-pueden-cobrar-penalidades-por-reprogramar-viajes-ante-huaicos) · [Código de Protección y Defensa del Consumidor](https://img.lpderecho.pe/wp-content/uploads/2020/07/Codigo-de-proteccion-y-defensa-del-consumidor-LP.pdf) · Ministerio de Transportes: [rutas alternas de Semana Santa 2026](https://elperuano.pe/noticia/292143-semana-santa-2026-mtc-dispone-la-habilitacion-de-cinco-rutas-alternas-a-la-carretera-central) (El Peruano), [puente La Caleta](https://andina.pe/agencia/noticia-sector-transportes-interviene-puente-caleta-panamericana-sur-emergencia-vial-1101311.aspx) y [puente Quiroz](https://andina.pe/agencia/noticia-piura-continua-instalacion-puente-quiroz-carretera-tambogrande-macara-1104164.aspx) (Andina) · Entrevista a Angello Tangherlini: [Latina](https://youtu.be/Fo4RHNL_cBw) · Pasajeros en Ocoña: [Latina, primer testimonio](https://youtu.be/arHBi48mOsQ) y [segundo](https://youtu.be/G22nQyV666U) · Vía alterna: [Infobae](https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/) · Cierre en Chala: [Correo](https://diariocorreo.pe/edicion/arequipa/fenomeno-el-nino-restringen-transito-vehicular-en-carretera-de-chala-en-arequipa-noticia/) · Venta de pasajes: [Los Andes](https://losandes.com.pe/arequipa-viajes-a-lima-quedan-suspendidos-por-derrumbes-en-la-panamericana-sur/) y [La República](https://larepublica.pe/sociedad/2026/12/25/huaicos-y-derrumbes-destrozan-tramo-aticoocona-en-arequipa-piden-suspender-venta-de-pasajes-entre-lima-y-el-sur-2462950) · Carretera Central: [RPP](https://rpp.pe/lima/actualidad/mtc-rehabilita-transito-vehicular-en-la-carretera-central-tras-huaico-en-huarochiri-que-bloqueo-tramo-de-la-via-noticia-1724420) y [Exitosa](https://www.exitosanoticias.pe/actualidad/mtc-restablece-transito-restringido-carretera-central-proyecta-culminar-obras-antes-fin-ano-n191218) · Teléfonos de emergencia: [El Peruano](https://elperuano.pe/noticia/310599-a-que-numero-llamar-en-una-emergencia-conoce-las-lineas-gratuitas-del-mininter-para-fin-de-ano).
 
 **Imagen de portada:** [fila de buses en la Carretera Central, 28 de julio de 2022](https://commons.wikimedia.org/wiki/File:Fila_de_buses_varados_en_la_Carretera_Central_el_28_de_julio.jpg), RichardMendozaLlanos, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), reducida. Las empresas que aparecen en ella no tienen relación con las denuncias de esta nota.
