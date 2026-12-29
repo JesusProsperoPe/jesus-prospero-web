@@ -54,6 +54,8 @@ carrusel:
 
 **En abril, con otro gobierno, Servir sí dio su opinión antes de que se cambiaran requisitos de puestos del ministerio. Ahora los aprobará un ministro al que un juez envió a juicio oral en octubre. Él niega los cargos.**
 
+[Mira el video de esta investigación](/videos/keiko-quito-un-filtro-para-los-jefes-del-ministerio-de-agricultura/).
+
 ## Qué dice el decreto
 
 El [Decreto Supremo 016-2026-MIDAGRI](https://busquedas.elperuano.pe/dispositivo/NL/2586277-1) se firmó el 22 de diciembre y se publicó al día siguiente. Aprueba la nueva organización del Ministerio de Desarrollo Agrario y Riego, el Midagri.

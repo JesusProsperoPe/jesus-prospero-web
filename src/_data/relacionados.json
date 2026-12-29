@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "keiko-quito-un-filtro-para-los-jefes-del-ministerio-de-agricultura": ["2026-12-29-decreto-servir-jefes-agricultura-vinelli"],
     "esto-no-era-el-comunismo-keiko-te-pide-no-usar-la-lavadora-de-11-a-5": ["2026-12-29-decreto-energia-lavadora-venezuela"],
     "keiko-le-quito-plata-a-la-ayuda-contra-la-anemia-de-los-bebes": ["2026-12-28-keiko-presupuesto-anemia-bebes"],
     "lima-contrato-a-la-encuestadora-que-le-da-54-a-reggiardo": ["2026-12-28-encuestas-reggiardo-vox-populi"],
