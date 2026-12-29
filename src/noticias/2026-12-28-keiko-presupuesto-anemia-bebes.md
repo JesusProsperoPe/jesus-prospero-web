@@ -61,6 +61,8 @@ carrusel:
 
 No es toda la plata contra la anemia. El programa grande de primera infancia no baja. Lo que se reduce es la partida que paga sobre todo las visitas y las sesiones donde se enseña a preparar los alimentos.
 
+[Mira el video de esta investigación](/videos/keiko-le-quito-plata-a-la-ayuda-contra-la-anemia-de-los-bebes/).
+
 ## Lo que dicen las dos leyes
 
 La comparación sale de dos artículos casi iguales: el 49 de la [Ley 32513](https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32513-TXM.pdf), el presupuesto de 2026, y el 55 de la [Ley 32750](https://www.perucontrata.com.pe/ley-de-presupuesto-2027-peru-ley-32750.pdf), el de 2027. Los dos fijan el máximo para promover la buena alimentación y prevenir la anemia.
