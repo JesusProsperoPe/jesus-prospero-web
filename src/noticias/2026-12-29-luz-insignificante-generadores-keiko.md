@@ -4,17 +4,17 @@ titulo_seo: "¿Va a subir la luz? Lo que dijeron Keiko Fujimori, el viceministro
 temas: ["Keiko Fujimori", "Ministerio de Energía y Minas", "Lima"]
 date: 2026-12-29T19:40:00-05:00
 resumen: "El viceministro de Electricidad llamó «insignificante» al costo de alquilar generadores que puede ir a la tarifa. Horas después, Keiko Fujimori dijo que la tarifa se mantiene. Comparamos sus palabras con el decreto que ella firmó."
-imagen: /img/uploads/luz-insignificante-portada-keiko-coen.jpg
-imagen_texto: "Keiko Fujimori en la conferencia del 29 de diciembre de 2026 en el COEN."
-imagen_fuente: "Captura: transmisión de RPP."
+imagen: /img/uploads/luz-insignificante-keiko-atril-20oct.jpg
+imagen_texto: "Keiko Fujimori en Palacio de Gobierno, el 20 de octubre de 2026. Foto de archivo; no es de la conferencia sobre la luz."
+imagen_fuente: "Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "luz-insignificante"
 carrusel:
   - titular: "Su viceministro admitió el cobro. **Keiko no lo mencionó**"
     texto: "Los dos hablaron el mismo día: el 29 de diciembre."
-    foto: /img/uploads/luz-insignificante-portada-keiko-coen.jpg
-    foto_texto: "Conferencia en el COEN, 29 de diciembre de 2026. Captura de video."
+    foto: /img/uploads/luz-insignificante-keiko-atril-20oct.jpg
+    foto_texto: "Keiko Fujimori, 20 de octubre de 2026, archivo. Presidencia de la República del Ecuador, dominio público."
   - titular: "El costo «sí debería **considerarse en la tarifa**»"
     texto: "Lo dijo Osterman Bravo, viceministro de Electricidad, sobre los generadores que alquilen las empresas."
     foto: /img/uploads/luz-insignificante-osterman-bravo.jpg
@@ -25,8 +25,8 @@ carrusel:
     foto_texto: "Osterman Bravo, viceministro de Electricidad. Imagen referencial, no es de la entrevista citada. Captura: TV Perú."
   - titular: "Keiko Fujimori: **«La tarifa se mantiene»**"
     texto: "Dijo que pagará más quien consuma más por el ventilador o el aire acondicionado."
-    foto: /img/uploads/luz-insignificante-portada-keiko-coen.jpg
-    foto_texto: "Conferencia en el COEN, 29 de diciembre de 2026. Captura de video."
+    foto: /img/uploads/luz-insignificante-keiko-atril-20oct.jpg
+    foto_texto: "Keiko Fujimori, 20 de octubre de 2026, archivo. Presidencia de la República del Ecuador, dominio público."
   - titular: "El decreto **lo firmó ella**"
     texto: "Es el Decreto Supremo 034-2026-EM, del 27 de diciembre."
     foto: /img/uploads/luz-insignificante-firma.jpg
@@ -105,3 +105,5 @@ No encontramos que alguna de las dos haya pedido acogerse. El régimen recién e
 Si el Gobierno o las empresas responden, lo publicaremos aquí.
 
 **Fuentes:** El Peruano: [Decreto Supremo 034-2026-EM](https://busquedas.elperuano.pe/dispositivo/EX/2587017-1), artículo 5 · Entrevistas a Osterman Bravo en [Exitosa](https://www.youtube.com/watch?v=ced6Bcfrkzc&t=299s) y [RPP](https://www.youtube.com/watch?v=GTePdELgnWU&t=432s) · [Conferencia de Keiko Fujimori en el COEN](https://www.youtube.com/watch?v=EF8wYGqzTG0&t=957s) · [Entrevista a César Butrón en RPP](https://www.youtube.com/watch?v=_qP23Mu1Rng&t=317s) · [Ministerio de Energía y Minas en X](https://x.com/MinemPeru/status/2137922260182630400) · Moody's Local, informe de Luz del Sur con datos a junio de 2026, página 3 · [Desde Adentro: resultados de Pluz del primer semestre de 2026](https://www.desdeadentro.pe/2026/07/pluz-energia-incremento-sus-inversiones-en-42-durante-el-primer-semestre-de-2026/).
+
+**Imagen de portada:** [Keiko Fujimori en Palacio de Gobierno, 20 de octubre de 2026](https://commons.wikimedia.org/wiki/File:TRASPASO_DE_LA_PRESIDENCIA_PRO_TEMPORE_DE_LA_COMUNIDAD_ANDINA_DE_NACIONES,_DE_ECUADOR_A_PER%C3%9A._LIMA,_20_DE_OCTUBRE_DEL_2026._(55602189443).jpg), Presidencia de la República del Ecuador, dominio público, recortada.

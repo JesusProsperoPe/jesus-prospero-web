@@ -4,17 +4,17 @@ titulo_seo: "Teniente Pedro Pocohuanca: del caso de narcotráfico en Cusco al pa
 temas: ["Policía Nacional", "César Astudillo", "Keiko Fujimori", "Minería ilegal", "Cajamarca"]
 date: 2026-12-29T17:00:00-05:00
 resumen: "Pedro Pocohuanca fue a prisión preventiva en 2019, acusado de dar seguridad a narcos. El 22 de diciembre lo detuvieron en un patrullero que manejaba un civil, en Cajabamba. Lo investigan por un presunto traslado de explosivos a una mina ilegal."
-imagen: /img/uploads/teniente-patrullero-portada-keiko-astudillo-4dic.jpg
-imagen_texto: "Keiko Fujimori y su ministro del Interior, César Astudillo, en la ceremonia por el aniversario de la Policía, el 4 de diciembre de 2026."
-imagen_fuente: "Foto: El Peruano."
+imagen: /img/uploads/teniente-patrullero-cajabamba-plaza.jpg
+imagen_texto: "Una plaza de la ciudad de Cajabamba, en Cajamarca. Foto de archivo de setiembre de 2017."
+imagen_fuente: "Foto: Rosario Haydee / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "teniente-patrullero"
 carrusel:
   - titular: "Aceptó haber **colaborado con narcos** y seguía en la Policía"
     texto: "Lo publicó La República en 2019. En el gobierno de Keiko Fujimori tenía grado de teniente."
-    foto: /img/uploads/teniente-patrullero-portada-keiko-astudillo-4dic.jpg
-    foto_texto: "Keiko Fujimori y César Astudillo en el aniversario de la Policía, 4 de diciembre de 2026. Foto: El Peruano."
+    foto: /img/uploads/teniente-patrullero-cajabamba-plaza.jpg
+    foto_texto: "Cajabamba, archivo de 2017. Rosario Haydee / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "Cayó en un **patrullero** el 22 de diciembre"
     texto: "Lo investigan por un presunto traslado de explosivos a una mina ilegal en Cajabamba."
     foto: /img/uploads/teniente-patrullero-incautado.jpg
@@ -45,8 +45,8 @@ carrusel:
     foto_texto: "Ministerio del Interior. Foto de archivo: MariaJo Cárdenas Gómez / Wikimedia Commons (CC BY-SA 4.0)."
   - titular: "Keiko Fujimori prometió «**mano dura**»"
     texto: "Y un policía que aceptó haber colaborado con narcos seguía en la Policía en diciembre de 2026."
-    foto: /img/uploads/teniente-patrullero-portada-keiko-astudillo-4dic.jpg
-    foto_texto: "Keiko Fujimori y César Astudillo en el aniversario de la Policía, 4 de diciembre de 2026. Foto: El Peruano."
+    foto: /img/uploads/teniente-patrullero-cajabamba-plaza.jpg
+    foto_texto: "Cajabamba, archivo de 2017. Rosario Haydee / Wikimedia Commons, CC BY-SA 4.0."
 ---
 
 **El teniente Pedro Eber Pocohuanca Chino fue detenido el 22 de diciembre en un patrullero que manejaba un civil, en Cajabamba, Cajamarca. Lo investigan por un presunto traslado de explosivos a una mina ilegal.**
@@ -113,3 +113,5 @@ Si Pedro Pocohuanca, la Policía Nacional o el Ministerio del Interior quieren r
 **Lee también:** [El caso de las armas de la Policía](/n/armas-policia).
 
 **Fuentes:** [Info Cajabamba, 26 de diciembre de 2026](https://www.facebook.com/profile.php?id=100093864939972) · [Sin Rodeos Cajamarca, 28 de diciembre de 2026](https://sinrodeoscajamarca.com/escandalo-detienen-a-policia-por-trasladar-explosivos-en-patrullero-hacia-minera-ilegal-en-algamarca/) · [Video de las cámaras de calle](https://x.com/unchasqui/status/2137549142553678099) · [La República, 17 de julio de 2019](https://larepublica.pe/politica/2019/07/17/dictan-prision-a-tres-policias-implicados-en-narcotrafico) · [La República, 4 de diciembre de 2019](https://larepublica.pe/politica/2019/12/04/implican-a-jefes-policiales-de-cusco-con-red-de-narcotrafico-lrsd) · [Infobae, 24 de marzo de 2024](https://www.infobae.com/peru/2024/03/24/de-prision-a-la-pnp-policias-que-admitieron-colaborar-con-narcos-en-el-vraem-volvieron-a-funciones-y-fueron-ascendidos/) · [César Astudillo en TV Perú, 10 de diciembre de 2026](https://www.youtube.com/watch?v=5fGPXpJvFbU&t=467s) · [Keiko Fujimori en campaña, Exitosa](https://www.youtube.com/watch?v=Eh9AP--UEFo).
+
+**Imagen de portada:** [Cajabamba, 27 de setiembre de 2017](https://commons.wikimedia.org/wiki/File:Ciudad_de_Cajabamba.jpg), Rosario Haydee, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), recortada.

@@ -4,18 +4,18 @@ titulo_seo: "Keiko Fujimori y la lavadora: qué pide el decreto 034-2026-EM de 1
 temas: ["Keiko Fujimori", "Ministerio de Energía y Minas", "Venezuela", "Juan Sheput", "Carlos Espá"]
 date: 2026-12-29T05:35:00-05:00
 resumen: "Comparamos el decreto con lo que pidieron Chávez, Maduro y el actual gobierno venezolano. Para los hogares es voluntario. A las empresas de luz, en ciertas zonas, les suspenden sanciones y compensaciones por los cortes no programados que cause el calor."
-imagen: /img/uploads/lavadora-keiko-portada.jpg
-imagen_texto: "Keiko Fujimori habla en el Centro de Operaciones de Emergencia Nacional, en Chorrillos, el 21 de diciembre de 2026, durante la presentación de un plan contra el dengue. Foto de archivo."
-imagen_fuente: "Foto: Presidencia de la República, recortada."
+imagen: /img/uploads/lavadora-puerta-ropa.jpg
+imagen_texto: "Puerta de una lavadora con ropa adentro. Foto de archivo de 2019; no fue tomada para esta nota."
+imagen_fuente: "Foto: Dejan Krsmanovic / Wikimedia Commons (CC BY 2.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "lavadora-keiko"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con la foto de Keiko Fujimori"
+  - nota: "debe causar mucho impacto: titular gigante con la foto de la lavadora"
     titular: "Decía «no queremos ser Venezuela». Ahora te pide **evitar la lavadora de 11 a 5**"
     texto: "Está en el decreto que Keiko Fujimori firmó el 27 de diciembre."
-    foto: /img/uploads/lavadora-keiko-portada.jpg
-    foto_texto: "Keiko Fujimori, 21 de diciembre de 2026. Foto de archivo: Presidencia de la República."
+    foto: /img/uploads/lavadora-puerta-ropa.jpg
+    foto_texto: "Lavadora con ropa, archivo de 2019. Dejan Krsmanovic / Wikimedia Commons, CC BY 2.0."
   - titular: "«Evitar el funcionamiento de estos equipos» **de 11:00 a 17:00**"
     texto: "Habla de la lavadora y la secadora. Es una recomendación voluntaria."
     foto: /img/uploads/lavadora-keiko-anexo-lavadora.jpg
@@ -36,8 +36,8 @@ carrusel:
     texto: |
       Él, en 2016.
       Ella lo anunció para enero de 2027, en las zonas más afectadas por el calor.
-    foto: /img/uploads/lavadora-keiko-portada.jpg
-    foto_texto: "Keiko Fujimori, 21 de diciembre de 2026. Foto de archivo: Presidencia de la República."
+    foto: /img/uploads/lavadora-puerta-ropa.jpg
+    foto_texto: "Lavadora con ropa, archivo de 2019. Dejan Krsmanovic / Wikimedia Commons, CC BY 2.0."
   - titular: "¿Y las empresas de luz? **Sin sanción**"
     texto: "Vale en zonas con más de 2 °C sobre el mismo mes de 2026, si el corte no fue programado y lo causó el calor."
     foto: /img/uploads/lavadora-keiko-articulo-4-empresas.jpg
@@ -48,8 +48,8 @@ carrusel:
     foto_texto: "Decreto Supremo 034-2026-EM, artículo 4. El Peruano, 27 de diciembre de 2026. Resaltado nuestro."
   - titular: "Cuando era Venezuela, **metieron miedo**. Ahora hablan de solidaridad"
     texto: "Carlos Espá, entonces candidato y hoy canciller, hablaba en enero del «pozo negro de Venezuela». Ahora el ministro Juan Sheput habla de «falta de solidaridad» si la red colapsa."
-    foto: /img/uploads/lavadora-keiko-portada.jpg
-    foto_texto: "Keiko Fujimori, 21 de diciembre de 2026. Foto de archivo: Presidencia de la República."
+    foto: /img/uploads/lavadora-puerta-ropa.jpg
+    foto_texto: "Lavadora con ropa, archivo de 2019. Dejan Krsmanovic / Wikimedia Commons, CC BY 2.0."
 ---
 
 **«Nosotros no queremos ser Venezuela», dijo Keiko Fujimori en un mitin en Arequipa, en plena campaña. Siete meses después firmó un decreto que pide evitar la lavadora de 11:00 a 17:00, planchar a otra hora y reducir el tiempo de las duchas. Son pedidos parecidos a los que hicieron los gobiernos de Venezuela.**
@@ -132,4 +132,4 @@ Si Palacio, el Ministerio de Energía y Minas, Carlos Espá o Juan Sheput quiere
 
 **Fuentes:** El Peruano: [Decreto Supremo 034-2026-EM](https://busquedas.elperuano.pe/dispositivo/EX/2587017-1), artículos 3, 4 y 7 y anexo, y [nuevo horario del sector público](https://elperuano.pe/noticia/311688-trabajadores-publicos-tendran-nuevo-horario-y-vestiran-ropa-ligera-por-las-altas-temperaturas-del-verano) · Keiko Fujimori: [mitin de Arequipa](https://www.youtube.com/watch?v=tkzpFTx1FAs&t=1476s), [publicación del 5 de junio](https://x.com/KeikoFujimori/status/2063031410282123742), [entrevista de abril de 2021](https://elcomercio.pe/elecciones-2021/keiko-fujimori-el-comunismo-seria-lo-peor-que-le-puede-pasar-a-nuestro-pais-entrevista-fuerza-popular-pedro-castillo-elecciones-2021-noticia/), [anuncio del 22 de diciembre](https://www.youtube.com/watch?v=8UFN0fJ4bqc&t=91s) y [declaraciones del 27 de diciembre](https://www.youtube.com/watch?v=TLxh9idrMN8&t=1147s) · [Carlos Espá, 8 de enero de 2026](https://x.com/ChacoteroPeru/status/2009387986761204037) · Juan Sheput: [El Comercio](https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/) y [entrevista en video](https://www.youtube.com/watch?v=FaSB5j2GfEI&t=711s), también en [Infobae](https://www.infobae.com/peru/2026/12/29/peru-podria-enfrentar-cortes-de-luz-de-hasta-10-dias-juan-sheput-advierte-sobre-el-riesgo-de-una-catastrofe-energetica/) · Hugo Chávez: [video de octubre de 2009](https://www.youtube.com/watch?v=rdaIkiXkee8) y [Reuters, en Swissinfo](https://www.swissinfo.ch/eng/chavez-urges-3-minute-showers-to-conserve-water/1157818) · Venezuela: [comunicado de noviembre de 2026, en Correo del Caroní](https://correodelcaroni.com/laboral-economia/sen-alcanza-record-de-demanda-en-9-anos-con-16-597-megavatios/), [decreto 2.241 de 2016, en Runrunes](https://runrun.es/nacional/250321/volver-al-pasado-restringen-horarios-en-oficinas-publicas-por-ahorro-energetico/) y [pedido de Delcy Rodríguez, en Finanzas Digital](https://finanzasdigital.com/el-gobierno-pide-ahorrar-electricidad-de-enero-a-marzo-de-2027/) y [en video](https://www.youtube.com/watch?v=h3DnHD-9Y6I) · [Flex Alert, California](https://www.flexalert.org/what-is-flex-alert).
 
-**Imagen de portada:** Keiko Fujimori en el Centro de Operaciones de Emergencia Nacional, 21 de diciembre de 2026. Foto de archivo de la [Presidencia de la República](https://www.gob.pe/institucion/presidencia/noticias/1491017), recortada.
+**Imagen de portada:** [puerta de una lavadora, 2019](https://commons.wikimedia.org/wiki/File:Washing_Machine_Details_-_Flickr_-_dejankrsmanovic.jpg), Dejan Krsmanovic, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.es), recortada.

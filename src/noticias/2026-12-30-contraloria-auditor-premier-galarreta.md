@@ -4,17 +4,17 @@ titulo_seo: "Contraloría sacó a 103 jefes de control en menos de treinta días
 temas: ["Contraloría", "Luis Galarreta", "Keiko Fujimori", "César Aguilar"]
 date: 2026-12-30T04:00:00-05:00
 resumen: "Uno de los auditores de la oficina del premier de Keiko Fujimori duró menos de dos semanas. Y desde el 27 de noviembre, en menos de treinta días, la Contraloría sacó a 103 jefes de control de ministerios, hospitales y empresas públicas. A ninguno de los 103 le señalan una falta."
-imagen: /img/uploads/auditor-premier-portada-galarreta.jpg
-imagen_texto: "Luis Galarreta, premier del gobierno de Keiko Fujimori, en agosto de 2026."
-imagen_fuente: "Foto: Andina."
+imagen: /img/uploads/auditor-premier-gabinete-20oct.jpg
+imagen_texto: "Keiko Fujimori con su gabinete y la delegación de Ecuador en Palacio de Gobierno, el 20 de octubre de 2026. Foto de archivo."
+imagen_fuente: "Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "auditor-premier"
 carrusel:
   - titular: "Al premier de Keiko le cambiaron **tres veces al auditor**"
     texto: "Pasó en cuatro meses, entre julio y noviembre de 2026."
-    foto: /img/uploads/auditor-premier-portada-galarreta.jpg
-    foto_texto: "Luis Galarreta, agosto de 2026. Foto: Andina."
+    foto: /img/uploads/auditor-premier-gabinete-20oct.jpg
+    foto_texto: "Keiko Fujimori, su gabinete y la delegación de Ecuador, 20 de octubre de 2026. Presidencia de la República del Ecuador, dominio público."
   - titular: "Uno duró **menos de dos semanas**"
     texto: "Lo nombraron el 30 de julio. El 12 de agosto ya había otro."
     foto: /img/uploads/auditor-premier-resolucion-444.jpg
@@ -129,3 +129,5 @@ La excepción vale mientras dure el decreto, hasta el 31 de diciembre de 2027. L
 No encontramos un comunicado de la Contraloría sobre estas salidas. Si responde, lo publicaremos aquí.
 
 **Fuentes:** El Peruano, resoluciones de Contraloría [411](https://busquedas.elperuano.pe/dispositivo/NL/2538658-1), [418](https://busquedas.elperuano.pe/dispositivo/NL/2538733-1), [430](https://busquedas.elperuano.pe/dispositivo/NL/2540832-1), [431](https://busquedas.elperuano.pe/dispositivo/NL/2540891-1), [444](https://busquedas.elperuano.pe/dispositivo/EX/2542960-1), [551](https://busquedas.elperuano.pe/dispositivo/NL/2579226-1), [552](https://busquedas.elperuano.pe/dispositivo/NL/2579231-1), [601](https://busquedas.elperuano.pe/dispositivo/NL/2582401-1), [602](https://busquedas.elperuano.pe/dispositivo/NL/2582402-1), [606](https://busquedas.elperuano.pe/dispositivo/NL/2583058-1), [635](https://busquedas.elperuano.pe/dispositivo/EX/2585466-1), [643](https://busquedas.elperuano.pe/dispositivo/NL/2585781-1), [644](https://busquedas.elperuano.pe/dispositivo/NL/2585750-1), [645](https://busquedas.elperuano.pe/dispositivo/NL/2585755-1) y [647](https://busquedas.elperuano.pe/dispositivo/NL/2585759-1) · [Decreto de Urgencia 010-2026](https://busquedas.elperuano.pe/dispositivo/EX/2550403-1), artículo 12 · Directiva de los Órganos de Control Institucional, numerales 7.1.3 y 7.1.5 · [Comisión de Modernización de la Gestión del Estado y Contraloría, Cámara de Diputados, 11 de noviembre de 2026](https://www.youtube.com/watch?v=2kTRrHDvmpk&t=7056s) · [Gestión: demora de buques en Petroperú](https://gestion.pe/economia/petroperu-contraloria-advierte-que-sobreestadias-de-buques-genero-sobrecostos-a-petrolera-noticia/) · Página de funcionarios de la Presidencia del Consejo de Ministros, vista el 29 de diciembre de 2026.
+
+**Imagen de portada:** [Keiko Fujimori, su gabinete y la delegación de Ecuador, 20 de octubre de 2026](https://commons.wikimedia.org/wiki/File:FOTOGRAF%C3%8DA_OFICIAL_Y_DECLARACIONES_(55602617515).jpg), Presidencia de la República del Ecuador, dominio público, recortada.

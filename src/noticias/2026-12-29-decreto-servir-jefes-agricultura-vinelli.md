@@ -4,9 +4,9 @@ titulo_seo: "Servir y Midagri: el decreto 016-2026 quita la opinión previa sobr
 temas: ["Keiko Fujimori", "Marco Vinelli", "Servir", "Ministerio de Desarrollo Agrario y Riego"]
 date: 2026-12-29T11:58:00-05:00
 resumen: "En abril, Servir opinó antes de que el ministerio cambiara los requisitos de sus puestos. Con el nuevo decreto, el ministro Marco Vinelli, enviado a juicio oral por el caso Agro Rural, podrá aprobar los de sus directores y jefes de oficina sin esa opinión previa."
-imagen: /img/uploads/servir-vinelli-portada-mensaje-28jul.jpg
-imagen_texto: "Keiko Fujimori durante su mensaje a la nación, el 28 de julio de 2026, cuando prometió reconocer el mérito en la carrera pública."
-imagen_fuente: "Captura de la transmisión del mensaje a la nación."
+imagen: /img/uploads/servir-vinelli-keiko-28jul.jpg
+imagen_texto: "Keiko Fujimori en una reunión con la delegación de Ecuador en Lima, el 28 de julio de 2026, el día de su mensaje a la nación. Foto de archivo."
+imagen_fuente: "Foto: Presidencia de la República del Ecuador / Wikimedia Commons (dominio público), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "servir-vinelli"
@@ -14,8 +14,8 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante con la foto de Keiko Fujimori"
     titular: "Keiko Fujimori **quitó un filtro** para los jefes de un ministerio"
     texto: "Firmó el decreto con su ministro Marco Vinelli el 22 de diciembre."
-    foto: /img/uploads/keiko-fujimori-reque-septiembre-2026.jpg
-    foto_texto: "Keiko Fujimori, septiembre de 2026. Foto de archivo: Ministerio de la Producción / Wikimedia Commons."
+    foto: /img/uploads/servir-vinelli-keiko-28jul.jpg
+    foto_texto: "Keiko Fujimori, 28 de julio de 2026. Foto de archivo: Presidencia de la República del Ecuador, dominio público."
   - titular: "En abril, **Servir opinó antes**"
     texto: "Así se modificaron los requisitos de puestos del Ministerio de Agricultura."
     foto: /img/uploads/servir-vinelli-opinion-abril.jpg
@@ -42,8 +42,8 @@ carrusel:
     foto_texto: "Decreto Supremo 016-2026-MIDAGRI, octava disposición. El Peruano. Resaltado nuestro."
   - titular: "Keiko Fujimori prometió «**reconocer el mérito**»"
     texto: "Lo dijo el 28 de julio, en su mensaje a la nación."
-    foto: /img/uploads/keiko-fujimori-reque-septiembre-2026.jpg
-    foto_texto: "Keiko Fujimori, septiembre de 2026. Foto de archivo: Ministerio de la Producción / Wikimedia Commons."
+    foto: /img/uploads/servir-vinelli-keiko-28jul.jpg
+    foto_texto: "Keiko Fujimori, 28 de julio de 2026. Foto de archivo: Presidencia de la República del Ecuador, dominio público."
   - titular: "Casi cinco meses después, **firmó este decreto**"
     texto: "En esta etapa, Servir ya no tendrá que opinar antes sobre los requisitos de esos jefes."
     foto: /img/uploads/servir-vinelli-opinion-abril.jpg
@@ -108,3 +108,5 @@ Si Palacio, el Midagri, Servir, Marco Vinelli, Jeanethe Castañeda o José Tangh
 **Lee también:** [Marco Vinelli irá a juicio por el caso Agro Rural](/n/vinelli-agro-rural).
 
 **Fuentes:** El Peruano: [Decreto Supremo 016-2026-MIDAGRI](https://busquedas.elperuano.pe/dispositivo/NL/2586277-1), [Resolución de Secretaría General 0035-2026-MIDAGRI-SG](https://busquedas.elperuano.pe/dispositivo/NL/2504223-1), [Resolución Ministerial D000280-2026-MIDAGRI-DM](https://busquedas.elperuano.pe/dispositivo/EX/2540143-1) y [Resolución Suprema 011-2026-MIDAGRI](https://busquedas.elperuano.pe/dispositivo/EX/2540925-6) · [Ministerio Público, 30 de octubre de 2026](https://www.gob.pe/institucion/mpfn/noticias/1466113-fiscalia-llevara-a-juicio-oral-a-13-acusados-por-presunta-corrupcion-en-obra-de-riego-de-s-23-millones-en-agro-rural) · [Infobae, lista de acusados](https://www.infobae.com/peru/2026/10/31/pj-ordena-que-ministro-marco-vinelli-vaya-a-juicio-por-presunta-corrupcion-fiscalia-pide-mas-de-5-anos-de-prision/) · Mensaje a la nación de Keiko Fujimori, 28 de julio de 2026.
+
+**Imagen de portada:** [Keiko Fujimori con la delegación de Ecuador, 28 de julio de 2026](https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_bilateral_con_Keiko_Fujimori,_Presidenta_electa_de_la_Rep%C3%BAblica_del_Per%C3%BA_(55425077287).jpg), Presidencia de la República del Ecuador, dominio público, recortada.
