@@ -4,17 +4,17 @@ titulo_seo: "Carretera Atico–Ocoña: la vía que ofreció Keiko Fujimori es «
 temas: ["Keiko Fujimori", "Arequipa", "Huaicos", "Fenómeno El Niño", "Carreteras", "Angello Tangherlini"]
 date: 2026-12-30T16:36:00-05:00
 resumen: "En agosto, Keiko Fujimori ofreció habilitar una segunda vía entre Atico y Ocoña para «que esto no nos vuelva a suceder». En diciembre, su ministro de Transportes admitió que era «puro barro» por la lluvia. Y aunque estuviera abierta, los camiones no podrían usarla."
-imagen: /img/uploads/carretera-atico-portada.jpg
-imagen_texto: "Choferes varados junto a un camión en el kilómetro 725 de la Panamericana Sur, cerca de Atico, el 30 de diciembre de 2026."
-imagen_fuente: "Imagen: Latina."
+imagen: /img/uploads/carretera-atico-rio-ocona-2011.jpg
+imagen_texto: "Foto de archivo de noviembre de 2011: desembocadura del río Ocoña, vista desde la Panamericana Sur, en Arequipa. No muestra los huaicos de este año."
+imagen_fuente: "Foto: Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "carretera-atico"
 carrusel:
   - titular: "La carretera que ofreció Keiko Fujimori es **«puro barro»**"
     texto: "Lo dijo el 28 de diciembre su propio ministro de Transportes. Y hay camioneros varados desde el 23."
-    foto: /img/uploads/carretera-atico-portada.jpg
-    foto_texto: "Choferes varados en el kilómetro 725 de la Panamericana Sur, 30 de diciembre de 2026. Imagen: Latina."
+    foto: /img/uploads/carretera-atico-rio-ocona-2011.jpg
+    foto_texto: "Desembocadura del río Ocoña, vista desde la Panamericana Sur. Foto de archivo de 2011: Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0), recortada."
   - titular: "Agosto: «Que esto **no nos vuelva a suceder**»"
     texto: "Keiko Fujimori lo dijo en Atico el día 21. Ofreció habilitar la Panamericana antigua para tener dos vías."
     foto: /img/uploads/carretera-atico-obra-mtc.jpg
@@ -33,23 +33,23 @@ carrusel:
     foto_texto: "Nota de prensa del Ministerio de Transportes, 18 de noviembre de 2026."
   - titular: "«**Nadie se acuerda** de nosotros»"
     texto: "Lo dijo un chofer con ocho días varado en el kilómetro 725."
-    foto: /img/uploads/carretera-atico-portada.jpg
-    foto_texto: "Choferes varados en el kilómetro 725, 30 de diciembre de 2026. Imagen: Latina."
+    foto: /img/uploads/carretera-atico-la-planchada-2011.jpg
+    foto_texto: "La Planchada, vista desde la Panamericana Sur. Foto de archivo de 2011: Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0), recortada."
   - titular: "El Gobierno **lo sabía**"
     texto: |
       El ministro Arnillas lo reconoció el 27 de diciembre.
       «Están sufriendo varios días **sin agua, sin comida**».
       También dijo que el puente aéreo les estaba dejando provisiones.
-    foto: /img/uploads/carretera-atico-portada.jpg
-    foto_texto: "Choferes varados en el kilómetro 725, 30 de diciembre de 2026. Imagen: Latina."
+    foto: /img/uploads/carretera-atico-costa-2011.jpg
+    foto_texto: "Costa junto a la Panamericana Sur, en Arequipa. Foto de archivo de 2011: Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0), recortada."
   - titular: "124 palabras. **Ninguna para los camioneros**"
     texto: "El 29 de diciembre, Keiko Fujimori publicó en X un mensaje sobre un «puente marítimo histórico»."
     foto: /img/uploads/carretera-atico-mensaje-keiko.jpg
     foto_texto: "Parte del mensaje de Keiko Fujimori en X, 29 de diciembre de 2026."
   - titular: "Viajaron **en moto desde Lima** para llevarle comida"
     texto: "La familia de un camionero le dejó pastillas, agua, fruta y comida. Él no quiere abandonar su camión."
-    foto: /img/uploads/carretera-atico-portada.jpg
-    foto_texto: "Choferes varados en el kilómetro 725, 30 de diciembre de 2026. Imagen: Latina."
+    foto: /img/uploads/carretera-atico-rocas-2011.jpg
+    foto_texto: "Rocas junto a la Panamericana Sur, en Arequipa. Foto de archivo de 2011: Pierre André Leclercq / Wikimedia Commons (CC BY-SA 4.0), recortada."
 ---
 
 **En agosto, con gente atrapada entre Atico y Ocoña, Keiko Fujimori ofreció habilitar una segunda carretera para «que esto no nos vuelva a suceder». Volvió a suceder. Desde el 23 de diciembre hay camioneros varados en la Panamericana Sur. ¿Y la segunda carretera? «Es puro barro por la lluvia», dijo el 28 de diciembre su propio ministro de Transportes, Angello Tangherlini.**
