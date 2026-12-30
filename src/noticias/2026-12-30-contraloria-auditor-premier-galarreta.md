@@ -3,7 +3,7 @@ title: "La Contraloría cambió tres veces en cuatro meses al auditor de la ofic
 titulo_seo: "Contraloría sacó a 103 jefes de control en menos de treinta días, incluido el de la oficina de Galarreta"
 temas: ["Contraloría", "Luis Galarreta", "Keiko Fujimori", "César Aguilar"]
 date: 2026-12-30T04:00:00-05:00
-resumen: "Uno de los auditores de la oficina del premier de Keiko Fujimori duró menos de dos semanas. Después, en menos de treinta días, la Contraloría sacó a 103 jefes de control de ministerios, hospitales y empresas públicas. A ninguno de los 103 le señalan una falta."
+resumen: "Uno de los auditores de la oficina del premier de Keiko Fujimori duró menos de dos semanas. Y desde el 27 de noviembre, en menos de treinta días, la Contraloría sacó a 103 jefes de control de ministerios, hospitales y empresas públicas. A ninguno de los 103 le señalan una falta."
 imagen: /img/uploads/auditor-premier-portada-galarreta.jpg
 imagen_texto: "Luis Galarreta, premier del gobierno de Keiko Fujimori, en agosto de 2026."
 imagen_fuente: "Foto: Andina."
@@ -52,6 +52,8 @@ carrusel:
 **La Contraloría cambió tres veces en cuatro meses al auditor de la oficina de Luis Galarreta, el premier de Keiko Fujimori. Ese auditor revisa en qué se gasta la plata de la Presidencia del Consejo de Ministros. Uno de los que pasaron por el puesto duró menos de dos semanas.**
 
 No fue el único caso. Desde el 27 de noviembre, y en menos de treinta días, la Contraloría sacó a 103 jefes de control. Así se llama oficialmente a esos auditores. Estaban en ministerios, hospitales, empresas públicas y otras entidades. Ninguna de las resoluciones les señala una falta.
+
+[Mira el video de esta investigación](/videos/le-cambiaron-tres-veces-el-auditor-al-premier-de-keiko/).
 
 ## Los tres cambios en la oficina del premier
 
