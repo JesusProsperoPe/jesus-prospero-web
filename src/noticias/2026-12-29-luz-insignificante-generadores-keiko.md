@@ -53,6 +53,8 @@ carrusel:
 
 El cobro está en el [Decreto Supremo 034-2026-EM](https://busquedas.elperuano.pe/dispositivo/EX/2587017-1), que ella firmó el 27 de diciembre y rige desde el 1 de enero.
 
+[Mira el video de esta investigación](/videos/keiko-se-callo-el-recargo-en-tu-luz-y-su-gobierno-lo-llama/).
+
 ## Qué dijo cada uno el mismo día
 
 **El viceministro.** En [Exitosa](https://www.youtube.com/watch?v=ced6Bcfrkzc&t=299s) dijo que el costo de usar un generador «sí debería considerarse en la tarifa». Habló de centavos, menos de un sol. En [RPP](https://www.youtube.com/watch?v=GTePdELgnWU&t=432s) le preguntaron si puede haber un incremento en las tarifas. Primero dijo que no. Después, que «no debería ser significativo». Y al costo de alquilar un generador lo llamó «insignificante».
