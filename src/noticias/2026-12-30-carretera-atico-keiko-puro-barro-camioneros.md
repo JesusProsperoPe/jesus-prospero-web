@@ -56,11 +56,13 @@ carrusel:
 
 Hay algo más. Aunque esa vía estuviera seca y abierta, los camiones no podrían usarla. Se preparó solo para vehículos ligeros.
 
+[Mira el video de esta investigación](/videos/keiko-abandono-a-los-camioneros/).
+
 *Información revisada hasta las 4:30 de la tarde del miércoles 30 de diciembre de 2026.*
 
 ## Siguen varados
 
-A la 1:19 de la tarde de hoy, [Latina mostró en vivo](https://youtu.be/biMdFrE1AqQ?t=133) a un grupo de choferes en el kilómetro 725, cerca de Atico. «Estamos acá ocho días. Nadie se acuerda de nosotros», dijo uno. Contó que se mantienen con «agua de lluvia, con lo poco que tenemos». La máquina que limpiaba la vía por ese lado se había retirado por el mal tiempo. Otro chofer contó que algunos compañeros [ya salieron el martes](https://youtu.be/biMdFrE1AqQ?t=660), retrocediendo.
+A la 1:19 de la tarde de hoy, [Latina mostró en vivo](https://youtu.be/biMdFrE1AqQ?t=133) a un grupo de choferes en el kilómetro 725, cerca de Atico. «Estamos acá ocho días. Nadie se acuerda de nosotros», dijo uno. Otro contó que se mantienen con «agua de lluvia, con lo poco que tenemos». La máquina que limpiaba la vía por ese lado se había retirado por el mal tiempo. Un chofer contó que algunos compañeros [ya salieron el martes](https://youtu.be/biMdFrE1AqQ?t=660), retrocediendo.
 
 A las 4:23 de la tarde, La República [informó](https://larepublica.pe/sociedad/2026/12/30/arequipa-transportistas-atrapados-por-huaicos-pasan-hambre-pero-temen-dejar-sus-camiones-ante-robos-1719150) que los gremios seguían pidiendo ayuda para los que están entre los kilómetros 731 y 735, en Quebrada Honda. No encontramos ningún reporte de que hayan salido todos.
 
