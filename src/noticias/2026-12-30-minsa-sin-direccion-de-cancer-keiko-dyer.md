@@ -53,6 +53,8 @@ carrusel:
 
 El área que se encarga de prevenir enfermedades tenía trece direcciones. Quedaron seis. Ninguna lleva la palabra cáncer en su nombre.
 
+[Mira el video de esta investigación](/videos/borraron-la-direccion-de-cancer-del-ministerio-de-salud/).
+
 El cáncer sigue entre las tareas del ministerio, y nadie pierde por estas normas su derecho a atenderse. Lo que ya no existe es una dirección dedicada solo a esa enfermedad, que en 2022 mató a 35,934 peruanos, según el plan nacional del propio ministerio. Son casi cien por día.
 
 ## Qué firmó cada uno

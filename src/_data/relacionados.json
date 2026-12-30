@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "borraron-la-direccion-de-cancer-del-ministerio-de-salud": ["2026-12-30-minsa-sin-direccion-de-cancer-keiko-dyer"],
     "le-cambiaron-tres-veces-el-auditor-al-premier-de-keiko": ["2026-12-30-contraloria-auditor-premier-galarreta"],
     "keiko-se-callo-el-recargo-en-tu-luz-y-su-gobierno-lo-llama": ["2026-12-29-luz-insignificante-generadores-keiko"],
     "acepto-haber-colaborado-con-narcos-y-era-teniente-con-keiko": ["2026-12-29-teniente-patrullero-cajabamba-narcos"],
