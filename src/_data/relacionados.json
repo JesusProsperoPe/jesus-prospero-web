@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "no-le-cuadran-los-muertos-por-dengue": ["2026-12-31-muertos-dengue-sinadef-minsa-certificados"],
     "lo-reanimaron-en-el-piso-del-hospital": ["2026-12-31-hospital-lambayeque-pacientes-piso-camas-uci-lima"],
     "le-pusieron-una-jeringa-vacia": ["2026-12-30-jeringa-vacia-dengue-norma-dyer"],
     "keiko-abandono-a-los-camioneros": ["2026-12-30-carretera-atico-keiko-puro-barro-camioneros"],

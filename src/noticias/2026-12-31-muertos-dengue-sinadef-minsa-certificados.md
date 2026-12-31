@@ -4,7 +4,7 @@ titulo_seo: "Muertos por dengue en Perú 2026: 1109 certificados en Sinadef y 53
 temas: ["Ministerio de Salud", "Dengue", "Luis Dyer", "Salud pública"]
 date: 2026-12-31T14:22:00-05:00
 resumen: "Las dos cifras salen del mismo ministerio. Bajamos el registro completo de defunciones y contamos los certificados de 2026 que dicen dengue. La diferencia pasa de quinientos y no encontramos cuántos casos se descartaron."
-imagen: /img/uploads/dengue-31dic-conteo-sinadef.png
+imagen: /img/uploads/dengue-31dic-conteo-jp.png
 imagen_texto: "Tabla hecha por este medio con nueve de los 1109 certificados de 2026 que mencionan dengue."
 imagen_fuente: "Datos: archivo abierto del Sinadef, Ministerio de Salud, bajado el 31 de diciembre de 2026."
 tipo: Noticia
@@ -13,7 +13,7 @@ corto: "muertos-dengue"
 carrusel:
   - titular: "**1109 certificados** con dengue y **531 fallecidos**"
     texto: "Los dos números son del Ministerio de Salud."
-    foto: /img/uploads/dengue-31dic-conteo-sinadef.png
+    foto: /img/uploads/dengue-31dic-conteo-jp.png
     foto_texto: "Tabla hecha por este medio con nueve de los 1109 certificados. Datos del archivo abierto del Sinadef."
   - titular: "De los 531, hay **187 en investigación**"
     texto: "Los confirmados son 344. Es el corte del 30 de diciembre."
@@ -21,7 +21,7 @@ carrusel:
     foto_texto: "Aedes aegypti, archivo de 2006. James Gathany / CDC PHIL 9256, dominio público."
   - titular: "En Lambayeque, **412 certificados** y 191 fallecidos"
     texto: "En La Libertad son 286 certificados y 86 fallecidos."
-    foto: /img/uploads/dengue-31dic-lambayeque-sinadef.png
+    foto: /img/uploads/dengue-31dic-lambayeque-jp.png
     foto_texto: "Tabla hecha por este medio con datos del archivo abierto del Sinadef."
   - titular: "El ministro dijo que la mortalidad era **«relativamente baja»**"
     texto: "Luis Dyer habló de 204 fallecidos. Hoy el registro tiene 546 certificados con dengue de muertes ocurridas hasta esa fecha."
@@ -33,15 +33,15 @@ carrusel:
     foto_texto: "Aedes aegypti, archivo de 2006. James Gathany / CDC PHIL 9256, dominio público."
   - titular: "Bajan ese registro **todos los días**"
     texto: "Lo contó el propio jefe de Epidemiología, César Munayco."
-    foto: /img/uploads/dengue-31dic-conteo-sinadef.png
+    foto: /img/uploads/dengue-31dic-conteo-jp.png
     foto_texto: "Tabla hecha por este medio con datos del archivo abierto del Sinadef."
   - titular: "En **868 certificados**, el médico anotó dengue como origen"
     texto: "Una persona puede tener dengue y morir por otra causa. Por eso hicimos esta segunda cuenta."
-    foto: /img/uploads/dengue-31dic-conteo-sinadef.png
+    foto: /img/uploads/dengue-31dic-conteo-jp.png
     foto_texto: "Tabla hecha por este medio con nueve de los 1109 certificados. Datos del archivo abierto del Sinadef."
   - titular: "**145 menores de edad** en los certificados"
     texto: "Es el conteo hasta el 26 de diciembre. El ministerio contaba 95 a esa fecha."
-    foto: /img/uploads/dengue-31dic-menores-sinadef.png
+    foto: /img/uploads/dengue-31dic-menores-jp.png
     foto_texto: "Tabla hecha por este medio con datos del archivo abierto del Sinadef."
   - titular: "Falta saber **a cuántos descartaron**"
     texto: "En qué región y por qué. Ese número no está en la página del ministerio."
@@ -53,13 +53,17 @@ carrusel:
 
 Bajamos el archivo completo del registro el 31 de diciembre y lo contamos. Las dos cifras llegan hasta el 30 de diciembre. La del ministerio cerró a las 8 de la mañana de ese día.
 
+[Mira el video de esta investigación](/videos/no-le-cuadran-los-muertos-por-dengue/).
+
 ## De dónde sale cada número
 
 Cuando alguien muere en el Perú, el certificado de defunción se registra en el Sinadef, un sistema del propio Ministerio de Salud. El archivo es público y no trae nombres.
 
 Buscamos los certificados de 2026 que mencionan dengue en cualquiera de las causas de muerte, por código o por texto. Encontramos **1109**.
 
-La otra cuenta está en la [sala situacional del ministerio](https://app7.dge.gob.pe/maps2/shiny_sala_diaria_web/?enf=dengue). Al 30 de diciembre tenía **344 fallecidos por dengue y 187 en investigación**. Sumados son 531.
+La otra cuenta está en la [sala situacional del ministerio](https://app7.dge.gob.pe/maps2/shiny_sala_diaria_web/?enf=dengue), el tablero público donde sale su reporte diario. Al 30 de diciembre tenía **344 fallecidos por dengue y 187 en investigación**. Sumados son 531.
+
+![Tablero del Ministerio de Salud con 531 fallecidos en total, 344 por dengue y 187 en investigación](/img/uploads/dengue-31dic-sala-nacional.png "Recortes de la misma pantalla de la sala situacional del Ministerio de Salud, con corte al 30 de diciembre de 2026 a las 8 de la mañana.")
 
 | Lugar | Certificados con dengue | Fallecidos según el ministerio (incluye en investigación) |
 |---|---|---|
@@ -69,6 +73,14 @@ La otra cuenta está en la [sala situacional del ministerio](https://app7.dge.go
 | Áncash | 53 | 36 |
 
 Los certificados están contados según el departamento donde ocurrió la muerte.
+
+Lambayeque es el departamento con más certificados. Estos son nueve de los 412 que encontramos en el archivo del Sinadef.
+
+![Tabla con nueve certificados de Lambayeque que mencionan dengue y el total de 412 registros](/img/uploads/dengue-31dic-lambayeque-jp.png "Nueve de los 412 certificados de Lambayeque. Se muestra solo la causa que menciona dengue. Tabla hecha por este medio con datos del archivo abierto del Sinadef.")
+
+Para Lambayeque, el tablero del ministerio cuenta 191 fallecidos. Son 137 por dengue y 54 que siguen en investigación.
+
+![Tablero del Ministerio de Salud para Lambayeque con 191 fallecidos, 137 por dengue y 54 en investigación](/img/uploads/dengue-31dic-sala-lambayeque.png "Recortes de la misma pantalla de la sala situacional del Ministerio de Salud para Lambayeque, con corte al 30 de diciembre de 2026.")
 
 ## En 868 certificados, el médico anotó dengue como origen
 
@@ -102,6 +114,8 @@ Al día siguiente [contó en RPP](https://rpp.pe/peru/actualidad/peru-registra-m
 
 Hasta el 26 de diciembre encontramos **145 certificados de menores de edad** con dengue. En la [sala semanal del ministerio](https://app7.dge.gob.pe/maps2/shiny_metaxenicas_web/), los fallecidos de 0 a 17 años eran 95 para esa misma fecha.
 
+![Tabla con nueve certificados de menores de edad que mencionan dengue y el total de 145 registros](/img/uploads/dengue-31dic-menores-jp.png "Nueve de los 145 certificados de menores de edad con dengue, hasta el 26 de diciembre. Se muestra solo la causa que menciona dengue. Tabla hecha por este medio con datos del archivo abierto del Sinadef.")
+
 ## En Áncash la cifra oficial subió de 25 a 32
 
 El ingeniero Juan Carbajal cruzó los datos de Áncash y encontró más certificados con dengue que los fallecidos que contaba el ministerio. [Lo difundió Radio RSD de Chimbote](https://www.youtube.com/watch?v=rc-CTaxlgOI) el 21 de diciembre.
@@ -125,4 +139,4 @@ Hasta las 2 de la tarde del 31 de diciembre no encontramos una respuesta del min
 
 **Fuentes:** Ministerio de Salud, archivo abierto del Sinadef, [sala diaria](https://app7.dge.gob.pe/maps2/shiny_sala_diaria_web/?enf=dengue) y [sala semanal](https://app7.dge.gob.pe/maps2/shiny_metaxenicas_web/) · Luis Dyer, 14 de diciembre de 2026, [entrevista](https://www.youtube.com/watch?v=BUZmyiHXzZY) y [exposición](https://www.youtube.com/watch?v=Xxyd90Uelaw) · [Canal N, 16 de diciembre](https://canaln.pe/actualidad/dengue-peru-minsa-advierte-que-casos-seguiran-aumentando-y-alerta-sobre-baja-cobertura-segunda-dosis-vacuna-n496894) · [RPP, 17 de diciembre](https://rpp.pe/peru/actualidad/peru-registra-mas-de-215-fallecidos-por-dengue-y-mas-de-166-mil-casos-confirma-cesar-munayco-director-del-cdc-noticia-1723172) y [31 de diciembre](https://www.youtube.com/watch?v=mjulfZNkDrg) · [Radio RSD, 21 de diciembre](https://www.youtube.com/watch?v=rc-CTaxlgOI) · [RPP, 25 de diciembre](https://rpp.pe/peru/actualidad/dengue-en-ancash-aumento-a-32-la-cifra-de-fallecidos-y-los-contagios-superan-los-9-mil-noticia-1724349) · [Juan Carbajal en X](https://x.com/juank23_7/status/2138448755645190471).
 
-**Imágenes:** Aedes aegypti, James Gathany / CDC (dominio público) · Luis Dyer, Ministerio de la Producción (dominio público) · Tablas de elaboración propia con datos del Sinadef.
+**Imágenes:** Aedes aegypti, James Gathany / CDC (dominio público) · Luis Dyer, Ministerio de la Producción (dominio público) · Capturas de la sala situacional del Ministerio de Salud · Tablas de elaboración propia con datos del Sinadef.
