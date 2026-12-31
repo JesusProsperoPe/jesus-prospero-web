@@ -53,6 +53,8 @@ carrusel:
 
 El ministro de Salud de Keiko Fujimori, Luis Dyer, sabía desde hacía semanas que en esa región no quedaban camas de cuidados intensivos. Aun así, anunció que las cien camas nuevas se instalarán en Lima.
 
+[Mira el video de esta investigación](/videos/lo-reanimaron-en-el-piso-del-hospital/).
+
 ## Qué pasó en el hospital
 
 Médicos del hospital se lo contaron al doctor Antonio Quispe, epidemiólogo, que [lo publicó en X](https://x.com/drantonioquispe/status/2138381650593464522) el 30 de diciembre con fotos en las que tapó la identidad de los pacientes. El mensaje no precisa qué día ocurrió.
