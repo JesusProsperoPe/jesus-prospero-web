@@ -7,7 +7,7 @@ resumen: "El ministro de Transportes habla de 80 fallecidos y 13 cuerpos por ubi
 imagen: /img/uploads/san-gaban-24dic-portada-real.jpg
 imagen_texto: "Puente Lechemayo, en el distrito de San Gabán, en julio de 2011. Foto de archivo; no muestra el huaico ni el tramo afectado."
 imagen_fuente: "Foto: Amazonía Puno - Madre de Dios / Wikimedia Commons (CC BY 2.0), recortada."
-actualizado: 2026-12-31T10:15:00-05:00
+actualizado: 2026-12-31T09:31:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "huaico-san-gaban"

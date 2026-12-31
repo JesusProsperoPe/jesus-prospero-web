@@ -3,7 +3,7 @@ title: "La segunda carretera que ofreció Keiko Fujimori en Atico es «puro barr
 titulo_seo: "Carretera Atico–Ocoña: la vía que ofreció Keiko Fujimori es «puro barro» y hay camioneros varados"
 temas: ["Keiko Fujimori", "Arequipa", "Huaicos", "Fenómeno El Niño", "Carreteras", "Angello Tangherlini"]
 date: 2026-12-30T16:36:00-05:00
-actualizado: 2026-12-31T10:15:00-05:00
+actualizado: 2026-12-31T09:31:00-05:00
 resumen: "En agosto, Keiko Fujimori ofreció habilitar una segunda vía entre Atico y Ocoña para «que esto no nos vuelva a suceder». En diciembre, su ministro de Transportes admitió que era «puro barro» por la lluvia. Y aunque estuviera abierta, los camiones no podrían usarla."
 imagen: /img/uploads/carretera-atico-rio-ocona-2011.jpg
 imagen_texto: "Foto de archivo de noviembre de 2011: desembocadura del río Ocoña, vista desde la Panamericana Sur, en Arequipa. No muestra los huaicos de este año."

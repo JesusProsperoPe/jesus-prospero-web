@@ -3,7 +3,7 @@ title: "Lima–Arequipa por Cusco: más de 30 horas, pocos buses y pasajes que y
 titulo_seo: "Ruta alterna Lima–Arequipa por Cusco: cuántas horas son y cuánto cuesta el pasaje"
 temas: ["Carreteras", "Fenómeno El Niño", "Huaicos", "Arequipa", "Piura", "Derechos del consumidor", "Angello Tangherlini"]
 date: 2026-12-27T10:36:00-05:00
-actualizado: 2026-12-31T10:15:00-05:00
+actualizado: 2026-12-31T09:31:00-05:00
 resumen: "De Arequipa a Lima salen entre cinco y siete buses al día; antes eran quince. Dan la vuelta por Cusco: más de 30 horas. Hay pasajes de más de S/ 380. La Panamericana Sur no abriría antes del 11 de enero. Aquí están la ruta, los otros cierres y tus derechos."
 imagen: /img/uploads/vias-27dic-buses-carretera-central.jpg
 imagen_texto: "Fila de buses detenidos en el kilómetro 74,5 de la Carretera Central, en Huarochirí. Foto de archivo del 28 de julio de 2022, por un accidente; no muestra los cortes de este año ni tiene relación con las denuncias que se cuentan aquí."
