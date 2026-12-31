@@ -53,6 +53,8 @@ carrusel:
 
 La norma con la que el Gobierno de Keiko Fujimori vacuna contra el dengue no obliga a enseñarle la jeringa cargada al paciente ni a su familia. El ministro de Salud, Luis Dyer, la cambió dos veces y en ninguna agregó esa obligación.
 
+[Mira el video de esta investigación](/videos/le-pusieron-una-jeringa-vacia/).
+
 La vacuna contra el dengue protege, y esta nota no es una razón para dejar de ponérsela. Es una razón para pedir que te enseñen la jeringa.
 
 ## Lo que se ve en el video
