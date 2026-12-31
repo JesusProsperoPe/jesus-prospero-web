@@ -102,10 +102,19 @@ async function contarApertura(env, codigo, red) {
 }
 
 async function enlaceCorto(request, url, env, ctx) {
-  const codigo = url.pathname.slice(3).replace(/\/+$/, "").toLowerCase();
+  let codigo = url.pathname.slice(3).replace(/\/+$/, "").toLowerCase();
   const r = await env.ASSETS.fetch(new Request(new URL("/cortos.json", url)));
   const mapa = r.ok ? await r.json() : {};
-  const destino = Object.hasOwn(mapa, codigo) ? mapa[codigo] : null;
+  let destino = Object.hasOwn(mapa, codigo) ? mapa[codigo] : null;
+  if (!destino) {
+    // X y otras redes muestran el enlace cortado («/n/carretera-at…») y así se copia:
+    // si ese comienzo es de una sola nota, se lleva ahí.
+    let trozo = codigo;
+    try { trozo = decodeURIComponent(codigo); } catch { /* se usa tal cual */ }
+    trozo = trozo.replace(/(…|\.{2,})+$/, "");
+    const parecidos = trozo.length >= 8 ? Object.keys(mapa).filter((c) => c.startsWith(trozo)) : [];
+    if (parecidos.length === 1) { codigo = parecidos[0]; destino = mapa[codigo]; }
+  }
   if (!destino) {
     const p = await env.ASSETS.fetch(new Request(new URL("/404.html", url)));
     return new Response(p.body, { status: 404, headers: { "content-type": "text/html; charset=utf-8" } });

@@ -1,19 +1,19 @@
 ---
-title: "San Gabán: Keiko Fujimori dijo que faltaban «seis o siete cuerpos»; el alcalde cuenta 17 desaparecidos"
-titulo_seo: "Interoceánica en San Gabán: los cinco horarios de paso, solo para livianos, y las cifras del huaico"
+title: "San Gabán: Keiko Fujimori dijo que faltaban «seis o siete cuerpos». Tres días después, su ministro habló de 13"
+titulo_seo: "Huaico en San Gabán: cuántos fallecidos y desaparecidos van, y los horarios de paso en la Interoceánica"
 temas: ["San Gabán", "Puno", "Huaicos", "Carretera Interoceánica Sur", "Ministerio de Defensa"]
 date: 2026-12-24T12:30:00-05:00
-resumen: "Van 79 fallecidos y 63 cuerpos identificados. Keiko Fujimori dijo el domingo que faltaban «seis o siete cuerpos». El alcalde de San Gabán contaba 17 desaparecidos dos días después. En la Interoceánica solo pasan vehículos livianos, en cinco horarios al día. El 24, el alcalde dijo que las empresas de buses no habían entregado la lista de pasajeros."
+resumen: "El ministro de Transportes habla de 80 fallecidos y 13 cuerpos por ubicar. El alcalde, de 83 fallecidos y, un día antes, de 17 desaparecidos. Keiko Fujimori había dicho el domingo que faltaban «seis o siete». En la Interoceánica solo pasan vehículos livianos, en cinco horarios al día."
 imagen: /img/uploads/san-gaban-24dic-portada-real.jpg
 imagen_texto: "Puente Lechemayo, en el distrito de San Gabán, en julio de 2011. Foto de archivo; no muestra el huaico ni el tramo afectado."
 imagen_fuente: "Foto: Amazonía Puno - Madre de Dios / Wikimedia Commons (CC BY 2.0), recortada."
-actualizado: 2026-12-30T09:31:00-05:00
+actualizado: 2026-12-31T10:15:00-05:00
 tipo: Noticia
 exclusivo: false
 corto: "huaico-san-gaban"
 carrusel:
-  - titular: "San Gabán: **79 fallecidos**"
-    texto: "Es la cifra reportada al 29 de diciembre. 63 cuerpos fueron identificados."
+  - titular: "San Gabán: **80 fallecidos, dice el ministro; 83, el alcalde**"
+    texto: "Son los balances del 30 de diciembre."
     foto: /img/uploads/san-gaban-24dic-puente.jpg
     foto_texto: "Archivo del puente Lechemayo, 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
   - titular: "El huaico **en la Interoceánica**"
@@ -21,7 +21,7 @@ carrusel:
     foto: /img/uploads/san-gaban-24dic-puente.jpg
     foto_texto: "Puente Lechemayo, archivo de 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
   - titular: "¿Cuántos faltan? **Las cifras chocan**"
-    texto: "Keiko Fujimori, el 27: «seis o siete cuerpos». El alcalde de San Gabán, el 29: 17 desaparecidos."
+    texto: "Keiko Fujimori, el 27: «seis o siete cuerpos». El alcalde, el 29: 17 desaparecidos. El ministro de Transportes, el 30: 13 cuerpos."
     foto: /img/uploads/san-gaban-24dic-via.jpg
     foto_texto: "Interoceánica Sur, otro tramo. OSITRAN / Wikimedia Commons, CC BY-SA 4.0."
   - titular: "La búsqueda **continúa**"
@@ -50,17 +50,19 @@ carrusel:
     foto_texto: "Archivo del puente Lechemayo, 2011. Amazonía Puno - Madre de Dios, CC BY 2.0. No muestra el huaico."
 ---
 
-**El huaico que sepultó un tramo de la carretera Interoceánica Sur en San Gabán, Puno, dejó 79 fallecidos y 17 desaparecidos, según [el reporte que dio el alcalde Antonio Escobar](https://diariocorreo.pe/edicion/puno/puno-san-gaban-rinde-homenaje-a-victimas-del-huaico-en-thiuni-a-ocho-dias-de-la-tragedia-noticia/) el martes 29 de diciembre.** Keiko Fujimori había dicho dos días antes que faltaban «seis o siete cuerpos».
+**El domingo 27, Keiko Fujimori dijo que en San Gabán, Puno, faltaba encontrar «seis o siete cuerpos». El miércoles 30, su propio ministro de Transportes, Angello Tangherlini, habló del doble: [«todavía quedan 13 cuerpos por ubicar»](https://rpp.pe/politica/gobierno/angello-tangherlini-no-descarta-declarar-emergencia-nivel-5-por-el-nino-la-prioridad-es-poder-proteger-la-vida-de-las-personas-noticia-1724966).** El alcalde Antonio Escobar contaba 17 desaparecidos el martes.
 
-Esa tarde, el alcalde recibió el aviso de que podrían haber hallado otros cuatro cuerpos. Falta confirmarlo. La búsqueda se va a extender al río Inambari, con apoyo de la Marina.
+Tampoco coinciden en los muertos que dejó el huaico del 21 de diciembre en la carretera Interoceánica Sur. El ministro informó de 80 fallecidos, un número que le dio el general del Ejército a cargo de la zona. El alcalde ya contaba 83 el mismo miércoles, según [la Federación de Periodistas del Perú](https://fpp.org.pe/asciende-a-80-los-fallecidos-en-san-gaban-y-continua-busqueda-de-desaparecidos).
 
-Los 79 fallecidos se cuentan desde el domingo: [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251) ya daba esa cifra. El centro de emergencias de la región, el COER Puno, informó que 63 víctimas fueron identificadas y entregadas a sus familias. En el balance del 26 de diciembre, cuando se contaban 74, había [nueve menores](https://evidencia.pe/puno-huaico-san-gaban-74-fallecidos-lista-identificados-buscan-familiares/) de entre dos meses y 13 años.
+La cifra del alcalde sube cuatro desde el martes, cuando había [79](https://diariocorreo.pe/edicion/puno/puno-san-gaban-rinde-homenaje-a-victimas-del-huaico-en-thiuni-a-ocho-dias-de-la-tragedia-noticia/). Esa tarde le habían avisado del posible hallazgo de otros cuatro cuerpos. No sabemos si son los mismos ni si el alcalde actualizó su lista de desaparecidos. «No abandonemos la búsqueda», [pidió](https://radioondaazul.com/san-gaban-alcalde-informa-que-aun-faltan-recuperar-17-cuerpos-y-pide-no-abandonar-la-busqueda/). Quiere que la concesionaria InterSur contrate personal para ayudar y que sigan el Ejército y la Marina.
 
-*Actualizada el miércoles 30 de diciembre a las 9:31 de la mañana, con el nuevo conteo de desaparecidos. Las cifras son preliminares.*
+Del domingo al martes se hablaba de 79: [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251) ya daba esa cifra el 27. El centro de emergencias de la región, el COER Puno, informó que 63 víctimas fueron identificadas y entregadas a sus familias. En el balance del 26 de diciembre, cuando se contaban 74, había [nueve menores](https://evidencia.pe/puno-huaico-san-gaban-74-fallecidos-lista-identificados-buscan-familiares/) de entre dos meses y 13 años.
+
+Las cuentas del lunes 28 tampoco cuadraban. A los 63 identificados, [Revelación](https://revelacion.pe/nacional/1-puno/2026/12/28/huaico-en-san-gaban-deja-79-muertos-y-agrava-aislamiento-148770) sumaba seis cuerpos en proceso de identificación, dos sin identificar y tres que no habían llegado a la morgue. Eso da 74, no 79. No encontramos una explicación de esa diferencia.
+
+*Actualizada el jueves 31 de diciembre por la mañana, con los balances del miércoles 30. Las cifras son preliminares.*
 
 *Corrección: el lunes 28 publicamos que se podía pasar de 6 de la mañana a 6 de la tarde. La concesionaria solo permite cinco horarios, y solo a vehículos livianos.*
-
-El detalle todavía no cuadra. A los 63 identificados, [Revelación](https://revelacion.pe/nacional/1-puno/2026/12/28/huaico-en-san-gaban-deja-79-muertos-y-agrava-aislamiento-148770) sumaba el lunes seis cuerpos en proceso de identificación, dos sin identificar y tres que no habían llegado a la morgue. Eso da 74, no 79. No encontramos una explicación de esa diferencia.
 
 ## La Interoceánica: cinco horarios y solo para livianos
 
@@ -76,7 +78,7 @@ El paso entre Puno y Madre de Dios se abrió el domingo 27, cerca de las 12:30 d
 
 **Los vehículos pesados no pasan.** Fuera de esas horas la vía está cerrada para todos, también desde las 5:30 de la tarde hasta las 8 de la mañana del día siguiente. InterSur pide no bajarse del vehículo ni caminar por la carretera. Según [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251), hay un control en San Gabán para quien viene de Puerto Maldonado y otro en Ollachea para quien va desde Juliaca o Macusani.
 
-El comunicado es del 27 de diciembre y Andina lo difundió el martes 29. No encontramos un cambio posterior. Los horarios pueden cambiar: antes de viajar, llama a la Policía de Carreteras, al 110.
+El comunicado es del 27 de diciembre y Andina lo difundió el martes 29. El 30, el ministro dijo que hay un carril para el tránsito controlado de vehículos menores. No encontramos un cambio de horarios. Pueden cambiar: antes de viajar, llama a la Policía de Carreteras, al 110.
 
 ## La Fiscalía buscaba a dos familias
 
@@ -106,6 +108,8 @@ La vía quedó cortada a lo largo de unos 2,4 kilómetros, de acuerdo con la [Pr
 | Sábado 26 | 74 | COER Puno |
 | Domingo 27 | 79 | [Exitosa](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251) |
 | Martes 29 | 79 | [Alcalde de San Gabán](https://diariocorreo.pe/edicion/puno/puno-san-gaban-rinde-homenaje-a-victimas-del-huaico-en-thiuni-a-ocho-dias-de-la-tragedia-noticia/) |
+| Miércoles 30 | 80 | [Ministro Angello Tangherlini](https://rpp.pe/politica/gobierno/angello-tangherlini-no-descarta-declarar-emergencia-nivel-5-por-el-nino-la-prioridad-es-poder-proteger-la-vida-de-las-personas-noticia-1724966) |
+| Miércoles 30 | 83 | [Alcalde, según la Federación de Periodistas](https://fpp.org.pe/asciende-a-80-los-fallecidos-en-san-gaban-y-continua-busqueda-de-desaparecidos) |
 
 El reporte del COER del 25 de diciembre a las 10 de la mañana contaba [72 fallecidos](https://pachamamaradio.org/huaico-en-san-gaban-deja-72-fallecidos-y-31-desaparecidos-segun-reporte-de-actualizacion-del-coer-puno/). Un día después, Evidencia publicó el balance de 74, con los nombres de 63 víctimas.
 
@@ -121,12 +125,13 @@ Las cifras son de días distintos y no coinciden:
 | 27 de diciembre | «Seis o siete cuerpos» | [Keiko Fujimori](https://diariocorreo.pe/politica/keiko-fujimori-se-pronuncia-sobre-huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-noticia/) |
 | 29 de diciembre | 17 | [Antonio Escobar, alcalde](https://diariocorreo.pe/edicion/puno/puno-san-gaban-rinde-homenaje-a-victimas-del-huaico-en-thiuni-a-ocho-dias-de-la-tragedia-noticia/) |
 | 29 de diciembre | Entre 15 y 20 | [César Tito, diputado por Puno](https://pachamamaradio.org/huaico-en-san-gaban-advierten-que-entre-15-y-20-victimas-aun-podrian-estar-desaparecidas/) |
+| 30 de diciembre | 13 cuerpos | [Angello Tangherlini, ministro de Transportes](https://rpp.pe/politica/gobierno/angello-tangherlini-no-descarta-declarar-emergencia-nivel-5-por-el-nino-la-prioridad-es-poder-proteger-la-vida-de-las-personas-noticia-1724966) |
 
 El 25 de diciembre, el propio alcalde había hablado de 11, a partir de la relación de pasajeros de los buses, y advirtió que podían ser más. Cuatro días después ya contaba 17.
 
 El Búho recogió otra declaración del alcalde, en la que habla de [al menos 18](https://elbuho.pe/2026/12/choque-de-cifras-por-el-nino-lo-que-dijeron-los-alcaldes-de-san-gaban-y-chosica-sobre-los-datos-del-gobierno-de-keiko-fujimori-video/) y no de los seis o siete que mencionó Keiko Fujimori. Dijo que podían ser más y pidió ayuda para los ronderos que buscan.
 
-No encontramos un reporte del COER que respalde el número de Keiko Fujimori. El martes 29, Andina [citó un informe](https://andina.pe/agencia/noticia-transito-interoceanica-es-restringido-y-continua-busqueda-desaparecidos-san-gaban-1105398.aspx) con 79 fallecidos y otra vez 31 desaparecidos, sin precisar su fecha.
+El ministro explicó de dónde sale su número: unas 13 familias siguen buscando a los suyos. No encontramos un reporte del COER que respalde el de Keiko Fujimori. El martes 29, Andina [citó un informe](https://andina.pe/agencia/noticia-transito-interoceanica-es-restringido-y-continua-busqueda-desaparecidos-san-gaban-1105398.aspx) con 79 fallecidos y otra vez 31 desaparecidos, sin precisar su fecha.
 
 El diputado Tito estuvo dos días en la zona. [Explica](https://pachamamaradio.org/huaico-en-san-gaban-advierten-que-entre-15-y-20-victimas-aun-podrian-estar-desaparecidas/) por qué el conteo puede quedarse corto: hubo gente que subió a los buses en el camino, autos particulares y casas enterradas. Según los testimonios que recogió, los pobladores y ronderos encontraron cerca del 90 % de los cuerpos. Calcula que puede haber cuerpos bajo cinco a ocho metros de tierra y pide que la concesionaria InterSur mantenga la maquinaria pesada.
 
@@ -141,7 +146,7 @@ No hay una lista completa de pasajeros. Las empresas de transporte no la habían
 - **Heridos cargados a pie.** Brigadas llevaron a tres personas caminando por un tramo de la carretera, bajo la lluvia, hasta el hospital de Macusani.
 - **Agua, comida y combustible.** El regidor Mauro Sucapuca pidió abastecimiento para las ollas comunes. El jueves no había agua, luz ni teléfono. La luz y el teléfono volvieron. El agua y el internet seguían cortados el 25 de diciembre por la mañana, antes de los nuevos derrumbes, según el COER.
 
-Mineros de Ollachea se sumaron a la búsqueda y ofrecieron alimentos y agua. El alcalde advirtió que los trabajos podían suspenderse por las fiestas, por falta de condiciones.
+Mineros de Ollachea se sumaron a la búsqueda y ofrecieron alimentos y agua. El 24 de diciembre, el alcalde advirtió que la búsqueda podía suspenderse temporalmente por las fiestas.
 
 ## Dónde están los heridos
 
@@ -153,6 +158,6 @@ La [Defensoría del Pueblo](https://www.defensoria.gob.pe/defensoria-del-pueblo-
 
 **Lee también:** [Varados entre Atico y Ocoña: la otra vía y los 43 helicópteros](/n/varados-atico-ocona).
 
-**Fuentes:** [Correo, 29 de diciembre](https://diariocorreo.pe/edicion/puno/puno-san-gaban-rinde-homenaje-a-victimas-del-huaico-en-thiuni-a-ocho-dias-de-la-tragedia-noticia/) · [El Búho, 29 de diciembre](https://elbuho.pe/2026/12/choque-de-cifras-por-el-nino-lo-que-dijeron-los-alcaldes-de-san-gaban-y-chosica-sobre-los-datos-del-gobierno-de-keiko-fujimori-video/) · [Pachamama Radio, diputado César Tito](https://pachamamaradio.org/huaico-en-san-gaban-advierten-que-entre-15-y-20-victimas-aun-podrian-estar-desaparecidas/) · [Andina, horarios de InterSur](https://andina.pe/agencia/noticia-transito-interoceanica-es-restringido-y-continua-busqueda-desaparecidos-san-gaban-1105398.aspx) · [Revelación, 28 de diciembre](https://revelacion.pe/nacional/1-puno/2026/12/28/huaico-en-san-gaban-deja-79-muertos-y-agrava-aislamiento-148770) · [Exitosa, 27 de diciembre](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251) · [Correo, declaración de Keiko Fujimori](https://diariocorreo.pe/politica/keiko-fujimori-se-pronuncia-sobre-huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-noticia/) · COER Puno, en [Pachamama Radio](https://pachamamaradio.org/huaico-en-san-gaban-deja-72-fallecidos-y-31-desaparecidos-segun-reporte-de-actualizacion-del-coer-puno/), [Evidencia](https://evidencia.pe/puno-huaico-san-gaban-74-fallecidos-lista-identificados-buscan-familiares/) e [Infobae](https://www.infobae.com/peru/2026/12/26/puno-en-emergencia-por-el-huaico-de-san-gaban-72-muertos-57-heridos-y-31-desaparecidos-tras-el-deslizamiento-en-thiuni/) · [La República](https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856) · [El Comercio](https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/) · [El Búho](https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-64-y-familias-claman-por-puente-aereo-y-abastecimiento/) · [El Peruano, PCM](https://elperuano.pe/noticia/311758-pcm-gobierno-intensifica-respuesta-ante-emergencia-en-san-gaban) · [Ministerio Público](https://www.gob.pe/institucion/mpfn/noticias/1491861-puno-huaico-en-san-gaban-deja-56-fallecidos-y-60-desaparecidos) · [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno).
+**Fuentes:** [RPP, ministro de Transportes, 30 de diciembre](https://rpp.pe/politica/gobierno/angello-tangherlini-no-descarta-declarar-emergencia-nivel-5-por-el-nino-la-prioridad-es-poder-proteger-la-vida-de-las-personas-noticia-1724966) · [Federación de Periodistas del Perú, 30 de diciembre](https://fpp.org.pe/asciende-a-80-los-fallecidos-en-san-gaban-y-continua-busqueda-de-desaparecidos) · [Radio Onda Azul, 30 de diciembre](https://radioondaazul.com/san-gaban-alcalde-informa-que-aun-faltan-recuperar-17-cuerpos-y-pide-no-abandonar-la-busqueda/) · [Correo, 29 de diciembre](https://diariocorreo.pe/edicion/puno/puno-san-gaban-rinde-homenaje-a-victimas-del-huaico-en-thiuni-a-ocho-dias-de-la-tragedia-noticia/) · [El Búho, 29 de diciembre](https://elbuho.pe/2026/12/choque-de-cifras-por-el-nino-lo-que-dijeron-los-alcaldes-de-san-gaban-y-chosica-sobre-los-datos-del-gobierno-de-keiko-fujimori-video/) · [Pachamama Radio, diputado César Tito](https://pachamamaradio.org/huaico-en-san-gaban-advierten-que-entre-15-y-20-victimas-aun-podrian-estar-desaparecidas/) · [Andina, horarios de InterSur](https://andina.pe/agencia/noticia-transito-interoceanica-es-restringido-y-continua-busqueda-desaparecidos-san-gaban-1105398.aspx) · [Revelación, 28 de diciembre](https://revelacion.pe/nacional/1-puno/2026/12/28/huaico-en-san-gaban-deja-79-muertos-y-agrava-aislamiento-148770) · [Exitosa, 27 de diciembre](https://www.exitosanoticias.pe/exitosa-peru/huaico-san-gaban-aumentan-79-fallecidos-reabren-via-interoceanica-tras-cinco-dias-bloqueo-n191251) · [Correo, declaración de Keiko Fujimori](https://diariocorreo.pe/politica/keiko-fujimori-se-pronuncia-sobre-huaico-en-san-gaban-todavia-faltan-encontrar-seis-o-siete-cuerpos-noticia/) · COER Puno, en [Pachamama Radio](https://pachamamaradio.org/huaico-en-san-gaban-deja-72-fallecidos-y-31-desaparecidos-segun-reporte-de-actualizacion-del-coer-puno/), [Evidencia](https://evidencia.pe/puno-huaico-san-gaban-74-fallecidos-lista-identificados-buscan-familiares/) e [Infobae](https://www.infobae.com/peru/2026/12/26/puno-en-emergencia-por-el-huaico-de-san-gaban-72-muertos-57-heridos-y-31-desaparecidos-tras-el-deslizamiento-en-thiuni/) · [La República](https://larepublica.pe/sociedad/2026/12/24/ya-son-61-fallecidos-por-huaico-en-san-gaban-puno-familias-buscan-a-sus-desaparecidos-en-visperas-de-navidad-2225856) · [El Comercio](https://elcomercio.pe/peru/puno/puno-huaico-de-gran-magnitud-en-san-gaban-arrastra-buses-y-combis-y-deja-muertos-y-desaparecidos-ultimas-noticia/) · [El Búho](https://elbuho.pe/2026/12/tragedia-en-san-gaban-cifra-de-fallecidos-aumenta-a-64-y-familias-claman-por-puente-aereo-y-abastecimiento/) · [El Peruano, PCM](https://elperuano.pe/noticia/311758-pcm-gobierno-intensifica-respuesta-ante-emergencia-en-san-gaban) · [Ministerio Público](https://www.gob.pe/institucion/mpfn/noticias/1491861-puno-huaico-en-san-gaban-deja-56-fallecidos-y-60-desaparecidos) · [Ministerio de Defensa](https://www.gob.pe/institucion/mindef/noticias/1491754-ministerio-de-defensa-tres-helicopteros-y-115-rescatistas-atienden-la-emergencia-por-huaico-en-puno).
 
 **Imágenes de archivo:** portada, [puente Lechemayo](https://commons.wikimedia.org/wiki/File:Puente_Lechemayo,_San_Gab%C3%A1n.jpg), Amazonía Puno - Madre de Dios, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada. Interior, [carretera Interoceánica Sur](https://commons.wikimedia.org/wiki/File:IIRSA_SUR_T2.jpg), OSITRAN, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

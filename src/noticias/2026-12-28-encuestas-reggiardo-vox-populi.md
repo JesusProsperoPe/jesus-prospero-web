@@ -4,9 +4,9 @@ titulo_seo: "Renzo Reggiardo: la Municipalidad de Lima contrató a Vox Populi, l
 temas: ["Renzo Reggiardo", "Municipalidad de Lima", "Renovación Popular", "Encuestas"]
 date: 2026-12-28T16:02:32-05:00
 resumen: "El 54 % es solo entre quienes conocen al alcalde: de cada 100 encuestados, lo aprueban unos 36. La Municipalidad celebró la cifra sin contar que en agosto y setiembre contrató a Vox Populi por S/ 32,096. Tampoco dice quién pagó la encuesta de diciembre."
-imagen: /img/uploads/encuestas-reggiardo-portada.jpg
-imagen_texto: "Renzo Reggiardo, alcalde de Lima. Foto de archivo, difundida en agosto de 2026."
-imagen_fuente: "Foto: Municipalidad Metropolitana de Lima, recortada."
+imagen: /img/uploads/encuestas-reggiardo-congreso-2012.jpg
+imagen_texto: "Renzo Reggiardo cuando era congresista, durante un debate en el Pleno, en abril de 2012. Foto de archivo."
+imagen_fuente: "Foto: Congreso de la República del Perú / Wikimedia Commons (CC BY 2.0), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "encuestas-reggiardo"
@@ -14,8 +14,8 @@ carrusel:
   - nota: "debe causar mucho impacto: titular gigante con la foto de Renzo Reggiardo"
     titular: "Lima contrató a la encuestadora que le da **54 %** a Reggiardo"
     texto: "Es el 54 % de quienes lo conocen. La Municipalidad celebró la cifra sin contar que Vox Populi había trabajado para ella."
-    foto: /img/uploads/encuestas-reggiardo-portada.jpg
-    foto_texto: "Renzo Reggiardo. Foto de archivo, agosto de 2026. Municipalidad Metropolitana de Lima."
+    foto: /img/uploads/encuestas-reggiardo-congreso-2012.jpg
+    foto_texto: "Renzo Reggiardo en el Congreso, abril de 2012, archivo. Congreso de la República / Wikimedia Commons, CC BY 2.0."
   - titular: "Dos órdenes: **S/ 32,096**"
     texto: |
       11 de agosto: S/ 16,048.
@@ -37,8 +37,8 @@ carrusel:
     foto_texto: "Lámina de Vox Populi difundida por la Municipalidad de Lima. Resaltado nuestro."
   - titular: "De cada 100 encuestados, **lo aprueban unos 36**"
     texto: "Es nuestro cálculo con los dos datos de la propia encuesta."
-    foto: /img/uploads/encuestas-reggiardo-portada.jpg
-    foto_texto: "Renzo Reggiardo. Foto de archivo, agosto de 2026. Municipalidad Metropolitana de Lima."
+    foto: /img/uploads/encuestas-reggiardo-congreso-2012.jpg
+    foto_texto: "Renzo Reggiardo en el Congreso, abril de 2012, archivo. Congreso de la República / Wikimedia Commons, CC BY 2.0."
   - titular: "La zona que quedó **fuera del texto**"
     texto: |
       Lima Moderna.
@@ -48,8 +48,8 @@ carrusel:
     foto_texto: "Lámina de Vox Populi difundida por la Municipalidad de Lima. Resaltado nuestro."
   - titular: "En 2018 **ya hubo una acusación** por encuestas"
     texto: "Su exasesor Germán Trejo, que tenía un pleito con él, dijo tener correos según los cuales las pagaba el entonces alcalde de San Miguel, Eduardo Bless. No hemos visto esos correos ni encontramos un fallo que lo confirme."
-    foto: /img/uploads/encuestas-reggiardo-portada.jpg
-    foto_texto: "Renzo Reggiardo. Foto de archivo, agosto de 2026. Municipalidad Metropolitana de Lima."
+    foto: /img/uploads/encuestas-reggiardo-congreso-2012.jpg
+    foto_texto: "Renzo Reggiardo en el Congreso, abril de 2012, archivo. Congreso de la República / Wikimedia Commons, CC BY 2.0."
   - titular: "¿Quién pagó la encuesta **de diciembre**?"
     texto: "La Municipalidad la celebra, pero no lo dice."
     foto: /img/uploads/encuestas-reggiardo-lamina.jpg
@@ -136,4 +136,4 @@ Reggiardo deja el cargo el 31 de diciembre. El día 17, en [Willax](https://www.
 
 **Fuentes:** [Ficha de Vox Populi Consultoría](https://apps.osce.gob.pe/perfilprov-ui/ficha/20515476831/contratos), Buscador de Proveedores del Estado (OECE) · Municipalidad Metropolitana de Lima: [nota 707-2026](https://www.gob.pe/institucion/munilima/noticias/1492200-alcalde-renzo-reggiardo-cierra-gestion-con-respaldo-ciudadano-54-de-quienes-lo-conocen-aprueban-su-labor-municipal-segun-vox-populi), con las láminas de Vox Populi, [nota 540-2026](https://www.gob.pe/institucion/munilima/noticias/1444340-implementacion-de-la-guardia-metropolitana-de-emape-es-aprobada-por-el-61-de-limenos-y-respalda-la-iniciativa-del-alcalde-renzo-reggiardo), [nota 692-2026](https://www.gob.pe/institucion/munilima/noticias/1488211-uno-de-cada-dos-limenos-encuestados-aprueba-la-gestion-del-alcalde-renzo-reggiardo-que-alcanza-el-50-de-aprobacion) y [nota 703-2026](https://www.gob.pe/institucion/munilima/noticias/1491208-gestion-del-alcalde-renzo-reggiardo-alcanza-59-de-aprobacion-entre-los-limenos-segun-cit) · RPP: [15 de setiembre](https://rpp.pe/lima/actualidad/mas-del-60-de-limenos-a-favor-de-la-creacion-de-la-guardia-metropolitana-segun-estudio-de-vox-populi-noticia-1707478) y [entrevista de diciembre](https://www.youtube.com/watch?v=IEVRBIO2bYg) · [Sudaca](https://sudaca.pe/noticia/informes/cristian-rebosio-vanidad-municipal/) · [Willax](https://www.youtube.com/watch?v=q7W6LAvQ-a8) · Sobre 2018: [Perú Informa](https://web.archive.org/web/20190821031522/http://www.peruinforma.com/consultor-mexicano-denuncia-candidato-renzo-reguardo-ya-alcalde-eduardo-bless-san-miguel/), [video de Germán Trejo](https://x.com/somosnativa/status/1047604663166676992), [La República](https://larepublica.pe/politica/1330344-lima-crispan-animos-candidatos/), [News-Journal de Texas](https://news-journal.com/2018/07/29/lawsuits-filed-july-15-to-21/) y [América Noticias](https://www.americatv.com.pe/noticias/actualidad/renzo-reggiardo-nego-deuda-servicios-asesoria-politica-n339502) · [El Universal de Colombia](https://www.eluniversal.com.co/colombia/2025/09/22/german-trejo-el-nuevo-asesor-de-petro-en-escandalos-por-presuntas-estafas/).
 
-**Imagen de portada:** [Renzo Reggiardo](https://www.gob.pe/institucion/munilima/noticias/1434245-alcalde-renzo-reggiardo-se-ubica-en-el-top-5-de-alcaldes-capitalinos-con-mayor-aprobacion-de-america-latina-segun-cbglobaldata), Municipalidad Metropolitana de Lima, difundida el 24 de agosto de 2026, recortada.
+**Imagen de portada:** [Renzo Reggiardo en el Congreso, abril de 2012](https://commons.wikimedia.org/wiki/File:Egislador_Renzo_Reggiardo_(6954282130).jpg), Congreso de la República del Perú, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.

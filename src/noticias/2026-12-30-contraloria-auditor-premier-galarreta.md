@@ -21,28 +21,28 @@ carrusel:
     foto_texto: "Resolución de Contraloría 444-2026-CG. El Peruano."
   - titular: "En menos de treinta días salieron **103 jefes de control**"
     texto: "Son los que revisan compras, contratos y obras en cada entidad."
-    foto: /img/uploads/auditor-premier-contraloria.jpg
-    foto_texto: "Sede de la Contraloría. Foto de archivo: Andina."
+    foto: /img/uploads/auditor-premier-resolucion-551.jpg
+    foto_texto: "Resolución de Contraloría 551-2026-CG. El Peruano."
   - titular: "También salieron auditores de **hospitales**"
     texto: "Entre ellos, los del Loayza, Dos de Mayo y Cayetano Heredia."
     foto: /img/uploads/auditor-premier-hospital-loayza.jpg
     foto_texto: "Hospital Loayza, octubre de 2026. Foto: El Surquillano / Wikimedia Commons (CC0)."
   - titular: "También salió el auditor de **Petroperú**"
     texto: "En agosto, su oficina alertó de sobrecostos estimados en más de US$ 20 millones. No encontramos un documento que relacione una cosa con la otra."
-    foto: /img/uploads/auditor-premier-petroperu.jpg
-    foto_texto: "Sede de Petroperú. Foto de archivo: Andina."
+    foto: /img/uploads/auditor-premier-resolucion-551.jpg
+    foto_texto: "Resolución de Contraloría 551-2026-CG. El Peruano."
   - titular: "A ninguno **le señalan una falta**"
     texto: "El motivo se repite: reconfigurar jefaturas y racionalizar personal."
     foto: /img/uploads/auditor-premier-resolucion-551.jpg
     foto_texto: "Resolución de Contraloría 551-2026-CG. El Peruano."
   - titular: "El contralor **ya había advertido un problema**"
     texto: "Dijo que 320 oficinas de control solo tienen al jefe. Al resto del personal lo paga la entidad vigilada."
-    foto: /img/uploads/auditor-premier-cesar-aguilar.jpg
-    foto_texto: "César Aguilar, contralor general. Foto de archivo: Andina."
+    foto: /img/uploads/auditor-premier-resolucion-444.jpg
+    foto_texto: "Resolución de Contraloría 444-2026-CG. El Peruano."
   - titular: "Solo **seis de los 103 puestos** tienen nuevo jefe nombrado"
     texto: "Es lo que encontramos en El Peruano hasta el 29 de diciembre."
-    foto: /img/uploads/auditor-premier-contraloria.jpg
-    foto_texto: "Sede de la Contraloría. Foto de archivo: Andina."
+    foto: /img/uploads/auditor-premier-resolucion-551.jpg
+    foto_texto: "Resolución de Contraloría 551-2026-CG. El Peruano."
   - titular: "Keiko firmó un decreto para hacer obras **sin informe previo de la Contraloría**"
     texto: "Vale para las obras por impuestos frente a El Niño. La Contraloría puede revisarlas durante y después."
     foto: /img/uploads/auditor-premier-decreto-articulo-12.jpg

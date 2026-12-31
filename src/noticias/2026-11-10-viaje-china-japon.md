@@ -4,9 +4,9 @@ titulo_seo: "Viaje de Keiko Fujimori a China y Japón: Senado debate permiso el 
 date: "2026-11-10T19:00:00-05:00"
 temas: ["Keiko Fujimori","Congreso","APEC"]
 resumen: "El debate está previsto para el miércoles a las 11:30 a. m. El pedido abarca del 15 al 21 de noviembre e incluye la cumbre de APEC en Shenzhen y una reunión en Tokio."
-imagen: "/img/uploads/viaje-china-japon-4k.jpg"
-imagen_texto: "Keiko Fujimori sostiene el recetario Mar de Oportunidades en una actividad del 16 de octubre de 2026."
-imagen_fuente: "Foto de archivo: Ministerio de la Producción / Wikimedia Commons (dominio público), recortada."
+imagen: "/img/uploads/viaje-china-japon-apec-19nov.jpg"
+imagen_texto: "Foto oficial de los líderes de APEC en Shenzhen, China, el 19 de noviembre de 2026. Keiko Fujimori es la segunda de la primera fila, desde la izquierda."
+imagen_fuente: "Foto: Oficina de Comunicaciones de la Presidencia de Filipinas / Wikimedia Commons (dominio público), recortada."
 nota_actual: "/noticias/2026-11-17-xi-jinping-keiko-donacion-china/"
 tipo: "Noticia"
 exclusivo: false
@@ -14,8 +14,8 @@ corto: "viaje-china-japon"
 carrusel:
   - titular: "El viaje de Keiko pasa al Senado"
     texto: "El pleno debatirá el permiso para viajar a China y Japón."
-    foto: /img/uploads/viaje-china-japon-4k.jpg
-    foto_texto: "Foto de archivo: Ministerio de la Producción / Wikimedia Commons (dominio público), recortada."
+    foto: /img/uploads/viaje-china-japon-apec-19nov.jpg
+    foto_texto: "Líderes de APEC en Shenzhen, 19 de noviembre de 2026. Presidencia de Filipinas / Wikimedia Commons, dominio público."
   - titular: "Miércoles a las 11:30 a. m."
     texto: "El Senado anunció esa hora para el debate del 11 de noviembre."
     foto: /img/uploads/viaje-china-japon-sesion.png
@@ -75,4 +75,4 @@ Según el Gobierno, la agenda en Asia busca atraer inversiones y cooperación fr
 
 **Fuentes:** [Senado](https://comunicaciones.congreso.gob.pe/noticias/senado-analizara-este-miercoles-autorizacion-de-viaje-presidencial-a-china-y-japon/) · [Agenda del pleno](https://www3.congreso.gob.pe/Storage/modsnw/pdf/15989-Ky7Fj9Sa5Jd4Do4.pdf) · [El Comercio](https://elcomercio.pe/politica/congreso/keiko-fujimori-en-vivo-senado-permiso-presidenta-para-viajar-a-china-apec-y-japon-del-15-al-21-de-noviembre-detalles-votacion-papa-leon-xiv-apuesplan-noticia/).
 
-**Portada:** [Original del Ministerio de la Producción](https://commons.wikimedia.org/wiki/File:Keiko_en_octubre_de_2026.jpg), dominio público.
+**Portada:** [foto oficial de APEC 2026](https://commons.wikimedia.org/wiki/File:33rd_APEC_Economic_Leaders'_Meeting_(APEC_China_2026)_group_photo.jpg), Presidencia de Filipinas, dominio público.

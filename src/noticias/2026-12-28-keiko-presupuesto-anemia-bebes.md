@@ -4,18 +4,18 @@ titulo_seo: "Keiko Fujimori y la anemia: la partida para visitar a los bebés ba
 temas: ["Keiko Fujimori", "Anemia", "Salud", "Presupuesto 2027"]
 date: 2026-12-28T20:46:44-05:00
 resumen: "Comparamos las dos leyes de presupuesto. La partida de visitas a las casas y sesiones de alimentación pierde más de un tercio en 2027. El propio Gobierno prevé atender a 67 583 bebés menos. Es la plata de las visitas y las sesiones, no toda la de la anemia."
-imagen: /img/uploads/anemia-bebes-portada.jpg
-imagen_texto: "Keiko Fujimori, al centro, muestra el Pacto contra la Anemia junto a ministros. Palacio de Gobierno, 4 de noviembre de 2026."
-imagen_fuente: "Foto: Ministerio de Desarrollo e Inclusión Social, recortada."
+imagen: /img/uploads/anemia-bebes-recetario-16oct.jpg
+imagen_texto: "Keiko Fujimori muestra un recetario oficial con «recetas nutritivas para combatir la anemia», el 16 de octubre de 2026. Foto de archivo."
+imagen_fuente: "Foto: Ministerio de la Producción / Wikimedia Commons (dominio público), recortada."
 tipo: Noticia
 exclusivo: false
 corto: "anemia-bebes"
 carrusel:
-  - nota: "debe causar mucho impacto: titular gigante con la foto de Keiko Fujimori mostrando el pacto"
+  - nota: "debe causar mucho impacto: titular gigante con la foto de Keiko Fujimori mostrando el recetario contra la anemia"
     titular: "Prometió bajar la anemia a la mitad y **firmó menos plata**"
     texto: "La partida para visitar a los bebés en sus casas pierde más de un tercio en 2027."
-    foto: /img/uploads/anemia-bebes-portada.jpg
-    foto_texto: "Keiko Fujimori en la firma del Pacto contra la Anemia, 4 de noviembre de 2026. Ministerio de Desarrollo e Inclusión Social."
+    foto: /img/uploads/anemia-bebes-recetario-16oct.jpg
+    foto_texto: "Keiko Fujimori con un recetario contra la anemia, 16 de octubre de 2026, archivo. Ministerio de la Producción, dominio público."
   - titular: "De 94,6 a **60 millones**"
     texto: |
       2026: S/ 94 627 264.
@@ -25,8 +25,8 @@ carrusel:
     foto_texto: "Artículo 49 de la Ley 32513 y artículo 55 de la Ley 32750. Diario Oficial El Peruano. Resaltado nuestro."
   - titular: "«Fortalecer además **las visitas domiciliarias**»"
     texto: "Lo dijo Keiko Fujimori el 4 de noviembre. El 1 de diciembre firmó la ley con el recorte."
-    foto: /img/uploads/anemia-bebes-portada.jpg
-    foto_texto: "Keiko Fujimori en la firma del Pacto contra la Anemia, 4 de noviembre de 2026. Ministerio de Desarrollo e Inclusión Social."
+    foto: /img/uploads/anemia-bebes-recetario-16oct.jpg
+    foto_texto: "Keiko Fujimori con un recetario contra la anemia, 16 de octubre de 2026, archivo. Ministerio de la Producción, dominio público."
   - titular: "**67 583** bebés menos"
     texto: |
       Para 2026 se previó atender a 296 485.
@@ -136,4 +136,4 @@ No encontramos una explicación oficial de por qué se redujo la partida de las 
 
 **Fuentes:** [Ley 32513, artículos 33 y 49](https://www.leyes.congreso.gob.pe/Documentos/2021_2026/ADLP/Texto_Consolidado/32513-TXM.pdf) · [Ley 32750, artículos 36 y 55, copia del PDF de El Peruano](https://www.perucontrata.com.pe/ley-de-presupuesto-2027-peru-ley-32750.pdf) · Ministerio de Economía: [exposición de motivos 2026](https://www.mef.gob.pe/contenidos/presu_publ/sectr_publ/proy_2026/EM_PL_Presupuesto_SP_2026.pdf), páginas 42 a 44, [exposición de motivos 2027](https://www.mef.gob.pe/contenidos/presu_publ/sectr_publ/proy_2027/EM_PL_Presupuesto_SP_2027.pdf), páginas 41 y 42, y [proyecto de ley 2027](https://www.mef.gob.pe/contenidos/presu_publ/sectr_publ/proy_2027/PL_Presupuesto_SP_2027.pdf) · [Presidencia: discurso del 4 de noviembre](https://www.gob.pe/institucion/presidencia/noticias/1470072) y [video de TV Perú](https://www.youtube.com/watch?v=H5-uTKaqi3I) · [Midis: meta del pacto](https://www.gob.pe/institucion/midis/noticias/1470069-midis-firma-pacto-para-reducir-la-anemia-infantil-en-un-50-al-2031) · [Congreso: votación](https://comunicaciones.congreso.gob.pe/noticias/pleno-del-congreso-aprueba-la-ley-de-presupuesto-del-sector-publico-para-el-ano-fiscal-2027/) · Gestión: [metas de Luis Dyer](https://gestion.pe/peru/minsa-proyecta-reducir-la-anemia-al-309-con-un-presupuesto-menor-en-2027-que-planteo-ministro-luis-dyer-noticia/) y [anuncio de S/ 3 millones](https://gestion.pe/peru/politica/gobierno-anuncia-s-3-millones-para-combatir-la-anemia-y-establece-meta-de-reduccion-al-50-noticia/) · [Municipalidad de Casma: visitas a las casas](https://www.gob.pe/institucion/municasma/noticias/1466028-protegemos-la-salud-de-nuestra-infancia-actoras-sociales-realizan-visitas-domiciliarias-y-fortalecen-lucha-contra-la-anemia).
 
-**Imagen de portada:** firma del Pacto contra la Anemia, 4 de noviembre de 2026. Ministerio de Desarrollo e Inclusión Social, recortada.
+**Imagen de portada:** [Keiko Fujimori con el recetario «Mar de Oportunidades»](https://commons.wikimedia.org/wiki/File:Keiko_en_octubre_de_2026.jpg), 16 de octubre de 2026. Ministerio de la Producción, dominio público, recortada. No es de la firma del pacto.

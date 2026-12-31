@@ -17,12 +17,12 @@ carrusel:
     foto_texto: "Keiko Fujimori, 20 de octubre de 2026, archivo. Presidencia de la República del Ecuador, dominio público."
   - titular: "El costo «sí debería **considerarse en la tarifa**»"
     texto: "Lo dijo Osterman Bravo, viceministro de Electricidad, sobre los generadores que alquilen las empresas."
-    foto: /img/uploads/luz-insignificante-osterman-bravo.jpg
-    foto_texto: "Osterman Bravo, viceministro de Electricidad. Imagen referencial, no es de la entrevista citada. Captura: TV Perú."
+    foto: /img/uploads/luz-insignificante-firma.jpg
+    foto_texto: "Decreto Supremo 034-2026-EM. El Peruano, 27 de diciembre de 2026."
   - titular: "Lo llamó **«insignificante»**"
     texto: "En otra entrevista habló de centavos, menos de un sol."
-    foto: /img/uploads/luz-insignificante-osterman-bravo.jpg
-    foto_texto: "Osterman Bravo, viceministro de Electricidad. Imagen referencial, no es de la entrevista citada. Captura: TV Perú."
+    foto: /img/uploads/luz-insignificante-firma.jpg
+    foto_texto: "Decreto Supremo 034-2026-EM. El Peruano, 27 de diciembre de 2026."
   - titular: "Keiko Fujimori: **«La tarifa se mantiene»**"
     texto: "Dijo que pagará más quien consuma más por el ventilador o el aire acondicionado."
     foto: /img/uploads/luz-insignificante-keiko-atril-20oct.jpg
@@ -37,8 +37,8 @@ carrusel:
     foto_texto: "Decreto Supremo 034-2026-EM, artículo 5. El Peruano, 27 de diciembre de 2026."
   - titular: "El COES: las facturas **«podrían subir»**"
     texto: "Si se necesitan muchos generadores. Si son pocos, el costo se diluye."
-    foto: /img/uploads/luz-insignificante-cesar-butron.jpg
-    foto_texto: "César Butrón, presidente del COES, 29 de diciembre de 2026. Captura: RPP."
+    foto: /img/uploads/luz-insignificante-costos-totales.jpg
+    foto_texto: "Decreto Supremo 034-2026-EM, artículo 5. El Peruano, 27 de diciembre de 2026."
   - titular: "Luz del Sur ganó **S/ 474,1 millones** en seis meses"
     texto: "Pluz, la otra gran distribuidora de Lima, ganó S/ 250 millones."
     foto: /img/uploads/luz-insignificante-luz-del-sur.jpg
