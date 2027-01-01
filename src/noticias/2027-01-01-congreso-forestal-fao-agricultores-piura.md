@@ -53,6 +53,8 @@ carrusel:
 
 La FAO es el organismo de Naciones Unidas para la alimentación y la agricultura. La transferencia está en la [Resolución Ministerial D000545-2026-MIDAGRI-DM](https://busquedas.elperuano.pe/dispositivo/EX/2588375-1), firmada por el ministro Marco Vinelli.
 
+[Mira el video de esta investigación](/videos/s-14-millones-para-una-reunion-limosna-al-agro/).
+
 ## Cuánto va a aportar el Perú
 
 Los S/ 9 856 000 son el primer pago. El acuerdo con la FAO se firmó el 30 de diciembre y fija un aporte total de US$ 4 100 000. Al tipo de cambio que usa la resolución, S/ 3,52, son **S/ 14 432 000**. El segundo pago debe hacerse antes del 31 de marzo de 2027.
