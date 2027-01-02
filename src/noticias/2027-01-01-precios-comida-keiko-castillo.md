@@ -53,6 +53,8 @@ carrusel:
 
 La diferencia está en la comida. El conjunto de todos los precios, que incluye pasajes, alquileres o colegios, subió casi igual en los dos periodos, 3,44 % con Castillo y 3,27 % con Keiko Fujimori.
 
+[Mira el video de esta investigación](/videos/prometio-pollo-barato-y-lo-pagas-mas-caro/).
+
 ## La comparación, mes por mes
 
 Los dos asumieron un 28 de julio. Por eso comparamos desde agosto y no cargamos julio a ninguno. Usamos el rubro «Alimentos y bebidas no alcohólicas» a nivel nacional.

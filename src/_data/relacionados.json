@@ -1,6 +1,7 @@
 {
   "_nota": "Qué notas y qué videos tratan el mismo caso (elegidos a mano). Clave: slug del video en /videos/. Valor: nombres de archivo de src/noticias sin .md. En el video sale «Lee la nota» y en la nota, «Mira el video».",
   "videos": {
+    "prometio-pollo-barato-y-lo-pagas-mas-caro": ["2027-01-01-precios-comida-keiko-castillo"],
     "s-14-millones-para-una-reunion-limosna-al-agro": ["2027-01-01-congreso-forestal-fao-agricultores-piura"],
     "no-le-cuadran-los-muertos-por-dengue": ["2026-12-31-muertos-dengue-sinadef-minsa-certificados"],
     "lo-reanimaron-en-el-piso-del-hospital": ["2026-12-31-hospital-lambayeque-pacientes-piso-camas-uci-lima"],
